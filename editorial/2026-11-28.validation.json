@@ -1,0 +1,32 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 22,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "Quiet weekend as neither House sat",
+   "now": "Neither House sat on Saturday",
+   "reason": "Names the briefing's dominant theme directly and limits the sitting claim to the evidenced day."
+  },
+  {
+   "where": "headline, opening clause",
+   "was": "Neither House sat on Saturday 28 November",
+   "now": "Neither House sat on Saturday 28 November 2026.",
+   "reason": "Retains the supported sitting status and makes the evidence period's year explicit."
+  }
+ ],
+ "removed": [
+  {
+   "where": "headline, second clause",
+   "reason": "Removed the organisation-specific reference and unsupported topic-specific absence assertion. Empty activity lists do not establish which topics were tracked."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 0,
+  "issues": []
+ }
+}
