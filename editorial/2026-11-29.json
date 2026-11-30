@@ -1,0 +1,399 @@
+{
+ "title": "Supplier dependency dominates government technology questions",
+ "headline": "MPs questioned government technology supplier dependency, exit planning and open standards, alongside departmental AI controls and data-centre policy.",
+ "summary": "Written answers published on Friday 27 November made dependency on IT suppliers the main theme: Green Party, Liberal Democrat and Labour MPs questioned HMRC, the Post Office, the NHS Federated Data Platform and the Government Digital Service on exit planning, open standards and lock-in. Conservative shadow minister Dr Ben Spencer asked about departmental AI use, Chinese AI models and up to £200 million in OpenAI and Anthropic compute and model credits for the AI Biosecurity Lab. On data centres, ministers described the Data Centre Covenant, Ofgem's proposed commitment fee and plans to bring relevant data centres into the NIS regime. Today's business includes a Lords question on the AI Security Institute and a private meeting of the National Policy Statement for Data Centres Committee.",
+ "very_important": [
+  {
+   "title": "Departmental controls on AI models from China",
+   "who": "Dr Ben Spencer (Conservative, Runnymede and Weybridge; Shadow Minister, Cabinet Office)",
+   "where": "Written questions to the Department for Education, Ministry of Defence, Treasury, Department for Business, Innovation, Science and Trade, and Cabinet Office",
+   "date": "2026-11-27",
+   "body": "Dr Spencer asked departments about Chinese open-weight AI models and departmental AI model records. Education minister Josh MacAlister said DfE does not currently use open-weight models published by developers based in China. He said it uses AI models made available through approved technology providers, with checks on data protection, security, cost, availability and capacity before any model is made available for testing or use. Luke Pollard said Chinese-origin models are not permitted for general use by Ministry of Defence staff, but there are legitimate defence use cases subject to governance, assurance and risk mitigations; their details cannot be disclosed because they are sensitive. Dan Tomlinson said Treasury officials maintain an internal record of approved AI models, regularly updated and reviewed. On the US Department of Homeland Security order excluding products developed using DeepSeek, Kanishka Narayan said the Government is aware of it and engages with industry about international regulatory developments. On 27 November Dr Spencer tabled further questions referring to Chinese-model security assurance work that, according to those questions, the AI minister had described in the House on 26 November. He asked when results would be shared with businesses, which body is carrying out the work and whether it includes DeepSeek.",
+   "why": "The answers describe departmental model approval and assurance arrangements. The newly tabled questions seek details of Chinese-model security assurance work; no answers to those follow-ups are supplied.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44447",
+   "linkText": "DfE answer 44447: AI models from China",
+   "tags": [
+    "public-sector AI",
+    "AI security",
+    "China",
+    "DeepSeek"
+   ]
+  },
+  {
+   "title": "GDS role in cutting long-term dependence on a few technology suppliers",
+   "who": "Clive Lewis (Labour, Norwich South)",
+   "where": "Written questions to DCMS (answered by Stephanie Peacock)",
+   "date": "2026-11-27",
+   "body": "Mr Lewis asked what the Government Digital Service does to reduce the risks of long-term dependence on a small number of technology suppliers, and how this is coordinated with the Government Commercial Function. The minister said GDS works across government on supplier-dependency risks, 'including lock-in, resilience, portability and interoperability'. It works with the Government Commercial Function and the Government Commercial Agency because these risks need commercial as well as technical action. The Digital Commercial Centre of Excellence brings this expertise together, including through the National Cloud Infrastructure Programme, which aims to strengthen competition, resilience and choice. In a second answer, the minister said the Government is committed to giving open-source software equal consideration alongside proprietary solutions, that code built with public money should be open and reusable by default, and that compliance is monitored through service assessments and spend controls.",
+   "why": "The answers set out cross-government work on supplier dependency, competition and open-source consideration. The evidence records both questions under the Department for Digital, Culture, Media and Sport.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44196",
+   "linkText": "Answer 44196: GDS and technology supplier dependency",
+   "tags": [
+    "cloud",
+    "lock-in",
+    "supplier dependency",
+    "National Cloud Infrastructure Programme",
+    "open source",
+    "procurement"
+   ]
+  },
+  {
+   "title": "Eleven questions on exit from Palantir's NHS Federated Data Platform",
+   "who": "Martin Wrigley (Liberal Democrat, Newton Abbot; Science and Technology Committee member)",
+   "where": "Written questions to Health and Social Care (answered by Mr James Frith)",
+   "date": "2026-11-27",
+   "body": "Mr Wrigley asked eleven questions about the Federated Data Platform, referring in his questions to contract expiry in March 2029. They covered whether additional NHS organisations will be required to adopt it; the allocation of spending to interoperability, open standards, transition planning, supplier diversification and existing services; open standards and replaceable, interoperable components in the successor procurement; opportunities for UK sovereign digital and AI capability; independent audits separate from NHS England and the supplier; the operational impact of cessation before March 2029; termination assistance notices and contractual transition obligations; an independent NHS design authority for supplier neutrality; and independent assurance on mitigation of incumbent advantage. Every answer said there was nothing to add to the minister's statement of 16 November and that details of the future procurement and temporary contract extension will follow in due course.",
+   "why": "The questions seek safeguards on interoperability, supplier neutrality, transition and sovereign capability. The answers do not confirm adoption of those proposed safeguards.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44555",
+   "linkText": "Answer 44555: FDP successor and sovereign AI capability",
+   "tags": [
+    "Palantir",
+    "NHS",
+    "supplier dependency",
+    "exit planning",
+    "sovereignty",
+    "interoperability"
+   ]
+  },
+  {
+   "title": "HMRC and Post Office dependency on Accenture, Capgemini, CGI and Fujitsu",
+   "who": "Siân Berry (Green Party, Brighton Pavilion)",
+   "where": "Written questions to the Treasury (James Murray) and Department for Business, Innovation, Science and Trade (Kate Dearden)",
+   "date": "2026-11-27",
+   "body": "Ms Berry asked parallel questions about dependency on Accenture, Capgemini, CGI and Fujitsu: what assessment HMRC has made of technical, commercial and operational risks, and what exit planning and assessment of insourcing has been undertaken. The four published Treasury answers use identical wording. They say risks are managed through contract, supplier and technology governance, operational resilience, knowledge retention and transfer, and transition and exit planning. Modernisation offers opportunities to reduce reliance on ageing systems and concentrated specialist expertise. Detailed contract exit and contingency arrangements are commercially sensitive and are not disclosed. On the Post Office, Kate Dearden said up to £483 million over 2026-27 and 2027-28 supports Post Office transformation, including transition away from Fujitsu and replacement of Horizon. She said Post Office had announced a short, final Fujitsu contract extension while Accenture takes over Horizon support services.",
+   "why": "The answers describe supplier-risk management and exit arrangements, while withholding contract-specific details. The Post Office allocation covers wider transformation as well as the technology transition.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45033",
+   "linkText": "Answer 45033: HMRC dependency on Accenture",
+   "tags": [
+    "supplier dependency",
+    "exit planning",
+    "insourcing",
+    "Fujitsu",
+    "Accenture",
+    "HMRC"
+   ]
+  },
+  {
+   "title": "Data centres to come under the NIS regime; Data Centre Covenant on public-service compute",
+   "who": "Liz Twist (Labour, Blaydon and Consett)",
+   "where": "Written question to the Department for Business, Innovation, Science and Trade (answered by Kanishka Narayan)",
+   "date": "2026-11-27",
+   "body": "Asked how compute for public services will be secured under point 5 of HM Treasury's Data Centre Covenant, which the question dates to 28 October 2026, the minister said the Covenant sets five tests that all data centres are encouraged to meet. These include security and resilience expectations for compute that critical services rely on, and the Government is engaging industry and national technical authorities on implementation. Hosts in the AI Research Resource are held to strict cyber security, continuity and recovery requirements. The minister said the Cyber Security and Resilience (Network and Information Systems) Bill will bring relevant data centres into the NIS regime as essential services regulated by Ofcom.",
+   "why": "The answer distinguishes the Covenant's encouraged tests, requirements for AI Research Resource hosts and the proposed statutory NIS regime for relevant data centres.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46278",
+   "linkText": "Answer 46278: Data Centre Covenant and public-service compute",
+   "tags": [
+    "data centres",
+    "Cyber Security and Resilience Bill",
+    "Ofcom",
+    "Data Centre Covenant",
+    "regulation"
+   ]
+  },
+  {
+   "title": "Ofgem's proposed Data Centre Commitment Fee and the grid connection queue",
+   "who": "Dame Chi Onwurah (Labour, Newcastle upon Tyne Central and West; Science and Technology Committee member)",
+   "where": "Written question to Energy Security and Net Zero (answered by Michael Shanks)",
+   "date": "2026-11-27",
+   "body": "Dame Chi asked whether viable data centre projects could be paused or withdrawn from the connection queue because of the proposed level of the Data Centre Commitment Fee. The minister said significant data centre investment is being held up by the high volume of speculative projects in the demand connection queue. The Government 'strongly supports' measures to make sure scarce capacity goes to credible, deliverable projects. He said the fee would be a refundable deposit giving less viable projects a chance to leave voluntarily, that its design is for Ofgem, and that a decision will be published in due course.",
+   "why": "The question concerns the effect on viable projects, while the answer emphasises speculative applications and leaves the fee's design to Ofgem.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44747",
+   "linkText": "Answer 44747: Data Centre Commitment Fee",
+   "tags": [
+    "data centres",
+    "energy",
+    "grid connections",
+    "Ofgem",
+    "regulation"
+   ]
+  },
+  {
+   "title": "FCDO contact routes for African supply-chain programmes",
+   "who": "Taiwo Owatemi (Labour, Coventry North West)",
+   "where": "Written question to the Foreign, Commonwealth and Development Office (answered by Kirsty McNeill)",
+   "date": "2026-11-27",
+   "body": "In an answer on programmes connecting UK businesses with African manufacturers, the minister directed businesses to explore participation by contacting programme delivery partners, including Growth Gateway.",
+   "why": "The answer provides contact routes for participation in supported trade and investment programmes.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44450",
+   "linkText": "Answer 44450: Africa supply chains",
+   "tags": [
+    "supply chains",
+    "trade programmes"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "title": "AI Biosecurity Lab credits from OpenAI and Anthropic; AI Taskforce and supplier choice",
+   "who": "Dr Ben Spencer (Conservative, Runnymede and Weybridge; Shadow Minister, Cabinet Office)",
+   "where": "Written questions to the Cabinet Office (answered by Kanishka Narayan)",
+   "date": "2026-11-27",
+   "body": "The minister said OpenAI's £100 million commitment in compute and model credits and Anthropic's up to £100 million in model credits represent the total value of compute and model usage available to the AI Biosecurity Lab, up to £200 million collectively. Asked whether the Prime Minister's AI Taskforce has a role in departments' choice of AI suppliers, he said individual contracting authorities make their own procurement decisions under procurement legislation. He said the Taskforce does not intend to publish regular milestones, with progress updates to be communicated when appropriate. Asked about a new AI strategy, he did not commit to one, saying publications would be communicated in line with usual practice. On 27 November Dr Spencer tabled follow-ups on when the transfer of staff from the former DSIT to the Cabinet Office will finish and whether the AI minister has approved a work programme for the GovAI Unit.",
+   "why": "The answers specify the value of the Lab's compute and model commitments and contracting authorities' procurement responsibilities. They do not expressly resolve whether the Taskforce has an advisory role in supplier choice.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44488",
+   "linkText": "Answer 44488: AI Biosecurity Lab credits",
+   "tags": [
+    "OpenAI",
+    "Anthropic",
+    "compute",
+    "public-sector AI",
+    "procurement",
+    "machinery of government"
+   ]
+  },
+  {
+   "title": "AI compute forecast and over £28bn pledged",
+   "who": "Dr Ben Spencer (Conservative, Runnymede and Weybridge)",
+   "where": "Written questions to the Department for Business, Innovation, Science and Trade (answered by Kanishka Narayan)",
+   "date": "2026-11-27",
+   "body": "The minister repeated that the July 2025 Compute Roadmap forecasts a need for at least 6GW of AI-capable data centre capacity by 2030. He said the scenario modelling behind the forecast is published in the Roadmap's Compute Evidence Annex. On AI Growth Zones, he said over £28 billion of private investment has been committed, based on company figures. The answer did not give an amount spent to date; it said the Government does not publish commercially sensitive details of how individual companies structure investments over time.",
+   "why": "The investment question asks about spending to date, while the answer gives commitments. The compute answer identifies where the forecast's scenario modelling was published.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46348",
+   "linkText": "Answer 46348: AI Growth Zones investment",
+   "tags": [
+    "AI Growth Zones",
+    "data centres",
+    "compute",
+    "investment"
+   ]
+  },
+  {
+   "title": "Question on Labour MPs' concerns about data centres and energy projects",
+   "who": "John Lamont (Conservative, Berwickshire, Roxburgh and Selkirk; Shadow Deputy Leader of the House of Commons)",
+   "where": "Newly tabled written question to Energy Security and Net Zero",
+   "date": "2026-11-27",
+   "body": "Mr Lamont asked how many Labour MPs have raised concerns with the department about solar farms, wind farms, battery storage, data centres and other electricity infrastructure in their constituencies. No answer is supplied.",
+   "why": "The question requests the number of Labour members who have raised constituency infrastructure concerns; it does not establish how many have done so or the nature of those concerns.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47297",
+   "linkText": "Question 47297: MPs' concerns on infrastructure",
+   "tags": [
+    "data centres",
+    "constituency concerns",
+    "energy infrastructure"
+   ]
+  },
+  {
+   "title": "AI security priorities for the UK's 2027 G20 Presidency",
+   "who": "Victoria Collins (Liberal Democrat, Harpenden and Berkhamsted; Lib Dem spokesperson for Science, Innovation and Technology)",
+   "where": "Written question to the Foreign, Commonwealth and Development Office (answered by Chris Elmore)",
+   "date": "2026-11-27",
+   "body": "Ms Collins asked whether G20 AI security priorities will cover the cyber security of AI systems and models, AI-enabled cyber attacks and the resilience of critical national infrastructure. The minister said the Prime Minister set out at the UN General Assembly an ambition for coordinated international action on frontier AI risks, with AI at the heart of the G20 Presidency. Full priorities will follow the Miami Summit.",
+   "why": "The answer promises later publication of full priorities but does not explicitly confirm the three security topics requested.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45125",
+   "linkText": "Answer 45125: AI security and the G20",
+   "tags": [
+    "AI safety",
+    "AI security",
+    "cyber",
+    "G20",
+    "international"
+   ]
+  },
+  {
+   "title": "Indicative £14.7bn cyber-attack cost; £150m package",
+   "who": "James MacCleary (Liberal Democrat, Lewes; Lib Dem spokesperson for Defence)",
+   "where": "Written question to the Department for Business, Innovation, Science and Trade (answered by Chris McDonald)",
+   "date": "2026-11-27",
+   "body": "The minister said government-commissioned research models the cost of significant cyber attacks to UK businesses at about £14.7 billion in 2024, around 0.5% of UK GDP. This is an indicative estimate using predominantly US attack-cost data combined with UK data on businesses estimated to experience such attacks. He pointed to £150 million announced at the Budget for cyber defence, including a National Exposure and Real-Time Vulnerability Centre, expanded public-sector AI cyber defence and a national Cyber Shield.",
+   "why": "The minister linked an indicative estimate of business attack costs with the Budget's announced cyber-defence measures.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/38877",
+   "linkText": "Answer 38877: cost of cyber attacks",
+   "tags": [
+    "cyber security",
+    "public-sector AI",
+    "Budget"
+   ]
+  },
+  {
+   "title": "AI and the tech workforce; union membership in frontier AI and big tech",
+   "who": "Sir Ashley Fox (Conservative, Bridgwater); Dame Chi Onwurah (Labour, Newcastle upon Tyne Central and West)",
+   "where": "Written questions to the Cabinet Office (Kanishka Narayan) and Department for Business, Innovation, Science and Trade (Kate Dearden)",
+   "date": "2026-11-27",
+   "body": "Asked about AI's impact on software development and the wider technology workforce, Kanishka Narayan said there is currently no clear evidence of widespread job displacement attributable to AI across the UK labour market, but this could change as capabilities advance. He said the AI Economics Institute will keep assessing effects on employment and wages. Separately, Dame Chi asked about the merits of trade union membership in frontier AI and big tech companies. Kate Dearden said the Government has not made individual assessments of union membership's merits in specific sectors, but believes unions play an essential role.",
+   "why": "The answers distinguish current evidence on AI-related displacement from potential future change, and set out the Government's general position on trade unions without a sector-specific assessment.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44743",
+   "linkText": "Answer 44743: trade unions in frontier AI and big tech",
+   "tags": [
+    "AI",
+    "workforce",
+    "big tech",
+    "trade unions"
+   ]
+  },
+  {
+   "title": "Home Office AI facial age estimation: testing and test images",
+   "who": "Apsana Begum (Labour, Poplar and Limehouse)",
+   "where": "Newly tabled written questions to the Home Office",
+   "date": "2026-11-27",
+   "body": "Ms Begum asked what testing expectations AI facial age estimation must meet before operational use. Separately, citing an earlier answer, she asked about the source of 2.5 million operational images used to test industry algorithms and the lawful basis for processing that data. No answers are supplied.",
+   "why": "The questions concern pre-use testing and lawful data processing. The supplied evidence does not resolve either question.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47248",
+   "linkText": "Question 47248: facial age estimation testing",
+   "tags": [
+    "public-sector AI",
+    "biometrics",
+    "data protection",
+    "testing"
+   ]
+  },
+  {
+   "title": "£750m national supercomputer in Edinburgh cited on research infrastructure",
+   "who": "Mr Tanmanjeet Singh Dhesi (Labour, Slough)",
+   "where": "Written question to the Department for Business, Innovation, Science and Trade (answered by Chris McDonald)",
+   "date": "2026-11-27",
+   "body": "Asked whether UKRI budgeting adequately encourages new infrastructure investment over maintenance of existing facilities, the minister cited the £750 million committed at Spending Review 2025 to a new national supercomputer in Edinburgh, alongside UKRI's maintenance programmes.",
+   "why": "The answer describes public investment in national research computing alongside maintenance of existing research infrastructure.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/44838",
+   "linkText": "Answer 44838: UKRI infrastructure",
+   "tags": [
+    "compute",
+    "research infrastructure",
+    "supercomputer"
+   ]
+  }
+ ],
+ "committees": [
+  {
+   "title": "Committee writes to Anthropic about METR report on its AI research and development",
+   "who": "Committee not named in supplied evidence (AI adoption, safety and governance inquiry)",
+   "where": "Committee correspondence",
+   "date": "2026-11-27",
+   "body": "A letter to Anthropic was published under the 'AI adoption, safety and governance' inquiry. Its title concerns the report from Model Evaluation & Threat Research (METR) on AI research and development at Anthropic. The evidence gives only publication metadata, not the letter's contents or the committee's name.",
+   "why": "The metadata links the correspondence to the METR report and the inquiry. It does not establish the letter's requests, findings or conclusions.",
+   "link": "https://committees.parliament.uk/publications/56062/",
+   "linkText": "Letter to Anthropic, 27 November 2026",
+   "tags": [
+    "Anthropic",
+    "AI safety",
+    "committee inquiry",
+    "AI research"
+   ]
+  }
+ ],
+ "other": [
+  {
+   "title": "Workplace monitoring technology: government response to consultation pending",
+   "who": "Chris Bloore (Labour, Redditch); Rachel Gilmour (Liberal Democrat, Tiverton and Minehead); Neil Duncan-Jordan (Labour, Poole)",
+   "where": "Written questions to the Department for Business, Innovation, Science and Trade (answered by Kate Dearden)",
+   "date": "2026-11-27",
+   "body": "In three answers, including two on Royal Mail, the minister said the recent consultation on Workplace Monitoring Technologies acknowledged legitimate concerns about workplace surveillance. Evidence from it will help assess whether protections are clear and effective, and the response will be published in due course.",
+   "why": "The consultation response remains pending; these answers do not announce new monitoring rules.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44424",
+   "linkText": "Answer 44424: workplace surveillance",
+   "tags": [
+    "workplace monitoring",
+    "regulation",
+    "data protection"
+   ]
+  },
+  {
+   "title": "Cross-government data sharing, National Data Library and API Mandate",
+   "who": "Josh Fenton-Glynn (Labour, Calder Valley)",
+   "where": "Written question to DCMS (answered by Stephanie Peacock)",
+   "date": "2026-11-27",
+   "body": "The minister described the use of Digital Economy Act 2017 gateways, new public service delivery objectives, common standards and shared infrastructure, including common reference data and the API Mandate, and development of the National Data Library.",
+   "why": "The answer sets out legal routes and infrastructure work intended to make secure cross-departmental data sharing more routine.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43743",
+   "linkText": "Answer 43743: data sharing",
+   "tags": [
+    "National Data Library",
+    "data sharing",
+    "government digital"
+   ]
+  },
+  {
+   "title": "Enforcing platform-to-business rules for small firms",
+   "who": "Joe Morris (Labour, Hexham)",
+   "where": "Newly tabled written question to the Department for Business, Innovation, Science and Trade",
+   "date": "2026-11-27",
+   "body": "Mr Morris asked how effective the Online Intermediation Services for Business Users (Enforcement) Regulations 2020 are in enabling small businesses to enforce Platform-to-Business Regulation rights. He also asked whether an independent regulator or ombudsman should handle complaints and enforce compliance without court action. No answer is supplied.",
+   "why": "The question seeks an assessment of existing enforcement and asks about an alternative complaints mechanism; it does not establish a government decision.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47269",
+   "linkText": "Question 47269: platform-to-business enforcement",
+   "tags": [
+    "digital markets",
+    "platforms",
+    "regulation"
+   ]
+  },
+  {
+   "title": "Digital and AI literacy in schools; schools MIS procurement framework",
+   "who": "Shivani Raja (Conservative, Leicester East); Sir Ashley Fox (Conservative, Bridgwater)",
+   "where": "Written questions to Education (answered by Georgia Gould)",
+   "date": "2026-11-27",
+   "body": "The minister said revised RSHE guidance covers AI, deepfakes and misinformation, and that the National Centre for Computing Education offers free professional development on digital literacy and AI. Media and digital literacy will be included in the new curriculum consultation. Separately, the schools management information system (MIS) procurement framework is expected to be available from September 2027. Schools whose contracts renewed on 1 April 2026 may continue those contracts to natural expiry, using available extensions where necessary to bridge the period until the framework is available. Upon expiry, schools will be expected to award their next MIS contract through the framework.",
+   "why": "The answers describe digital-literacy support and the expected availability and contract-transition arrangements for the schools MIS framework.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44342",
+   "linkText": "Answer 44342: digital media literacy",
+   "tags": [
+    "digital skills",
+    "education",
+    "AI literacy",
+    "procurement"
+   ]
+  }
+ ],
+ "today": [
+  {
+   "time": "14:00",
+   "venue": "Commons, Liaison Committee, Boothroyd Room, Portcullis House",
+   "lead": "Liaison Committee (Commons)",
+   "title": "Oral evidence: The Work of the Prime Minister (Rt Hon Andy Burnham MP)",
+   "why": "Scheduled oral evidence on the Prime Minister's work; no specific technology topics are listed.",
+   "link": "https://whatson.parliament.uk/event/cal28672"
+  },
+  {
+   "time": "14:30",
+   "venue": "Lords, Main Chamber",
+   "lead": "Viscount Stansgate",
+   "title": "Oral question: effect on the UK AI Security Institute of US and Chinese policies on regulating AI",
+   "why": "The listed question directly concerns the AI Security Institute and US and Chinese AI regulation policies.",
+   "link": "https://whatson.parliament.uk/event/cal57083"
+  },
+  {
+   "time": "16:30",
+   "venue": "Commons, Thatcher Room, Portcullis House",
+   "lead": "National Policy Statement for Data Centres Committee",
+   "title": "Private meeting",
+   "why": "The data-centres committee is listed for a private meeting; the supplied evidence gives no agenda.",
+   "link": "https://whatson.parliament.uk/event/cal28937"
+  },
+  {
+   "time": "Not specified",
+   "venue": "Commons, Main Chamber",
+   "lead": "Jessica Morden (on behalf of the Committee of Selection)",
+   "title": "Motion concerning select committees, including the Business, Innovation, Science and Trade Committee",
+   "why": "The listing names the committees concerned but does not supply the motion's terms or a scheduled time.",
+   "link": "https://whatson.parliament.uk/event/cal57384"
+  }
+ ],
+ "coverage": [
+  "Period: up to Sunday 29 November 2026 (no start date set). Written answers included here were published on Friday 27 November.",
+  "Friday 27 November: only the Commons sat. Supplied Commons Hansard excerpts cover the Strategic Litigation Against Public Participation (No. 2) Bill and the Ceramics (Country of Origin Marking) Bill; they include references to cyber attacks, social media and deepfakes.",
+  "Saturday 28 and Sunday 29 November: neither House sat.",
+  "The evidence reports 705 written questions and 3 written statements scanned. It supplies answered and newly tabled question records, one water customer support statement, Commons Hansard excerpts for 27 November, committee publications of 27 November and business listings for 30 November.",
+  "Gap: one automated topic-classifier batch failed, so some items may not have been tagged by topic. The sourceGaps field is empty, but several supplied answer and Hansard excerpts end mid-sentence."
+ ],
+ "member_notes": {
+  "4785": "Shadow Minister for the Cabinet Office and a member of the Cyber Security and Resilience (Network and Information Systems) Bill committee. The profile classifies 240 of 334 written questions in the past year (72%) as technology-related, mainly AI. It records registered hospitality comprising attendance at the techUK annual dinner and a London Tech Week pass.",
+  "5111": "Sits on the Commons Science and Technology Committee. The profile classifies 111 of 701 written questions in the past year (16%) as technology-related; the leading categories are data protection and privacy and other technology and AI companies. It lists 11 related questions in this period.",
+  "5314": "Green Party Chief Whip and spokesperson on home affairs, justice and transport. The profile classifies 29 of 196 written questions in the past year (15%) as technology-related, mainly other technology and AI companies, AI, and cloud, data centres and compute. It lists five related questions in this period.",
+  "4500": "Labour member with no posts or committee roles listed in the supplied profile. The profile classifies 29 of 74 written questions in the past year (39%) as technology-related, mainly AI and other technology and AI companies.",
+  "4124": "Sits on the Commons Science and Technology Committee, the Liaison Committee and the National Security Strategy Joint Committee. The profile records a directorship of the Foundation for Science & Technology. It classifies 50 of 146 written questions in the past year (34%) as technology-related, mainly AI and cloud, data centres and compute. Her declared policy focus includes technology and manufacturing.",
+  "4618": "Sits on the Work and Pensions Committee. The profile classifies one of eight written questions in the past year as technology-related, in the cloud, data centres and compute category.",
+  "4779": "Sits on the Cyber Security and Resilience (Network and Information Systems) Bill committee. The profile records no previously technology-related questions among 35 written questions in the past year.",
+  "4608": "Shadow Deputy Leader of the House of Commons and a member of the Public Administration and Constitutional Affairs Committee. The profile classifies one of 75 written questions in the past year as technology-related.",
+  "5201": "Liberal Democrat spokesperson for Science, Innovation and Technology. The profile classifies 61 of 281 written questions in the past year (22%) as technology-related, mainly AI and online safety and social media. It records London Tech Week tickets from Founders Comms.",
+  "5265": "Liberal Democrat Defence spokesperson. The profile classifies 10 of 494 written questions in the past year (2%) as technology-related.",
+  "4790": "Labour member with no posts or committee roles listed in the supplied profile. The profile classifies 14 of 117 written questions in the past year (12%) as technology-related; the largest category is data protection and privacy.",
+  "4638": "Sits on the Defence Committee and National Security Strategy Joint Committee. The profile classifies 32 of 623 written questions in the past year (5%) as technology-related; the largest category is cloud, data centres and compute.",
+  "5109": "Sits on the Business, Innovation, Science and Trade Committee and its Sub-Committee on Economic Security, Arms and Export Controls. The profile classifies 38 of 304 written questions in the past year (12%) as technology-related, mainly AI and cyber security and resilience.",
+  "5252": "Sits on the Public Accounts Committee. The profile classifies two of 91 written questions in the past year as technology-related, with data protection and privacy the leading category.",
+  "5359": "Sits on the Work and Pensions Committee. The profile classifies 29 of 707 written questions in the past year (4%) as technology-related, mainly AI and other technology and AI companies.",
+  "5081": "Sits on the Transport Committee. The profile classifies two of 86 written questions in the past year as technology-related, both in online safety and social media.",
+  "5295": "Sits on the Health and Social Care Committee. The profile classifies eight of 79 written questions in the past year (10%) as technology-related, mainly online safety and social media.",
+  "5068": "Sits on the Women and Equalities Committee. The profile classifies 65 of 975 written questions in the past year (7%) as technology-related, mainly online safety and social media and AI.",
+  "5101": "Shadow Parliamentary Under Secretary for Energy Security and Net Zero and a Justice Committee member. The profile classifies eight of 151 written questions in the past year (5%) as technology-related, mainly AI, online safety and social media, and government digital, IT and procurement."
+ },
+ "today_date": "2026-11-30"
+}

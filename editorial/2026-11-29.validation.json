@@ -1,0 +1,388 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 232,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "[Organisation-specific title redacted.]",
+   "now": "Supplier dependency dominates government technology questions",
+   "reason": "All 232 claim-bearing fields, including compound statements, were checked. The six-word title names the dominant theme supported by the supplier-dependency items and removes restricted framing."
+  },
+  {
+   "where": "headline",
+   "was": "[Organisation-specific opening redacted.] MPs press departments on lock-in to Palantir, Fujitsu, Accenture and other technology suppliers.",
+   "now": "MPs questioned government technology supplier dependency, exit planning and open standards, alongside departmental AI controls and data-centre policy.",
+   "reason": "The revised headline reflects the dominant theme and the supplied questions without restricted references."
+  },
+  {
+   "where": "summary",
+   "was": "the £200 million in OpenAI and Anthropic credits for the AI Biosecurity Lab",
+   "now": "up to £200 million in OpenAI and Anthropic compute and model credits for the AI Biosecurity Lab",
+   "reason": "Answer 44488 gives a collective ceiling, not an unconditional £200 million award, and includes compute as well as model credits."
+  },
+  {
+   "where": "very_important[0].title, body, tags",
+   "was": "[Organisation-specific title, provider reference and tag redacted.]",
+   "now": "Departmental controls on AI models from China; the body retains the approved-provider route and pre-use checks without naming the restricted provider.",
+   "reason": "Remove restricted references while retaining the supported departmental AI policy."
+  },
+  {
+   "where": "very_important[0].where",
+   "was": "Written questions to Education, Defence, Treasury, Business and Cabinet Office",
+   "now": "Written questions to the Department for Education, Ministry of Defence, Treasury, Department for Business, Innovation, Science and Trade, and Cabinet Office",
+   "reason": "Use the departments recorded in the evidence, including the full name of the business department."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "On 27 November Dr Spencer tabled further questions on the AI minister's remark in the House on 26 November about work on assuring the security of Chinese AI models",
+   "now": "On 27 November Dr Spencer tabled further questions referring to Chinese-model security assurance work that, according to those questions, the AI minister had described in the House on 26 November.",
+   "reason": "The evidence supplies the questions' account of the earlier remarks, not a transcript independently establishing what was said."
+  },
+  {
+   "where": "very_important[1].body",
+   "was": "open source must get equal consideration with proprietary software",
+   "now": "the Government is committed to giving open-source software equal consideration alongside proprietary solutions",
+   "reason": "Distinguish the stated commitment from the specific requirement to demonstrate consideration of open source."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "the Federated Data Platform contract, which expires in March 2029",
+   "now": "the Federated Data Platform, referring in his questions to contract expiry in March 2029",
+   "reason": "The expiry date appears in a question's premise; the supplied answers do not independently confirm the contract term."
+  },
+  {
+   "where": "very_important[3].where",
+   "was": "Written questions to the Treasury (James Murray) and Business (Kate Dearden)",
+   "now": "Written questions to the Treasury (James Murray) and Department for Business, Innovation, Science and Trade (Kate Dearden)",
+   "reason": "Use the department's full evidence-recorded name."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "Ms Berry asked the same question about each of HMRC's strategic suppliers",
+   "now": "Ms Berry asked parallel questions about dependency on Accenture, Capgemini, CGI and Fujitsu",
+   "reason": "The questions share the dependency and exit-planning theme but differ in their descriptions of the services concerned."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "The Treasury gave one answer to all four.",
+   "now": "The four published Treasury answers use identical wording.",
+   "reason": "The evidence contains four separate question-and-answer records; it does not establish a single jointly issued answer."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "up to £483 million over 2026-27 and 2027-28 supports the transition away from Fujitsu and Horizon",
+   "now": "up to £483 million over 2026-27 and 2027-28 supports Post Office transformation, including transition away from Fujitsu and replacement of Horizon",
+   "reason": "Answer 45038 describes a wider transformation allocation, not a sum solely allocated to the technology transition."
+  },
+  {
+   "where": "very_important[4].where, questions[1].where, questions[4].where, questions[5].where, questions[7].where, other[0].where, other[2].where",
+   "was": "Business",
+   "now": "Department for Business, Innovation, Science and Trade",
+   "reason": "Make departmental attribution explicit and consistent with the evidence."
+  },
+  {
+   "where": "very_important[6].title, body, tags",
+   "was": "[Platform-specific wording redacted.]",
+   "now": "FCDO contact routes for African supply-chain programmes",
+   "reason": "Retain the existing supply-chain answer and its supported programme contact routes without the restricted platform reference."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "He said the Taskforce will not publish regular milestones",
+   "now": "He said the Taskforce does not intend to publish regular milestones, with progress updates to be communicated when appropriate",
+   "reason": "Answer 46366 states an intention and allows updates; it does not make an absolute commitment never to publish milestones."
+  },
+  {
+   "where": "questions[1].title",
+   "was": "6GW AI data centre need and £28bn pledged to AI Growth Zones",
+   "now": "AI compute forecast and over £28bn pledged",
+   "reason": "The evidence gives at least 6GW and over £28 billion; the revised title does not turn either threshold into an exact total."
+  },
+  {
+   "where": "questions[1].body",
+   "was": "The Government does not publish commercially sensitive detail on how much has been spent.",
+   "now": "The answer did not give an amount spent to date; it said the Government does not publish commercially sensitive details of how individual companies structure investments over time.",
+   "reason": "Preserve the answer's actual scope rather than implying an explicit policy against publishing any spending total."
+  },
+  {
+   "where": "questions[4].title",
+   "was": "Cost of cyber attacks put at £14.7bn; £150m Budget cyber package",
+   "now": "Indicative £14.7bn cyber-attack cost; £150m package",
+   "reason": "The figure is an indicative modelled estimate of significant attacks, not a measured total for all cyber attacks."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "there is no clear evidence yet of widespread AI-driven job losses",
+   "now": "there is currently no clear evidence of widespread job displacement attributable to AI across the UK labour market",
+   "reason": "Retain the geographic and labour-market scope of answer 44783."
+  },
+  {
+   "where": "questions[6].title",
+   "was": "Home Office AI facial age estimation: testing and training data",
+   "now": "Home Office AI facial age estimation: testing and test images",
+   "reason": "Question 47249 concerns images used to test algorithms; training use is not established."
+  },
+  {
+   "where": "questions[6].body",
+   "was": "She also asked about the source of 2.5 million operational images used to test industry algorithms and the lawful basis for processing them.",
+   "now": "Separately, citing an earlier answer, she asked about the source of 2.5 million operational images used to test industry algorithms and the lawful basis for processing that data.",
+   "reason": "Attribute the image count and use to the question's cited premise and do not establish that the separate image question concerns facial age estimation specifically."
+  },
+  {
+   "where": "questions[7].why, questions[7].tags",
+   "was": "continued public investment in sovereign compute",
+   "now": "public investment in national research computing alongside maintenance of existing research infrastructure",
+   "reason": "Answer 44838 supports national research infrastructure investment, not an explicit AI-sovereignty policy."
+  },
+  {
+   "where": "committees[0].who",
+   "was": "Select committee (AI adoption, safety and governance inquiry)",
+   "now": "Committee not named in supplied evidence (AI adoption, safety and governance inquiry)",
+   "reason": "The publication metadata names the inquiry but does not identify the committee or its type."
+  },
+  {
+   "where": "other[3].body",
+   "was": "a new schools management information system (MIS) procurement framework will be available from September 2027",
+   "now": "the schools management information system (MIS) procurement framework is expected to be available from September 2027",
+   "reason": "Answer 40854 gives an expected availability date, not a guaranteed launch."
+  },
+  {
+   "where": "today[3].title",
+   "was": "Motion on select committee membership, including the Business, Innovation, Science and Trade Committee",
+   "now": "Motion concerning select committees, including the Business, Innovation, Science and Trade Committee",
+   "reason": "The listing identifies a motion and committees but does not supply its terms or establish specific membership changes."
+  },
+  {
+   "where": "today[3].time",
+   "was": "TBC",
+   "now": "Not specified",
+   "reason": "The evidence supplies no time; it does not state that a time is awaiting confirmation."
+  },
+  {
+   "where": "coverage[1]",
+   "was": "Friday 27 November: only the Commons sat, on private members' Bills (Strategic Litigation Against Public Participation (No. 2) Bill and Ceramics (Country of Origin Marking) Bill). No core-topic debate.",
+   "now": "Friday 27 November: only the Commons sat. Supplied Commons Hansard excerpts cover the Strategic Litigation Against Public Participation (No. 2) Bill and the Ceramics (Country of Origin Marking) Bill; they include references to cyber attacks, social media and deepfakes.",
+   "reason": "The excerpts contain technology-related material, so an unqualified claim of no core-topic debate is misleading. The evidence does not establish exhaustive debate coverage."
+  },
+  {
+   "where": "coverage[3]",
+   "was": "Screened: 705 written questions (answered and newly tabled), 3 written statements (the one on water customer support was not relevant), Commons Hansard for 27 November, committee publications of 27 November and today's business for 30 November.",
+   "now": "The evidence reports 705 written questions and 3 written statements scanned. It supplies answered and newly tabled question records, one water customer support statement, Commons Hansard excerpts for 27 November, committee publications of 27 November and business listings for 30 November.",
+   "reason": "Distinguish reported screening totals from the supplied records and excerpts, and remove the subjective relevance assessment."
+  },
+  {
+   "where": "coverage[4]",
+   "was": "Gap: one batch of the automated topic classifier failed, so some items may not have been tagged by topic. No other source gaps were reported.",
+   "now": "Gap: one automated topic-classifier batch failed, so some items may not have been tagged by topic. The sourceGaps field is empty, but several supplied answer and Hansard excerpts end mid-sentence.",
+   "reason": "Retain the reported warning while distinguishing an empty source-gap report from the visibly incomplete excerpts."
+  },
+  {
+   "where": "member_notes.4785",
+   "was": "his questioning appears to be a deliberate line of opposition scrutiny. He has registered tech-sector hospitality (techUK dinner, London Tech Week pass), which likely reflects engagement with industry in his frontbench role.",
+   "now": "The profile records 240 of 334 questions in technology-related categories, mainly AI, and registered hospitality comprising a techUK annual dinner and a London Tech Week pass.",
+   "reason": "Retain profile-supported roles, counts and public register entries without inferring personal motives or reconstructing truncated descriptions."
+  },
+  {
+   "where": "member_notes.5111",
+   "was": "His questions over the past year mainly cover data protection and other technology companies, and his 11 questions this period on the Federated Data Platform appear to be a sustained push on NHS data and supplier dependency.",
+   "now": "Among the 111 of 701 questions classified as technology-related, the leading categories are data protection and privacy and other technology and AI companies. The profile lists 11 related questions in this period.",
+   "reason": "The topic breakdown covers a subset, not all questions; the profile does not establish the inferred purpose of the current questions."
+  },
+  {
+   "where": "member_notes.5314",
+   "was": "Her series on HMRC and Post Office suppliers appears to reflect an interest in insourcing and reducing reliance on large IT contractors.",
+   "now": "The profile lists five related questions in this period.",
+   "reason": "Keep the note within the member's profile evidence rather than assigning a policy motive."
+  },
+  {
+   "where": "member_notes.4500",
+   "was": "which suggests a strong and likely policy-driven interest in tech power and public-sector dependency",
+   "now": "The profile classifies 29 of 74 written questions in the past year (39%) as technology-related, mainly AI and other technology and AI companies.",
+   "reason": "Question statistics do not establish a particular motivation or policy position."
+  },
+  {
+   "where": "member_notes.4124",
+   "was": "Her interest likely stems from her committee work and her declared focus on technology and manufacturing.",
+   "now": "Her declared policy focus includes technology and manufacturing.",
+   "reason": "The declared focus and committee memberships are supported; the causal account is not."
+  },
+  {
+   "where": "member_notes.4618",
+   "was": "so her Data Centre Covenant question appears to be an occasional rather than sustained interest",
+   "now": "The profile classifies one of eight written questions in the past year as technology-related, in the cloud, data centres and compute category.",
+   "reason": "Report the profile's limited history without inferring future or sustained interests."
+  },
+  {
+   "where": "member_notes.4779",
+   "was": "Her profile shows no earlier questions on these topics, so this appears to be a new interest, and her supply-chain question is likely trade-focused rather than tech-focused.",
+   "now": "The profile records no previously technology-related questions among 35 written questions in the past year.",
+   "reason": "Limit the historical statement to the recorded year and remove unsupported explanations of interest or motive."
+  },
+  {
+   "where": "member_notes.4608",
+   "was": "so his data centre question appears to be political scrutiny of Government backbench positions rather than a sector interest",
+   "now": "The profile classifies one of 75 written questions in the past year as technology-related.",
+   "reason": "The profile does not establish the motive assigned to this question; remove politically loaded speculation."
+  },
+  {
+   "where": "member_notes.5201",
+   "was": "which likely drives her questions; 22% of her questions touch these topics, mainly AI and online safety. She registered London Tech Week tickets from a communications firm.",
+   "now": "The profile classifies 61 of 281 written questions in the past year (22%) as technology-related, mainly AI and online safety and social media. It records London Tech Week tickets from Founders Comms.",
+   "reason": "Use the named donor rather than infer its business type, and do not infer why the member asks questions."
+  },
+  {
+   "where": "member_notes.5265",
+   "was": "his cyber-cost question likely reflects his security brief",
+   "now": "The profile classifies 10 of 494 written questions in the past year (2%) as technology-related.",
+   "reason": "Retain the supported Defence spokesperson role and question statistics without attributing motive."
+  },
+  {
+   "where": "member_notes.4790",
+   "was": "which appears to drive her scrutiny of Home Office AI age estimation",
+   "now": "The largest technology-related category is data protection and privacy.",
+   "reason": "The profile's topic distribution does not establish the cause of the current questioning."
+  },
+  {
+   "where": "member_notes.4638",
+   "was": "His questions most often touch cloud, data centres and compute, which, given a constituency angle on Slough, appears to be a likely local and security-driven interest.",
+   "now": "Of the 32 of 623 questions classified as technology-related, the largest category is cloud, data centres and compute.",
+   "reason": "Clarify that this is a subset of questions and remove the unsupported local and security motivation."
+  },
+  {
+   "where": "member_notes.5109",
+   "was": "giving him a standing reason to follow these issues",
+   "now": "The profile classifies 38 of 304 written questions in the past year (12%) as technology-related, mainly AI and cyber security and resilience.",
+   "reason": "Retain the exact committee roles and profile statistics without inferring the reason for questioning."
+  },
+  {
+   "where": "member_notes.5252",
+   "was": "so her workplace monitoring question appears issue-specific",
+   "now": "The profile classifies two of 91 written questions in the past year as technology-related, with data protection and privacy the leading category.",
+   "reason": "Stay within the member profile and avoid a speculative explanation of the question."
+  },
+  {
+   "where": "member_notes.5359",
+   "was": "his Royal Mail question likely reflects a workforce and employment angle",
+   "now": "The profile classifies 29 of 707 written questions in the past year (4%) as technology-related, mainly AI and other technology and AI companies.",
+   "reason": "Retain recorded history and committee membership without inferring motivation."
+  },
+  {
+   "where": "member_notes.5081",
+   "was": "so his platform-to-business question appears to be a small-business concern",
+   "now": "The profile classifies two of 86 written questions in the past year as technology-related, both in online safety and social media.",
+   "reason": "The profile does not establish the member's reason for asking the current question."
+  },
+  {
+   "where": "member_notes.5295",
+   "was": "his data-sharing question likely reflects an interest in public service delivery",
+   "now": "The profile classifies eight of 79 written questions in the past year (10%) as technology-related, mainly online safety and social media.",
+   "reason": "Replace inferred interests with profile-supported statistics."
+  },
+  {
+   "where": "member_notes.5068",
+   "was": "which appears to drive her interest in digital literacy and young people's online harms",
+   "now": "The profile's leading technology-related categories are online safety and social media and AI.",
+   "reason": "The profile does not establish the motivation claimed."
+  },
+  {
+   "where": "member_notes.5101",
+   "was": "Shadow minister for Energy Security and Net Zero and a Justice Committee member. He asks occasionally about these topics (8 of 151 questions), and his questions on AI jobs and schools software appear to be issue-specific.",
+   "now": "Shadow Parliamentary Under Secretary for Energy Security and Net Zero and a Justice Committee member. The profile classifies eight of 151 written questions in the past year (5%) as technology-related, mainly AI, online safety and social media, and government digital, IT and procurement.",
+   "reason": "Use the exact profile role and remove unsupported interpretation of the current questions."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[0].tags",
+   "reason": "Removed the procurement tag because the answer describes model approval and use, not a procurement process."
+  },
+  {
+   "where": "very_important[0].why",
+   "reason": "Removed restricted organisation-specific recommendations and unsupported predictions about sovereignty and future assurance expectations."
+  },
+  {
+   "where": "very_important[1].why",
+   "reason": "Removed restricted competitive framing, an unsupported superlative, and the inference that these answers establish a change in departmental responsibility."
+  },
+  {
+   "where": "very_important[2].why",
+   "reason": "Removed restricted competitive references and implications that requested procurement conditions have already been adopted."
+  },
+  {
+   "where": "very_important[3].why",
+   "reason": "Removed restricted references and unsupported predictions about future questions and transparency campaigns."
+  },
+  {
+   "where": "very_important[4].why",
+   "reason": "Removed restricted organisation-specific advice and references to unspecified future implementation detail."
+  },
+  {
+   "where": "very_important[5].why",
+   "reason": "Removed unsupported seniority and investment-deterrence framing; retain the question's distinction between viable and speculative projects."
+  },
+  {
+   "where": "very_important[6].why",
+   "reason": "Removed a restricted platform reference and the subjective assessment that the item has little substance."
+  },
+  {
+   "where": "questions[0].why",
+   "reason": "Removed unsupported claims about competitive position, secured partnerships and precedents. The procurement reply does not expressly exclude an advisory role for the Taskforce."
+  },
+  {
+   "where": "questions[1].why",
+   "reason": "Removed restricted references and unsupported predictions about scrutiny of investment announcements."
+  },
+  {
+   "where": "questions[2].why",
+   "reason": "Removed speculation about partisan intent and a future narrative against data-centre growth."
+  },
+  {
+   "where": "questions[3].why",
+   "reason": "Removed unsupported advice about influencing international policy; retain the answer's stated timetable and unresolved requested priorities."
+  },
+  {
+   "where": "questions[4].why",
+   "reason": "Removed an unsupported claim that the programmes will create procurement or partnership opportunities and a prediction about use of the estimate in a bill debate."
+  },
+  {
+   "where": "questions[5].why",
+   "reason": "Removed restricted organisation-specific employer and supplier framing."
+  },
+  {
+   "where": "questions[6].why",
+   "reason": "Removed unsupported claims about purchases from industry and future supplier requirements."
+  },
+  {
+   "where": "committees[0].why",
+   "reason": "Removed unsupported descriptions of frontier safety practices, predictions of requests to other firms and advocacy-oriented framing. Only publication metadata is supplied."
+  },
+  {
+   "where": "other[0].why, other[1].why, other[2].why",
+   "reason": "Removed unsupported predictions of new rules, effects on cloud and AI services, and tougher platform oversight; retain the policy questions and stated work."
+  },
+  {
+   "where": "today[0].why",
+   "reason": "Removed unlisted technology topics and instructions to watch for them."
+  },
+  {
+   "where": "today[1].why",
+   "reason": "Removed speculation about the content of the future ministerial reply."
+  },
+  {
+   "where": "today[2].why",
+   "reason": "Removed assumptions about the private meeting's agenda and advice to track it."
+  },
+  {
+   "where": "today[3].why",
+   "reason": "Removed unestablished membership changes and a claim about changed departmental responsibilities."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 46,
+  "issues": []
+ }
+}
