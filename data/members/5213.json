@@ -1,0 +1,444 @@
+{
+ "id": 5213,
+ "fetchedOn": "2026-12-01",
+ "core": {
+  "id": 5213,
+  "nameListAs": "Ahmed, Dr Zubir",
+  "nameDisplayAs": "Dr Zubir Ahmed",
+  "nameFullTitle": "Dr Zubir Ahmed MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Glasgow South West",
+   "membershipFromId": 4477,
+   "house": 1,
+   "membershipStartDate": "2024-07-04T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5213/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Glasgow South West",
+    "id": 4477,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Dr Zubir Ahmed",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [
+   {
+    "house": 1,
+    "name": "Parliamentary Under-Secretary (Department of Health and Social Care)",
+    "id": 1212,
+    "startDate": "2025-09-06T00:00:00",
+    "endDate": "2026-05-12T00:00:00",
+    "additionalInfo": "Department of Health and Social Care",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-of-health-and-social-care"
+   }
+  ],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Tobacco and Vapes Bill",
+    "id": 753,
+    "startDate": "2024-12-18T00:00:00",
+    "endDate": "2025-01-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Immigration and Asylum Bill",
+    "id": 843,
+    "startDate": "2026-09-09T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Foreign Affairs Committee",
+    "id": 78,
+    "startDate": "2026-10-26T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 12,
+   "name": "1. Employment and earnings",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 7936,
+     "interest": "Role, work or services: NHS surgeon\r\nUntil: 1 October 2025.\r\nPayer: NHS golden jubilee, Agamemon street Clydebank\r\n(Registered 4 August 2024; updated 17 October 2025)",
+     "createdWhen": "2026-03-23T14:15:26.9682579",
+     "lastAmendedWhen": "2025-10-21T14:20:17.3066667",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": [
+      {
+       "id": 14814,
+       "interest": "Remuneration: £2,065 a month Amount will be used to fund costs associated with continuing professional development and medical licensing with the remainder donated to charity.\r\nFrom: 6 April 2026.\r\nHours: 28 hrs a month Approximate due to variable weekend emergency on call commitment\r\n(Registered 22 March 2026)",
+       "createdWhen": "2026-03-24T10:21:44.42",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 14813,
+       "interest": "Payment: £13,890 Amount will be used to fund costs associated with continuing professional development and medical licensing with the remainder donated to charity.\r\nWork or services: General vascular and transplant surgery\r\nReceived on: 26 February 2026. Hours: 196 hrs approximate number of hours worked primarily overnight weekends and Friday work  This is for the purposes of maintaining my professional skills as well as delivering continuity of care to patients and providing teaching and sub-specialist clinical advice to NHS colleagues. Also performed to fulfil criteria to maintain a medical license.\r\n(Registered 22 March 2026)",
+       "createdWhen": "2026-04-08T10:48:04.956384",
+       "lastAmendedWhen": "2026-03-24T10:21:44.42",
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "2. (b) Any other support not included in Category 2(a)",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 14812,
+     "interest": "Name of donor: Francesca Sainsbury Perrin\r\nAddress of donor: private\r\nAmount of donation or nature and value if donation in kind: £30,000\r\nDate received: 23 February 2026\r\nDate accepted: 25 February 2026\r\nDonor status: individual\r\n(Registered 22 March 2026)",
+     "createdWhen": "2026-03-24T10:21:44.42",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 2,
+   "interests": [
+    {
+     "id": 10233,
+     "interest": "Honorary surgeon, NHS Greater Glasgow and Clyde\r\n(Registered 4 August 2024)",
+     "createdWhen": "2024-08-16T15:00:39.82",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Dr Zubir Ahmed is the Labour MP for <a href='/constituency/4477/overview'>Glasgow South West</a>, and has been an MP continually since 4 July 2024.",
+ "history": [
+  {
+   "id": 1957981,
+   "uin": "41599",
+   "heading": "Gender Based Violence: Devolution",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps the Government is taking to work collaboratively with devolved administrations to eliminate violence against women and girls across the United Kingdom.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1952116,
+   "uin": "37252",
+   "heading": "Department for Work and Pensions: Email",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what assessment he has made of the potential merits of the use of email as a method of communicating time-sensitive information to his Department’s customers.",
+   "dateTabled": "2026-10-22T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1952824,
+   "uin": "37752",
+   "heading": "Postal Services: Glasgow",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what steps he is taking to ensure Royal Mail meets its service obligations in Glasgow.",
+   "dateTabled": "2026-10-23T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1952639,
+   "uin": "37567",
+   "heading": "Russia: Disinformation",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what recent discussions he has had with NATO allies on coordinating responses to Russian disinformation campaigns targeting the UK.",
+   "dateTabled": "2026-10-23T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1952640,
+   "uin": "37568",
+   "heading": "Gaza: Humanitarian Aid",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps he is taking to ensure that life-saving medical equipment and supplies sent by the UK to Gaza are not subject to dual-use restrictions by Israeli authorities.",
+   "dateTabled": "2026-10-23T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1952642,
+   "uin": "37570",
+   "heading": "Defence: Employment Schemes",
+   "questionText": "To ask the Secretary of State for Defence, what programmes are in place to support young people not in education, employment or training into careers in defence manufacturing and engineering.",
+   "dateTabled": "2026-10-23T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1952342,
+   "uin": "37478",
+   "heading": "NHS: Discrimination",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what progress her Department has made since June 2026 on implementing the recommendations of Lord Mann's review on antisemitism and other forms of racism in the NHS.",
+   "dateTabled": "2026-10-22T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1941581,
+   "uin": "29272",
+   "heading": "Tobacco: Scotland",
+   "questionText": "To ask the Secretary of State for Scotland, what discussions he has had with the Scottish Government and HMRC on tackling the sale of illegal tobacco in Scotland.",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Scotland Office"
+  },
+  {
+   "id": 1941580,
+   "uin": "29271",
+   "heading": "Ambulance Services: Retirement",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential merits for reducing the normal pension age for ambulance workers under the NHS Pension Scheme to bring it into line with the retirement age for police ",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1935066,
+   "uin": "24545",
+   "heading": "Cancer: Medical Treatments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment she has made of the risks to patients arising from the promotion and sale online of ivermectin and other unlicensed or unproven products as treatments for cancer; and what steps the",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1937542,
+   "uin": "26788",
+   "heading": "Palestine: Development Aid",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps he is taking to ensure that the UK's protected bilateral ODA allocation for Palestine is reaching people in Gaza and the West Bank.",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1935068,
+   "uin": "24547",
+   "heading": "Children: Maintenance",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what estimate he has made of the value of child maintenance arrears that the Child Maintenance Service has been unable to recover in each of the last five years; and what steps he is taking to improve r",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1935067,
+   "uin": "24546",
+   "heading": "Health: Disinformation",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the adequacy of the Online Safety Act 2023 in protecting adults with serious long-term health conditions from harmful health misinformation online, includ",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1935069,
+   "uin": "24548",
+   "heading": "Motor Vehicles: Noise",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the effectiveness of the enforcement of regulations prohibiting modification of a motor vehicle exhaust system so as to increase noise; and whether she plans to introduce further",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1936484,
+   "uin": "901112",
+   "heading": "Armed Conflict: Humanitarian Aid",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps he is taking to help improve humanitarian conditions in fragile and conflict-affected states.",
+   "dateTabled": "2026-08-25T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1922448,
+   "uin": "14665",
+   "heading": "Defence: Technical Excellence Colleges",
+   "questionText": "To ask the Secretary of State for Defence, what progress has been made on the consultation on the location of the West of Scotland Defence Technical Excellence College; and whether he has made an assessment of the adequacy of Glasgow Clyde College's Cardo",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1927402,
+   "uin": "18336",
+   "heading": "Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what steps she is taking to ensure that the AI Adoption Plan for professional and business services reaches small and medium-sized businesses in deprived constituencies such as Glasgow ",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1926144,
+   "uin": "17564",
+   "heading": "West Coast Main Line: Temperature",
+   "questionText": "To ask the Secretary of State for Transport, what steps her Department is taking to improve the resilience of rail infrastructure on the West Coast Main Line to the effects of climate change, including track buckling and overhead line sagging caused by ex",
+   "dateTabled": "2026-07-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1927428,
+   "uin": "18337",
+   "heading": "Pigs: Animal Housing",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to launch the consultation on phasing out farrowing crates for pigs; and what support she plans to make available to farmers to transition away from farrowing systems.",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1927340,
+   "uin": "18335",
+   "heading": "Poultry: Animal Welfare",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the potential implications for her policies of the Court of Appeal ruling in December 2024 on the welfare of fast-growing chickens.",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1925084,
+   "uin": "16735",
+   "heading": "Employment Schemes: Autism",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what steps he is taking to support people with autism to access employment, including through making recruitment processes more accessible and expanding work placement opportunities.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1924497,
+   "uin": "16223",
+   "heading": "Energy: Conservation",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what steps he is taking, in collaboration with the Scottish Government, to ensure continuity for energy efficiency businesses and workers in Scotland following the end of the Energy Company O",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1925078,
+   "uin": "16734",
+   "heading": "Civil Servants: Workplace Pensions",
+   "questionText": "To ask the Minister for the Cabinet Office, what steps he is taking to ensure that civil servants who have suffered financial hardship as a result of Capita's administration of the civil service pension scheme are fully compensated, and at whose expense.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1921753,
+   "uin": "14094",
+   "heading": "Artificial Intelligence: Training",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what steps she is taking to ensure AI skills programmes such as TechLocal and the AI apprenticeship reach young people not in education, employment or training in Glasgow South West con",
+   "dateTabled": "2026-06-29T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1919882,
+   "uin": "12977",
+   "heading": "Visas: Overseas Students",
+   "questionText": "To ask the Secretary of State for the Home Department, what progress has been made in the review of the visa brake on student visa applications from nationals of Afghanistan, Sudan, Myanmar and Cameroon; and whether any consideration is being given to the",
+   "dateTabled": "2026-06-24T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1920054,
+   "uin": "13061",
+   "heading": "Housing: Temperature",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps he is taking to help support vulnerable people to meet Public Health England's recommended minimum home temperatures.",
+   "dateTabled": "2026-06-24T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1920052,
+   "uin": "13059",
+   "heading": "Housing: Temperature",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what recent assessment he has made of the adequacy of Public Health England's recommended minimum home temperatures for vulnerable people.",
+   "dateTabled": "2026-06-24T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1920445,
+   "uin": "13352",
+   "heading": "Carbon Budgets: Scotland",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what steps he is taking to ensure Scotland benefits fully from the delivery plan for the Seventh Carbon Budget.",
+   "dateTabled": "2026-06-25T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1919231,
+   "uin": "12379",
+   "heading": "Crossbows: Public Buildings",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the adequacy of existing legislation to prevent the carrying of crossbows in public buildings, including hospitals and educational institutions.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1919889,
+   "uin": "12984",
+   "heading": "Oppression",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps her Department is taking to implement the recommendations of the Joint Committee on Human Rights report on Transnational Repression in the UK, and whether Sikh and Punjabi communities are e",
+   "dateTabled": "2026-06-24T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1966013,
+   "uin": "47952",
+   "heading": null,
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment he has made of the potential impact of the UK-EU Summit of November 2026 on (a) the potential ability of UK-authorised payment institutions to serve EU customers, (b) potential passporting rights and",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Treasury"
+  }
+ ],
+ "historyComplete": true
+}

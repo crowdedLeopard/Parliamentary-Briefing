@@ -1,0 +1,415 @@
+{
+ "id": 4535,
+ "fetchedOn": "2026-12-01",
+ "core": {
+  "id": 4535,
+  "nameListAs": "Bridges of Headley, L.",
+  "nameDisplayAs": "Lord Bridges of Headley",
+  "nameFullTitle": "The Lord Bridges of Headley MBE",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 4,
+   "name": "Conservative",
+   "abbreviation": "Con",
+   "backgroundColour": "0063ba",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": false,
+   "governmentType": 3,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Life peer",
+   "membershipFromId": 4,
+   "house": 2,
+   "membershipStartDate": "2015-05-28T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2015-05-28T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4535/Thumbnail"
+ },
+ "bio": {
+  "representations": [],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 2,
+    "name": "Lords",
+    "id": 2,
+    "startDate": "2015-05-28T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Lord Bridges of Headley",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [
+   {
+    "house": 2,
+    "name": "Parliamentary Under-Secretary (Department for Exiting the European Union)",
+    "id": 1176,
+    "startDate": "2016-07-17T00:00:00",
+    "endDate": "2017-06-14T00:00:00",
+    "additionalInfo": "Department for Exiting the European Union ",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-exiting-the-european-union"
+   },
+   {
+    "house": null,
+    "name": "Parliamentary Secretary (Cabinet Office)",
+    "id": 856,
+    "startDate": "2015-05-14T00:00:00",
+    "endDate": "2016-07-17T00:00:00",
+    "additionalInfo": "Cabinet Office",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/cabinet-office"
+   }
+  ],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 2,
+    "name": "Conservative",
+    "id": 4,
+    "startDate": "2015-05-28T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 2,
+    "name": "Finance Bill Sub-Committee",
+    "id": 230,
+    "startDate": "2020-09-08T00:00:00",
+    "endDate": "2022-02-09T00:00:00",
+    "additionalInfo": "Chair",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Finance Bill Sub-Committee",
+    "id": 230,
+    "startDate": "2019-11-04T00:00:00",
+    "endDate": "2022-02-09T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Economic Affairs Committee",
+    "id": 175,
+    "startDate": "2022-01-19T00:00:00",
+    "endDate": "2025-01-30T00:00:00",
+    "additionalInfo": "Chair",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Economic Affairs Committee",
+    "id": 175,
+    "startDate": "2021-01-28T00:00:00",
+    "endDate": "2025-01-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 30763,
+     "interest": "Senior Adviser to the Group Executive Chairman, Banco Santander",
+     "createdWhen": "2017-10-17T17:11:01",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 45135,
+     "interest": "Director, Cathew Limited (property company)",
+     "createdWhen": "2024-10-24T14:06:16",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 35044,
+     "interest": "Banco Santander SA (banking)",
+     "createdWhen": "2019-12-16T12:29:22",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 45136,
+     "interest": "Cathew Limited (property company)",
+     "createdWhen": "2024-10-24T14:13:11",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1006,
+   "name": "Category 3: Land and property",
+   "sortOrder": 1046,
+   "interests": [
+    {
+     "id": 34366,
+     "interest": "House in Wiltshire",
+     "createdWhen": "2019-07-05T14:29:26",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Lord Bridges of Headley's full title is The Lord Bridges of Headley MBE. His name is James George Robert Bridges, and he is a current member of the House of Lords.",
+ "history": [
+  {
+   "id": 1960123,
+   "uin": "HL5349",
+   "heading": "Government Departments: Cybercrime",
+   "questionText": "To ask His Majesty's Government since the publication of the Government Cyber Incident Response Plan in February, how many central government departments have updated and exercised their incident response and recovery arrangements in accordance with that ",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1955053,
+   "uin": "HL4707",
+   "heading": "Offshore Industry: North Sea",
+   "questionText": "To ask His Majesty's Government what assessment, if any, they have made of the impact on forecast Exchequer receipts of developing the Rosebank oilfield; and whether they intend to publish any such assessment, including the annual impact over the forecast",
+   "dateTabled": "2026-10-29T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1957269,
+   "uin": "HL5024",
+   "heading": "Public Sector Debt: Interest Rates",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the proportion of public debt that is exposed to changes in short-term interest rates, including through the Bank of England’s Asset Purchase Facility; how that proportion has changed since",
+   "dateTabled": "2026-11-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1957270,
+   "uin": "HL5023",
+   "heading": "Government Securities: Interest Rates",
+   "questionText": "To ask His Majesty's Government, following the Bank of England’s decision on 5 November 2026 to increase the Bank Rate by 0.25 percentage points, what is their estimate of the additional annual cost to the public finances, broken down by (1) interest paid",
+   "dateTabled": "2026-11-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1955033,
+   "uin": "HL4708",
+   "heading": "Voice over Internet Protocol: Emergencies",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the ability of digital landlines and mobile networks to maintain access to emergency services during nationwide power failures lasting (1) 24 hours, (2) 72 hours, and (3) seven days; and wh",
+   "dateTabled": "2026-10-29T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1950280,
+   "uin": "HL4200",
+   "heading": "Emergencies and National Security",
+   "questionText": "To ask His Majesty's Government whether the planned 2027 homeland defence exercise will test the ability of essential services, including electricity, telecommunications, banking and payments, food distribution, and transport, to continue operating during",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1950279,
+   "uin": "HL4201",
+   "heading": "Emergencies and National Security",
+   "questionText": "To ask His Majesty's Government how many Local Resilience Forums have identified and tested physical locations at which members of the public could obtain authoritative information and emergency assistance during a prolonged loss of electricity, mobile te",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1950277,
+   "uin": "HL4203",
+   "heading": "Unmanned Air Systems: National Security",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the threat posed by hostile unmanned aerial systems to UK critical national infrastructure; which public authorities or infrastructure operators have the legal powers and operational capabi",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1950225,
+   "uin": "HL4204",
+   "heading": "European Union: Military Exercises",
+   "questionText": "To ask His Majesty's Government whether the United Kingdom is participating in, observing, or otherwise contributing to the European Union’s integrated resolve 2026 crisis management exercise; if not, whether it was invited to do so; and what arrangements",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1950278,
+   "uin": "HL4202",
+   "heading": "Emergencies and National Security",
+   "questionText": "To ask His Majesty's Government which public authority would have lead responsibility for ensuring that vulnerable households continued to receive food during a nationwide electricity and telecommunications outage lasting seven days or more; when such arr",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1929713,
+   "uin": "HL2492",
+   "heading": "No 10 North: Civil Servants",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the cost of resettlement packages for civil servants who move to work in No. 10 North.",
+   "dateTabled": "2026-07-22T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1929710,
+   "uin": "HL2494",
+   "heading": "Public Transport: Greater Manchester",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the level of public subsidy provided to the Bee Network in Greater Manchester.",
+   "dateTabled": "2026-07-22T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1929778,
+   "uin": "HL2643",
+   "heading": "Cybersecurity: Telecommunications",
+   "questionText": "To ask His Majesty's Government, in light of the National Risk Register identifying a malicious cyber attack on the electricity system as being capable of causing prolonged disruption to telecommunications and other critical infrastructure, what additiona",
+   "dateTabled": "2026-07-23T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1929779,
+   "uin": "HL2642",
+   "heading": "Voice over Internet Protocol",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the effect on the UK's national resilience of replacing the centrally powered Public Switched Telephone Network with Digital Voice services which depend upon electricity and broadband equip",
+   "dateTabled": "2026-07-23T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1929712,
+   "uin": "HL2493",
+   "heading": "Private Education: Closures",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the closure of private schools.",
+   "dateTabled": "2026-07-22T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1917658,
+   "uin": "HL1049",
+   "heading": "Structures Fund",
+   "questionText": "To ask His Majesty's Government what contingency plans they have prepared to support affected local authorities should they be unsuccessful in their applications to the Structures Fund.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1918055,
+   "uin": "HL1086",
+   "heading": "Hammersmith Bridge",
+   "questionText": "To ask His Majesty's Government what discussions they have had with the London Borough of Richmond upon Thames about the future of Hammersmith Bridge.",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1918056,
+   "uin": "HL1085",
+   "heading": "Bridges: Wandsworth",
+   "questionText": "To ask His Majesty's Government what discussions they have had with Wandsworth Council about the future of Putney Bridge, the Albert Bridge and the Chelsea Bridge.",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1918057,
+   "uin": "HL1084",
+   "heading": "Bridges: Lambeth",
+   "questionText": "To ask His Majesty's Government what discussions they have had with Lambeth Council about the future of Vauxhall Bridge, Lambeth Bridge and Westminster Bridge.",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1918058,
+   "uin": "HL1083",
+   "heading": "Bridges: City of Westminster",
+   "questionText": "To ask His Majesty's Government what discussions they have had with Westminster City Council about the future of the Vauxhall Bridge, Lambeth Bridge and Westminster Bridge.",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1918059,
+   "uin": "HL1082",
+   "heading": "Bridges: Hammersmith and Fulham",
+   "questionText": "To ask His Majesty's Government what discussions they have had with the London Borough of Hammersmith and Fulham about the future of Putney Bridge and Hammersmith Bridge.",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1918060,
+   "uin": "HL1081",
+   "heading": "Bridges: Kensington and Chelsea",
+   "questionText": "To ask His Majesty's Government what discussions they have had with the Royal Borough of Kensington and Chelsea about the future of the Albert Bridge and the Chelsea Bridge.",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1917659,
+   "uin": "HL1048",
+   "heading": "Structures Fund",
+   "questionText": "To ask His Majesty's Government what assessment ministers have made of (1) the adequacy of funding for the Structures Fund, and (2) the length of time applicants must wait for the outcome of their bids for funding from the Structures Fund.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1962412,
+   "uin": "HL5585",
+   "heading": "Local Resilience Forums",
+   "questionText": "To ask His Majesty's Government how many Local Resilience Forums in England have conducted exercises involving the simultaneous loss of their principal emergency coordination premises and normal digital communications within the last two years; what propo",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1960122,
+   "uin": "HL5350",
+   "heading": "Government Departments: ICT",
+   "questionText": "To ask His Majesty's Government whether the programme to identify and assess critical and legacy digital systems across government, originally scheduled for completion in spring 2026 and subsequently deferred to autumn 2026, has now been completed.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  }
+ ],
+ "historyComplete": true
+}

@@ -1,0 +1,225 @@
+{
+ "id": 5300,
+ "fetchedOn": "2026-12-01",
+ "core": {
+  "id": 5300,
+  "nameListAs": "McKenna, Kevin",
+  "nameDisplayAs": "Kevin McKenna",
+  "nameFullTitle": "Kevin McKenna MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Sittingbourne and Sheppey",
+   "membershipFromId": 4289,
+   "house": 1,
+   "membershipStartDate": "2024-07-04T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5300/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Sittingbourne and Sheppey",
+    "id": 4289,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Kevin McKenna",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Space Industry (Indemnities) Bill",
+    "id": 803,
+    "startDate": "2025-06-18T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "English Devolution and Community Empowerment Bill",
+    "id": 816,
+    "startDate": "2025-09-15T00:00:00",
+    "endDate": "2025-10-28T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Women and Equalities Committee",
+    "id": 328,
+    "startDate": "2025-10-27T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Child-like Sexual Abuse Dolls (Offences) Bill",
+    "id": 853,
+    "startDate": "2026-10-14T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 3,
+   "name": "2. (b) Any other support not included in Category 2(a)",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 13058,
+     "interest": "Name of donor: Homes for Britain Ltd\r\nAddress of donor: 12 Old Bond Street, London W1S 4PW\r\nAmount of donation or nature and value if donation in kind: Communications support, to a value of £400 per month in 7 monthly instalments, value £2,800\r\nDate received: 18 June 2025 to 31 December 2025\r\nDate accepted: 18 June 2025\r\nDonor status: company, registration 14724694\r\n(Registered 4 August 2025; updated 6 August 2025 and 16 September 2025)",
+     "createdWhen": "2026-02-09T16:05:52.5334651",
+     "lastAmendedWhen": "2025-10-08T13:15:18.6966667",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 14403,
+     "interest": "Name of donor: Homes for Britain Ltd\r\nAddress of donor: 12 Old Bond Street, London W1S 4PW\r\nAmount of donation or nature and value if donation in kind: £2,200\r\nDate received: 22 January 2026\r\nDate accepted: 22 January 2026\r\nDonor status: company, registration 14724694\r\n(Registered 11 February 2026)",
+     "createdWhen": "2026-02-24T09:59:08.8633333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Kevin McKenna is the Labour MP for <a href='/constituency/4289/overview'>Sittingbourne and Sheppey</a>, and has been an MP continually since 4 July 2024.",
+ "history": [
+  {
+   "id": 1958449,
+   "uin": "41977",
+   "heading": "Civil Servants: Workplace Pensions",
+   "questionText": "To ask the Minister for the Cabinet Office, what steps her Department is taking to address (a) cases where individuals have been waiting for more than a year for a decision or payment and (b) other delays in processing Civil Service Pension Scheme cases u",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1954289,
+   "uin": "38900",
+   "heading": "Pensions: Advisory Services",
+   "questionText": "To ask the Secretary of State for Work and Pensions, pursuant to the Answer of 20 October 2025 to Question 80185, when his Department expects to consult on the outcome of its work on the cost and availability of independent financial advice for people aff",
+   "dateTabled": "2026-10-28T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1927841,
+   "uin": "18906",
+   "heading": "Health Services: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what plans his Department has to establish a national deployment pathway for ambient voice technology, to move beyond repeated local pilots towards system-wide adoption across the NHS.",
+   "dateTabled": "2026-07-14T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1927840,
+   "uin": "18905",
+   "heading": "Health Services: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to ensure that ambient voice technology used in the NHS captures structured, coded clinical data at the point of care rather than unstructured free-text notes; w",
+   "dateTabled": "2026-07-14T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1927851,
+   "uin": "18907",
+   "heading": "Obesity: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether his Department plans to publish data on the performance of local obesity services, including service coverage, waiting times, and patient outcomes split by age, gender, ethnicity and socio-",
+   "dateTabled": "2026-07-14T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1927855,
+   "uin": "18908",
+   "heading": "Obesity: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to ensure that NHS weight management services support long-term weight maintenance.",
+   "dateTabled": "2026-07-14T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1922400,
+   "uin": "14645",
+   "heading": "Newspapers: Standards",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what assessment she has made of the effectiveness of the current regulatory framework for news publishers in (a) raising press standards and (b) addressing (i) discrimination and (ii) other abuse",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1899212,
+   "uin": "126939",
+   "heading": "Parking Offences",
+   "questionText": "To ask the Secretary of State for Transport, what steps she is taking to reduce the number of (a) reduce the vehicles that are blocking pavements and (b) unroadworthy vehicles parked for long periods of time in public areas.",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1963335,
+   "uin": "46358",
+   "heading": "Sexually Transmitted Infections: Prisoners",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what progress has been made in completing and reviewing the blood-borne virus and sexually transmitted infection prisons audit; whether the audit will report variation between prisons in HIV testin",
+   "dateTabled": "2026-11-24T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  }
+ ],
+ "historyComplete": true
+}

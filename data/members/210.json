@@ -1,0 +1,711 @@
+{
+ "id": 210,
+ "fetchedOn": "2026-12-01",
+ "core": {
+  "id": 210,
+  "nameListAs": "Hoey, B.",
+  "nameDisplayAs": "Baroness Hoey",
+  "nameFullTitle": "The Baroness Hoey",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 49,
+   "name": "Non-affiliated",
+   "abbreviation": null,
+   "backgroundColour": null,
+   "foregroundColour": null,
+   "isLordsMainParty": false,
+   "isLordsSpiritualParty": true,
+   "governmentType": null,
+   "isIndependentParty": false
+  },
+  "gender": "F",
+  "latestHouseMembership": {
+   "membershipFrom": "Life peer",
+   "membershipFromId": 4,
+   "house": 2,
+   "membershipStartDate": "2020-09-14T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2020-09-14T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/210/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Vauxhall",
+    "id": 3820,
+    "startDate": "2010-05-06T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": "Elected 3 times",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "1997-04-09T00:00:00",
+    "constituencyEnd": "2010-04-12T00:00:00",
+    "house": 1,
+    "name": "Vauxhall",
+    "id": 2998,
+    "startDate": "1997-05-01T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": "Elected 3 times",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "1983-05-14T00:00:00",
+    "constituencyEnd": "1997-04-08T00:00:00",
+    "house": 1,
+    "name": "Vauxhall",
+    "id": 2997,
+    "startDate": "1989-06-15T00:00:00",
+    "endDate": "1997-05-01T00:00:00",
+    "additionalInfo": "Elected 2 times",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [
+   {
+    "house": 1,
+    "name": "Dulwich",
+    "id": 903,
+    "startDate": "1987-06-11T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Dulwich",
+    "id": 903,
+    "startDate": "1983-06-09T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "houseMemberships": [
+   {
+    "house": 2,
+    "name": "Lords",
+    "id": 2,
+    "startDate": "2020-09-14T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Baroness Hoey",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "1989-06-15T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": "Kate Hoey",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [
+   {
+    "house": 1,
+    "name": "Parliamentary Under-Secretary (Department of National Heritage) (Sport)",
+    "id": 651,
+    "startDate": "1999-07-29T00:00:00",
+    "endDate": "2001-06-07T00:00:00",
+    "additionalInfo": "Department of National Heritage",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Parliamentary Under-Secretary (Home Office)",
+    "id": 532,
+    "startDate": "1998-07-28T00:00:00",
+    "endDate": "1999-07-29T00:00:00",
+    "additionalInfo": "Home Office",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/home-office"
+   }
+  ],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Shadow Spokesperson (Women)",
+    "id": 1024,
+    "startDate": "1992-06-01T00:00:00",
+    "endDate": "1993-06-01T00:00:00",
+    "additionalInfo": "Opposition Department",
+    "additionalInfoLink": null
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 2,
+    "name": "Non-affiliated",
+    "id": 49,
+    "startDate": "2020-09-14T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "1989-06-15T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Social Security",
+    "id": 138,
+    "startDate": "1994-06-27T00:00:00",
+    "endDate": "1997-03-21T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Science and Technology Committee (Commons)",
+    "id": 135,
+    "startDate": "2004-03-01T00:00:00",
+    "endDate": "2005-07-17T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Northern Ireland Affairs Committee",
+    "id": 120,
+    "startDate": "2017-09-11T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Northern Ireland Affairs Committee",
+    "id": 120,
+    "startDate": "2015-07-06T00:00:00",
+    "endDate": "2017-05-03T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Northern Ireland Affairs Committee",
+    "id": 120,
+    "startDate": "2007-11-09T00:00:00",
+    "endDate": "2015-03-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Public Administration and Constitutional Affairs Committee",
+    "id": 327,
+    "startDate": "2015-07-06T00:00:00",
+    "endDate": "2017-05-03T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "European Scrutiny Committee",
+    "id": 69,
+    "startDate": "2017-10-30T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "European Scrutiny Committee",
+    "id": 69,
+    "startDate": "2015-07-15T00:00:00",
+    "endDate": "2017-05-03T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 11,
+   "name": "Nil",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 46165,
+     "interest": "No registrable interests",
+     "createdWhen": "2025-04-09T11:01:22",
+     "lastAmendedWhen": "2025-04-09T11:01:32.19",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "category": "Concerns: Policy Interests",
+   "focus": [
+    "Agriculture, animals, food and rural affairs",
+    "Commonwealth",
+    "Culture, media and sport",
+    "European Union",
+    "International affairs"
+   ]
+  },
+  {
+   "category": "Concerns: UK Areas",
+   "focus": [
+    "London",
+    "Northern Ireland"
+   ]
+  },
+  {
+   "category": "Concerns: World Areas",
+   "focus": [
+    "Bosnia",
+    "Republic of Ireland",
+    "Oman",
+    "Zimbabwe"
+   ]
+  }
+ ],
+ "synopsis": "Baroness Hoey's full title is The Baroness Hoey. Her name is Catharine Letitia Hoey, and she is a current member of the House of Lords.",
+ "history": [
+  {
+   "id": 1959205,
+   "uin": "HL5250",
+   "heading": "Armed Forces: Injuries",
+   "questionText": "To ask His Majesty's Government what plans they have, if any, to formally recognise and acknowledge service personnel who suffer life-altering injuries while serving in the UK or engaged in duties other than on deployment.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1954561,
+   "uin": "HL4657",
+   "heading": "Health Professions: Africa",
+   "questionText": "To ask His Majesty's Government what account they take of shortages of qualified medical staff in African countries when considering visa applications from their citizens seeking to work in the United Kingdom.",
+   "dateTabled": "2026-10-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1949340,
+   "uin": "HL4097",
+   "heading": "London City Airport: Security",
+   "questionText": "To ask His Majesty's Government when they expect larger quantities of liquids to be permitted through security screening at London City Airport.",
+   "dateTabled": "2026-10-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1936527,
+   "uin": "HL2863",
+   "heading": "Zimbabwe: Refugees",
+   "questionText": "To ask His Majesty's Government, further to the Written Answer by Lord Wood of Anfield on 27 July 2026 (HL1989), what were the numbers of claims taken from such systems (1) in the previous three years, and (2) to date in the current year.",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1943616,
+   "uin": "HL3554",
+   "heading": "Zimbabwe: Land",
+   "questionText": "To ask His Majesty's Government how many British citizens are awaiting compensation for the seizure of their land by the government of Zimbabwe.",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1943749,
+   "uin": "HL3697",
+   "heading": "Mauritius: Marine Protected Areas",
+   "questionText": "To ask His Majesty's Government what assessment has been made of the response by the government of Mauritius to the MV Wakashio oil spill of 2020; and what records they hold of any assessment of this matter conducted in connection with negotiations over t",
+   "dateTabled": "2026-09-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1943750,
+   "uin": "HL3696",
+   "heading": "Mauritius: Marine Protected Areas",
+   "questionText": "To ask His Majesty's Government what assessment they have made, if any, of the capacity and track record of the Government of Mauritius to manage marine protected areas, as part of the preparation, development and due diligence of the negotiations over th",
+   "dateTabled": "2026-09-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1943700,
+   "uin": "HL3621",
+   "heading": "Chagos Islands: Legal Costs",
+   "questionText": "To ask His Majesty's Government what expenditure has been incurred in legal work relating to the Chagos islands or the Chagossian people in the last two years.",
+   "dateTabled": "2026-09-16T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1943702,
+   "uin": "HL3620",
+   "heading": "Chagossians: British Nationality",
+   "questionText": "To ask His Majesty's Government whether British Overseas Territories citizens connected to the British Indian Ocean Territory are entitled to bring legal challenges before the courts on matters affecting their (1) citizenship status, (2) ancestral graves,",
+   "dateTabled": "2026-09-16T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1943705,
+   "uin": "HL3619",
+   "heading": "Chagos Islands: Sovereignty",
+   "questionText": "To ask His Majesty's Government what is the appropriate forum for legal challenges brought by Chagossians about decisions affecting the British Indian Ocean Territory.",
+   "dateTabled": "2026-09-16T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1938444,
+   "uin": "HL3105",
+   "heading": "Republic of Ireland: Foreign Relations",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the report that the new Irish Ambassador to the United Kingdom of Great Britain and Northern Ireland described herself as the Ambassador to Great Britain when presenting her credentials.",
+   "dateTabled": "2026-09-04T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1936529,
+   "uin": "HL2862",
+   "heading": "Zimbabwe: Refugees",
+   "questionText": "To ask His Majesty's Government, further to the Written Answer by Lord Wood of Anfield on 27 July (HL1989), whether they will commence the recording by data fields of (1) the nationality of asylum seekers, (2) how they entered or came to be in the United ",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1936526,
+   "uin": "HL2864",
+   "heading": "Asylum: Northern Ireland",
+   "questionText": "To ask His Majesty's Government how many asylum seekers have been removed from Northern Ireland in the past three years; whether the Government possess confirmations of their departure from the United Kingdom and return to another state; and how many such",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1936524,
+   "uin": "HL2865",
+   "heading": "NHS: Workplace Pensions",
+   "questionText": "To ask His Majesty's Government what consideration, if any, they are giving to the forfeiture of the NHS pensions of Mr Amran Hussein and Dr Muhammad Iqbal following their recent convictions.",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1927320,
+   "uin": "HL1989",
+   "heading": "Zimbabwe: Refugees",
+   "questionText": "To ask His Majesty's Government what discussions they have had with the government of South Africa regarding the expulsion of migrants and refugees from Zimbabwe from South Africa.",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1927994,
+   "uin": "HL2069",
+   "heading": "Asylum: Northern Ireland",
+   "questionText": "To ask His Majesty's Government, further to the Written Answer by Lord Hanson of Flint on 13 July (HL1405), whether they plan to collect data on the number of people claiming asylum at the Home Office building in Belfast, the means by which they entered t",
+   "dateTabled": "2026-07-14T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1922656,
+   "uin": "HL1483",
+   "heading": "Undocumented Migrants: Northern Ireland",
+   "questionText": "To ask His Majesty's Government how many migrants were removed from Northern Ireland in each of the last three years; of those, which ten (1) nationalities, and (2) countries, were most involved; and of the 1,000 people removed in 2025 who, according to t",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1923297,
+   "uin": "HL1537",
+   "heading": "UK Visas and Immigration: Belfast",
+   "questionText": "To ask His Majesty's Government how many staff are currently employed at the UK Visas and Immigration's Drumkeen House Belfast office, and what are the running costs for that office for each of the last 3 years.",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1923268,
+   "uin": "HL1538",
+   "heading": "Equipment: EU Law",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the cost implications to Northern Ireland of complying with Regulation (EU) 2023/1230 of the European Parliament and the Council of 14 June 2023 on machinery and repealing Directive 2006/42",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Northern Ireland Office"
+  },
+  {
+   "id": 1921462,
+   "uin": "HL1405",
+   "heading": "Asylum: Republic of Ireland",
+   "questionText": "To ask His Majesty's Government how many people who have claimed asylum in Northern Ireland in the last 24 months have travelled from the Republic of Ireland.",
+   "dateTabled": "2026-06-29T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1917005,
+   "uin": "HL1003",
+   "heading": "Asylum: Northern Ireland",
+   "questionText": "To ask His Majesty's Government how many applications for asylum have been made in Northern Ireland in each of the last three years.",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1915520,
+   "uin": "HL864",
+   "heading": "Holiday Activities and Food Programme: Eligibility",
+   "questionText": "To ask His Majesty's Government what recent assessment ministers have made of the eligibility criteria for the holiday activities and food programme in England.",
+   "dateTabled": "2026-06-11T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1915521,
+   "uin": "HL863",
+   "heading": "Holiday Activities and Food Programme: Eligibility",
+   "questionText": "To ask His Majesty's Government how many children living in poverty are currently ineligible for the holiday activities and food programme in England.",
+   "dateTabled": "2026-06-11T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1915082,
+   "uin": "HL810",
+   "heading": "Livestock: Exports",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the numbers of live animals moved either from or via Northern Ireland to be slaughtered in Europe or North Africa.",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1906769,
+   "uin": "HL188",
+   "heading": "Jamie Bryson",
+   "questionText": "To ask His Majesty's Government whether they plan to set up an independent review of the Security Industry Authority’s prosecution of Jamie Bryson, in particular with regard to the conduct of the Security Industry Authority and the public money spent on t",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1906772,
+   "uin": "HL187",
+   "heading": "Jamie Bryson",
+   "questionText": "To ask His Majesty's Government, following the acquittal of Jamie Bryson on 2 May 2025 by the Belfast Magistrates Court, what assessment they have made of the conduct of the Security Industry Authority in that prosecution; and what assessment they have ma",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1905224,
+   "uin": "HL32",
+   "heading": "Attorney General's Office: Conflict of Interests",
+   "questionText": "To ask His Majesty's Government whether the Attorney General has recused himself from advising on (1) all aspects of the Northern Ireland Troubles (Legacy and Reconciliation) Act 2023, or (2) only those clauses of that Act that prevent payment of compensa",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Attorney General"
+  },
+  {
+   "id": 1901945,
+   "uin": "HL16625",
+   "heading": "Commissioner for the British Indian Ocean Territory: Powers",
+   "questionText": "To ask His Majesty's Government what are the powers of the Commissioner for the British Indian Overseas Territory.",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1901946,
+   "uin": "HL16624",
+   "heading": "Commissioner for the British Indian Ocean Territory",
+   "questionText": "To ask His Majesty's Government to whom the Commissioner of British Indian Overseas Territory reports.",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1901948,
+   "uin": "HL16623",
+   "heading": "Commissioner for the British Indian Ocean Territory: Finance",
+   "questionText": "To ask His Majesty's Government what is the budget for the Commissioner of the British Indian Overseas Territory.",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1901949,
+   "uin": "HL16622",
+   "heading": "Chagos Islands: Sovereignty",
+   "questionText": "To ask His Majesty's Government when they most recently met the Commissioner for the British Indian Ocean Territory to discuss the settlement of Chagossians on Peros Banhos island.",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1901951,
+   "uin": "HL16621",
+   "heading": "British Indian Ocean Territory: Politics and Government",
+   "questionText": "To ask His Majesty's Government when they last discussed the administration of the British Indian Ocean Territory with the Commissioner of the British Indian Ocean Territory.",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1899094,
+   "uin": "HL16226",
+   "heading": "Foreign, Commonwealth and Development Office: Mauritius",
+   "questionText": "To ask His Majesty's Government how many Foreign, Commonwealth and Development Office officials will be visiting Mauritius on 22 April; and what is the purpose of the visit.",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1899173,
+   "uin": "HL16224",
+   "heading": "Chagos Islands: Humanitarian Aid",
+   "questionText": "To ask His Majesty's Government what criteria was used by customs and immigration officers to decide what items should be confiscated from the yacht No Excuse on its way to the Chagos Islands on 11 April.",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1899176,
+   "uin": "HL16223",
+   "heading": "Chagos Islands: Humanitarian Aid",
+   "questionText": "To ask His Majesty's Government whether a Minister authorised UK immigration officers and police to search the yacht No Excuse and seize supplies intended for inhabitants of the Chagos Islands on 11 April; and if so, which one.",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1895258,
+   "uin": "HL15986",
+   "heading": "European Convention on Human Rights: Northern Ireland",
+   "questionText": "To ask His Majesty's Government how they assess clauses 89 and 90 of the Northern Ireland Troubles Bill to be compatible with the European Convention on Human Rights, in light of sections 46 and 47 of the Northern Ireland Troubles (Legacy and Reconciliati",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Northern Ireland Office"
+  },
+  {
+   "id": 1895259,
+   "uin": "HL15985",
+   "heading": "Civil Proceedings: Northern Ireland",
+   "questionText": "To ask His Majesty's Government how many civil claims relating to the Northern Ireland Troubles are currently directed against each government department; how many of these were blocked by the Northern Ireland Troubles (Legacy and Reconciliation) Act 2023",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Northern Ireland Office"
+  },
+  {
+   "id": 1883488,
+   "uin": "HL14697",
+   "heading": "Government Departments: Marketing",
+   "questionText": "To ask His Majesty's Government why they have altered their communications guidance to use \"UK Government\" rather than \"His Majesty's Government\".",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1876406,
+   "uin": "HL14057",
+   "heading": "Chagos Islands: USA",
+   "questionText": "To ask His Majesty's Government what assessment they have made of whether their proposed arrangements for the military base at Diego Garcia meet the requirement in the 1966 agreement with the United States of America on the British Indian Ocean Territory ",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1871738,
+   "uin": "HL13587",
+   "heading": "Somaliland: Recognition of States",
+   "questionText": "To ask His Majesty's Government what consideration they have given to recognising Somaliland as an independent state.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1871142,
+   "uin": "HL13535",
+   "heading": "Playing Fields: Planning Permission",
+   "questionText": "To ask His Majesty's Government, further to the Written Answer by Baroness Twycross on 6 January (HL13173), what assessment have they made of the impact on the retention of playing fields if Sport England's role as a statutory consultee for development is",
+   "dateTabled": "2026-01-13T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1871739,
+   "uin": "HL13586",
+   "heading": "Somaliland: Recognition of States",
+   "questionText": "To ask His Majesty's Government what discussions they have had with the government of Israel about its decision to recognise Somaliland as an independent state.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1868755,
+   "uin": "HL13297",
+   "heading": "Tobacco and Vapes Bill",
+   "questionText": "To ask His Majesty's Government what steps they are taking to ensure (1) that the Tobacco and Vapes Bill can be implemented in full in Northern Ireland, and (2) that the Bill is compatible with the Windsor Framework and European Union law.",
+   "dateTabled": "2026-01-06T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1866375,
+   "uin": "HL13173",
+   "heading": "Playing Fields: Planning Permission",
+   "questionText": "To ask His Majesty's Government, in the light of their consultation on reforms to the statutory consultee system, what plans they have to alter Sport England's role as a statutory consultee for developments on playing fields; and what assessment they have",
+   "dateTabled": "2025-12-18T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1864373,
+   "uin": "HL12973",
+   "heading": "Postal Services: Import Duties",
+   "questionText": "To ask His Majesty's Government whether Northern Ireland will be included in the changes to rules on a fixed customs duty on small parcels entering the European Union.",
+   "dateTabled": "2025-12-15T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1862504,
+   "uin": "HL12790",
+   "heading": "Asylum: Northern Ireland",
+   "questionText": "To ask His Majesty's Government how many applications for political asylum and protection status have been made in Northern Ireland in each of the last three years.",
+   "dateTabled": "2025-12-09T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1965840,
+   "uin": "HL5962",
+   "heading": null,
+   "questionText": "To ask His Majesty's Government whether they intend to amend the Internet Domain Registry (Prescribed Practices and Prescribed Requirements) Regulations 2024 to include the use of a domain name to advertise gambling to consumers in Great Britain by an ope",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1965841,
+   "uin": "HL5961",
+   "heading": null,
+   "questionText": "To ask His Majesty's Government how many certifications the Gambling Commission has made to Nominet under Nominet’s Criminal Practices Policy since 6 July 2026; and how many .uk domain names have been suspended as a result of those certifications.",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1965842,
+   "uin": "HL5960",
+   "heading": null,
+   "questionText": "To ask His Majesty's Government which Minister is responsible for the functions under sections 124O to 124R of the Communications Act 2003 following the closure of the Department for Science, Innovation and Technology; and when they expect to lay the next",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1962407,
+   "uin": "HL5604",
+   "heading": "Chinook Helicopters: Accidents",
+   "questionText": "To ask His Majesty's Government, in light of recent meetings and communications with the Chinook Justice Campaign families, what progress they have made in answering the questions posed by the families.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1962418,
+   "uin": "HL5603",
+   "heading": "Terrorism: Northern Ireland",
+   "questionText": "To ask His Majesty's Government how many outstanding Troubles inquests there are; what are the names of the deceased involved and who ordered them; and what will be the options under the Northern Ireland Troubles Bill for each inquest as to the form and l",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Northern Ireland Office"
+  },
+  {
+   "id": 1962419,
+   "uin": "HL5602",
+   "heading": "Terrorism: Northern Ireland",
+   "questionText": "To ask His Majesty's Government whether the Northern Ireland Troubles Bill enables reopened Troubles inquests to be ordered by the Attorney General, the Public Prosecutions Service or a Judge; and, if so, whether the inquests must be held in a Coroners Co",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Northern Ireland Office"
+  }
+ ],
+ "historyComplete": true
+}

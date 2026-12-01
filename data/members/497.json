@@ -1,0 +1,897 @@
+{
+ "id": 497,
+ "fetchedOn": "2026-12-01",
+ "core": {
+  "id": 497,
+  "nameListAs": "Blencathra, L.",
+  "nameDisplayAs": "Lord Blencathra",
+  "nameFullTitle": "The Rt Hon. the Lord Blencathra",
+  "nameAddressAs": "The Rt Hon. the the Lord Blencathra",
+  "latestParty": {
+   "id": 4,
+   "name": "Conservative",
+   "abbreviation": "Con",
+   "backgroundColour": "0063ba",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": false,
+   "governmentType": 3,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Life peer",
+   "membershipFromId": 4,
+   "house": 2,
+   "membershipStartDate": "2011-02-28T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2011-02-28T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/497/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "1997-04-09T00:00:00",
+    "constituencyEnd": "2010-04-12T00:00:00",
+    "house": 1,
+    "name": "Penrith and The Border",
+    "id": 2309,
+    "startDate": "1997-05-01T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": "Elected 3 times",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "1983-05-14T00:00:00",
+    "constituencyEnd": "1997-04-08T00:00:00",
+    "house": 1,
+    "name": "Penrith and The Border",
+    "id": 2308,
+    "startDate": "1983-07-28T00:00:00",
+    "endDate": "1997-05-01T00:00:00",
+    "additionalInfo": "Elected 3 times",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [
+   {
+    "house": 1,
+    "name": "Inverness, Nairn and Lochaber",
+    "id": 1560,
+    "startDate": "1983-06-09T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "houseMemberships": [
+   {
+    "house": 2,
+    "name": "Lords",
+    "id": 2,
+    "startDate": "2011-02-28T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Lord Blencathra",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "1983-07-28T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": "David Maclean",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [
+   {
+    "house": 1,
+    "name": "Minister of State (Home Office)",
+    "id": 401,
+    "startDate": "1993-05-27T00:00:00",
+    "endDate": "1997-05-01T00:00:00",
+    "additionalInfo": "Home Office",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/home-office"
+   },
+   {
+    "house": 1,
+    "name": "Minister (Department of Environment) (Environment and Countryside)",
+    "id": 123,
+    "startDate": "1992-04-14T00:00:00",
+    "endDate": "1993-05-26T00:00:00",
+    "additionalInfo": "Department for the Environment",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Parliamentary Under-Secretary (Ministry of Agriculture, Fisheries and Food)",
+    "id": 442,
+    "startDate": "1989-06-26T00:00:00",
+    "endDate": "1992-04-15T00:00:00",
+    "additionalInfo": "Ministry of Agriculture, Fisheries and Food",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Lord Commissioner (HM Treasury) (Whip)",
+    "id": 350,
+    "startDate": "1988-07-27T00:00:00",
+    "endDate": "1989-07-24T00:00:00",
+    "additionalInfo": "Whips Office (Commons)",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Assistant Whip (HM Treasury)",
+    "id": 351,
+    "startDate": "1987-06-18T00:00:00",
+    "endDate": "1988-07-25T00:00:00",
+    "additionalInfo": "Whips Office (Commons)",
+    "additionalInfoLink": null
+   }
+  ],
+  "oppositionPosts": [
+   {
+    "house": 2,
+    "name": "Shadow Minister (Energy Security and Net Zero)",
+    "id": 1679,
+    "startDate": "2026-09-17T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Department for Energy Security and Net Zero",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero"
+   },
+   {
+    "house": 2,
+    "name": "Shadow Minister (Environment, Food and Rural Affairs)",
+    "id": 962,
+    "startDate": "2024-09-01T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Department for Environment, Food and Rural Affairs",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs"
+   },
+   {
+    "house": 1,
+    "name": "Opposition Chief Whip (Commons)",
+    "id": 1178,
+    "startDate": "2001-09-18T00:00:00",
+    "endDate": "2005-05-10T00:00:00",
+    "additionalInfo": "Whips Office (Commons)",
+    "additionalInfoLink": null
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Conservative",
+    "id": 4,
+    "startDate": "1983-07-28T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Agriculture",
+    "id": 4,
+    "startDate": "1985-12-06T00:00:00",
+    "endDate": "1987-05-15T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Members Estimate Committee",
+    "id": 107,
+    "startDate": "2004-01-29T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Statutory Instruments (Select Committee)",
+    "id": 149,
+    "startDate": "2006-06-14T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": "Chair",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Statutory Instruments (Select Committee)",
+    "id": 149,
+    "startDate": "2006-06-12T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Statutory Instruments (Joint Committee)",
+    "id": 148,
+    "startDate": "2006-06-14T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": "Chair",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Statutory Instruments (Joint Committee)",
+    "id": 148,
+    "startDate": "2006-06-12T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liaison Committee (Commons)",
+    "id": 103,
+    "startDate": "2006-06-14T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Procedure and Privileges Committee",
+    "id": 191,
+    "startDate": "2012-05-16T00:00:00",
+    "endDate": "2015-03-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Draft Communications Data Bill (Joint Committee)",
+    "id": 269,
+    "startDate": "2012-06-28T00:00:00",
+    "endDate": "2012-11-28T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Delegated Powers and Regulatory Reform Committee",
+    "id": 173,
+    "startDate": "2017-09-07T00:00:00",
+    "endDate": "2022-01-19T00:00:00",
+    "additionalInfo": "Chair",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Liaison Committee (Lords)",
+    "id": 187,
+    "startDate": "2022-01-19T00:00:00",
+    "endDate": "2025-01-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Public Services Committee",
+    "id": 430,
+    "startDate": "2023-01-31T00:00:00",
+    "endDate": "2026-01-27T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Lord Speaker's Advisory Panel on Works of Art",
+    "id": 371,
+    "startDate": "2026-05-13T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 39376,
+     "interest": "Director, Cleanstreets CIC (programme to tackle smoking-related litter)",
+     "createdWhen": "2021-12-01T12:48:47",
+     "lastAmendedWhen": "2025-12-15T12:55:03.847",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Lord Blencathra's full title is The Rt Hon. the Lord Blencathra. His name is David John Maclean, and he is a current member of the House of Lords.",
+ "history": [
+  {
+   "id": 1960024,
+   "uin": "HL5339",
+   "heading": "House of Lords: Audio Equipment",
+   "questionText": "To ask The Senior Deputy Speaker who the contractors were for the sound and media refit of the Moses Room; what were the contractual terms and penalties for failure; and for how many days since it was declared fit for purpose has it been out of commission",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1960025,
+   "uin": "HL5338",
+   "heading": "House of Lords: Audio Equipment",
+   "questionText": "To ask The Senior Deputy Speaker what was the cost of the sound and media refit of the Moses Room.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1960032,
+   "uin": "HL5337",
+   "heading": "Cycling: Demonstrations",
+   "questionText": "To ask His Majesty's Government what plans, if any, they have to bring forward legislation to prohibit naked processions and rides in public places where children are likely to be present.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1960033,
+   "uin": "HL5336",
+   "heading": "Cycling: Demonstrations",
+   "questionText": "To ask His Majesty's Government what powers the police have to stop a naked bike ride or procession passing through a town or city centre where children are present.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1960125,
+   "uin": "HL5341",
+   "heading": "Packaging: Recycling",
+   "questionText": "To ask His Majesty's Government what plans they have to implement a ban on all fibre-based composite packaging until the manufacturers have constructed recycling facilities in the UK to separate and recycle their component materials.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1960126,
+   "uin": "HL5340",
+   "heading": "Packaging: Recycling",
+   "questionText": "To ask His Majesty's Government what discussions they have had or intend to have with manufacturers of fibre-based composite packaging, or \"tetrapak containers\", consisting of approximately 75 per cent fibre, 20 per cent polyethylene and 5 per cent alumin",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1940592,
+   "uin": "HL3386",
+   "heading": "Windsor Framework",
+   "questionText": "To ask His Majesty's Government how many current statutory instruments contain the phrase \"A reference to a member State is to be read as if Northern Ireland were a member State of the European Union\"; and what assessment they have made of the risk to com",
+   "dateTabled": "2026-09-10T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1947548,
+   "uin": "HL3917",
+   "heading": "China: Ethnic Groups",
+   "questionText": "To ask His Majesty's Government what steps they will take to protect Chinese people and others in the UK who are accused by China of breaching their Law on Promoting Ethnic Unity and Progress.",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1947549,
+   "uin": "HL3916",
+   "heading": "China: Ethnic Groups",
+   "questionText": "To ask His Majesty's Government what representations they have made (1) to the government of China, and (2) at the United Nations, about China’s Law on Promoting Ethnic Unity and Progress.",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1947547,
+   "uin": "HL3918",
+   "heading": "London Underground: Criminal Investigation",
+   "questionText": "To ask His Majesty's Government what assessment they have made of reports that the British Transport Police presented a file for the prosecution of three passengers who removed a naked man from a District Line Underground train in August 2025; and whether",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1950199,
+   "uin": "HL4196",
+   "heading": "Hospital Wards: Gender",
+   "questionText": "To ask His Majesty's Government how many patients aged 16 or 17 years old were placed on adult inpatient wards in NHS hospitals in England in each of the last three years for which figures are available; and how many of those placements were on mixed-sex ",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1950200,
+   "uin": "HL4195",
+   "heading": "Hospital Wards: Gender",
+   "questionText": "To ask His Majesty's Government how many NHS inpatient wards in England caring for children and young people, including child and adolescent mental health inpatient units, have mixed-sex bays or sleeping areas; and from what age, if any, patients on such ",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1947531,
+   "uin": "HL3919",
+   "heading": "Antibiotics: Safety",
+   "questionText": "To ask His Majesty's Government whether they plan to conduct an urgent review of the safety of quinolone and fluoroquinolone antibiotics; and what assessment they have made of the reasons cited by the European Medicines Agency for the imposition of restri",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1947550,
+   "uin": "HL3915",
+   "heading": "Antibiotics: Side Effects",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the number of patients who are unable to walk or have severe tendonitis or tendon rupture because of treatment by fluoroquinolone and quinolone antibiotics.",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1940094,
+   "uin": "HL3296",
+   "heading": "Peers: Retirement",
+   "questionText": "To ask The Senior Deputy Speaker which peers would cease to be members of the House if (1) the phased retirement age proposed in the Retirement and Participation Committee’s report, published in July, was implemented by 8 July 2029 and each year thereafte",
+   "dateTabled": "2026-09-09T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1940093,
+   "uin": "HL3297",
+   "heading": "Peers: Retirement",
+   "questionText": "To ask The Senior Deputy Speaker which peers would cease to be members of the House if (1) the 20 per cent minimum participation requirement proposed in the Retirement and Participation Committee’s report, published in July, was implemented by 8 July 2029",
+   "dateTabled": "2026-09-09T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1929598,
+   "uin": "HL2483",
+   "heading": "Housing: Construction",
+   "questionText": "To ask His Majesty's Government whether it remains their policy to deliver 1.5 million new homes over the duration of this Parliament.",
+   "dateTabled": "2026-07-22T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1929609,
+   "uin": "HL2482",
+   "heading": "Rents: Regulation",
+   "questionText": "To ask His Majesty's Government what evidence they have gathered in support of their position against rent controls, including regarding their impact on likely levels of (1) rent, and (2) property to rent in the private sector.",
+   "dateTabled": "2026-07-22T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1929576,
+   "uin": "HL2392",
+   "heading": "House of Lords: Law Reports",
+   "questionText": "To ask The Senior Deputy Speaker how many law report volumes of all types have been purchased since the Lords of Appeal in Ordinary vacated their offices on the Law Lords' corridor; what is the cost of these volumes; what is the justification for purchasi",
+   "dateTabled": "2026-07-21T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1929388,
+   "uin": "HL2290",
+   "heading": "Temporary Accommodation: Costs",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the reasons for any increase in the number of households living in temporary accommodation; and what estimate they have made of the cost of temporary accommodation to local authorities in t",
+   "dateTabled": "2026-07-20T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1929390,
+   "uin": "HL2288",
+   "heading": "Affordable Housing: Construction",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the difference between the number of affordable homes required in England and the number delivered in each of the last five years; and what steps they are taking to address any such shortfa",
+   "dateTabled": "2026-07-20T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1929393,
+   "uin": "HL2286",
+   "heading": "Housing: Construction",
+   "questionText": "To ask His Majesty's Government what estimate they have made of the number of homes that could be delivered on lower-quality Green Belt land without affecting nationally significant environmental assets; and whether they have assessed the consequences of ",
+   "dateTabled": "2026-07-20T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1929391,
+   "uin": "HL2287",
+   "heading": "Housing: Construction",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the effect of planning restrictions in London on the delivery of new homes; and what estimate they have made of the difference between the number of new homes built in London and the total ",
+   "dateTabled": "2026-07-20T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1929394,
+   "uin": "HL2285",
+   "heading": "Housing: Construction",
+   "questionText": "To ask His Majesty's Government what estimate they have made of the number of homes that have not been built as a result of delays in the planning system since 2019; and what assessment they have made of the contribution of delays in the planning system t",
+   "dateTabled": "2026-07-20T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1929389,
+   "uin": "HL2289",
+   "heading": "Housing: Construction",
+   "questionText": "To ask His Majesty's Government how many local authorities are currently failing to meet their housing delivery targets; and what assessment they have made of whether existing measures to ensure local authorities comply with their housebuilding targets ar",
+   "dateTabled": "2026-07-20T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1929594,
+   "uin": "HL2484",
+   "heading": "Courts and Tribunals Bill",
+   "questionText": "To ask His Majesty's Government whether they intend to support further progress of the Courts and Tribunals Bill through Parliament.",
+   "dateTabled": "2026-07-22T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1929575,
+   "uin": "HL2393",
+   "heading": "Railway Stations: Access",
+   "questionText": "To ask His Majesty's Government what plans they have to commission research on securing level access to trains in the UK (1) by lowering the track bed where it is possible to do so, (2) by rising the platform height where it is not possible to lower the t",
+   "dateTabled": "2026-07-21T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1929577,
+   "uin": "HL2391",
+   "heading": "City of Westminster: Cycleways",
+   "questionText": "To ask The Senior Deputy Speaker, following the announcement that cycle lanes will be constructed along Abingdon Street and St Margaret Street, what arrangement will be made with the Metropolitan Police to secure the safety of Peers, Parliamentary staff a",
+   "dateTabled": "2026-07-21T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1911039,
+   "uin": "HL428",
+   "heading": "Hospital Wards: Gender",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the number of biological males in NHS wards designated for women, and what steps, if any, they are taking to (1) prevent biological males from being placed in wards designated for women, an",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1911038,
+   "uin": "HL429",
+   "heading": "Health Services: Gender",
+   "questionText": "To ask His Majesty's Government what guidance or instruction they have given to NHS organisations and providers about recording that patients have been transphobic due to requesting (1) they have access to single-sex space, and (2) be treated by a clinici",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1911037,
+   "uin": "HL430",
+   "heading": "Health Services: Women",
+   "questionText": "To ask His Majesty's Government what steps they are taking to ensure NHS personnel implement the Equality and Human Rights Commission's code of practice for services, public functions and associations as it relates to the Supreme Court ruling in For Women",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1911035,
+   "uin": "HL432",
+   "heading": "Prisoners: Transgender People",
+   "questionText": "To ask His Majesty's Government what plans they have to reform or abolish Local Transgender Case Boards and Complex Case Boards, in light of the Equality and Human Rights Commission’s code of practice for services, public functions and associations..",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1911036,
+   "uin": "HL431",
+   "heading": "Prisons: Men",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the number of biological males in women’s prisons or prison places designated for women; and what steps if any they are taking to (1) prevent biological males from being placed in prison pl",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1907724,
+   "uin": "HL256",
+   "heading": "Food Supply and Rural Areas: Weather",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact of a super El Niño event on UK food security and the rural economy.",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1907723,
+   "uin": "HL257",
+   "heading": "El Niño",
+   "questionText": "To ask His Majesty's Government what work is being undertaken by the COBR Unit and the Resilience Directorate to coordinate departmental contingency planning for the potential impact of a super El Niño in 2026.",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1907722,
+   "uin": "HL258",
+   "heading": "Armed Conflict and El Niño",
+   "questionText": "To ask His Majesty's Government what contingency planning they are undertaking to mitigate the impacts of shortages of essential supplies, including fertiliser, as a result of the simultaneous impacts of the conflict in the Gulf and a super El Niño event ",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1905980,
+   "uin": "HL88",
+   "heading": "Taiwan: Foreign Relations",
+   "questionText": "To ask His Majesty's Government what steps they are taking to enhance bilateral relations with Taiwan and to support Taiwan’s meaningful participation in international bodies such as the World Health Organization (WHO).",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1902929,
+   "uin": "HL16690",
+   "heading": "Palace of Westminster: Public Statues",
+   "questionText": "To ask The Senior Deputy Speaker who approved the installation of the new statue in the Norman Porch; and what consideration was given to making it in keeping with the style of the busts on display in the same space.",
+   "dateTabled": "2026-04-23T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1896440,
+   "uin": "HL16137",
+   "heading": "House of Lords: Security",
+   "questionText": "To ask The Senior Deputy Speaker what assessment has been made of the compliance of the access arrangements at the new Peers’ Entrance doorway with the requirement to make reasonable adjustments under the Equality Act 2010.",
+   "dateTabled": "2026-03-27T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1896442,
+   "uin": "HL16135",
+   "heading": "House of Lords: Speeches",
+   "questionText": "To ask The Senior Deputy Speaker what consideration the Procedure and Privileges Committee has given, if any, to introducing advisory speaking times for speeches at (1) report stage, and (2) ping pong.",
+   "dateTabled": "2026-03-27T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1896441,
+   "uin": "HL16136",
+   "heading": "House of Lords: Oral Questions",
+   "questionText": "To ask The Senior Deputy Speaker what consideration the Procedure and Privileges Committee has given to (1) revising paragraph 6.30 of the Companion to the Standing Orders to amend rules in order to reduce the length of ministers’ replies to oral question",
+   "dateTabled": "2026-03-27T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1894644,
+   "uin": "HL15892",
+   "heading": "House of Lords: Security",
+   "questionText": "To ask The Senior Deputy Speaker what is the security justification for the automated door being installed between the Prince's Chamber and Bishops’ Corridor; how many breaches of security in the past year have occurred because that door was not automated",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1894645,
+   "uin": "HL15891",
+   "heading": "House of Lords: Security",
+   "questionText": "To ask The Senior Deputy Speaker what is the security justification for the doors between the Moses Room lobby and the corridor to the West Front to be locked with a pass reader; and why they remain locked during divisions.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1894643,
+   "uin": "HL15893",
+   "heading": "Palace of Westminster: Access",
+   "questionText": "To ask The Senior Deputy Speaker what steps are being taken to enable peers expeditiously to get from Millbank House to Peers' Entrance when the pavement is congested, particularly at peak times for tourism.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1893565,
+   "uin": "HL15838",
+   "heading": "Waste Management: Crime",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the adequacy of (1) sentencing guidelines, and (2) penalties, for offences related to waste crime and illegal waste disposal.",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1892768,
+   "uin": "HL15705",
+   "heading": "Remembrance Day: Retail Trade",
+   "questionText": "To ask His Majesty's Government whether they plan to consult on a proposal to close all large shops on Remembrance Sunday.",
+   "dateTabled": "2026-03-18T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1893566,
+   "uin": "HL15837",
+   "heading": "Waste: Crime",
+   "questionText": "To ask His Majesty's Government what plans they have to evaluate the impact of additional Environment Agency funding on its ability to undertake effective enforcement action against waste crime.",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1893567,
+   "uin": "HL15836",
+   "heading": "Waste: Crime",
+   "questionText": "To ask His Majesty's Government what steps they intend to take to ensure that additional funding provided to the Environment Agency will support enforcement action on waste crime that is sufficient to act as a deterrent.",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1892767,
+   "uin": "HL15706",
+   "heading": "House of Lords: Pedestrian Areas",
+   "questionText": "To ask The Senior Deputy Speaker what action will be taken to clear blockages by tour groups and others from the pavement at the pedestrian lights and Peers' Entrance to enable members to enter.",
+   "dateTabled": "2026-03-18T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1892765,
+   "uin": "HL15707",
+   "heading": "House of Lords: Pedestrian Areas",
+   "questionText": "To ask The Senior Deputy Speaker whether the pedestrian walkway that will be reinstated as part of the final full scaffolding build will enable peers to (1) use the pavement on the eastern side of Millbank and Abingdon Street, and (2) access the pedestria",
+   "dateTabled": "2026-03-18T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1885604,
+   "uin": "HL14925",
+   "heading": "Health Professions: Sexual Offences",
+   "questionText": "To ask His Majesty's Government what plans they have to meet representatives from organisations such as Surviving in Scrubs in order to gain a deeper understanding of the sexual violence faced by female healthcare professionals.",
+   "dateTabled": "2026-02-26T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1885605,
+   "uin": "HL14924",
+   "heading": "Doctors: Sexual Offences",
+   "questionText": "To ask His Majesty's Government what steps they will take to require the Medical Practitioners' Tribunal Service to prioritise consideration of the victims of sexual offences and the need to prevent reoffending when imposing sanctions on doctors found to ",
+   "dateTabled": "2026-02-26T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1885606,
+   "uin": "HL14923",
+   "heading": "Doctors: Sexual Offences",
+   "questionText": "To ask His Majesty's Government what discussions they have held with the General Medical Council and the Professional Standards Authority regarding the Medical Practitioners' Tribunal Service not revoking the registrations of doctors accused of serious se",
+   "dateTabled": "2026-02-26T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1885172,
+   "uin": "HL14859",
+   "heading": "Hemp",
+   "questionText": "To ask His Majesty's Government whether they will have discussions with UK industrial hemp producers regarding removing current restrictions on its production and use in UK constructions.",
+   "dateTabled": "2026-02-25T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1885970,
+   "uin": "HL14974",
+   "heading": "Victoria Tower: Repairs and Maintenance",
+   "questionText": "To ask The Senior Deputy Speaker, further to the Written Answers by Lord Gardiner of Kimble on 30 July 2025 (HL9539) and 18 February 2026 (HL14266), why a safety deck was constructed for the safety of workers but does not enable access for peers and other",
+   "dateTabled": "2026-02-27T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1885174,
+   "uin": "HL14858",
+   "heading": "Insulation: Hemp",
+   "questionText": "To ask His Majesty's Government what support they plan to give to the construction industry to use UK industrial hemp as a carbon neutral insulation material.",
+   "dateTabled": "2026-02-25T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1885175,
+   "uin": "HL14857",
+   "heading": "Hemp: Exports",
+   "questionText": "To ask His Majesty's Government what information they have on the quantity and value of UK industrial hemp exported to France for house construction.",
+   "dateTabled": "2026-02-25T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1887787,
+   "uin": "HL15159",
+   "heading": "Railways: Tickets",
+   "questionText": "To ask His Majesty's Government for what reasons will train passengers be unable to change their flexible ticket on the day of departure and be refused a refund.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1885661,
+   "uin": "HL14927",
+   "heading": "China: Taiwan",
+   "questionText": "To ask His Majesty's Government what representations the Prime Minister made in support of peace and stability in the Taiwan Strait during his visit to China in January.",
+   "dateTabled": "2026-02-26T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1885662,
+   "uin": "HL14926",
+   "heading": "Taiwan: Foreign Relations",
+   "questionText": "To ask His Majesty's Government what steps they are taking to enhance relations with Taiwan, and in respect of which international organisations they have made representations in support of the inclusion of Taiwan.",
+   "dateTabled": "2026-02-26T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1885163,
+   "uin": "HL14860",
+   "heading": "Penrith (North Lakes) Station: Parking",
+   "questionText": "To ask His Majesty's Government, further to the Written Answer by Lord Hendy of Richmond Hill on 28 July 2025 (HL9740), what assessment they have made of the worsening potholes in Penrith station car park; whether they are aware that no action has been ta",
+   "dateTabled": "2026-02-25T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1879467,
+   "uin": "HL14390",
+   "heading": "Catering: Parliamentary Estate",
+   "questionText": "To ask The Senior Deputy Speaker whether the Renewal and Restoration Client Board plans to publish proposals for the provision of food for members of parliament, peers, staff and visitors in cafes and restaurants in the planned decant locations.",
+   "dateTabled": "2026-02-06T00:00:00",
+   "answeringBodyName": "Restoration and Renewal Client Board"
+  },
+  {
+   "id": 1878762,
+   "uin": "HL14266",
+   "heading": "Victoria Tower: Scaffolding",
+   "questionText": "To ask The Senior Deputy Speaker what is the purpose and function of the scaffolding being constructed around Victoria Tower; and whether any people will work under that scaffolding.",
+   "dateTabled": "2026-02-04T00:00:00",
+   "answeringBodyName": "The Senior Deputy Speaker"
+  },
+  {
+   "id": 1869927,
+   "uin": "HL13410",
+   "heading": "Firearms: Procurement",
+   "questionText": "To ask His Majesty's Government what consideration they have given in Project Troubler and Project Grayburn to the decision by the US Army to standardise their rifles and light machine guns on a common 6.8-millimetre calibre.",
+   "dateTabled": "2026-01-09T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1869928,
+   "uin": "HL13409",
+   "heading": "Armed Forces: Firearms",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the difficulties posed by soldiers in the same platoon using different calibre weapons and ammunition.",
+   "dateTabled": "2026-01-09T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1869930,
+   "uin": "HL13408",
+   "heading": "Rifles: Procurement",
+   "questionText": "To ask His Majesty's Government what steps they are taking to ensure that the calibre of the rifle selected under Project Grayburn is the same as the calibre for the light machine gun selected under Project Troubler.",
+   "dateTabled": "2026-01-09T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1870037,
+   "uin": "HL13450",
+   "heading": "Roads: Safety",
+   "questionText": "To ask His Majesty's Government, following the publication of the Department for Transport’s report, Road Safety Strategy on 7 January, what steps they are taking to make roads safer for pedestrians and cyclists.",
+   "dateTabled": "2026-01-12T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1866358,
+   "uin": "HL13156",
+   "heading": "Network Rail: Timber",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the environmental impact of Network Rail’s treatment of timber waste.",
+   "dateTabled": "2025-12-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1865658,
+   "uin": "HL13086",
+   "heading": "Shoplifting: Private Prosecutions",
+   "questionText": "To ask His Majesty's Government whether they plan to table amendments to the Crime and Policing Bill to enable private prosecutions of shop thieves.",
+   "dateTabled": "2025-12-17T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1866360,
+   "uin": "HL13154",
+   "heading": "Network Rail: Standards",
+   "questionText": "To ask His Majesty's Government, in light of the Network Rail vegetation management review, published in October 2018, what criteria are used to approve temporary variations for vegetation management from Network Rail standards for vegetation management.",
+   "dateTabled": "2025-12-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1866359,
+   "uin": "HL13155",
+   "heading": "Network Rail: Biodiversity",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact of vegetation clearance carried out by Network Rail under temporary variations on Network Rail’s biodiversity commitments.",
+   "dateTabled": "2025-12-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  }
+ ],
+ "historyComplete": true
+}

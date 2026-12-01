@@ -1,0 +1,258 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 1056,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "[Original title redacted]",
+   "now": "DWP cyber attack prompts Whitehall review",
+   "reason": "The six-word title names the leading story supported by the briefing."
+  },
+  {
+   "where": "headline; very_important[2].body; debates[0].body",
+   "was": "An AI-enabled cyber attack; confirmed the incident was an AI-enabled cyber attack",
+   "now": "Ministers believe the attack was enabled by AI tools; the investigation continues.",
+   "reason": "The ministers confirmed a cyber attack but qualified their assessment of AI involvement and did not establish attribution."
+  },
+  {
+   "where": "very_important[1].date; very_important[4].date; questions[0].date; questions[1].date; questions[2].date; questions[3].date; questions[7].date; questions[8].date; questions[9].date; questions[10].date; questions[11].date; questions[12].date; questions[15].date; questions[19].date; questions[20].date; questions[21].date; questions[22].date",
+   "was": "Question tabling dates presented as dates of answer coverage",
+   "now": "2026-11-30",
+   "reason": "All these answers were published on 30 November; the earlier dates in the question URLs are tabling dates."
+  },
+  {
+   "where": "very_important[1].body and why",
+   "was": "This directly probes government dependency on hyperscale cloud and identity suppliers.",
+   "now": "The answer states an annual exercising requirement but does not confirm the specific prolonged supplier-loss scenario.",
+   "reason": "The evidence does not identify hyperscale suppliers, give a departmental count or confirm that the specified exercise took place."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "A national cyber action plan is due later this month.",
+   "now": "McFadden also referred to a national cyber action plan.",
+   "reason": "The extract uses a relative timetable in a 30 November exchange; it does not establish a publication date suitable for a 1 December briefing."
+  },
+  {
+   "where": "very_important[2].body, member interventions",
+   "was": "Debbie Abrahams and Dame Chi Onwurah identified as committee chairs",
+   "now": "Named and attributed interventions without those role labels",
+   "reason": "The supplied material supports their interventions and committee references but does not explicitly establish both chair appointments."
+  },
+  {
+   "where": "very_important[2].who; debates[2].who; debates[4].who; other[2].who",
+   "was": "Party labels attached to Pat McFadden, Lucy Powell and Wes Streeting",
+   "now": "Names and ministerial offices retained without party labels",
+   "reason": "Their offices are explicit in the supplied extracts, but their party affiliations are not explicitly supplied."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "Viscount Camrose said departments' use of Chinese frontier models is not tracked centrally.",
+   "now": "Camrose questioned central tracking as part of a suggested summary of government policy; Twycross rejected that summary.",
+   "reason": "The original omitted the minister's rejection and risked presenting a contested characterisation as an accepted finding."
+  },
+  {
+   "where": "very_important[3].why",
+   "was": "Rupert Lowe and David Reed have tabled follow-up written questions",
+   "now": "Newly tabled questions from Rupert Lowe and David Reed concern AISI powers and the Anthropic model pause.",
+   "reason": "The questions are evidenced, but their description as follow-ups to this exchange is not."
+  },
+  {
+   "where": "very_important[4].title and body",
+   "was": "Dhesi asked for a cumulative impact assessment; strategic and environmental impact assessments already cover cumulative effects.",
+   "now": "Dhesi asked whether ministers had considered the merits of an assessment; the answer describes existing mechanisms and assessments where required.",
+   "reason": "The correction preserves the question's wording and the answer's conditional scope."
+  },
+  {
+   "where": "debates[1].body",
+   "was": "The government is reviewing whether false statements about candidates and undue influence should become priority offences.",
+   "now": "The government is reviewing the Online Safety Act framework and continuing work on those offences, while declining to designate all four offences together through the amendment.",
+   "reason": "The extract supports this narrower description, not a definite commitment to a specific designation."
+  },
+  {
+   "where": "debates[2].title and body; other[1].body",
+   "was": "Curriculum reform adds digital and media literacy; the statement brings literacy into the curriculum.",
+   "now": "Curriculum proposals include these literacies; the written statement launches a consultation.",
+   "reason": "The evidence describes proposed reforms and a consultation, not completed implementation; the written-statement excerpt does not itself reach the literacy provisions."
+  },
+  {
+   "where": "questions[0].where",
+   "was": "Lords written questions HL5351–HL5353 and HL5234–HL5237",
+   "now": "Lords written questions HL5351, HL5352, HL5353, HL5234, HL5235 and HL5237",
+   "reason": "HL5236 does not appear in the evidence."
+  },
+  {
+   "where": "questions[0].title and body",
+   "was": "No central figures on departmental AI spend or time saved; assurance from GDS, the Government Cyber Unit and the NCSC",
+   "now": "No central spending estimate or formal per-civil-servant daily time-saving estimate; departments engage assurance bodies where appropriate.",
+   "reason": "Tool-specific savings estimates were supplied, and engagement with all three assurance bodies was not stated to be universal."
+  },
+  {
+   "where": "questions[1].title and body",
+   "was": "There is no central record of agentic AI use.",
+   "now": "The Cabinet Office does not hold a comprehensive central record of the specified autonomous or agentic systems.",
+   "reason": "A lack of a comprehensive record is not proof that no central information exists."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "GOV.UK's post-quantum migration is being carried out",
+   "now": "GDS-operated GOV.UK products and platforms are at the assessment and planning stage; migration will follow NCSC guidance and timescales.",
+   "reason": "The answer does not report completed or ongoing migration and expressly excludes other departments' service subdomains."
+  },
+  {
+   "where": "questions[3].body",
+   "was": "5,280 Grace Hopper chips",
+   "now": "5,280 Nvidia Grace Hopper Superchips",
+   "reason": "Uses the hardware description supplied in the answer."
+  },
+  {
+   "where": "questions[4].body",
+   "was": "How many models AISI tested in 2026",
+   "now": "How many frontier AI models AISI tested before their release in the UK in 2026",
+   "reason": "Restores the question's model type, pre-release condition and geographic scope."
+  },
+  {
+   "where": "questions[7].why and tags",
+   "was": "The digital markets regime for Google search",
+   "now": "Possible fair-dealing duties for search platforms under the digital markets regime",
+   "reason": "This question and answer do not identify a particular search company."
+  },
+  {
+   "where": "questions[8].title, body and why",
+   "was": "Digital service providers notify the ICO within 72 hours; shorter reporting deadlines apply directly to cloud and managed service providers.",
+   "now": "Current notification is without undue delay and, where feasible, within 72 hours for incidents with a substantial impact; the Bill proposes an initial 24-hour report followed by a fuller 72-hour report.",
+   "reason": "Restores the existing threshold and qualifications, distinguishes proposals from enacted duties and removes an unsupported claim about supplier scope."
+  },
+  {
+   "where": "questions[9].body",
+   "was": "Restrictions in force from spring 2027",
+   "now": "Restrictions are expected to be in force from spring 2027.",
+   "reason": "The minister expressed an expectation, not a guaranteed commencement date."
+  },
+  {
+   "where": "questions[10].body",
+   "was": "Issued £7.1m in fines, including to X, Meta, Telegram and TikTok",
+   "now": "Issued £7.1m in fines; ongoing investigations involve X, Meta, Telegram and TikTok.",
+   "reason": "The answer names those companies in connection with investigations, not as recipients of the fines."
+  },
+  {
+   "where": "questions[12].body",
+   "was": "137 trusts use the platform",
+   "now": "A published claim that 137 NHS trusts were benefiting from the platform",
+   "reason": "Restores the claim described in Mishra's question without treating either the uptake figure or its withdrawal as a fresh ministerial finding."
+  },
+  {
+   "where": "questions[13].why",
+   "was": "A re-procurement of the FDP would be a major opportunity in public-sector data.",
+   "now": "The questions seek clarity on the procurement timetable and the role of data privacy.",
+   "reason": "The evidence does not establish a re-procurement or a commercial opportunity."
+  },
+  {
+   "where": "questions[17].body",
+   "was": "A Fair Work Charter under point 4",
+   "now": "The potential merits of a Fair Work Charter, with reference to point 4",
+   "reason": "The question does not establish that the draft policy already provides for such a charter."
+  },
+  {
+   "where": "questions[20].body",
+   "was": "£23m at the Budget; TechFirst support for 400,000 young people",
+   "now": "An additional £23 million at the Budget; TechFirst support for more than 400,000 young people",
+   "reason": "Restores the funding and participant-number qualifications in the answer."
+  },
+  {
+   "where": "questions[21].body",
+   "was": "Lord Wei asked about a procurement framework requiring Cyber Essentials Plus or ISO 27001.",
+   "now": "Lord Wei asked about security standards; the minister's answer described a framework being developed with those requirements for awarded suppliers.",
+   "reason": "The framework and accreditation requirements came from the answer, not the question."
+  },
+  {
+   "where": "questions[22].body",
+   "was": "Baroness Benjamin asked about AI toys, with reference to the government's toys call for evidence.",
+   "now": "Benjamin asked about prohibiting supply of specified AI toys to under-16s pending independent testing; Lord Leong referred to the call for evidence in his answer.",
+   "reason": "Corrects attribution and retains the actual substance of the question."
+  },
+  {
+   "where": "committees[0].why; committees[1].why; committees[2].body and why",
+   "was": "Inferences about the letters' substantive policy positions and importance",
+   "now": "Descriptions limited to publication metadata and listed inquiry associations",
+   "reason": "No letter text is supplied."
+  },
+  {
+   "where": "other[0].body",
+   "was": "Including a revised timetable",
+   "now": "The previous end-March 2027 target needs adjustment because complex cases require more time.",
+   "reason": "The excerpt establishes an adjusted target but does not supply a replacement timetable."
+  },
+  {
+   "where": "other[2].title and body",
+   "was": "MoD will treat any direction from the AI minister as its own.",
+   "now": "Streeting said a commission or direction from the Minister for AI 'ought to be treated as if it were a direction from me'.",
+   "reason": "Preserves the minister's actual wording rather than strengthening it into an unconditional institutional commitment."
+  },
+  {
+   "where": "today[2].why; today[3].why; today[4].why; today[6].why",
+   "was": "Inferred agenda subjects, committee remit and legal effects",
+   "now": "Descriptions limited to the subjects and meeting details explicitly listed",
+   "reason": "The listings do not identify an AI oral question or private-meeting subject, and do not supply the code or regulations' substantive text."
+  },
+  {
+   "where": "member_notes",
+   "was": "Predictions about future scrutiny, inferred motivations and question-specific interests beyond the supplied profiles",
+   "now": "Notes limited to evidenced offices, committee memberships, registered professional interests and question-history figures",
+   "reason": "Each note must remain within that member's profile evidence."
+  },
+  {
+   "where": "member_notes.5443",
+   "was": "AI company directorships (including AIPL Nova)",
+   "now": "A directorship of AIPL Nova and an AI-policy advisory role with Scrumconnect",
+   "reason": "The profile identifies one directorship; other company entries include shareholdings, not additional directorships."
+  },
+  {
+   "where": "member_notes.1796",
+   "was": "82% of his questions are on AI.",
+   "now": "355 of 432 questions, or 82%, concern the monitored technology topics; 319 concern AI.",
+   "reason": "The original applied the overall relevant-question percentage to the narrower AI category."
+  },
+  {
+   "where": "member_notes.4253",
+   "was": "With a newly registered interest",
+   "now": "None of the 12 questions in her supplied annual history matched the monitored technology topics.",
+   "reason": "The profile's 'new interest' signal refers to a subject area, not a newly registered financial interest."
+  },
+  {
+   "where": "why fields throughout the briefing",
+   "was": "Unsupported market forecasts, claims of growing pressure and predictions of policy or supplier consequences",
+   "now": "Neutral explanations of the evidenced scrutiny, questions and proposals",
+   "reason": "The supplied record does not establish those forecasts or comparative trends."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[0]",
+   "reason": "Removed organisation-specific outage coverage from the public briefing."
+  },
+  {
+   "where": "title; headline; summary; member_notes.5138; member_notes.5158; member_notes.3396",
+   "reason": "Removed associated organisation-specific references without reproducing them in this log."
+  },
+  {
+   "where": "debates[1].why; questions[9].why and tags",
+   "reason": "Removed named-product applicability claims not established by the evidence."
+  },
+  {
+   "where": "questions[14].why",
+   "reason": "Removed commercial positioning and retained a neutral explanation of policing-data oversight."
+  },
+  {
+   "where": "very_important[4].why; questions[16].why",
+   "reason": "Removed unevidenced claims about a major local cluster and an increasing trend in objections."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 81,
+  "issues": []
+ }
+}
