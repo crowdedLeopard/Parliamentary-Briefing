@@ -1,0 +1,1478 @@
+{
+ "id": 384,
+ "fetchedOn": "2026-12-02",
+ "core": {
+  "id": 384,
+  "nameListAs": "McIntosh of Pickering, B.",
+  "nameDisplayAs": "Baroness McIntosh of Pickering",
+  "nameFullTitle": "The Baroness McIntosh of Pickering",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 4,
+   "name": "Conservative",
+   "abbreviation": "Con",
+   "backgroundColour": "0063ba",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": false,
+   "governmentType": 3,
+   "isIndependentParty": false
+  },
+  "gender": "F",
+  "latestHouseMembership": {
+   "membershipFrom": "Life peer",
+   "membershipFromId": 4,
+   "house": 2,
+   "membershipStartDate": "2015-10-06T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2015-10-06T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/384/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Thirsk and Malton",
+    "id": 3801,
+    "startDate": "2010-05-06T00:00:00",
+    "endDate": "2015-03-30T00:00:00",
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "1997-04-09T00:00:00",
+    "constituencyEnd": "2010-04-12T00:00:00",
+    "house": 1,
+    "name": "Vale of York",
+    "id": 2994,
+    "startDate": "1997-05-01T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": "Elected 3 times",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [
+   {
+    "house": 1,
+    "name": "Workington",
+    "id": 3251,
+    "startDate": "1987-06-11T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "houseMemberships": [
+   {
+    "house": 2,
+    "name": "Lords",
+    "id": 2,
+    "startDate": "2015-10-06T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Baroness McIntosh of Pickering",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "1997-05-01T00:00:00",
+    "endDate": "2015-03-30T00:00:00",
+    "additionalInfo": "Miss Anne McIntosh",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Shadow Minister (Environment, Food and Rural Affairs)",
+    "id": 962,
+    "startDate": "2007-07-03T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": "Department for Environment, Food and Rural Affairs",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Children, Young People and Families)",
+    "id": 894,
+    "startDate": "2006-11-08T00:00:00",
+    "endDate": "2007-07-03T00:00:00",
+    "additionalInfo": "HM Official Opposition",
+    "additionalInfoLink": ""
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Work and Pensions)",
+    "id": 974,
+    "startDate": "2005-12-08T00:00:00",
+    "endDate": "2006-11-08T00:00:00",
+    "additionalInfo": "Department for Work and Pensions",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-work-pensions"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Foreign and Commonwealth Affairs)",
+    "id": 878,
+    "startDate": "2005-05-10T00:00:00",
+    "endDate": "2005-12-08T00:00:00",
+    "additionalInfo": "Foreign and Commonwealth Office",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/foreign-commonwealth-office"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Environment, Food and Rural Affairs)",
+    "id": 962,
+    "startDate": "2003-07-01T00:00:00",
+    "endDate": "2005-07-01T00:00:00",
+    "additionalInfo": "Department for Environment, Food and Rural Affairs",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Transport)",
+    "id": 971,
+    "startDate": "2002-07-01T00:00:00",
+    "endDate": "2005-07-01T00:00:00",
+    "additionalInfo": "Department for Transport",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-transport"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Spokesperson (Culture, Media and Sport)",
+    "id": 980,
+    "startDate": "2001-07-01T00:00:00",
+    "endDate": "2002-07-01T00:00:00",
+    "additionalInfo": "Department for Culture, Media and Sport",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-culture-media-sport"
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Conservative",
+    "id": 4,
+    "startDate": "1997-05-01T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Environment, Transport & Regional Affairs",
+    "id": 59,
+    "startDate": "1999-07-05T00:00:00",
+    "endDate": "2001-06-01T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "European Scrutiny Committee",
+    "id": 69,
+    "startDate": "2000-11-20T00:00:00",
+    "endDate": "2003-09-15T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Transport, Local Government & The Regions",
+    "id": 155,
+    "startDate": "2001-07-16T00:00:00",
+    "endDate": "2002-07-22T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Transport Committee",
+    "id": 153,
+    "startDate": "2003-12-15T00:00:00",
+    "endDate": "2005-07-12T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Environment, Food and Rural Affairs Committee",
+    "id": 52,
+    "startDate": "2010-06-10T00:00:00",
+    "endDate": "2015-03-30T00:00:00",
+    "additionalInfo": "Chair",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Environment, Food and Rural Affairs Committee",
+    "id": 52,
+    "startDate": "2007-12-18T00:00:00",
+    "endDate": "2015-03-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Panel of Chairs",
+    "id": 11,
+    "startDate": "2010-06-21T00:00:00",
+    "endDate": "2015-03-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liaison Committee (Commons)",
+    "id": 103,
+    "startDate": "2010-07-19T00:00:00",
+    "endDate": "2015-03-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Licensing Act 2003 Committee",
+    "id": 357,
+    "startDate": "2016-05-25T00:00:00",
+    "endDate": "2017-04-04T00:00:00",
+    "additionalInfo": "Chair",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "EU Energy and Environment Sub-Committee",
+    "id": 335,
+    "startDate": "2019-07-02T00:00:00",
+    "endDate": "2020-04-23T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "EU Environment Sub-Committee",
+    "id": 444,
+    "startDate": "2020-04-23T00:00:00",
+    "endDate": "2021-03-31T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Environment and Climate Change Committee",
+    "id": 515,
+    "startDate": "2026-01-27T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 23632,
+     "interest": "Director and sole owner, Anne McIntosh Consulting Limited; clients are Dispensing Doctors' Association (strategic advice on food, farming and the environment)",
+     "createdWhen": "2015-11-23T17:52:01",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 31689,
+     "interest": "Non-executive Chair, The National Proof of Age Standards Scheme (PASSCO CiC)",
+     "createdWhen": "2018-03-02T13:21:12",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1002,
+   "name": "Category 2: Shareholdings etc. (a)",
+   "sortOrder": 1042,
+   "interests": [
+    {
+     "id": 23634,
+     "interest": "Anne McIntosh Consulting Limited (100 per cent ownership)",
+     "createdWhen": "2015-11-23T18:00:02",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 23638,
+     "interest": "The member receives occasional hospitality which cumulatively exceeds the registration threshold from: Scotch Whisky Association; British Irish Chamber of Commerce; British Marine; Hippodrome Holdings Ltd; Institute of Licensing",
+     "createdWhen": "2015-11-23T18:06:31",
+     "lastAmendedWhen": "2025-12-08T11:55:12.913",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 23639,
+     "interest": "The member receives invitations from York Racecourse to attend racing at York ",
+     "createdWhen": "2015-11-23T18:09:55",
+     "lastAmendedWhen": "2025-06-23T17:33:32.193",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 26147,
+     "interest": "As a member of the All-Party Parliamentary Group for the Armed Forces, the All-Party Parliamentary Beer Group, the All-Party Parliamentary Group for Food and Drink, the All-Party Parliamentary Racing and Bloodstock Group, the All-Party Parliamentary Wine of Great Britain  Group, the All-Party Parliamentary Group on Film and Broader Screen, the All-Party Parliamentary Group on the Night Time Economy, the All-Party Parliamentary Nordic Countries Group and the All-Party Parliamentary Group for Hospitality and Tourism the member receives regular hospitality and invitations to events which during the calendar year together exceed £300 in value and all of which are paid for by sources listed in the register of APPGs",
+     "createdWhen": "2016-05-19T11:42:02",
+     "lastAmendedWhen": "2026-11-10T17:15:34.6",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 47913,
+     "interest": "Ticket and hospitality received from Ascot Racecourse Ltd for Royal Ascot, received in capacity as an Officer of the Racing and Bloodstock APPG, 18 June 2026",
+     "createdWhen": "2026-06-25T14:30:52",
+     "lastAmendedWhen": "2026-06-25T14:31:12.88",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 47914,
+     "interest": "Two tickets and hospitality received from Epsom racecourse for Epsom races, received in capacity as an Officer of the Racing and Bloodstock APPG, 5 June 2026",
+     "createdWhen": "2026-06-25T14:31:14",
+     "lastAmendedWhen": "2026-07-08T17:13:20.14",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 47959,
+     "interest": "Honorary life membership of the Danish UK Association, entitling the member to benefits which over the course of the calendar year may exceed £300 in value",
+     "createdWhen": "2026-07-08T17:11:34",
+     "lastAmendedWhen": "2026-07-08T17:11:43.193",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 48613,
+     "interest": "Guest of the Institute of Licensing at their National Training Conference and Gala Dinner, 19-20 November 2026, including overnight accommodation",
+     "createdWhen": "2026-11-23T15:38:09",
+     "lastAmendedWhen": "2026-11-23T15:38:19.527",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "category": "Concerns: Policy Interests",
+   "focus": [
+    "Agriculture, animals, food and rural affairs",
+    "Business, industry and consumers",
+    "Crime, civil law, justice and rights",
+    "Defence",
+    "Economy and training",
+    "Energy and environment",
+    "European Union",
+    "International affairs",
+    "Parliament, government and politics",
+    "Transport"
+   ]
+  },
+  {
+   "category": "Concerns: World Areas",
+   "focus": [
+    "Denmark",
+    "Scandinavia",
+    "South Africa"
+   ]
+  }
+ ],
+ "synopsis": "Baroness McIntosh of Pickering's full title is The Baroness McIntosh of Pickering. Her name is Anne Caroline Ballingall McIntosh, and she is a current member of the House of Lords.",
+ "history": [
+  {
+   "id": 1961322,
+   "uin": "HL5491",
+   "heading": "Energy Supply: Data Centres and Electric Vehicles",
+   "questionText": "To ask His Majesty's Government which energy sources they expect to meet the future electricity demands of (1) data centres, and (2) electrified modes of transport.",
+   "dateTabled": "2026-11-17T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1962691,
+   "uin": "HL5680",
+   "heading": "Vegetables: Production",
+   "questionText": "To ask His Majesty's Government what steps they intend to take, if any, to promote the domestic production of potatoes and fresh vegetables in order to grow the rural economy, increase the UK's self-sufficiency in food, and promote food security.",
+   "dateTabled": "2026-11-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1962693,
+   "uin": "HL5679",
+   "heading": "Vegetables: Production",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the decrease in domestic production of potatoes and fresh vegetables and the impact of this decrease on the UK's self-sufficiency in food, food security, and the rural economy.",
+   "dateTabled": "2026-11-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1962394,
+   "uin": "HL5616",
+   "heading": "Farms: Permitted Development Rights",
+   "questionText": "To ask His Majesty's Government whether they intend to extend permitted development rights for farm businesses in protected landscapes, including for barn conversions, rooftop solar and external lighting.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1962395,
+   "uin": "HL5615",
+   "heading": "Agriculture: Biodiversity and Eutrophication",
+   "questionText": "To ask His Majesty's Government whether they intend to fully exempt agricultural development from biodiversity net gain requirements and simplify nutrient neutrality rules.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1960086,
+   "uin": "HL5401",
+   "heading": "Solar Power: Farms",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact of tenant farmers when their landlords sign up to clean energy projects such as solar farms.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1958079,
+   "uin": "HL5183",
+   "heading": "Agriculture: Water Supply",
+   "questionText": "To ask His Majesty's Government what measures they have in place to maintain access to water for (1) livestock and poultry producers, and (2) the horticulture sector, in the event of a future drought.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1962396,
+   "uin": "HL5614",
+   "heading": "Sustainable Farming Incentive",
+   "questionText": "To ask His Majesty's Government whether they intend to allocate sustainable farming incentive 2027 funding on a per-hectare basis.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1962401,
+   "uin": "HL5613",
+   "heading": "Sustainable Farming Incentive",
+   "questionText": "To ask His Majesty's Government what steps they are taking to ensure that the forthcoming sustainable farming incentive opens in early 2027, with agreements able to commence from 1 April 2027; and whether priority access will be given to farmers whose exi",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1962403,
+   "uin": "HL5612",
+   "heading": "Sustainable Farming Incentive: Finance",
+   "questionText": "To ask His Majesty's Government what assessment they have made of estimates that more than £1 billion will be required to fund the sustainable farming incentive 2027; and whether they intend to commit to providing sufficient funding to meet demand from fa",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1959211,
+   "uin": "HL5271",
+   "heading": "Water: Consumption",
+   "questionText": "To ask His Majesty's Government what steps they intend to take, if any, to reduce household water consumption to no more than 95 litres per person, per day.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1955076,
+   "uin": "HL4725",
+   "heading": "Electromagnetic Fields: Health Hazards",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the potential health impacts from electromagnetic hypersensitivity.",
+   "dateTabled": "2026-10-29T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1954044,
+   "uin": "HL4617",
+   "heading": "Osteoporosis: Health Services",
+   "questionText": "To ask His Majesty's Government what steps they are taking to prioritise treatment for those most in need of osteoporosis care, in light of significant delays in the assessment and diagnosis of the condition.",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1949865,
+   "uin": "HL4169",
+   "heading": "Hotels: Business Rates",
+   "questionText": "To ask His Majesty's Government what risk assessments they have undertaken on the impact of hotels' rates bills increases; and how many hotels will see their rates bills rise by (1) over 20 per cent, (2) over 50 per cent, and (3) over 100 per cent.",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1949864,
+   "uin": "HL4170",
+   "heading": "Employers' Contributions: Young People",
+   "questionText": "To ask His Majesty's Government what assessment they have made on the merits of an employer national insurance contributions holiday for those who are (1) NEET or have been NEET for more than a year, (2) under the age of 25, and (3) currently with an educ",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1949866,
+   "uin": "HL4168",
+   "heading": "Hospitality Industry: Closures",
+   "questionText": "To ask His Majesty's Government whether they have undertaken a risk assessment on the impact of (1) the rate of closures in the hospitality sector, (2) job losses in the hospitality sector, and (3) the impact of lost investment in high streets.",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1951369,
+   "uin": "HL4334",
+   "heading": "Droughts and Floods",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the implications for the preparation and planning for future drought and flooding events of the reduced manpower envisaged in Environment Agency’s report, EA2030 change for a better environ",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1949863,
+   "uin": "HL4171",
+   "heading": "Visitor Levy: Impact Assessments",
+   "questionText": "To ask His Majesty's Government what impact assessments they have completed on (1) the cost of family holidays, (2) the impact on high street footfall, (3) the availability of hospitality and tourisms jobs, and (4) the fluctuation of consumer spending as ",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1944133,
+   "uin": "HL3834",
+   "heading": "Diesel: Prices",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact on rural communities of the increase in the cost of diesel with regard to fuelling vehicles and heating homes.",
+   "dateTabled": "2026-10-05T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1948755,
+   "uin": "HL4052",
+   "heading": "Osteoporosis: Diagnosis",
+   "questionText": "To ask His Majesty's Government what is the average length of time between a Dexa scan being taken and treatment for osteoporosis starting.",
+   "dateTabled": "2026-10-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1948756,
+   "uin": "HL4051",
+   "heading": "Osteoporosis: Diagnosis",
+   "questionText": "To ask His Majesty's Government how many Dexa scans are performed each year in England and Wales.",
+   "dateTabled": "2026-10-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1943651,
+   "uin": "HL3562",
+   "heading": "Agriculture: Renewable Energy\r\n",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact of the Land Use Framework for England and Wales and the Clean Power 2030 Action Plan, particularly the use of agricultural land for renewable energy, on tenant farmers.",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1943802,
+   "uin": "HL3709",
+   "heading": "Visitor Levy",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact that the overnight visitor levy will have on (1) families on fixed incomes taking holidays in England, and (2) small business in the hospitality sector.",
+   "dateTabled": "2026-09-17T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1943652,
+   "uin": "HL3561",
+   "heading": "Farms: Tenancy Agreements",
+   "questionText": "To ask His Majesty's Government when the working party on farm tenancy agreements last met.",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1941758,
+   "uin": "HL3447",
+   "heading": "Farms: Reservoirs",
+   "questionText": "To ask His Majesty's Government how many small reservoirs have been built on farmland in the last year.",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1941765,
+   "uin": "HL3446",
+   "heading": "Farms: Tenants",
+   "questionText": "To ask His Majesty's Government what plans they have, if any, to reform agricultural tenancy agreements.",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1938980,
+   "uin": "HL3189",
+   "heading": "Agriculture: Subsidies",
+   "questionText": "To ask His Majesty's Government to what extent the differential in farm payments between farmers in England and those in Scotland is affecting the competitive position of the former.",
+   "dateTabled": "2026-09-07T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1938982,
+   "uin": "HL3188",
+   "heading": "Sustainable Farming Incentive: Hill Farming",
+   "questionText": "To ask His Majesty's Government how the Sustainable Farming Initiative will apply to upland farms, and in particular, graziers.",
+   "dateTabled": "2026-09-07T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1940063,
+   "uin": "HL3335",
+   "heading": "Motor Vehicles: Manufacturing Industries",
+   "questionText": "To ask His Majesty's Government what representation they are making to the European Union on issues affecting the UK motor sector, including those relating to supply chains and the manufacture of component parts.",
+   "dateTabled": "2026-09-09T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1940064,
+   "uin": "HL3334",
+   "heading": "Motor Vehicles: Manufacturing Industries",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact of EU policies such as the Made in Europe initiative and Rules of Origin requirements on the UK motor trade and manufacturing sector.",
+   "dateTabled": "2026-09-09T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1942178,
+   "uin": "HL3495",
+   "heading": "Reservoirs",
+   "questionText": "To ask His Majesty's Government what plans they have to revise the minimum capacity of large raised reservoirs as set out in the Reservoir Act 1975.",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1939574,
+   "uin": "HL3261",
+   "heading": "Veterinary Medicine: Export Health Certificates",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the cost to UK exporters of any disruption to certification capacity during the period before dynamic alignment with the EU-UK sanitary and phytosanitary agreement takes effect.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1939575,
+   "uin": "HL3260",
+   "heading": "Veterinary Medicine: Export Health Certificates",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the risk to food and animal product exporters of a decline in official veterinarian capacity delaying export health certification ahead of the removal of sanitary and phytosanitary checks.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1937713,
+   "uin": "HL3021",
+   "heading": "Water Companies: Planning Permission",
+   "questionText": "To ask His Majesty's Government whether water companies will be made statutory consultees for planning applications.",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1937736,
+   "uin": "HL3019",
+   "heading": "Energy: Storage",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the environmental impact on rural and coastal areas of energy storage solutions in the event of renewable energy shortfalls.",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1937734,
+   "uin": "HL3020",
+   "heading": "Energy: Storage",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the costs of delivering energy storage solutions in the event of renewable energy shortfalls.",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1936575,
+   "uin": "HL2894",
+   "heading": "Electric Cables: Safety",
+   "questionText": "To ask His Majesty's Government whether they follow internationally recognised safety standards in the siting of high voltage transmission lines.",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1936577,
+   "uin": "HL2893",
+   "heading": "Batteries and Electric Cables: Safety",
+   "questionText": "To ask His Majesty's Government what is the minimum safe permitted distance between residential and office buildings and (1) high voltage transmission wires, and (2) electrical equipment such as battery energy storage units.",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1936564,
+   "uin": "HL2895",
+   "heading": "Reservoirs: Temperature",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the resilience of reservoirs during recent heatwaves.",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1927319,
+   "uin": "HL2008",
+   "heading": "Electric Bicycles and Electric Scooters: Safety",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the cost of deaths and injuries caused by e-bikes and e-scooters in each of the last three years; and what steps they intend to take to reduce these costs and make riders of e-bikes and e-s",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1927324,
+   "uin": "HL2007",
+   "heading": "Electric Bicycles and Electric Scooters: Safety",
+   "questionText": "To ask His Majesty's Government what urgent steps they intend to take to reduce the incidence of injuries and deaths caused by e-bikes and e-scooters.",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1929509,
+   "uin": "HL2434",
+   "heading": "Darlington Economic Campus",
+   "questionText": "To ask His Majesty's Government what is the status of the new Treasury offices being built in Darlington; and whether Treasury officials planned to be based there will be relocated to Manchester.",
+   "dateTabled": "2026-07-21T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1927976,
+   "uin": "HL2084",
+   "heading": "Clean Energy",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the compatibility of their clean energy plans with protection of nature and the environment, in light of their reported (1) environmental impacts, and (2) flammability and combustibility ri",
+   "dateTabled": "2026-07-14T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1927329,
+   "uin": "HL2006",
+   "heading": "Housing: Floods",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the insurability of homes built on floodplains since 2009.",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1921495,
+   "uin": "HL1430",
+   "heading": "Meningitis: Vaccination",
+   "questionText": "To ask His Majesty's Government whether they conducted a health impact equality assessment before awarding the Meningitis B vaccination programme to community pharmacies.",
+   "dateTabled": "2026-06-29T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1921498,
+   "uin": "HL1429",
+   "heading": "Meningitis: Vaccination",
+   "questionText": "To ask His Majesty's Government who they intend to administer Meningitis B vaccines in rural areas where no community pharmacies exist.",
+   "dateTabled": "2026-06-29T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1921499,
+   "uin": "HL1428",
+   "heading": "Meningitis: Vaccination",
+   "questionText": "To ask His Majesty's Government how they intend to maximise the uptake of Meningitis B vaccinations among university students living in rural areas ahead of the start of the academic year.",
+   "dateTabled": "2026-06-29T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1924160,
+   "uin": "HL1683",
+   "heading": "Osteoporosis",
+   "questionText": "To ask His Majesty's Government what is the pathway to treatment for a patient diagnosed with osteoporosis.",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1925246,
+   "uin": "HL1745",
+   "heading": "Electric Vehicles: Accidents",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the total cost of injuries caused by e-bikes and e-scooters in each of the past three years for which figures are available.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1925270,
+   "uin": "HL1743",
+   "heading": "Food: Public Sector",
+   "questionText": "To ask His Majesty's Government what progress they have made towards their target of ensuring that 50 per cent of publicly procured food is either from local producers in the UK or from suppliers certified to higher environmental standards.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1925268,
+   "uin": "HL1744",
+   "heading": "Food: Public Sector",
+   "questionText": "To ask His Majesty's Government what percentage of food supplied in (1) schools, (2) prisons, (3) military establishments, and (4) hospitals, is produced in the UK.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1922683,
+   "uin": "HL1498",
+   "heading": "Cycling: Road Traffic Offences",
+   "questionText": "To ask His Majesty's Government how many (1) fines have been issued, (2) prosecutions made in the last six months following breaches of the Road Traffic Act 1988 by cyclists; and what plans they have, if any, to keep this under review.",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1923266,
+   "uin": "HL1553",
+   "heading": "Agriculture: Subsidies",
+   "questionText": "To ask His Majesty's Government to what extent the Farming Roadmap 2050 will address the funding gap for farmers.",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1923267,
+   "uin": "HL1552",
+   "heading": "Agriculture: Subsidies",
+   "questionText": "To ask His Majesty's Government what steps they plan to take to reduce the funding gap in income for farmers between the reduction in the basic payment scheme for farms, and the move to environmental land management schemes.",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1916988,
+   "uin": "HL1023",
+   "heading": "Agriculture: Nature Conservation",
+   "questionText": "To ask His Majesty's Government what role they envisage for farmers in encouraging nature recovery; and what measures they plan to take to reward them for their efforts in this regard.",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1922637,
+   "uin": "HL1497",
+   "heading": "Clean Energy",
+   "questionText": "To ask His Majesty's Government what plans they have to (1) review, and (2) reduce, the amount of productive farmland being taken out of food production for clean energy schemes.",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1922681,
+   "uin": "HL1499",
+   "heading": "Cycleways: Parliament Square",
+   "questionText": "To ask His Majesty's Government what discussions they have had with Westminster City Council about (1) the safety assessment of the cycle lane outside Parliament on Abingdon Street, and (2) ensuring pedestrian safety.",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1920083,
+   "uin": "HL1280",
+   "heading": "Hare Coursing",
+   "questionText": "To ask His Majesty's Government what is the evidential basis for their policy to implement a close season for hares; and how this evidence justifies implementing a close season from 1 March to 31 July.",
+   "dateTabled": "2026-06-24T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1908963,
+   "uin": "HL382",
+   "heading": "Food: Production",
+   "questionText": "To ask His Majesty's Government what steps they are taking to support farmers in recovering the cost of their production of food.",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1918362,
+   "uin": "HL1175",
+   "heading": "Farming and Food Partnership Board",
+   "questionText": "To ask His Majesty's Government what the intended (1) remit, and (2) scope, of the Farming and Food Partnership Board will be.",
+   "dateTabled": "2026-06-22T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1916989,
+   "uin": "HL1022",
+   "heading": "Pesticides",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact of the ban on pesticides on (1) agriculture, and (2) insect life; and whether they plan to review the use of pesticides in pet parasite medications.",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1916402,
+   "uin": "HL959",
+   "heading": "Wind Power: Marine Environment",
+   "questionText": "To ask His Majesty's Government what assessment they have made of evidence indicating damage to marine life caused by offshore windfarms and whether they will commission further research into this area.",
+   "dateTabled": "2026-06-15T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1916975,
+   "uin": "HL1024",
+   "heading": "Development Aid",
+   "questionText": "To ask His Majesty's Government how they cooperate with multinational companies when delivering projects under official development assistance.",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1910989,
+   "uin": "HL489",
+   "heading": "Agriculture: Red Diesel",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact on farmers of the higher cost of red diesel following the closure of the Straits of Hormuz; and what steps they will take to alleviate any difficulties of increased costs and lac",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1908962,
+   "uin": "HL383",
+   "heading": "Supermarkets: Unfair Practices",
+   "questionText": "To ask His Majesty's Government what plans they have to review the role of the Grocery Code Adjudicator to permit the adjudicator to review unfair practices in supermarkets on their own initiative.",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1908934,
+   "uin": "HL384",
+   "heading": "Fracking: Regulation",
+   "questionText": "To ask His Majesty's Government whether they continue to plan to ban onshore fracking in the UK.",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1907133,
+   "uin": "HL212",
+   "heading": "Fruit and Vegetables",
+   "questionText": "To ask His Majesty's Government what steps they plan to take to increase the general public’s daily intake of fruit and vegetables, and to increase the proportion of those foods that are grown in the UK.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1907128,
+   "uin": "HL213",
+   "heading": "Environment Protection: Regulation",
+   "questionText": "To ask His Majesty's Government what representations they have received regarding the costs and regulatory burdens of environmental permitting regulations for farm practices; and how they intend to address these concerns.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1902931,
+   "uin": "HL16697",
+   "heading": "Agriculture: Reservoirs",
+   "questionText": "To ask His Majesty's Government how many on-farm reservoirs have been built in each of the past five years.",
+   "dateTabled": "2026-04-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1899752,
+   "uin": "HL16357",
+   "heading": "Seas and Oceans: Infrastructure",
+   "questionText": "To ask His Majesty's Government what plans they have for the Joint Expeditionary Force to secure the safe operation of undersea cables and pipelines in the Atlantic and North Sea.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1895948,
+   "uin": "HL16100",
+   "heading": "Warm Home Discount Scheme",
+   "questionText": "To ask His Majesty's Government what level of support is available for energy costs under the cost of living provisions and additional support under the warm homes discount; whether that support totals £300; and if not, whether they will correct the figur",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1896453,
+   "uin": "HL16152",
+   "heading": "Reservoirs: Safety",
+   "questionText": "To ask His Majesty's Government when they plan to implement the recommendations of the Independent Reservoir Safety Report, published on 13 May 2021.",
+   "dateTabled": "2026-03-27T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1896455,
+   "uin": "HL16150",
+   "heading": "Waste Management: Reform",
+   "questionText": "To ask His Majesty's Government when they will bring forward the regulations to introduce the waste carriage, broker and dealer reforms as committed to in October 2023.",
+   "dateTabled": "2026-03-27T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1895946,
+   "uin": "HL16102",
+   "heading": "Waste Disposal: Liability",
+   "questionText": "To ask His Majesty's Government whether they will introduce stricter liability for waste duty of care on large waste producing business.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1895947,
+   "uin": "HL16101",
+   "heading": "Waste: Crime",
+   "questionText": "To ask His Majesty's Government when they will implement plans for a waste crime levy.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1896454,
+   "uin": "HL16151",
+   "heading": "Reservoirs: Farms",
+   "questionText": "To ask His Majesty's Government when they plan to bring forward guidance on permitted development rights for on-farm reservoirs.",
+   "dateTabled": "2026-03-27T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1891105,
+   "uin": "HL15541",
+   "heading": "Electric Bicycles and Electric Scooters: Sales",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the unrestricted sale of e-scooters and e-bikes that do not meet the legal requirements for road use; and what steps they plan to take to prevent such vehicles entering circulation.",
+   "dateTabled": "2026-03-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1891103,
+   "uin": "HL15543",
+   "heading": "Electric Bicycles: Sales",
+   "questionText": "To ask His Majesty's Government what steps they are taking to ensure that e-bikes sold in the UK comply with the legal requirements for electrically assisted pedal cycles; and what enforcement action is being taken against the sale of non-compliant e-bike",
+   "dateTabled": "2026-03-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1891101,
+   "uin": "HL15545",
+   "heading": "Motor Vehicles: Vehicle Number Plates",
+   "questionText": "To ask His Majesty's Government how many penalties have been issued for driving with non-compliant number plates in each of the past three years; and what plans they have to strengthen enforcement.",
+   "dateTabled": "2026-03-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1891724,
+   "uin": "HL15605",
+   "heading": "Highway Code: Publicity",
+   "questionText": "To ask His Majesty's Government, what plans they have to carry out an awareness campaign of the Highway Code for cyclists, in light of the sentencing on 11 March of an e-bike rider following the death of a pedestrian.",
+   "dateTabled": "2026-03-16T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1891106,
+   "uin": "HL15540",
+   "heading": "Electric Vehicles: Regulation",
+   "questionText": "To ask His Majesty's Government what is their timetable for bringing forward legislation to create a regulatory framework for micromobility vehicles, as committed to in the Road Safety Strategy.",
+   "dateTabled": "2026-03-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1891104,
+   "uin": "HL15542",
+   "heading": "Electric Bicycles and Electric Scooters: Insurance",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the cost to motor insurance policyholders of compensating victims of collisions involving illegally used e-scooters and e-bikes; and what steps they are taking to address this.",
+   "dateTabled": "2026-03-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1891102,
+   "uin": "HL15544",
+   "heading": "Motor Vehicles: Insurance",
+   "questionText": "To ask His Majesty's Government what steps they plan to take to strengthen penalties for uninsured driving following the Road Safety Strategy consultation; and what their timetable is for implementation.",
+   "dateTabled": "2026-03-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1887126,
+   "uin": "HL15122",
+   "heading": "Livestock: Animal Welfare",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact of the animal welfare strategy, published on 22 December 2025, on domestic livestock producers; and what steps they will take to prevent third country producers from having a com",
+   "dateTabled": "2026-03-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1887133,
+   "uin": "HL15121",
+   "heading": "North Sea Oil and Gas",
+   "questionText": "To ask His Majesty's Government what plans they have to source more oil and gas through the North Sea, given the current disruption to energy supplies caused by hostilities in the Middle East.",
+   "dateTabled": "2026-03-03T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1885947,
+   "uin": "HL14998",
+   "heading": "Batteries: Storage",
+   "questionText": "To ask His Majesty's Government, further to the remarks by Lord Whitehead on Thursday 26 February (HL Deb col 742), what assessment they have made of the effectiveness of the protocol to surround a fire with safety measures and allow it to burn out in con",
+   "dateTabled": "2026-02-27T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1885963,
+   "uin": "HL14996",
+   "heading": "Batteries: Storage",
+   "questionText": "To ask His Majesty's Government what is the procedure by which fire and rescue services are consulted at the planning stages of battery energy storage facilities to advise on site design, minimising fire risk and emergency response planning.",
+   "dateTabled": "2026-02-27T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1883513,
+   "uin": "HL14733",
+   "heading": "Agriculture: Finance",
+   "questionText": "To ask His Majesty's Government what is the annual farming budget for (1) 2025–26, and (2) 2026–27; and how the spending is broken down for each year.",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1887739,
+   "uin": "HL15199",
+   "heading": "Electric Bicycles: Fraud",
+   "questionText": "To ask His Majesty's Government whether they plan to give traffic wardens powers to impose fines and penalties and the ability to confiscate illegally used and operated e-scooters and e-bikes while they are parked.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1885962,
+   "uin": "HL14997",
+   "heading": "Batteries: Storage",
+   "questionText": "To ask His Majesty's Government whether they plan to make fire and rescue services statutory consultees on all planning applications for battery energy storage facilities.",
+   "dateTabled": "2026-02-27T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1888260,
+   "uin": "HL15257",
+   "heading": "Electric Bicycles: Death and Injuries",
+   "questionText": "To ask His Majesty's Government how many injuries and deaths caused by e-scooters and e-bikes there have been in each of the past three years.",
+   "dateTabled": "2026-03-05T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1888261,
+   "uin": "HL15256",
+   "heading": "Bicycles: Death and Injuries",
+   "questionText": "To ask His Majesty's Government how many casualties and deaths have been caused by e-scooters, bikes and pedal bikes in each of the past three years.",
+   "dateTabled": "2026-03-05T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1885649,
+   "uin": "HL14956",
+   "heading": "Pedestrian Areas: Safety",
+   "questionText": "To ask His Majesty's Government what steps they plan to take to improve pedestrian safety on pavements and zebra crossings, and to ensure that cyclists and riders of e-bikes and e-scooters respect traffic rules.",
+   "dateTabled": "2026-02-26T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1883514,
+   "uin": "HL14732",
+   "heading": "Animal Welfare",
+   "questionText": "To ask His Majesty's Government what discussions they held with domestic animal producers before the animal welfare strategy for England was published.",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1883515,
+   "uin": "HL14731",
+   "heading": "Sheep Meat: Imports",
+   "questionText": "To ask His Majesty's Government whether imports of lamb from New Zealand and other countries meet animal welfare standards required of domestic producers.",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1881760,
+   "uin": "HL14606",
+   "heading": "Animal Products: Imports",
+   "questionText": "To ask His Majesty's Government what steps they are taking to ensure that imported food products meet the same animal welfare standards as those which are domestically produced.",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1881762,
+   "uin": "HL14605",
+   "heading": "Stansted Airport: Immigration Controls",
+   "questionText": "To ask His Majesty's Government what is the status of the Border Inspection Post at Stansted Airport and what assessment they have made of the long-term future of the current site.",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1875792,
+   "uin": "HL14002",
+   "heading": "Hospitality Industry: Rural Areas",
+   "questionText": "To ask His Majesty's Government what support they are giving to hospitality businesses in rural areas by improving access for young people to travel to work in pubs and hotels.",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1874813,
+   "uin": "HL13925",
+   "heading": "Batteries: Storage",
+   "questionText": "To ask His Majesty's Government what additional resources they will make available to fire services in England to tackle fires at battery storage plants.",
+   "dateTabled": "2026-01-26T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1874745,
+   "uin": "HL13884",
+   "heading": "Batteries: Storage",
+   "questionText": "To ask His Majesty's Government what compensation is available to residents who have to evacuate due to a fire at a battery storage unit.",
+   "dateTabled": "2026-01-23T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1874747,
+   "uin": "HL13882",
+   "heading": "Batteries: Storage",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the fire risks of battery storage plants.",
+   "dateTabled": "2026-01-23T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1874746,
+   "uin": "HL13883",
+   "heading": "Batteries: Storage",
+   "questionText": "To ask His Majesty's Government what measures they have taken to prevent thermal runaway at battery storage plants.",
+   "dateTabled": "2026-01-23T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1873596,
+   "uin": "HL13745",
+   "heading": "Hospitality Industry and Tourism: Redundancy",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact of job losses in the hospitality and tourism sectors on rural and coastal areas on (1) opportunities for young people to work and (2) the local economy; and what measures they ar",
+   "dateTabled": "2026-01-20T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1876864,
+   "uin": "HL14112",
+   "heading": "Property Development: Floods",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the judgment in Gladman Developments Limited v Secretary of State for Housing Communities and Local Government and Lancaster City Council [2026] EWHC 51 (Admin), which sets aside the sequen",
+   "dateTabled": "2026-01-29T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1869723,
+   "uin": "HL13387",
+   "heading": "Environment Protection: Finance",
+   "questionText": "To ask His Majesty's Government what proportion of funding to deliver the Environmental Improvement Plan (EIP) 2025 is expected to be raised from the private sector for environmental schemes under landscape recovery within the EIP.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1869722,
+   "uin": "HL13388",
+   "heading": "Agriculture and Nature Conservation",
+   "questionText": "To ask His Majesty's Government what the relationship is between domestic food production, including increasing self-sufficiency and food security, and nature recovery schemes.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1869943,
+   "uin": "HL13427",
+   "heading": "Agriculture: Government Assistance",
+   "questionText": "To ask His Majesty's Government when they plan to announce further details of the revised Sustainable Farming Incentive, and what support they will provide to upland and tenant farmers.",
+   "dateTabled": "2026-01-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1871733,
+   "uin": "HL13598",
+   "heading": "Carbon Emissions",
+   "questionText": "To ask His Majesty's Government what estimate they have made of the cost per household of the target to reach net zero in each of the next three years.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1859650,
+   "uin": "HL12571",
+   "heading": "Resident Doctors: Training",
+   "questionText": "To ask His Majesty's Government what plans they have to extend the length of placements for resident doctors; and what assessment they have made of the benefits of continuity in training posts for doctors.",
+   "dateTabled": "2025-12-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1869724,
+   "uin": "HL13386",
+   "heading": "Agriculture and Nature Conservation",
+   "questionText": "To ask His Majesty's Government what the balance is between nature recovery and growth in domestic farm production in the Environmental Improvement Plan 2025.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1871732,
+   "uin": "HL13599",
+   "heading": "Fly-tipping: Costs",
+   "questionText": "To ask His Majesty's Government what estimate they have made of the cost of fly tipping to private landlords in each of the past three years.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1869944,
+   "uin": "HL13426",
+   "heading": "Nature Conservation: International Cooperation",
+   "questionText": "To ask His Majesty's Government what plans they have to work with Chester Zoo on global conservation and species recovery work.",
+   "dateTabled": "2026-01-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1869720,
+   "uin": "HL13389",
+   "heading": "Nature Conservation",
+   "questionText": "To ask His Majesty's Government what recognition and support they will give to schemes that promote conservation and recovery of threatened native species, including the harvest dormouse, the large heath butterfly and other endangered species.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1865660,
+   "uin": "HL13114",
+   "heading": "Flood Control",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the resilience of infrastructure and flood defences to recent and future flood events, and what plans they have to increase such resilience.",
+   "dateTabled": "2025-12-17T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1859581,
+   "uin": "HL12569",
+   "heading": "Hospitality Industry: Crimes of Violence",
+   "questionText": "To ask His Majesty's Government whether it is their intention that hospitality venues responsible for upholding the law on the sale of alcohol, cigarettes, solvents and other restricted products will see equal protection under the new offence of assaultin",
+   "dateTabled": "2025-12-02T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1859582,
+   "uin": "HL12568",
+   "heading": "Service Industries: Abuse and Theft",
+   "questionText": "To ask His Majesty's Government what specific protections are in place to address abuse and theft in (1) retail, (2) hospitality, and (3) leisure businesses.",
+   "dateTabled": "2025-12-02T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1859584,
+   "uin": "HL12567",
+   "heading": "Retail Trade: Crimes of Violence",
+   "questionText": "To ask His Majesty's Government how \"retail\" work is defined for the purposes of the Crime and Policing Bill; and whether that definition includes hospitality premises with a functional overlap, such as pubs which run village shops and restaurants selling",
+   "dateTabled": "2025-12-02T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1859587,
+   "uin": "HL12566",
+   "heading": "Fast Food and Take-away Food: Crimes of Violence",
+   "questionText": "To ask His Majesty's Government whether the Crime and Policing Bill in its current form will see the protection of workers in quick service restaurants and food-to-go-style operators whose work has a functional overlap with their retail counterparts; and ",
+   "dateTabled": "2025-12-02T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1860769,
+   "uin": "HL12687",
+   "heading": "Dangerous Dogs: Prosecutions",
+   "questionText": "To ask His Majesty's Government how many owners have been prosecuted in the past year for (1) the illegal ownership of banned breeds of dog, or (2) failure to muzzle those dogs in public areas.",
+   "dateTabled": "2025-12-04T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1859563,
+   "uin": "HL12570",
+   "heading": "Land Use and Water",
+   "questionText": "To ask His Majesty's Government when they expect to publish (1) the Land Use Framework, and (2) the Water White Paper.",
+   "dateTabled": "2025-12-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1966998,
+   "uin": "HL6045",
+   "heading": null,
+   "questionText": "To ask His Majesty's Government what discussions they have had with the Mayor of London regarding the impact on hospitality businesses in London of the tube strikes in the run up to Christmas.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1966257,
+   "uin": "HL5981",
+   "heading": null,
+   "questionText": "To ask His Majesty's Government what assessment they have made of the role that multinational companies can play, alongside non-governmental organisations and other national governments, in addressing the food crisis in Sudan.",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1966258,
+   "uin": "HL5980",
+   "heading": null,
+   "questionText": "To ask His Majesty's Government what funding is ringfenced for local authorities in England for the provision of Personal Adviser support for young people up to the age of 21, and up to the age of 25 where appropriate.",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1966259,
+   "uin": "HL5979",
+   "heading": null,
+   "questionText": "To ask His Majesty's Government what provision is made by local authorities in England for Personal Adviser support for young adults up to the age of 21, and up to the age of 25 where appropriate.",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1962393,
+   "uin": "HL5617",
+   "heading": "Livestock: Animal Welfare",
+   "questionText": "To ask His Majesty's Government what plans they have, if any, to reform planning practice guidance to enable livestock buildings to be enlarged for animal health and welfare purposes without affecting livestock numbers.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  }
+ ],
+ "historyComplete": true
+}

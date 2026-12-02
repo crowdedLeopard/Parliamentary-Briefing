@@ -1,0 +1,246 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 787,
+ "fixes": [
+  {
+   "where": "headline",
+   "was": "The two answers top a day dominated by scrutiny of government AI and technology suppliers.",
+   "now": "The headline reports the two leading items without claiming that they dominated all parliamentary business.",
+   "reason": "The supplied selection supports the briefing's theme, not a ranking of the whole day's business."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "Parliamentary Digital Services",
+   "now": "Parliamentary Digital Service",
+   "reason": "The answer names the organisation in the singular."
+  },
+  {
+   "where": "very_important[1].who",
+   "was": "answered by Kanishka Narayan and others",
+   "now": "answered by Kanishka Narayan (45816)",
+   "reason": "Identifies the respondent to the linked question precisely."
+  },
+  {
+   "where": "very_important[1].body",
+   "was": "The Home Office cannot vouch for suppliers; the energy department has made no assessment of such models; the Government would not comment on whether models had been referred for debarment.",
+   "now": "The Home Office could not confirm whether suppliers were in the same position, despite supply-chain assurance; the energy answer concerned a specific assessment of Chinese-developed AI models; the debarment answer declined comment on national security investigations.",
+   "reason": "Preserves the qualifications and scope of answers 44443, 47177 and 47172."
+  },
+  {
+   "where": "very_important[1].body",
+   "was": "who advises the Prime Minister's AI Taskforce",
+   "now": "whether the Cabinet Office holds a list of people from industry who advise the Prime Minister's AI Taskforce",
+   "reason": "Question 48348 asks whether a list is held, not for the identities themselves."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "to list meetings with, and representations from, Palantir since 1 January 2026",
+   "now": "to disclose meetings, correspondence and representations concerning the extension decision between 1 January 2026 and its announcement",
+   "reason": "Question 48147 has both a subject restriction and an end date. The item also now makes clear that no answers are supplied."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "the Government plans energy demand across the whole economy",
+   "now": "the Government plans for electricity demand across the economy as a whole",
+   "reason": "HL5491 concerns electricity demand and generation sources specifically."
+  },
+  {
+   "where": "debates[0].who",
+   "was": "minister Ian Murray (Lab)",
+   "now": "Ian Murray, Minister for Creative Industries, Media and Online Safety",
+   "reason": "The ministerial title is supplied; the evidence does not explicitly identify his party."
+  },
+  {
+   "where": "debates[0].body",
+   "was": "A test account set up as a 13-year-old girl was shown pro-anorexia content within 30 seconds.",
+   "now": "Quigley described an X test account posing as a 13-year-old girl whose feed displayed pro-anorexia content within 30 seconds.",
+   "reason": "Attributes the experiment to the member's account rather than presenting it as independently verified."
+  },
+  {
+   "where": "debates[0].body",
+   "was": "Online Safety Act duties for adults do not take effect until 2027",
+   "now": "Murray said the adult duties he was discussing would not come into force until 2027, while children's duties were already in force.",
+   "reason": "The extract refers to particular adult duties, not every duty protecting adults under the Act."
+  },
+  {
+   "where": "debates[0].link; debates[1].link; debates[2].link",
+   "was": "Debate URLs without contribution fragments",
+   "now": "Exact contribution URLs supplied in the evidence",
+   "reason": "The unfragmented draft URLs are not supplied as standalone links."
+  },
+  {
+   "where": "debates[1].title; debates[1].why",
+   "was": "College of Policing gains law enforcement data powers to support PoliceAI; this clears the way for centralised police AI development.",
+   "now": "College of Policing data-processing powers debated; the proposed change would allow processing in the college's own right.",
+   "reason": "The evidence establishes consideration of regulations, not their commencement or final enactment."
+  },
+  {
+   "where": "debates[1].who; debates[2].who; questions[1].who",
+   "was": "Labour affiliations attached to Sarah Jones, Stephanie Peacock and Baroness Twycross",
+   "now": "Names and evidenced roles retained without those party labels",
+   "reason": "Those affiliations are not explicitly supplied for these respondents."
+  },
+  {
+   "where": "debates[2].body",
+   "was": "The committee approved the draft code.",
+   "now": "The committee considered the draft code and agreed the motion that it had considered it.",
+   "reason": "That is the motion recorded in the supplied proceedings, rather than a motion approving the code."
+  },
+  {
+   "where": "debates[2].body",
+   "was": "The minister said digital ID is not mandatory and that she would write with details.",
+   "now": "The minister said digital ID is not mandatory, said the cost was covered and undertook to write with full details.",
+   "reason": "Includes the minister's direct response to the cost concern."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "meetings between Nscale and DSIT ministers, and between Nscale and Treasury ministers",
+   "now": "meetings in the last year with the Secretary of State, ministers and officials in the Department for Business, Innovation, Science and Trade, and with the Chancellor, Treasury ministers and officials",
+   "reason": "Questions 48222 and 48224 identify these departments, participants and period; they do not name DSIT."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "whether responsible AI will be taught in primary schools; how AI can be used to speed up clinical trials",
+   "now": "what steps are being taken to teach responsible AI principles in primary schools; what steps are being taken to incentivise AI use to increase the rate of clinical trials",
+   "reason": "Matches the requests in HL6070 and HL6072 without changing their scope."
+  },
+  {
+   "where": "questions[3].body",
+   "was": "the cyber attack ... began on 26 November; online services were offline from 27 to 30 November",
+   "now": "Darling's question dates the attack's start to 26 November; Spellar asked about telephone access between 17:00 on 27 November and 09:00 on 30 November following an offline period.",
+   "reason": "The start date is a premise of an unanswered question. HL6068 does not establish that services were offline throughout that entire interval."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "The Government holds no central estimate of the cost of police legacy IT. There is no independent Secure by Design certification.",
+   "now": "The Home Office holds no central estimate of annual maintenance costs for end-of-support legacy systems in police forces in England and Wales, and said it was not aware of a recognised independent Secure by Design certification.",
+   "reason": "Restores the geographical and cost scope of HL5452 and the qualification in HL5453."
+  },
+  {
+   "where": "questions[6].where",
+   "was": "Commons written questions 45713 to 45758",
+   "now": "Commons written questions 45713, 45754, 45755, 45756 and 45758",
+   "reason": "Only these five questions in that numerical span are supplied."
+  },
+  {
+   "where": "questions[7].where",
+   "was": "Commons written questions 45530 to 45544, 48113 and 47215",
+   "now": "Commons written questions 45530, 45531, 45532, 45540, 45541, 45543, 45544, 48113 and 47215",
+   "reason": "Avoids implying that every question in the numerical range is evidenced."
+  },
+  {
+   "where": "questions[7].body",
+   "was": "personal data must not be entered into public AI tools outside secure environments or enterprise agreements",
+   "now": "the guidance says no personal data should be entered into publicly available AI tools operating outside an organisation's secure environment or enterprise agreements that protect onward sharing or use",
+   "reason": "Preserves the guidance's wording and the necessary condition on enterprise agreements."
+  },
+  {
+   "where": "questions[7].body",
+   "was": "83.6% of care providers used a digital social care record as of June 2026",
+   "now": "The Government estimated that 83.6% of provider locations were using a digital social care record as of June 2026.",
+   "reason": "The figure is an estimate about locations, not a count of provider organisations."
+  },
+  {
+   "where": "questions[8].body",
+   "was": "the chair of Ofcom is reviewing Ofcom's enforcement capability",
+   "now": "the Government had commissioned the chair of Ofcom to review its enforcement capability under the Online Safety Act",
+   "reason": "Specifies the evidenced status and statutory scope of the review."
+  },
+  {
+   "where": "questions[9].body; questions[9].why",
+   "was": "authorised testing of AI models is permitted; a 48-hour duty to remove intimate image content; platforms and AI model developers have takedown duties",
+   "now": "The answer concerns authorised testing for specified image-abuse risks and a platform duty to remove reported non-consensual intimate images as soon as reasonably possible, with a 48-hour backstop after a valid report.",
+   "reason": "The draft generalises the testing permission, content covered and duty holders, and omits the valid-report condition and backstop qualification."
+  },
+  {
+   "where": "questions[10].title; questions[10].body",
+   "was": "Online Safety Act duties alongside the under-16 social media ban",
+   "now": "Online Safety Act duties alongside proposed under-16 restrictions",
+   "reason": "The question describes a proposed ban; the answer describes new restrictions in future terms, while existing duties remain active."
+  },
+  {
+   "where": "questions[12].body",
+   "was": "The answers pointed to the forthcoming Police Reform Bill.",
+   "now": "The answer on enforcement powers points to the forthcoming Police Reform Bill; other answers address costs, testing, redress and private-sector engagement.",
+   "reason": "Not every answer merely defers the issue to the Bill."
+  },
+  {
+   "where": "questions[13].body",
+   "was": "The Government said no independent review of One Login is planned.",
+   "now": "The Government did not announce the requested independent review and instead described existing oversight and independent assurance.",
+   "reason": "Answer 45525 does not expressly rule out a review. It also cites trust-framework certification as well as NISTA assurance."
+  },
+  {
+   "where": "committees[0].who; committees[0].body",
+   "was": "Interim Chair of the Information Commissioner's Office",
+   "now": "Interim Chair of the Information Commission's Office",
+   "reason": "Uses the institutional name supplied in publication 56107 rather than silently substituting another name."
+  },
+  {
+   "where": "member_notes",
+   "was": "Inferred motives, comparative rankings and broad characterisations of members' interests",
+   "now": "Evidenced posts, committee membership and profile question-history figures, with the past-year timeframe stated",
+   "reason": "Profiles do not establish the asserted personal motives, comparative prominence or causal explanations."
+  },
+  {
+   "where": "why fields throughout the briefing",
+   "was": "Commercial positioning, predicted policy effects and unsupported claims about product applicability",
+   "now": "Neutral descriptions of the evidenced scrutiny, proposals, safeguards and scheduled business",
+   "reason": "The evidence does not establish those forecasts or commercial consequences."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[0].why; member_notes.4811",
+   "reason": "Removed the unevidenced account of the Administration Committee's remit and the claim that membership explains the question."
+  },
+  {
+   "where": "very_important[0].why",
+   "reason": "Removed predictions of supplier diversification, stronger commitments and similar questions spreading to departments."
+  },
+  {
+   "where": "very_important[3].why",
+   "reason": "Removed the unsupported claim that the consultation is the main formal opportunity and the suggestion that opposition arguments are building."
+  },
+  {
+   "where": "debates[0].why; debates[0].tags",
+   "reason": "Removed an unsupported universal statement about service coverage, predicted tougher enforcement expectations and a company tag not established by the extract."
+  },
+  {
+   "where": "questions[3].why",
+   "reason": "Removed an unevidenced connection to a particular Bill and predictions about departmental security and supplier reviews."
+  },
+  {
+   "where": "questions[4].why; questions[5].why",
+   "reason": "Removed predicted industry-engagement opportunities and commercial characterisations of legacy IT."
+  },
+  {
+   "where": "questions[10].why; questions[11].why; questions[11].tags",
+   "reason": "Removed unverified product-specific applicability and commercial targeting."
+  },
+  {
+   "where": "committees[0].why; committees[1].why",
+   "reason": "Removed implications not established by correspondence titles, including claims about particular trade provisions."
+  },
+  {
+   "where": "today[5].why",
+   "reason": "Removed the instruction to watch for opposition arguments and the unevidenced forecast about land, power and water."
+  },
+  {
+   "where": "coverage[3]",
+   "reason": "The supplied evidence does not establish a comprehensive search for newly opened inquiries or calls for evidence."
+  },
+  {
+   "where": "member_notes.4811; member_notes.4785; member_notes.5361; member_notes.1796",
+   "reason": "Removed unnecessary company-specific question counts, hospitality and travel details, and inferences drawn from them."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 55,
+  "issues": []
+ }
+}

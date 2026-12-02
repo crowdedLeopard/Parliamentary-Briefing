@@ -1,0 +1,239 @@
+{
+ "id": 5174,
+ "fetchedOn": "2026-12-02",
+ "core": {
+  "id": 5174,
+  "nameListAs": "Thomas, Fred",
+  "nameDisplayAs": "Fred Thomas",
+  "nameFullTitle": "Fred Thomas MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Plymouth Moor View",
+   "membershipFromId": 4241,
+   "house": 1,
+   "membershipStartDate": "2024-07-04T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5174/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Plymouth Moor View",
+    "id": 4241,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Fred Thomas",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Defence Committee",
+    "id": 24,
+    "startDate": "2024-10-21T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 4,
+   "name": "3. Gifts, benefits and hospitality from UK sources",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 17596,
+     "interest": "Name of donor: SK Defence UK Ltd\r\nAddress of donor: 10 John Street, London WC1N 2EB\r\nAmount of donation or nature and value if donation in kind: Attendance at the annual Royal Marines Charity fundraising dinner, value £470\r\nDate received: 5 November 2026\r\nDate accepted: 5 November 2026\r\nDonor status: company, registration 16126678\r\n(Registered 18 November 2026)",
+     "createdWhen": "2026-11-24T09:40:52.78",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "4. Visits outside the UK",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 14137,
+     "interest": "Name of donor: Embassy of Finland\r\nAddress of donor: 38 Chesham Place, London, SW1X 8HW\r\nEstimate of the probable value (or amount of any donation): Flights (£469.53), accommodation (£422.08), meals (£149.22), Miscellaneous incl. transport (£51.79) for my Parliamentary assistant, value £1,092.62\r\nDestination of visit: Finland\r\nDates of visit: 26 November 2025 to 29 November 2025\r\nPurpose of visit: Study trip undertaken by a member of my staff to learn about comprehensive security, Finnish and foreign security policy, and Finland's accession into NATO.\r\n(Registered 15 December 2025)",
+     "createdWhen": "2025-12-16T10:58:04.8366667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 15281,
+     "interest": "Name of donor: APROPOS Group\r\nAddress of donor: Karl-Marx Allee 98 10243 Berlin\r\nEstimate of the probable value (or amount of any donation): Travel (£761.65), accommodation (£423.14) and meals (£213.97), value £1,398.76\r\nDestination of visit: Germany (Berlin)\r\nDates of visit: 8 May 2026 to 11 May 2026\r\nPurpose of visit: Policy Mission Fellowship residency (Germany leg) bringing together cross-party parliamentarians from across Europe to collaborate on innovative policy solutions.\r\n(Registered 20 May 2026)",
+     "createdWhen": "2026-06-03T10:07:17.0566667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "5. Gifts and benefits from sources outside the UK",
+   "sortOrder": 2,
+   "interests": [
+    {
+     "id": 14917,
+     "interest": "Name of donor: APROPOS Group\r\nAddress of donor: Karl-Marx Allee 98 10243 Berlin\r\nAmount of donation or nature and value if donation in kind: Policy Mission Fellowship residency (UK leg) bringing together cross-party parliamentarians from across Europe to collaborate on innovative policy solutions. Accommodation/venue: £1320.50; catering: £551.75, value £1,872.25\r\nDate received: 11 March 2026 to 15 March 2026\r\nDate accepted: 11 March 2026\r\nDonor status: other (Non-profit think tank)\r\n(Registered 30 March 2026)",
+     "createdWhen": "2026-04-29T09:39:41.7733333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 3,
+   "interests": [
+    {
+     "id": 6307,
+     "interest": "Trustee of Gwithian Chapel Ltd, small village charity that owns and administrates a community hall. This is an unpaid role.\r\n(Registered 15 July 2024)",
+     "createdWhen": "2024-08-16T15:04:44.2233333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 13256,
+     "interest": "Honorary unpaid position as 'ambassador' for the HALO Trust, the UK mine clearance and conflict prevention charity.\r\nDate interest arose: 8 September 2025\r\n(Registered 8 September 2025)",
+     "createdWhen": "2025-09-17T08:37:02.4666667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Fred Thomas is the Labour MP for <a href='/constituency/4241/overview'>Plymouth Moor View</a>, and has been an MP continually since 4 July 2024.",
+ "history": [
+  {
+   "id": 1962794,
+   "uin": "45766",
+   "heading": "Schools: Plymouth",
+   "questionText": "To ask the Secretary of State for Education, how many schools in Plymouth are using temporary classrooms; and what funding is available to replace them with permanent buildings.",
+   "dateTabled": "2026-11-23T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1892466,
+   "uin": "121970",
+   "heading": "Defence: Reform",
+   "questionText": "To ask the Secretary of State for Defence, who in the new Defence Reform Quad structure is responsible for ensuring that new commercial technologies are adopted by the armed forces.",
+   "dateTabled": "2026-03-18T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1892983,
+   "uin": "122370",
+   "heading": "Thames Water: Insolvency",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what contingency plans her Department has made help ensure suppliers are protected in the event that Thames Water enter Special Administration Regime.",
+   "dateTabled": "2026-03-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1883882,
+   "uin": "115257",
+   "heading": "Hospitality Industry: Inflation",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment he has made of the impact of food inflation on hospitality businesses.",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1883883,
+   "uin": "115258",
+   "heading": "Hospitality Industry: Energy",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what steps his Department are taking to help support hospitality businesses in managing cost pressures from energy costs.",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1883885,
+   "uin": "115260",
+   "heading": "Business: Conditions of Employment",
+   "questionText": "To ask the Secretary of State for Business and Trade, what discussions his Department has had with businesses on maintaining flexible staffing arrangements in the context of the Employment Rights Act 2025.",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1883884,
+   "uin": "115259",
+   "heading": "Zero Hours Contracts: Reform",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment he has made of the potential impact of proposed reforms to zero-hours contracts on businesses whose sales are significantly affected by (a) the weather and (b) other unpredictable facto",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  }
+ ],
+ "historyComplete": true
+}

@@ -1,0 +1,1699 @@
+{
+ "id": 4874,
+ "fetchedOn": "2026-12-02",
+ "core": {
+  "id": 4874,
+  "nameListAs": "Griffith, Andrew",
+  "nameDisplayAs": "Andrew Griffith",
+  "nameFullTitle": "Andrew Griffith MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 4,
+   "name": "Conservative",
+   "abbreviation": "Con",
+   "backgroundColour": "0063ba",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": false,
+   "governmentType": 3,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Arundel and South Downs",
+   "membershipFromId": 3882,
+   "house": 1,
+   "membershipStartDate": "2019-12-12T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4874/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Arundel and South Downs",
+    "id": 3882,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Arundel and South Downs",
+    "id": 3295,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [
+   {
+    "house": 1,
+    "name": "Corby",
+    "id": 752,
+    "startDate": "2005-05-05T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Corby",
+    "id": 752,
+    "startDate": "2001-06-07T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Andrew Griffith",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [
+   {
+    "house": 1,
+    "name": "Minister of State (Department for Science, Innovation and Technology)",
+    "id": 1277,
+    "startDate": "2023-11-13T00:00:00",
+    "endDate": "2024-07-05T00:00:00",
+    "additionalInfo": "Department for Science, Innovation and Technology",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology"
+   },
+   {
+    "house": 1,
+    "name": "Economic Secretary (HM Treasury)",
+    "id": 346,
+    "startDate": "2022-10-27T00:00:00",
+    "endDate": "2023-11-13T00:00:00",
+    "additionalInfo": "HM Treasury",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/hm-treasury"
+   },
+   {
+    "house": 1,
+    "name": "Financial Secretary (HM Treasury)",
+    "id": 348,
+    "startDate": "2022-09-07T00:00:00",
+    "endDate": "2022-10-27T00:00:00",
+    "additionalInfo": "HM Treasury",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/hm-treasury"
+   },
+   {
+    "house": 1,
+    "name": "Parliamentary Under-Secretary (Department for International Trade)",
+    "id": 1186,
+    "startDate": "2022-07-08T00:00:00",
+    "endDate": "2022-09-07T00:00:00",
+    "additionalInfo": "Department for International Trade",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-international-trade"
+   },
+   {
+    "house": 1,
+    "name": "Parliamentary Secretary (Minister for Policy and Head of the Prime Minister’s Policy Unit)",
+    "id": 1258,
+    "startDate": "2022-02-03T00:00:00",
+    "endDate": "2022-07-08T00:00:00",
+    "additionalInfo": "Cabinet Office",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/cabinet-office"
+   }
+  ],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Shadow Chancellor of the Exchequer",
+    "id": 12,
+    "startDate": "2026-08-31T00:00:00",
+    "endDate": null,
+    "additionalInfo": "HM Treasury",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/hm-treasury"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Secretary of State for Business and Trade",
+    "id": 1642,
+    "startDate": "2024-11-05T00:00:00",
+    "endDate": "2026-08-31T00:00:00",
+    "additionalInfo": "Department for Business and Trade",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-business-and-trade"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Secretary of State for Science, Innovation and Technology",
+    "id": 1641,
+    "startDate": "2024-07-08T00:00:00",
+    "endDate": "2024-11-05T00:00:00",
+    "additionalInfo": "Department for Science, Innovation and Technology",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology"
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Conservative",
+    "id": 4,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Procedure Committee",
+    "id": 126,
+    "startDate": "2020-03-02T00:00:00",
+    "endDate": "2021-01-11T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Science and Technology Committee (Commons)",
+    "id": 135,
+    "startDate": "2020-03-02T00:00:00",
+    "endDate": "2021-10-19T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Financial Services and Markets Bill",
+    "id": 613,
+    "startDate": "2022-10-12T00:00:00",
+    "endDate": "2022-11-03T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "UK Infrastructure Bank Bill [Lords]",
+    "id": 625,
+    "startDate": "2022-11-16T00:00:00",
+    "endDate": "2022-11-22T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Co-operatives, Mutuals and Friendly Societies Bill",
+    "id": 630,
+    "startDate": "2022-11-23T00:00:00",
+    "endDate": "2022-11-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 12,
+   "name": "1. Employment and earnings",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 14906,
+     "interest": "Role, work or services: Non-recurring podcast guest\r\nUntil: 17 March 2026.\r\nPayer: The Rigby Foundation (The Rigby Foundation is a place based funder with the majority of donations committed to projects supporting children and young people aged 11 years to 25 years from disadvantaged backgrounds.), Rigby Group (RG) PLC Bridgeway House, Bridgeway, Stratford-Upon-Avon CV37 6YX\r\n(Registered 30 March 2026)",
+     "createdWhen": "2026-04-14T09:26:38.34",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": [
+      {
+       "id": 14923,
+       "interest": "Payment: £1,000 The Rigby Foundation directly donated £1,000 to The Sussex Snowdrop Trust, a charity in my constituency providing 'Nursing Care at Home’ for local children who have a life-threatening or terminal illness, following a podcast I joined on one occasion.\r\nReceived on: 27 March 2026. Hours: 1 hr.\r\nPaid directly to: a charity\r\n(Registered 31 March 2026)",
+       "createdWhen": "2026-04-14T09:26:38.34",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "2. (a) Support linked to an MP but received by a local party organisation or indirectly via a central party organisation",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 13885,
+     "interest": "Name of donor: J.C. Bamford Excavators Ltd\r\nAddress of donor: Lakeside Works, Rocester, Uttoxeter, Staffordshire ST14 5JP\r\nAmount of donation or nature and value if donation in kind: £25,000\r\nDonor status: company, registration 00561597\r\n(Registered 16 November 2025)",
+     "createdWhen": "2025-11-18T10:10:16.8066667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "2. (b) Any other support not included in Category 2(a)",
+   "sortOrder": 2,
+   "interests": [
+    {
+     "id": 14109,
+     "interest": "Name of donor: RCL Partners Ltd\r\nAddress of donor: 4 Birchley Estate, Birchfield Lane, Oldbury, West Midlands B69 1DT\r\nAmount of donation or nature and value if donation in kind: £5,000\r\nDate received: 28 November 2025\r\nDate accepted: 8 December 2025\r\nDonor status: company, registration 13138411\r\n(Registered 9 December 2025; updated 28 April 2026)",
+     "createdWhen": "2026-05-19T09:45:02.0966667",
+     "lastAmendedWhen": "2025-12-16T10:57:53.4266667",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 14281,
+     "interest": "Name of donor: James Mellon\r\nAddress of donor: private\r\nAmount of donation or nature and value if donation in kind: £5,000\r\nDate received: 18 December 2025\r\nDate accepted: 18 December 2025\r\nDonor status: individual\r\n(Registered 6 January 2026)",
+     "createdWhen": "2026-01-20T11:05:23.71",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 17560,
+     "interest": "Name of donor: Andrew Dawber\r\nAddress of donor: private\r\nAmount of donation or nature and value if donation in kind: £24,999\r\nDate received: 30 October 2026\r\nDate accepted: 30 October 2026\r\nDonor status: individual\r\n(Registered 16 November 2026)",
+     "createdWhen": "2026-11-24T09:40:37.24",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "3. Gifts, benefits and hospitality from UK sources",
+   "sortOrder": 3,
+   "interests": [
+    {
+     "id": 14700,
+     "interest": "Name of donor: The Henry Jackson Society\r\nAddress of donor: 20th Floor, Millbank Tower, Millbank, London SW1P 4QP\r\nAmount of donation or nature and value if donation in kind: Accommodation and hospitality at the Reagan - Jackson Security Dialogue 2026, value £349.91\r\nDate received: 18 February 2026 to 19 February 2026\r\nDate accepted: 18 February 2026\r\nDonor status: company, registration 07465741\r\n(Registered 9 March 2026)",
+     "createdWhen": "2026-03-10T14:51:06.16",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 15300,
+     "interest": "Name of donor: Lloyds Banking Group plc\r\nAddress of donor: The Mound, Edinburgh EH1 1YZ\r\nAmount of donation or nature and value if donation in kind: Entrance (£635) and hospitality (£284.50), at the RHS Chelsea Flower Show 2026 for my wife and I, value £919.50\r\nDate received: 18 May 2026\r\nDate accepted: 18 May 2026\r\nDonor status: company, registration SC095000\r\n(Registered 27 May 2026)",
+     "createdWhen": "2026-06-03T10:07:29.87",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 16606,
+     "interest": "Name of donor: Silverstone Circuits Limited\r\nAddress of donor: Silverstone Circuit, Northamptonshire NN12 8TN\r\nAmount of donation or nature and value if donation in kind: Two tickets, including hospitality, for the Formula 1 Pirelli British Grand Prix, value £1,860\r\nDate received: 4 July 2026\r\nDate accepted: 4 July 2026\r\nDonor status: company, registration 882843\r\n(Registered 25 July 2026)",
+     "createdWhen": "2026-08-18T09:11:10.8",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 16605,
+     "interest": "Name of donor: J C Bamford Excavators Ltd\r\nAddress of donor: Lakeside Works, Rocester, Staffordshire ST14 5JP\r\nAmount of donation or nature and value if donation in kind: Helicopter return flight from Battersea, London to Rocester, Staffordshire for meetings, value £4,181\r\nDate received: 18 June 2026\r\nDate accepted: 18 June 2026\r\nDonor status: company, registration 561597\r\n(Registered 25 July 2026)",
+     "createdWhen": "2026-08-18T14:22:52.450734",
+     "lastAmendedWhen": "2026-08-18T09:11:10.8",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "4. Visits outside the UK",
+   "sortOrder": 4,
+   "interests": [
+    {
+     "id": 15168,
+     "interest": "Name of donor: (1) Davos Klosters Bergbahnen AG  (2) Skigruppe der Bundesversammlung, c/o Daniela Schneeberger\r\nAddress of donor: (1) Bramabuhlstrasse 11, CH - 7270 Davos Platz  (2) private\r\nEstimate of the probable value (or amount of any donation): (1) Ski-passes for two people (£642.96), value £642.96  (2) For three people, hospitality (I paid all other costs) (£504.79) and ski guiding (£1015,20), value £1,519.88\r\nDestination of visit: Switzerland\r\nDates of visit: 30 March 2026 to 4 April 2026\r\nPurpose of visit: Participation in 69th Annual British-Swiss Parliamentary ski week.\r\n(Registered 5 May 2026)",
+     "createdWhen": "2026-05-27T14:07:02.6648671",
+     "lastAmendedWhen": "2026-05-19T09:45:15.27",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "6. Land and property portfolio with a value over £100,000 and where indicated, the portfolio provides a rental income of over £10,000 a year",
+   "sortOrder": 5,
+   "interests": [
+    {
+     "id": 2431,
+     "interest": "Type of land/property: Residential property (House)\r\nNumber of properties: 1\r\nLocation: Cornwall\r\nOwnership details: Co-owned with family member\r\n(Registered 10 January 2020; updated 23 September 2026)",
+     "createdWhen": "2026-10-13T09:27:10.3533333",
+     "lastAmendedWhen": "2024-04-18T15:15:49.62",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 2430,
+     "interest": "Type of land/property: Residential property (house)\r\nNumber of properties: 1\r\nLocation: London\r\nOwnership details: Owned jointly with my wife\r\nRental income: Yes\r\n(Registered 10 January 2020)",
+     "createdWhen": "2024-04-18T15:15:49.62",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 2432,
+     "interest": "Type of land/property: Residential property (house)\r\nNumber of properties: 1\r\nLocation: Chichester District\r\nInterest held: from 30 September 2022\r\nOwnership details: Owned jointly with my wife\r\nRental income: from 30 September 2022\r\n(Registered 10 October 2022)",
+     "createdWhen": "2024-04-18T15:15:56.6866667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 6,
+   "interests": [
+    {
+     "id": 1831,
+     "interest": "Name of donor: Sky Subscriber Services Ltd\r\nIn recognition of my previous 20 years' service, Sky Subscriber Services Ltd has provided me with an open-ended subscription to Sky television and telecommunication packages. Annual value for 2022-2023, approx. £500.\r\n(Registered 10 January 2020; updated 13 April 2021 and 5 February 2024)",
+     "createdWhen": "2024-04-18T15:20:17.9633333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 1835,
+     "interest": "Member of Wilton Park Advisory Council, a not-for-profit executive agency of the Foreign and Commonwealth Office which organises events that bring together leading representatives from politics, diplomacy, academia, business, civil society, the military and the media. This is an unpaid role.\r\nDate interest arose: 1 July 2020\r\n(Registered 6 July 2020)",
+     "createdWhen": "2024-04-18T15:14:53.1666667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Andrew Griffith is the Conservative MP for <a href='/constituency/3882/overview'>Arundel and South Downs</a>, and has been an MP continually since 12 December 2019. \r\nHe currently undertakes the role of Shadow Chancellor of the Exchequer.",
+ "history": [
+  {
+   "id": 1964151,
+   "uin": "46725",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Chancellor of the Exchequer, when the Economic Secretary to the Treasury plans to respond to the letter of 30 October 2026 from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-11-25T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1963330,
+   "uin": "46353",
+   "heading": "Department for Transport: Written Questions",
+   "questionText": "To ask the Secretary of State for Transport, when he plans to respond to Questions 42458, 42460, 42461, and 42463 tabled by the hon. Member for Arundel and South Downs on 11 November 2026.",
+   "dateTabled": "2026-11-24T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1958985,
+   "uin": "42463",
+   "heading": "Driving Licences: Health",
+   "questionText": "To ask the Secretary of State for Transport, how many applications for reinstatement of driving licences following medical revocation currently remain outstanding after the DVLA has received medical evidence from a treating consultant confirming that the ",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1958983,
+   "uin": "42461",
+   "heading": "Driving Licences: Health",
+   "questionText": "To ask the Secretary of State for Transport, what is the average processing time for applications for the reinstatement of driving licences following medical revocation for which the latest data is available.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1958982,
+   "uin": "42460",
+   "heading": "Driving Licences: Health",
+   "questionText": "To ask the Secretary of State for Transport, how many applications for reinstatement of driving licences following medical revocation have been outstanding for (a) more than 30 days, (b) more than 60 days, (c) more than 90 days and (d) more than six month",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1958980,
+   "uin": "42458",
+   "heading": "Driving Licences: Health",
+   "questionText": "To ask the Secretary of State for Transport, how many applications for reinstatement of driving licences following medical revocation are awaiting a decision by the Driver and Vehicle Licensing Agency.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1951575,
+   "uin": "36839",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Secretary of State for Defence, when he plans to respond to the correspondence of 10 September 2026 from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-10-21T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1950296,
+   "uin": "35767",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Secretary of State for Education, when she plans to respond to the letters of 3 July and 30 July.",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1926036,
+   "uin": "17456",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Secretary of State for Health and Social Care, when he plans to respond to the letters of 7 May 2026 and 10 June 2025 from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-07-09T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1926034,
+   "uin": "17455",
+   "heading": "Department for Science, Innovation and Technology: Correspondence",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, when she plans to respond to the letter of 2 June 2026 from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-07-09T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1924890,
+   "uin": "16624",
+   "heading": "Financial Ombudsman Service: Correspondence",
+   "questionText": "To ask the Chancellor of the Exchequer, when the Interim Chief Executive of the Financial Ombudsman Service plans to respond to the letters of 29th April 2026 and 10th June 2026 in relation to a constituent.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1918670,
+   "uin": "11794",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Secretary of State for Transport, when the Minister of State for Rail plans to respond to the letters of (a) 23 April and (b) 3 June from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-06-22T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1916204,
+   "uin": "9921",
+   "heading": "Redundancy",
+   "questionText": "To ask the Secretary of State for Business and Trade, how many advance notifications of redundancy were received by the Insolvency Service's Redundancy Payments Service in each financial year from 2019-20 to 2025-26 by (a) 20 to 50 proposed redundancies, ",
+   "dateTabled": "2026-06-15T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1915256,
+   "uin": "9094",
+   "heading": "Project Gigabit: Arundel and South Downs",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, how many premises in Arundel and South Downs constituency were included in the original Project Gigabit contract awarded to CityFibre for East and West Sussex; and how many premises are",
+   "dateTabled": "2026-06-11T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1909454,
+   "uin": "4409",
+   "heading": "Local Authority Housing Fund: West Sussex",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, how many properties have been purchased by the Local Authority Housing Fund in (a) the Chichester District, (b) the Horsham District, (c) the Arun District and (d) aggregate for ",
+   "dateTabled": "2026-05-29T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1914948,
+   "uin": "8879",
+   "heading": "Trade Agreements: United Arab Emirates",
+   "questionText": "To ask the Secretary of State for Business and Trade, what steps his Department is taking to negotiate a free trade agreement between the United Kingdom and the UAE.",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1914947,
+   "uin": "8878",
+   "heading": "Trade Agreements: Mercosur",
+   "questionText": "To ask the Secretary of State for Business and Trade, what steps his Department is taking to negotiate a free trade agreement between the United Kingdom and Mercosur.",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1911983,
+   "uin": "6593",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Secretary of State for Business and Trade, when he plans to respond to the letters of 10 April and 12 May 2026 from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1911978,
+   "uin": "6588",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Chancellor of the Exchequer, when she intends to respond to the letter of 14 April 2026 from the hon. Member for Arundel and South Downs on a constituent's complaint about the Financial Ombudsman Service.",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1910776,
+   "uin": "5703",
+   "heading": "Magnetic Resonance Imagers: Helium",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what plans he has to ensure reliable and affordable supplies of Helium for MRI scanners in the NHS estate.",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1910777,
+   "uin": "5704",
+   "heading": "Helium: Research",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what plans she has to ensure reliable and affordable supplies of Helium in the use of research funded by her department.",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1910778,
+   "uin": "5705",
+   "heading": "Manufacturing Industries: Helium",
+   "questionText": "To ask the Secretary of State for Business and Trade, what consideration he has given to securing reliable supplies of Helium for use in advanced manufacturing, aerospace and defence in the United Kingdom and Northern Ireland.",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1904370,
+   "uin": "346",
+   "heading": "Department for Business and Trade: Consultants",
+   "questionText": "To ask the Secretary of State for Business and Trade, with reference to the Department for Business and Trade workforce management information return for March 2026, for what reason the Department recorded consultancy spend of -£20,783,968.13; whether thi",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1904369,
+   "uin": "345",
+   "heading": "British Students Abroad: USA",
+   "questionText": "To ask the Secretary of State for Education, how many UK-domiciled students received financial support from Government-backed mobility schemes to undertake a period of study at universities in the United States in 2021–22, 2022–23 and 2023–24.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1904368,
+   "uin": "344",
+   "heading": "British Students Abroad: New Zealand",
+   "questionText": "To ask the Secretary of State for Education, how many UK-domiciled students received financial support from Government-backed mobility schemes to undertake a period of study at universities in New Zealand in 2021–22, 2022–23 and 2023–24.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1904367,
+   "uin": "343",
+   "heading": "British Students Abroad: Canada",
+   "questionText": "To ask the Secretary of State for Education, how many UK-domiciled students received financial support from Government-backed mobility schemes to undertake a period of study at universities in Canada in 2021–22, 2022–23 and 2023–24.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1904366,
+   "uin": "342",
+   "heading": "British Students Abroad: Australia",
+   "questionText": "To ask the Secretary of State for Education, how many UK-domiciled students received financial support from Government-backed mobility schemes to undertake a period of study at universities in Australia in 2021–22, 2022–23 and 2023–24.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1902819,
+   "uin": "129552",
+   "heading": "British Students Abroad: USA",
+   "questionText": "To ask the Secretary of State for Education, how many UK-domiciled students received financial support from Government-backed mobility schemes to undertake a period of study at universities in the United States in 2021–22, 2022–23 and 2023–24.",
+   "dateTabled": "2026-04-23T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1902818,
+   "uin": "129551",
+   "heading": "British Students Abroad: New Zealand",
+   "questionText": "To ask the Secretary of State for Education, how many UK-domiciled students received financial support from Government-backed mobility schemes to undertake a period of study at universities in New Zealand in 2021–22, 2022–23 and 2023–24.",
+   "dateTabled": "2026-04-23T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1902817,
+   "uin": "129550",
+   "heading": "British Students Abroad: Canada",
+   "questionText": "To ask the Secretary of State for Education, how many UK-domiciled students received financial support from Government-backed mobility schemes to undertake a period of study at universities in Canada in 2021–22, 2022–23 and 2023–24.",
+   "dateTabled": "2026-04-23T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1902816,
+   "uin": "129549",
+   "heading": "British Students Abroad: Australia",
+   "questionText": "To ask the Secretary of State for Education, how many UK-domiciled students received financial support from Government-backed mobility schemes to undertake a period of study at universities in Australia in 2021–22, 2022–23 and 2023–24.",
+   "dateTabled": "2026-04-23T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1897890,
+   "uin": "125752",
+   "heading": "Employment: Harassment",
+   "questionText": "To ask the Minister for Women and Equalities, when she intends to publish the guidance for businesses on compliance with s21 of the Employment Rights Act 2025.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1902332,
+   "uin": "129249",
+   "heading": "Home Office: Correspondence and Written Questions",
+   "questionText": "To ask the Secretary of State for the Home Department, when she plans to respond to (a) Question 126758 and (b) the letter of 17 March 2026 from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-04-22T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1899029,
+   "uin": "126758",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Secretary of State for the Home Department, when the Minister for Policing and Crime plans to respond to the letter of 17 March 2026 from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1901773,
+   "uin": "128817",
+   "heading": "Food Banks",
+   "questionText": "To ask the Secretary of State for Work and Pensions, whether his Department (a) collects and (b) holds data on foodbank usage; and if he will publish all such data for each of the last five years.",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1901771,
+   "uin": "128816",
+   "heading": "Food Banks",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what assessment her Department has made of trends in the level of foodbank usage since July 2024.",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1901515,
+   "uin": "128432",
+   "heading": "Ensus UK",
+   "questionText": "To ask the Secretary of State for Business and Trade, pursuant to the answer of 20 April 2026 to Question 127204 on Ensus UK, when Ministers first discussed providing financial support to Ensus through the Industrial Development Act 1982.",
+   "dateTabled": "2026-04-20T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1901260,
+   "uin": "128351",
+   "heading": "Ensus UK",
+   "questionText": "To ask the Secretary of State for Business and Trade, pursuant to UIN 127204, if he will publish the legal advice received to determine that the costs associated with the support for Ensus are commercially sensitive.",
+   "dateTabled": "2026-04-20T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1901259,
+   "uin": "128350",
+   "heading": "Ensus UK",
+   "questionText": "To ask the Secretary of State for Business and Trade, pursuant to UIN 127204, whether the financial assistance provided to Ensus exceeds £30m.",
+   "dateTabled": "2026-04-20T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1901258,
+   "uin": "128349",
+   "heading": "Ensus UK",
+   "questionText": "To ask the Secretary of State for Business and Trade, pursuant to UIN 127204, which section of the Industrial Development Act 1982 was invoked in order to provide financial assistance to Ensus.",
+   "dateTabled": "2026-04-20T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1901256,
+   "uin": "128348",
+   "heading": "Ensus UK",
+   "questionText": "To ask the Secretary of State for Business and Trade, pursuant to the answer of 20 April 2026 to UIN 127204, what his planned timeline is of powers exercised under the Industrial Development Act 1982 to provide assistance to Ensus.",
+   "dateTabled": "2026-04-20T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1897541,
+   "uin": "125487",
+   "heading": "Working Hours: Public Consultation",
+   "questionText": "To ask the Secretary of State for Business and Trade, when she expects to publish the consultation on guaranteed hours under the Employment Rights Act 2025; and what assessment she has made of the potential impact of the timing of the publication of the c",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1897039,
+   "uin": "125023",
+   "heading": "UK Emissions Trading Scheme",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment his Department has made of purchasing Emissions Trading Scheme permits in the secondary market on the cost to businesses.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1899435,
+   "uin": "127206",
+   "heading": "Ensus UK",
+   "questionText": "To ask the Secretary of State for Business and Trade, with reference to HCWS1501, what level of detail will be provided in DBT’s 2025-26 and 2026-27 annual reports on expenditure associated with the Ensus UK Limited restart.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1899434,
+   "uin": "127205",
+   "heading": "Carbon Dioxide: Supply Chains",
+   "questionText": "To ask the Secretary of State for Business and Trade, on what date Ministers first became aware of risks to UK CO2 supply chains arising from the conflict in the Middle East.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1899433,
+   "uin": "127204",
+   "heading": "Ensus UK",
+   "questionText": "To ask the Secretary of State for Business and Trade, with reference to HCWS1501, what estimate her Department has made of the total cost to the public purse of operating the Ensus UK Limited plant for the initial three-month period.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1899432,
+   "uin": "127203",
+   "heading": "Ensus UK",
+   "questionText": "To ask the Secretary of State for Business and Trade, with reference to the Written Statement of 13 April 2026 (HCWS1501), what statutory or prerogative powers were relied upon to direct Ensus UK Limited to restart production.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1895713,
+   "uin": "124226",
+   "heading": "Permitted Development Rights",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, how many planning applications were submitted for change of use into Class E for each of the last three years.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1895641,
+   "uin": "124200",
+   "heading": "UK Emissions Trading Scheme",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, how many businesses received free allowances under the Emissions Trading Scheme in each of the last three years.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1895640,
+   "uin": "124199",
+   "heading": "UK Emissions Trading Scheme",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, how many free allowances were granted to businesses under the Emissions Trading Scheme in each of the last three years.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1895580,
+   "uin": "124181",
+   "heading": "Department for Business and Trade: Freedom of Information",
+   "questionText": "To ask the Secretary of State for Business and Trade, what proportion of Freedom of Information requests received by his Department were responded to (a) within the statutory 20 working day deadline, (b) between 21 and 40 working days, (c) between 41 and ",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1898900,
+   "uin": "126756",
+   "heading": "Employment",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment he has made of the potential impact of the Employment Rights Act 2025 on the number of entry-level and flexible jobs.",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1898901,
+   "uin": "126757",
+   "heading": "Employment",
+   "questionText": "To ask the Secretary of State for Business and Trade, what steps he is taking to ensure the Employment Rights Act 2025 does not negatively impact employment levels.",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1894989,
+   "uin": "123795",
+   "heading": "Vetting",
+   "questionText": "To ask the Secretary of State for the Home Department, what proportion of DBS checks are requested for roles not involving regulated activity.",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1894977,
+   "uin": "123793",
+   "heading": "Vetting",
+   "questionText": "To ask the Secretary of State for the Home Department, if she will publish information held by the Disclosure and Barring Service on DBS checks issued in the most recent year by (a) sector, (b) occupation and (c) Standard Industrial Classification.",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1894831,
+   "uin": "123748",
+   "heading": "UK-Africa Investment Summit",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether his Department plans to hold an African Investment Summit.",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1893832,
+   "uin": "122810",
+   "heading": "Space Technology",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, whether she intends to publish an updated Space Industrial Plan.",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1892624,
+   "uin": "121894",
+   "heading": "Fair Work Agency",
+   "questionText": "To ask the Secretary of State for Business and Trade, where the new Fair Work Agency offices will be located.",
+   "dateTabled": "2026-03-18T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1892169,
+   "uin": "121505",
+   "heading": "British Steel: Carbon Emissions",
+   "questionText": "To ask the Secretary of State for Business and Trade, what was the total value of the Emission Trading Scheme/Carbon Price Support compensation paid to British Steel during 2024-2025.",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1891379,
+   "uin": "121098",
+   "heading": "Companies House: Cybercrime",
+   "questionText": "To ask the Secretary of State for Business and Trade, with reference to the Companies House news story titled Update on Companies House WebFiling security issue, published on 16 March 2026, how many unique user accounts successfully performed the set of a",
+   "dateTabled": "2026-03-16T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1891380,
+   "uin": "121099",
+   "heading": "Companies House: Cybercrime",
+   "questionText": "To ask the Secretary of State for Business and Trade, with reference to the Companies House news story titled Update on Companies House WebFiling security issue, published on 16 March 2026, what estimate his Department has made of the number of companies ",
+   "dateTabled": "2026-03-16T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1891384,
+   "uin": "121103",
+   "heading": "Companies House: Cybercrime",
+   "questionText": "To ask the Secretary of State for Business and Trade, with reference to the Companies House news story titled Update on Companies House WebFiling security issue, published on 16 March 2026, whether his Department has formally notified the Information Comm",
+   "dateTabled": "2026-03-16T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1891378,
+   "uin": "121097",
+   "heading": "Companies House: Cybersecurity",
+   "questionText": "To ask the Secretary of State for Business and Trade, with reference to the Companies House news story titled Update on Companies House WebFiling security issue, published on 16 March 2026, on what date the security flaw allowing unauthorised access to co",
+   "dateTabled": "2026-03-16T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1890674,
+   "uin": "120447",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Secretary of State for Transport, when she plans to respond to the correspondence of (a) 19 January 2026, (b) 12 February 2026 and (c) 3 March 2026 from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-03-12T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1889649,
+   "uin": "119526",
+   "heading": "Drugs: USA",
+   "questionText": "To ask the Secretary of State for Business and Trade, when he intends to publish the full text of the US Pharma Deal.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1889644,
+   "uin": "119525",
+   "heading": "Iron and Steel: Safeguard Measures",
+   "questionText": "To ask the Secretary of State for Business and Trade, when he intends to publish the updated steel safeguards to replace the expiring ones in June 2026.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1887693,
+   "uin": "117918",
+   "heading": "University Hospitals Sussex NHS Foundation Trust: Maternity Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what (a) meetings and (b) correspondence he has had with Donna Ockenden on the leadership of the independent review into maternity services at University Hospitals Sussex NHS Foundation Trust.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1888870,
+   "uin": "118939",
+   "heading": "Corruption: Africa",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether he has made an assessment of the potential impact of trade and investment cooperation on corruption, electoral integrity, rule of law and judicial independence in African nations.",
+   "dateTabled": "2026-03-09T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1887930,
+   "uin": "118286",
+   "heading": "British Steel: Finance",
+   "questionText": "To ask the Secretary of State for Business and Trade, which legal entity or entities are expected to receive the £375 million capital funding for British Steel included in the 2025–26 Supplementary Estimates.",
+   "dateTabled": "2026-03-05T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1887929,
+   "uin": "118285",
+   "heading": "British Steel: Finance",
+   "questionText": "To ask the Secretary of State for Business and Trade, what conditions or requirements are attached to the £375 million capital allocation relating to British Steel included in the 2025–26 Supplementary Estimates; and whether he expects the funding to be r",
+   "dateTabled": "2026-03-05T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1887724,
+   "uin": "117920",
+   "heading": "British Steel: Finance",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether his Department has undertaken a value-for-money assessment of the £375 million capital allocation for British Steel included in the 2025–26 Supplementary Estimates.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1887094,
+   "uin": "117446",
+   "heading": "Business: Strait of Hormuz",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment his Department has made on the potential impact of the closure of the Hormuz Strait on British business.",
+   "dateTabled": "2026-03-03T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1887716,
+   "uin": "117919",
+   "heading": "British Steel: Finance",
+   "questionText": "To ask the Secretary of State for Business and Trade, pursuant to the 2025–26 Supplementary Estimates, for what specific purpose the £375 million increase in Capital DEL for British Steel will be used; and whether that funding will take the form of loans,",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1886902,
+   "uin": "117444",
+   "heading": "Industrial Development Advisory Board",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether he will publish the minutes of the most recent Industrial Development Advisory Board meeting.",
+   "dateTabled": "2026-03-03T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1886901,
+   "uin": "117443",
+   "heading": "Industrial Development Advisory Board",
+   "questionText": "To ask the Secretary of State for Business and Trade, when the Industrial Development Advisory Board (IDAB) last met.",
+   "dateTabled": "2026-03-03T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1886904,
+   "uin": "117445",
+   "heading": "Industrial Development Advisory Board",
+   "questionText": "To ask the Secretary of State for Business and Trade, how regularly the Industrial Development Advisory Board (IDAB) meets.",
+   "dateTabled": "2026-03-03T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1885072,
+   "uin": "116028",
+   "heading": "Licensing Laws",
+   "questionText": "To ask the Secretary of State for the Home Department, what the total annual expenditure of her Department was on policy development, administration and oversight relating to the licensing regime under the Licensing Act 2003 in each financial year since 2",
+   "dateTabled": "2026-02-25T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1884914,
+   "uin": "115909",
+   "heading": "Jingye Group: Finance",
+   "questionText": "To ask the Secretary of State for Business and Trade, what his timeline is for the disbursement of agreed funds to the Jingye Group.",
+   "dateTabled": "2026-02-25T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1884911,
+   "uin": "115906",
+   "heading": "Jingye Group: Scunthorpe",
+   "questionText": "To ask the Secretary of State for Business and Trade, what the total value is of the financial support package being negotiated with the Jingye Group in relation to British Steel's operations in Scunthorpe.",
+   "dateTabled": "2026-02-25T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1884645,
+   "uin": "115620",
+   "heading": "Licensing Laws",
+   "questionText": "To ask the Secretary of State for the Home Department, whether her department holds data on revenue collected by local authorities from Late Night Levies.",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1884675,
+   "uin": "115645",
+   "heading": "Jingye Group: Compensation",
+   "questionText": "To ask the Secretary of State for Business and Trade, what the value is of the financial support package being negotiated with the Jingye Group in relation to British Steel's operations in Scunthorpe.",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1884674,
+   "uin": "115644",
+   "heading": "Jingye Group: Compensation",
+   "questionText": "To ask the Secretary of State for Business and Trade, what meetings his Department has had with Jingye on compensation for British Steel.",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1884673,
+   "uin": "115643",
+   "heading": "Jingye Group: Compensation",
+   "questionText": "To ask the Secretary of State for Business and Trade, what methodology will be used to determine the level of compensation available to Jingye following Royal Assent of the Steel Industry (Special Measures) Act 2025.",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1884390,
+   "uin": "115495",
+   "heading": "Civil Service: Statistics",
+   "questionText": "To ask the Secretary of State for Business and Trade, with reference to the Statistical bulletin - Civil Service Statistics: 2025, updated on 29 October 2025 and the Statistical bulletin - Civil Service Statistics: 2024, updated on 20 August 2024, for wha",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1881554,
+   "uin": "113285",
+   "heading": "Asylum: Crowborough Training Camp",
+   "questionText": "To ask the Secretary of State for the Home Department, which (a) statutory and (b) local agencies were required to submit assessments to her Department confirming that local service standards would be met prior to the use of the Crowborough Training Camp ",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1881556,
+   "uin": "113287",
+   "heading": "Asylum: Crowborough Training Camp",
+   "questionText": "To ask the Secretary of State for the Home Department, whether her Department has received any representations from Wealden District Council on the adaptation of the Crowborough Training Camp for use as asylum accommodation.",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1881550,
+   "uin": "113281",
+   "heading": "Asylum: Crowborough Training Camp",
+   "questionText": "To ask the Secretary of State for the Home Department, whether planning permission for the use of the Crowborough Training Camp for asylum accommodation provides for occupation for a minimum period of (a) 12 and (b) 18 months.",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1881549,
+   "uin": "113280",
+   "heading": "Asylum: Crowborough Training Camp",
+   "questionText": "To ask the Secretary of State for the Home Department, which elected members of Wealden District Council her Department has met with in relation to the proposed use of Crowborough Training Camp.",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1881552,
+   "uin": "113283",
+   "heading": "Asylum: Crowborough Training Camp",
+   "questionText": "To ask the Secretary of State for the Home Department, whether Crowborough Training Camp has been assessed as being safe, legal and compliant for use as asylum accommodation.",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1881531,
+   "uin": "113263",
+   "heading": "Double Taxation: India",
+   "questionText": "To ask the Chancellor of the Exchequer, with reference to the Written Ministerial Statement of 11 February on the Double Contributions Convention with the Republic of India, HCWS1327, if he will commission an an economic impact assessment on the Double Co",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1881533,
+   "uin": "113265",
+   "heading": "Double Taxation: India",
+   "questionText": "To ask the Chancellor of the Exchequer, with reference to the Explanatory Memorandum on the Double Contributions Convention with the Republic of India, Command Paper No 1513, how much public funding will be required to meet the obligations for managing th",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1880695,
+   "uin": "112716",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Chancellor of the Exchequer, when the Chief Secretary to the Treasury plans to respond to the correspondence of 15 January 2026 from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-02-11T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1880521,
+   "uin": "112465",
+   "heading": "Licensed Premises: Noise",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many warning and fixed penalty notices were issued against licensed premises under the Noise Act 1996 by local authorities in England in each of the last five years.",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1878433,
+   "uin": "110902",
+   "heading": "Broadband: West Sussex",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what plans her Department has to support the development of satellite based internet to help improve rural broadband connectivity in West Sussex.",
+   "dateTabled": "2026-02-04T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1879421,
+   "uin": "111464",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Secretary of State for Work and Pensions, when the Minister of State for Social Security and Disability plans to respond to the correspondence of (a) 19 December and (b) 20 January from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-02-06T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1877993,
+   "uin": "110485",
+   "heading": "UK Emissions Trading Scheme",
+   "questionText": "To ask the Chancellor of the Exchequer, what is the (a) gross and (b) net revenue raised for her Department from the UK Emissions Trading Scheme in the 2024-25 financial year, broken down by auction receipts, administrative costs, and any revenue recyclin",
+   "dateTabled": "2026-02-03T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1877967,
+   "uin": "110484",
+   "heading": "UK Trade with EU: Manufacturing Industries",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment his Department has made of the potential impact of the European Union’s proposed Industrial Accelerator Act on the integration of UK-based manufacturers in European supply chains.",
+   "dateTabled": "2026-02-03T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1877506,
+   "uin": "110113",
+   "heading": "Employment Rights Act 2025: Delegated Legislation",
+   "questionText": "To ask the Secretary of State for Business and Trade, how many secondary legislation (a) laid and (b) planned under the Employment Rights Act 2025 have been submitted to the Regulatory Policy Committee.",
+   "dateTabled": "2026-02-02T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1877505,
+   "uin": "110112",
+   "heading": "Export Controls",
+   "questionText": "To ask the Secretary of State for Business and Trade, if he will make an assessment of the potential impact of regulatory divergence from the EU on UK exporters since July 2024, broken down by sector and by firm size.",
+   "dateTabled": "2026-02-02T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1877507,
+   "uin": "110114",
+   "heading": "Overseas Trade: Regulation",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assumptions his Department uses regarding cost pass-through to consumers when assessing the impact of new trade-related regulatory requirements on businesses, and whether those assumptions have be",
+   "dateTabled": "2026-02-02T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1875188,
+   "uin": "108319",
+   "heading": "Glass: Manufacturing Industries",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment he has made of the potential impact on domestic British glass manufactures as a result of the decision by UK Export Finance to finance £100m for a new bottle plant in Belgium.",
+   "dateTabled": "2026-01-26T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1874569,
+   "uin": "108023",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Secretary of State for Justice, when he plans to respond to the correspondence of (a) 21 November 2025, (b) 15 December 2025 and (c) 20 January 2026 from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-01-23T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1874568,
+   "uin": "108022",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Secretary of State for the Home Department, when she plans to respond to correspondence of (a) 2 December 2025, (b) 2 January 2026 and (c) 20 January 2026 from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-01-23T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1874571,
+   "uin": "108025",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Chancellor of the Exchequer, when she plans to respond to correspondence of (a) 10 December 2025, (b) 6 January 2026 and (c) 20 January 2026 from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-01-23T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1874570,
+   "uin": "108024",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to respond to correspondence of (a) 19 November 2025, (b) 15 December 2025 and (c) 6 January 2026 from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-01-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1873834,
+   "uin": "107477",
+   "heading": "Furnaces: Scunthorpe",
+   "questionText": "To ask the Secretary of State for Business and Trade, pursuant to the answer of 5 January 2026 to Question 101037 on Furnaces: Scunthorpe, if he will publish that advice.",
+   "dateTabled": "2026-01-21T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1873375,
+   "uin": "107191",
+   "heading": "Trade: Regulation",
+   "questionText": "To ask the Secretary of State for Business and Trade, pursuant to the Answer of 19 January 2026 to Question 105799 on Trade: Regulation, whether his Department plans to review the methodological approaches used to estimate the potential value associated w",
+   "dateTabled": "2026-01-20T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1867731,
+   "uin": "102894",
+   "heading": "Africa: Business",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what the cost to the public purse was for the production of the Growth Gateway Masterclass on Fundraising in Africa.",
+   "dateTabled": "2026-01-05T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1872832,
+   "uin": "106610",
+   "heading": "Industrial Disputes: Ballots",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether he plans to carry out further consultations on section 68 of the Employment Rights Act 2025.",
+   "dateTabled": "2026-01-19T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1872975,
+   "uin": "106612",
+   "heading": "Import Duties: USA",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether he has had discussions with the American ambassador on tariffs.",
+   "dateTabled": "2026-01-19T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1872974,
+   "uin": "106611",
+   "heading": "Import Duties: USA",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment he has made of the potential impact of the 10% tariff announced by the USA and the 25% tariff proposed from June on British businesses.",
+   "dateTabled": "2026-01-19T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1871468,
+   "uin": "105802",
+   "heading": "Trade Barriers: Regulation",
+   "questionText": "To ask the Secretary of State for Business and Trade, pursuant to the Answer of 13 January 2026 to Question 104310, on Trade Barriers: Regulation, whether he intends to publish the results of the most recent business questionnaire on domestic regulation.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1871457,
+   "uin": "105799",
+   "heading": "Trade: Regulation",
+   "questionText": "To ask the Secretary of State for Business and Trade, pursuant to the Answer of 13 January 2026 to Question 104305, on Trade: Regulation, what analysis he undertook in order to come to his conclusion.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1869569,
+   "uin": "104311",
+   "heading": "Courts: Digital Technology",
+   "questionText": "To ask the Secretary of State for Justice, if he will take steps with HM Courts and Tribunals Service to ensure that courts can accept attachments of more than 20 megabytes in size from plaintiffs and defendants.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1869561,
+   "uin": "104308",
+   "heading": "Trade: Regulation",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment he has made with Cabinet colleagues of the potential impact of trade regulation on port congestion and throughput, broken down by port.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1869559,
+   "uin": "104307",
+   "heading": "Imports: Customs",
+   "questionText": "To ask the Chancellor of the Exchequer, what estimate her Department has made of the proportion of import consignments that require remedial action due to documentation or compliance errors.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1867739,
+   "uin": "102896",
+   "heading": "Department for Business and Trade: Staff",
+   "questionText": "To ask the Secretary of State for Business and Trade, how many full-time equivalent staff within his Department were assigned to trade facilitation and market access barrier resolution in (a) 2026 and (b) 2021.",
+   "dateTabled": "2026-01-05T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1869557,
+   "uin": "104305",
+   "heading": "Trade: Regulation",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether his Department has identified any data gaps that limit its ability to quantify the cost of trade-related regulation.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1869564,
+   "uin": "104310",
+   "heading": "Trade Barriers: Regulation",
+   "questionText": "To ask the Secretary of State for Business and Trade, what mechanisms his Department uses to collect feedback from businesses on trade barriers arising from domestic regulation.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1868470,
+   "uin": "103466",
+   "heading": "Hospitality Industry",
+   "questionText": "To ask the Secretary of State for Business and Trade, when the Hospitality Sector Council last met and when he plans to publish the minutes of the meeting.",
+   "dateTabled": "2026-01-06T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1868472,
+   "uin": "103468",
+   "heading": "Trade Barriers",
+   "questionText": "To ask the Secretary of State for Business and Trade, what performance indicators his Department uses to measure progress in reducing regulatory and administrative trade barriers.",
+   "dateTabled": "2026-01-06T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1868471,
+   "uin": "103467",
+   "heading": "Imports: Fees and Charges",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether his Department has assessed the cumulative impact of multiple regulatory charges and fees applied to a single import consignment.",
+   "dateTabled": "2026-01-06T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1867819,
+   "uin": "102898",
+   "heading": "Department for Business and Trade: Equality",
+   "questionText": "To ask the Secretary of State for Business and Trade, what evaluation he has made of the effectiveness of reverse mentoring programmes in his department.",
+   "dateTabled": "2026-01-05T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1867736,
+   "uin": "102895",
+   "heading": "Agricultural Products: UK Trade with EU",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the potential impact of (a) per-consignment fees and (b) inspection charges on the retail price of sanitary and phytosanitary goods imported ",
+   "dateTabled": "2026-01-05T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1867744,
+   "uin": "102897",
+   "heading": "Exports: Trade Barriers",
+   "questionText": "To ask the Secretary of State for Business and Trade, how many formal market access barriers impacting UK exporters were recorded by his Department in each of the last three years.",
+   "dateTabled": "2026-01-05T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1868123,
+   "uin": "102899",
+   "heading": "Trade Promotion",
+   "questionText": "To ask the Secretary of State for Business and Trade, pursuant to the Answer of 5 January 2026 to Question 101496 on Trade Promotion, whether he plans to retain the role of International Trade Adviser as part of the strategic organisational redesign.",
+   "dateTabled": "2026-01-05T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1866118,
+   "uin": "101498",
+   "heading": "Investment: Africa",
+   "questionText": "To ask the Secretary of State for Business and Trade, if his Department will hold an African Investment Summit.",
+   "dateTabled": "2025-12-18T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1864702,
+   "uin": "100607",
+   "heading": "Mobile Phones: Batteries",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, whether she has plans to introduce a mandatory battery back up requirements for mobile network operators.",
+   "dateTabled": "2025-12-16T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1864698,
+   "uin": "100605",
+   "heading": "Mobile Phones: Rural Areas",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what steps she is taking to improve the resilience of mobile networks in rural areas.",
+   "dateTabled": "2025-12-16T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1866115,
+   "uin": "101495",
+   "heading": "Trade Promotion",
+   "questionText": "To ask the Secretary of State for Business and Trade, how many Independent Trade Advisers were employed by his Department on 30 September in each of the last 5 years.",
+   "dateTabled": "2025-12-18T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1866116,
+   "uin": "101496",
+   "heading": "Trade Promotion",
+   "questionText": "To ask the Secretary of State for Business and Trade, how many Independent Trade Advisers his Department plans to employ on 30 September 2026.",
+   "dateTabled": "2025-12-18T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1866117,
+   "uin": "101497",
+   "heading": "Exports: Trade Promotion",
+   "questionText": "To ask the Secretary of State for Business and Trade, what estimate he has made of the gross exports facilitated by the work of his Department's Independent Trade Advisers in the last period for which data is available.",
+   "dateTabled": "2025-12-18T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1865338,
+   "uin": "101007",
+   "heading": "Department for Business and Trade: Embassies",
+   "questionText": "To ask the Secretary of State for Business and Trade, if he will provide a list of the embassies and high commissions in which staff funded by his Department are based.",
+   "dateTabled": "2025-12-17T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1865461,
+   "uin": "101038",
+   "heading": "British Steel: Scunthorpe",
+   "questionText": "To ask the Secretary of State for Business and Trade, when he last received advice on the cost of decontaminating the site of the British Steel Limited Scunthorpe Steelworks in the event of decomissioning.",
+   "dateTabled": "2025-12-17T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1865457,
+   "uin": "101037",
+   "heading": "Furnaces: Scunthorpe",
+   "questionText": "To ask the Secretary of State for Business and Trade, pursuant to the Answer of 17 December to Question 99540 on British Steel, when he last received advice on the cost of decommissioning the blast furnaces at the British Steel Limited Scunthorpe Steelwor",
+   "dateTabled": "2025-12-17T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1864805,
+   "uin": "100662",
+   "heading": "Trade Agreements",
+   "questionText": "To ask the Secretary of State for Business and Trade, if he will make an assessment of the effectiveness of his Department’s international trade advisors for negotiating new free trade agreements.",
+   "dateTabled": "2025-12-16T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1864265,
+   "uin": "100123",
+   "heading": "Unfair Dismissal: Compensation",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment he has made of the cost to the a) private sector and b) public sector of abolishing the caps on unfair dismissal compensation claims.",
+   "dateTabled": "2025-12-15T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1863548,
+   "uin": "99539",
+   "heading": "Business Rates: Tax Allowances",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the Answer of 10 December 2025 to Question 97277 on Business Rates: Tax Allowances, if he will modify the Business Rates Information Letter (5/2025) sent to English B",
+   "dateTabled": "2025-12-12T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1863549,
+   "uin": "99540",
+   "heading": "Furnaces: Scunthorpe",
+   "questionText": "To ask the Secretary of State for Business and Trade, what estimate he has made of the cost of decommissioning the blast furnaces at the British Steel Limited Scunthorpe Steelworks.",
+   "dateTabled": "2025-12-12T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1862113,
+   "uin": "98431",
+   "heading": "Israel: Arms Trade",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether she plans to consider resuming exports of defence equipment to Israel.",
+   "dateTabled": "2025-12-09T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1863254,
+   "uin": "99298",
+   "heading": "Import Controls",
+   "questionText": "To ask the Chancellor of the Exchequer, what estimate she has made of the proportion of UK firms that have undergone post-clearance verification processes in each of the last three years.",
+   "dateTabled": "2025-12-11T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1863253,
+   "uin": "99297",
+   "heading": "Import Controls: Prices",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether his Department has made an assessment of the potential impact of non-tariff measures to consumer prices on different UK Standard Industrial Classification groups.",
+   "dateTabled": "2025-12-11T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1862770,
+   "uin": "98917",
+   "heading": "British Steel: Finance",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether the £274 million funding provided to British Steel has been allocated as (a) a grant, (b) a loan and (c) an equity injection; and what conditions regarding repayment have been attached to that ",
+   "dateTabled": "2025-12-10T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1862756,
+   "uin": "98914",
+   "heading": "British Steel: Furnaces",
+   "questionText": "To ask the Secretary of State for Business and Trade, what the average monthly cost to the public purse has been for maintaining the operation of British Steel blast furnaces since the special measures under the Steel Industry (Special Measures) Act 2025 ",
+   "dateTabled": "2025-12-10T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1862765,
+   "uin": "98916",
+   "heading": "British Steel: Costs",
+   "questionText": "To ask the Secretary of State for Business and Trade, what estimate he has made of the cost to the public purse of maintaining British Steel's operations between 10 December 2025 and the publication of the Steel Strategy in 2026.",
+   "dateTabled": "2025-12-10T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1862754,
+   "uin": "98913",
+   "heading": "British Steel: Finance",
+   "questionText": "To ask the Secretary of State for Business and Trade, how much of the £274 million provided to British Steel was for (a) raw materials, (b) salaries, (c) energy costs and (d) payments to supply chain creditors.",
+   "dateTabled": "2025-12-10T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1862115,
+   "uin": "98432",
+   "heading": "Arms Trade: Israel",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether he has made an estimate of the financial impact of the suspension of arms export licenses to Israel on British businesses.",
+   "dateTabled": "2025-12-09T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1862116,
+   "uin": "98433",
+   "heading": "Arms Trade: Israel",
+   "questionText": "To ask the Secretary of State for Business and Trade, for what reason the suspension of arms sales to Israel is not listed on his Department and Export Control Joint Unit's official guidance.",
+   "dateTabled": "2025-12-09T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1861906,
+   "uin": "97938",
+   "heading": "Roads: Safety",
+   "questionText": "To ask the Secretary of State for Transport, when she will publish the road safety strategy.",
+   "dateTabled": "2025-12-08T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1860597,
+   "uin": "97277",
+   "heading": "Business Rates: Tax Allowances",
+   "questionText": "To ask the Chancellor of the Exchequer, pursuant to the answer of 4 December to Question 95961 on Business Rates: Tax Allowances, if she will modify the Budget 2025: Retail, Hospitality and Leisure Factsheet, published on 28 November, to reflect that the ",
+   "dateTabled": "2025-12-04T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1966852,
+   "uin": "48237",
+   "heading": null,
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, with reference to the policy paper \"Delivering AI Growth Zones\", CP 1440, how much grant funding has been transferred to local authorities in the North East AI growth zone.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1966840,
+   "uin": "48225",
+   "heading": null,
+   "questionText": "To ask the Secretary of State for Health and Social Care, when she plans to respond to respond to letters of 11 September and 11 November from the hon.Member for Arundel and South Downs.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1966839,
+   "uin": "48224",
+   "heading": null,
+   "questionText": "To ask the Chancellor of the Exchequer, what meetings (a) he, (b) Treasury ministers and (c) Treasury officials have had with Nscale in the last year.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1966837,
+   "uin": "48222",
+   "heading": null,
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what meetings (a) he, (b) Ministers in his Department and (c) officials in his Department have had with Nscale in the last year.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1966820,
+   "uin": "48205",
+   "heading": null,
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, pursuant to the answer of 27 April 2026 to Question 128686, when he plans to provide further updates on Nscale's investment in the North East AI growth zone.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1964143,
+   "uin": "46717",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Chancellor of the Exchequer, when he plans to respond to the letter of 23 November 2026 from the hon. Member for Arundel and South Downs.",
+   "dateTabled": "2026-11-25T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1964142,
+   "uin": "46716",
+   "heading": "Companies: Corporate Governance",
+   "questionText": "To ask the Chancellor of the Exchequer, what he is doing to reduce the administrative workload of sustainability reporting on listed companies.",
+   "dateTabled": "2026-11-25T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1964141,
+   "uin": "46715",
+   "heading": "Companies: Corporate Governance",
+   "questionText": "To ask the Chancellor of the Exchequer, what discussions Ministers have had with representatives of the Financial Conduct Authority about the level of the administrative workload of sustainability reporting on listed companies.",
+   "dateTabled": "2026-11-25T00:00:00",
+   "answeringBodyName": "Treasury"
+  }
+ ],
+ "historyComplete": true
+}
