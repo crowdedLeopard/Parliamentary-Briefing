@@ -1,0 +1,1350 @@
+{
+ "id": 5120,
+ "fetchedOn": "2026-12-03",
+ "core": {
+  "id": 5120,
+  "nameListAs": "Adam, Shockat",
+  "nameDisplayAs": "Shockat Adam",
+  "nameFullTitle": "Shockat Adam MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 8,
+   "name": "Independent",
+   "abbreviation": "Ind",
+   "backgroundColour": "909090",
+   "foregroundColour": "FFFFFF",
+   "isLordsMainParty": false,
+   "isLordsSpiritualParty": false,
+   "governmentType": null,
+   "isIndependentParty": true
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Leicester South",
+   "membershipFromId": 4142,
+   "house": 1,
+   "membershipStartDate": "2024-07-04T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5120/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Leicester South",
+    "id": 4142,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Shockat Adam",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Independent",
+    "id": 8,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": []
+ },
+ "interests": [
+  {
+   "id": 12,
+   "name": "1. Employment and earnings",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 8550,
+     "interest": "Role, work or services: Director\r\nPayer: Alpha Eye Clinic LTD (Ophthalmology services), S11 The Atkins Building, lower Bond Street,  Hinckley LE10 1QU\r\nAdditional information: Any payments will be listed below.\r\n(Registered 31 July 2024)",
+     "createdWhen": "2026-07-22T13:11:17.2410534",
+     "lastAmendedWhen": "2024-08-16T15:02:41.9633333",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 8300,
+     "interest": "Role, work or services: Director\r\nPayer: Sask Optics Ltd (Chain of Optometry Practices), T03 The Atkins Building, Lower Bond Street, Hinckley, Leicestershire LE10 1QU\r\nAdditional information: I no longer receive a salary, but continue to dedicate one hour a week to overseeing the business\r\n(Registered 31 July 2024)",
+     "createdWhen": "2024-08-16T14:59:26.5",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 8304,
+     "interest": "Role, work or services: Director\r\nFrom: 4 July 2022.\r\nPayer: Shu Investments Ltd (Investment Company), S11 The Atkins Building, Lower Bond Street, Hinkley LE10 1QU\r\nAdditional information: Any payments will be listed below.\r\n(Registered 31 July 2024)",
+     "createdWhen": "2024-08-16T15:01:28.7333333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "3. Gifts, benefits and hospitality from UK sources",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 14235,
+     "interest": "Name of donor: Your Party\r\nAddress of donor: The Atrium 89-93 Fonthill Road London, N4 3 JH\r\nAmount of donation or nature and value if donation in kind: Two night's accommodation associated with being a guest speaker at Your Party conference Liverpool, value £324.80\r\nDate received: 30 November 2025\r\nDate accepted: 30 November 2025\r\nDonor status: registered party\r\n(Registered 29 December 2025)",
+     "createdWhen": "2026-01-06T10:53:38.28",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "4. Visits outside the UK",
+   "sortOrder": 2,
+   "interests": [
+    {
+     "id": 14236,
+     "interest": "Name of donor: Doha Forum\r\nAddress of donor: Ministry of Foreign Affairs, Almirqab Tower, West Bay, Doha Qatar\r\nEstimate of the probable value (or amount of any donation): Flights (£5019), accommodation (estimate £677) and food (estimate £147), value £5,843\r\nDestination of visit: Qatar (Doha)\r\nDates of visit: 5 December 2025 to 8 December 2025\r\nPurpose of visit: Participation in Doha Forum\r\n(Registered 29 December 2025)",
+     "createdWhen": "2026-01-06T10:53:38.28",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "6. Land and property portfolio with a value over £100,000 and where indicated, the portfolio provides a rental income of over £10,000 a year",
+   "sortOrder": 3,
+   "interests": [
+    {
+     "id": 8554,
+     "interest": "Type of land/property: Residential property (Flat)\r\nNumber of properties: 1\r\nLocation: London\r\nRental income: Yes\r\n(Registered 31 July 2024)",
+     "createdWhen": "2025-08-01T15:30:43.6451384",
+     "lastAmendedWhen": "2024-08-16T15:00:31.6766667",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 4,
+   "interests": [
+    {
+     "id": 8286,
+     "interest": "Trustee of Shu Discretionary Trust. This is an unpaid role.\r\n(Registered 30 July 2024)",
+     "createdWhen": "2024-08-16T15:04:03.5633333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 13381,
+     "interest": "Unpaid Director of Your Party UK Ltd, a private company limited by guarantee without share capital which was incorporated on 31 July 2025\r\nDate interest arose: 31 July 2025\r\n(Registered 15 September 2025)",
+     "createdWhen": "2025-10-08T13:15:30.02",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Shockat Adam is the Independent MP for <a href='/constituency/4142/overview'>Leicester South</a>, and has been an MP continually since 4 July 2024.",
+ "history": [
+  {
+   "id": 1964784,
+   "uin": "47034",
+   "heading": "Railways: Concessions",
+   "questionText": "To ask the Secretary of State for Transport, whether she is considering extending railcard discounts to 30 - 35 year olds.",
+   "dateTabled": "2026-11-26T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1958751,
+   "uin": "42230",
+   "heading": "Migrant Workers: Skilled Workers",
+   "questionText": "To ask the Secretary of State for the Home Department, with reference to page 40 of her Department's document entitled, A Fairer Pathway to Settlement (CP 1707), whether Skilled Worker visa holders who entered the route before 4 April 2024 in occupations ",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1954882,
+   "uin": "39400",
+   "heading": "Students: Loans",
+   "questionText": "To ask the Chancellor of the Exchequer, whether she has had discussions with the Secretary of State for Education on the potential merits of reviewing the proposed freeze on Plan 2 student loan repayment thresholds.",
+   "dateTabled": "2026-10-29T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1954880,
+   "uin": "39398",
+   "heading": "Graduates: Income Tax and Loans",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment she has made of the combined financial impact on graduates of freezing income tax thresholds and Plan 2 student loan repayment thresholds.",
+   "dateTabled": "2026-10-29T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1954879,
+   "uin": "39397",
+   "heading": "Students: Loans",
+   "questionText": "To ask the Secretary of State for Education, whether her Department has considered reforming interest rates on Plan 2 student loans to prevent outstanding balances increasing despite borrowers making regular repayments.",
+   "dateTabled": "2026-10-29T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1954878,
+   "uin": "39396",
+   "heading": "Students: Loans",
+   "questionText": "To ask the Secretary of State for Education, what assessment her Department has made of the potential impact of the proposed freeze on Plan 2 student loan repayment thresholds on graduates earning below £50,000 annually.",
+   "dateTabled": "2026-10-29T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1954877,
+   "uin": "39395",
+   "heading": "Students: Loans",
+   "questionText": "To ask the Secretary of State for Education, what assessment her Department has made of the equitability of changes to student loan repayment terms for borrowers who took out Plan 2 loans on the understanding that repayment thresholds would increase in li",
+   "dateTabled": "2026-10-29T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1928828,
+   "uin": "19596",
+   "heading": "Private Rented Housing: Students",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment his Department has made of the potential impact of the Renters' Rights Act, EPC Band C requirements and licensing on the supply of privately rented homes in unive",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1928829,
+   "uin": "19597",
+   "heading": "Private Rented Housing",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what steps his Department is taking to retain responsible landlords in the private rented sector.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1946474,
+   "uin": "32624",
+   "heading": "Rivers: Leicestershire",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the adequacy of the ecological status of the River Soar and its tributaries in Leicester and Leicestershire; what steps are being taken to ta",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1937660,
+   "uin": "26762",
+   "heading": "Paediatric Acute-onset Neuropsychiatric Syndrome and Paediatric Autoimmune Neuropsychiatric Disorders: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether she has had discussions with the devolved Governments on adopting a consistent UK-wide approach to the diagnosis and treatment of PANS and PANDAS.",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1937658,
+   "uin": "26760",
+   "heading": "Paediatric Acute-onset Neuropsychiatric Syndrome and Paediatric Autoimmune Neuropsychiatric Disorders: Research",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what research into the diagnosis, treatment and long-term outcomes of PANS and PANDAS her Department is currently supporting through the National Institute for Health and Care Research; and if she ",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1937657,
+   "uin": "26759",
+   "heading": "Paediatric Acute-onset Neuropsychiatric Syndrome and Paediatric Autoimmune Neuropsychiatric Disorders: Children",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department is taking to collect data on the number of children and young people affected by PANS and PANDAS in England.",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1937656,
+   "uin": "26758",
+   "heading": "Paediatric Acute-onset Neuropsychiatric Syndrome and Paediatric Autoimmune Neuropsychiatric Disorders: Training",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if her Department will develop an awareness and training package on PANS and PANDAS for frontline clinicians, developed in conjunction with clinicians, families and specialist bodies.",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1937655,
+   "uin": "26757",
+   "heading": "Paediatric Acute-onset Neuropsychiatric Syndrome and Paediatric Autoimmune Neuropsychiatric Disorders: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department will take to ensure that the forthcoming UK clinical guidelines on PANS and PANDAS are consistently disseminated and embedded across integrated care boards in England.",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1937654,
+   "uin": "26756",
+   "heading": "Paediatric Acute-onset Neuropsychiatric Syndrome and Paediatric Autoimmune Neuropsychiatric Disorders: Antibiotics",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the evidence on early treatment with antibiotics for suspected cases of PANS and PANDAS; and whether she will support the issuing of advice to GPs on pres",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1937653,
+   "uin": "26755",
+   "heading": "Paediatric Acute-onset Neuropsychiatric Syndrome and Paediatric Autoimmune Neuropsychiatric Disorders: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if the National Institute for Health and Care Excellence will commit to formally reviewing and adopting the UK clinical guidelines for Paediatric Acute-onset Neuropsychiatric Syndrome (PANS) and Pa",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1937659,
+   "uin": "26761",
+   "heading": "Pupils: Neurological Diseases",
+   "questionText": "To ask the Secretary of State for Education, what steps her Department is taking to ensure local authorities meet their duties under Section 19 of the Education Act 1996 in respect of children with PANS and PANDAS who are unable to attend school; and when",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1934154,
+   "uin": "23595",
+   "heading": "Personal Care Services: Apprentices",
+   "questionText": "To ask the Secretary of State for Work and Pensions, how the Youth Guarantee and apprenticeship reforms will support apprenticeships in labour-intensive service sectors such as hair and beauty.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1934153,
+   "uin": "23594",
+   "heading": "Personal Care Services: Apprentices",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what steps are being taken to help increase the number of apprenticeships in the hair and beauty sector.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1928823,
+   "uin": "19595",
+   "heading": "Landlords: Taxation",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment she has made of the potential impact of the supplantation of individual landlords by corporate investors on tax revenues.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1928821,
+   "uin": "19594",
+   "heading": "Landlords: Income Tax",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment her Department has made of the potential impact of the planned increase in Income Tax rates on rental income from April 2027 on the supply of privately rented housing.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1928843,
+   "uin": "19599",
+   "heading": "ADHD: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what recent discussions he has had with NHS England and other relevant bodies on improving ADHD services, including shared care arrangements, waiting times for assessment and access to post-diagnos",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1928839,
+   "uin": "19598",
+   "heading": "ADHD: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to improve national consistency in shared care arrangements for patients prescribed medication for ADHD; and whether he plans to introduce national (a) standards",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1934163,
+   "uin": "23598",
+   "heading": "General Practitioners",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether he plans to review the eligibility criteria of the GP reimbursement scheme during the 2026/27 financial year to allow for reimbursement of locum GP sessions.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1934162,
+   "uin": "23597",
+   "heading": "General Practitioners",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment his Department has made of the potential impact of restricting the GP reimbursement scheme to salaried GP contracts on smaller GP practices and practices in deprived areas that are ",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1934161,
+   "uin": "23596",
+   "heading": "General Practitioners",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment his Department has made of the potential merits of extending the £292 million practice-level GP reimbursement scheme to include sessions delivered by self-employed locum GPs, in add",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1934152,
+   "uin": "23593",
+   "heading": "Personal Care Services: VAT",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment he has made of the potential merits of a reduced rate of VAT on labour-intensive personal care services; and on its potential effect on employment, apprenticeships and tax revenues in the sector.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1928817,
+   "uin": "19593",
+   "heading": "University Hospitals of Leicester NHS Trust: Accident and Emergency Departments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to reduce accident and emergency waiting times at University Hospitals of Leicester NHS Trust.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1928815,
+   "uin": "19592",
+   "heading": "Accident and Emergency Departments: Standards",
+   "questionText": "To ask the Secretary of State for Health and Social Care, how many patients aged 60 and over waited 12 hours or more in accident and emergency departments in each of the last three years; and what assessment he has made of the effect of 12-hour waits on t",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1928812,
+   "uin": "19591",
+   "heading": "Hospitals: Standards",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to eradicate corridor care by the end of this Parliament, and whether he plans to publish a costed plan and timetable.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1936483,
+   "uin": "901110",
+   "heading": "Israeli Settlements",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what recent discussions he has had with his Israeli counterpart on halting the E1 West Bank Settlement Plan.",
+   "dateTabled": "2026-08-25T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1924432,
+   "uin": "16182",
+   "heading": "Autonomous Weapons",
+   "questionText": "To ask the Secretary of State for Defence, whether the Strategic Defence Review provides for the use of autonomous weapons systems capable of selecting and engaging targets without human intervention.",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1926622,
+   "uin": "17857",
+   "heading": "Local Housing Allowance: Leicester South",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what assessment he has made of the impact of levels of Local Housing Allowance on a) poverty b) homelessness among Universal Credit claimants in Leicester South.",
+   "dateTabled": "2026-07-10T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1926578,
+   "uin": "17856",
+   "heading": "Taxis: Facilities",
+   "questionText": "To ask the Secretary of State for Transport, what steps her Department is taking to encourage local authorities to provide appropriate waiting areas and toilet facilities for licensed taxi and private hire drivers.",
+   "dateTabled": "2026-07-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1926577,
+   "uin": "17855",
+   "heading": "Taxis: Fees and Charges",
+   "questionText": "To ask the Secretary of State for Transport, what assessment her Department has made of the potential impact of fare-setting practices by digital private hire operators on the financial sustainability of licensed private hire drivers.",
+   "dateTabled": "2026-07-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1926576,
+   "uin": "17854",
+   "heading": "Taxis: Conditions of Employment",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment his Department has made of whether the current legal framework on employment status adequately protects licensed private hire drivers working through digital platform operators.",
+   "dateTabled": "2026-07-10T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1924436,
+   "uin": "16184",
+   "heading": "Autonomous Weapons: International Cooperation",
+   "questionText": "To ask the Secretary of State for Defence, what his policy is on international efforts to regulate lethal autonomous weapons systems.",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1924434,
+   "uin": "16183",
+   "heading": "Autonomous Weapons",
+   "questionText": "To ask the Secretary of State for Defence, what steps his Department is taking to ensure meaningful human control is retained over decisions to use lethal force by weapons systems that incorporate artificial intelligence.",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1904882,
+   "uin": "804",
+   "heading": "Patients: Medical Devices",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what financial support and assistance is available to patients required to self fund essential medical equipment.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1907602,
+   "uin": "3080",
+   "heading": "Bipolar Disorder: Medical Treatments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether his Department has made an assessment of the potential merits of commissioning an expert clinical review into the use of the Zamar Protocol for patients with severe treatment-resistant bipo",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1921755,
+   "uin": "14068",
+   "heading": "Muscular Dystrophy: Medical Treatments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what funding his Department has allocated for emerging Duchenne muscular dystrophy treatments; and what plans he has to ensure that future therapies, including gene therapies and exon-skipping trea",
+   "dateTabled": "2026-06-29T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1920475,
+   "uin": "13318",
+   "heading": "Rare Diseases: Advice and Guidance Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what safeguards are in place to ensure that patients with complex, chronic or rare conditions are not disadvantaged by the requirement to use Advice and Guidance before referral.",
+   "dateTabled": "2026-06-25T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1920474,
+   "uin": "13317",
+   "heading": "Advice and Guidance Services: Out-patients",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment his Department has made of the potential impact of mandatory Advice and Guidance pathways on patients' access to hospital specialist care.",
+   "dateTabled": "2026-06-25T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1920472,
+   "uin": "13315",
+   "heading": "Physician and Anaesthesia Associate Professions Independent Review",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what progress he has made in implementing the recommendations of the independent review of Physician Associate and Anaesthesia Associate roles.",
+   "dateTabled": "2026-06-25T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1920471,
+   "uin": "13314",
+   "heading": "Physician Assistants: Standards",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to ensure clear national standards on the scope of practice and supervision of Physician Associates and Anaesthesia Associates.",
+   "dateTabled": "2026-06-25T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1919461,
+   "uin": "12561",
+   "heading": "Community Development: Post Offices",
+   "questionText": "To ask the Secretary of State for Business and Trade, what steps his Department is taking through the High Streets Strategy to support post offices as community hubs.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1919463,
+   "uin": "12563",
+   "heading": "Post Offices: Business Rates",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment her Department has made of the impact of the April 2026 business rates changes on (a) the post office network and (b) their ability to serve small communities.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1919462,
+   "uin": "12562",
+   "heading": "Post Offices: Business Rates",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment her Department has made of the potential merits of dedicated business rates relief for post offices, in the same way as the further relief provided for pubs.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1918841,
+   "uin": "12011",
+   "heading": "Care Workers: Immigration Controls",
+   "questionText": "To ask the Secretary of State for the Home Department, what transitional arrangements are in place for dependants of care workers who were already lawfully resident in the UK with their sponsoring partner before the changes to the dependant rules took eff",
+   "dateTabled": "2026-06-22T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1918840,
+   "uin": "12010",
+   "heading": "Care Workers: Immigration Controls",
+   "questionText": "To ask the Secretary of State for the Home Department, if she will consider an exemption for dependants of care workers who were lawfully resident in the UK with their sponsoring partner before dependant rule changes came into force.",
+   "dateTabled": "2026-06-22T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1918838,
+   "uin": "12008",
+   "heading": "Care Workers: Immigration Controls",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment her Department has made of the potential impact of changes to dependant rules for care workers on family unity for those settled in the UK.",
+   "dateTabled": "2026-06-22T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1918839,
+   "uin": "12009",
+   "heading": "Care Workers: Immigration Controls",
+   "questionText": "To ask the Secretary of State for the Home Department, how many applications by dependants of care workers under SOC 6135 have been (a) received and (b) refused since changes to dependant rules were introduced.",
+   "dateTabled": "2026-06-22T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1904881,
+   "uin": "803",
+   "heading": "Mast Cell Activation Syndrome: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what guidance is provided to NHS Trusts on the diagnosis and management of Mast Cell Activation Syndrome in the absence of traditional allergy markers.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1920473,
+   "uin": "13316",
+   "heading": "Health Professions: Standards",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the potential impact of General Medical Council fitness-to-practise investigations on the wellbeing of doctors, and what steps are being taken to ensure those process",
+   "dateTabled": "2026-06-25T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1917500,
+   "uin": "10969",
+   "heading": "Social Media: Safety",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what discussions her Department has had with social media platforms on demonetising accounts that repeatedly breach platform standards on harmful content.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1917499,
+   "uin": "10968",
+   "heading": "Internet: Safety",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what powers under the Online Safety Act 2023 she has used to address the financial incentives that reward harmful online content, and whether the Government plans to strengthen those po",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1917498,
+   "uin": "10967",
+   "heading": "Social Media: Radicalism",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what consideration she has given to the potential merits of restricting or removing monetisation for accounts that repeatedly promote extremist content, harassment, misogyny or misinfor",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1917491,
+   "uin": "10960",
+   "heading": "Animal Welfare",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps the Department takes to monitor and enforce compliance with disqualification orders for animal ownership.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1917490,
+   "uin": "10959",
+   "heading": "Animal Welfare",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many disqualification orders preventing the ownership or keeping of animals were made by the courts under the Animal Welfare Act 2006 in each of the last three years.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1917497,
+   "uin": "10966",
+   "heading": "Social Media: Radicalism",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what assessment her Department has made of the potential role of social media monetisation and advertising revenue in incentivising the creation and spread of extremist, misogynistic an",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1917492,
+   "uin": "10961",
+   "heading": "Animal Welfare",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how rescue centres, breeders and veterinary practices can verify whether a prospective owner is subject to a disqualification order.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1917489,
+   "uin": "10958",
+   "heading": "Animal Welfare: Convictions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether the Department has made an assessment of the potential merits of establishing a public register of individuals convicted of animal cruelty offences.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1917496,
+   "uin": "10965",
+   "heading": "Genetically Modified Organisms",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking to ensure full traceability of precision-bred organisms across the food and farming supply chain.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1917495,
+   "uin": "10964",
+   "heading": "Genetically Modified Organisms: Plants",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether the Government plans to introduce mandatory labelling of precision-bred (gene-edited) foods.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1917494,
+   "uin": "10963",
+   "heading": "Genetically Modified Organisms: Plants",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential implications for her Department's policies of the High Court's ruling on the Genetic Technology (Precision Breeding) Regulations 2025.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1912566,
+   "uin": "7044",
+   "heading": "British Transport Police: East Midlands",
+   "questionText": "To ask the Secretary of State for Transport, whether she has made an assessment of the potential impact of a decrease in funding on the operational capacity of the British Transport Police in the East Midlands.",
+   "dateTabled": "2026-06-04T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1912564,
+   "uin": "7042",
+   "heading": "Railways: Safety",
+   "questionText": "To ask the Secretary of State for Transport, what oversight mechanism exists to ensure that (a) East Midlands Railway and (b) other rail operators respond adequately to repeated safety concerns raised by staff.",
+   "dateTabled": "2026-06-04T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1912563,
+   "uin": "7041",
+   "heading": "Railway Stations: Security",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the effectiveness of (a) Amulet and (b) other private security contractors in railway stations.",
+   "dateTabled": "2026-06-04T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1912565,
+   "uin": "7043",
+   "heading": "Transport: Safety",
+   "questionText": "To ask the Secretary of State for Transport, what mechanisms are in place for transport staff to report safety concerns anonymously without fear of disciplinary action.",
+   "dateTabled": "2026-06-04T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1912561,
+   "uin": "7039",
+   "heading": "British Transport Police: Leicester",
+   "questionText": "To ask the Secretary of State for Transport, what recent discussions she has had with the British Transport Police on response times to incidents in Leicester and surrounding areas.",
+   "dateTabled": "2026-06-04T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1912562,
+   "uin": "7040",
+   "heading": "British Transport Police: Emergency Calls",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of trends in the levels of delays caused by current emergency call protocols requiring transport staff to contact the British Transport Police before 999 services.",
+   "dateTabled": "2026-06-04T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1912560,
+   "uin": "7038",
+   "heading": "Leicester Station: Safety",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of safety levels at Leicester railway station.",
+   "dateTabled": "2026-06-04T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1910041,
+   "uin": "4996",
+   "heading": "Central Africa: Ebola",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether she has made an assessment of the potential merits of the creation of a UN coordinator role to lead regional responses to the Ebola outbreak in central Africa.",
+   "dateTabled": "2026-05-29T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1910040,
+   "uin": "4995",
+   "heading": "Democratic Republic of the Congo: Ebola",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps her Department is taking to help ensure that healthcare workers in the Democratic Republic of the Congo are continuously safeguarded from the Ebola outbreak.",
+   "dateTabled": "2026-05-29T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1910039,
+   "uin": "4994",
+   "heading": "Democratic Republic of the Congo: Ebola",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what diplomatic steps she is taking with international partners to engage conflict parties in the eastern Democratic Republic of the Congo to improve humanitarian access to a",
+   "dateTabled": "2026-05-29T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1910038,
+   "uin": "4993",
+   "heading": "Democratic Republic of the Congo: Ebola",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps her Department is taking to pre-emptively position humanitarian support for countries bordering the Democratic Republic of the Congo if the current Ebola outbreak ",
+   "dateTabled": "2026-05-29T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1910037,
+   "uin": "4992",
+   "heading": "Democratic Republic of the Congo: Ebola",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what diplomatic steps her Department is taking to help ensure safe and unrestricted humanitarian access in areas of the Democratic Republic of the Congo affected by the Ebola",
+   "dateTabled": "2026-05-29T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1904878,
+   "uin": "800",
+   "heading": "Postural Tachycardia Syndrome: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what support is available for patients with Postural Orthostatic Tachycardia Syndrome awaiting specialist assessment, including access to interim treatments and prescribed medical compression garme",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1904880,
+   "uin": "802",
+   "heading": "ME/CFS: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the adequacy of regional provision of services for patients with Myalgic Encephalomyelitis/Chronic Fatigue Syndrome; and what steps he is taking to increase the avail",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1908686,
+   "uin": "3920",
+   "heading": "Teachers: Career Development",
+   "questionText": "To ask the Secretary of State for Education, whether her Department is taking steps to restore public access to the Multiverse online professional development materials for teachers, archived by the Department in 2011, including the research contributions",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1905906,
+   "uin": "1585",
+   "heading": "Israeli Settlements",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the potential impact of Israeli settlement expansion on the viability of a two-state solution.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905905,
+   "uin": "1584",
+   "heading": "Israeli Settlements: Sanctions",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether the government has considered introducing trade sanctions in response to Israeli settlement expansion in the Occupied Palestinian Territories.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905904,
+   "uin": "1583",
+   "heading": "Israeli Settlements: Violence",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the role of Israeli state authorities in facilitating settler violence in the occupied West Bank.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905903,
+   "uin": "1582",
+   "heading": "Israeli Settlements",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether she is taking steps to oppose the expansion of Israeli settlements in the occupied West Bank.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905902,
+   "uin": "1581",
+   "heading": "Israeli Settlements\r\n",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the potential implications of the E1 settlement project on Palestinian territorial contiguity and self-determination.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1904883,
+   "uin": "805",
+   "heading": "Ehlers-Danlos Syndrome",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps he is taking to improve training and awareness among healthcare professionals of complex multi system conditions such as hEDS and associated comorbidities.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1904877,
+   "uin": "799",
+   "heading": "Craniocervical Instability: Diagnosis",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what provision exists within the NHS for diagnostic investigations, including upright and dynamic MRI, for suspected craniocervical instability; and whether he plans to expand access to that provis",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1904876,
+   "uin": "798",
+   "heading": "Musculoskeletal Disorders: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps he is taking to ensure access to specialist multidisciplinary teams for patients with complex connective tissue disorders, including those with suspected craniocervical instability.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1904875,
+   "uin": "797",
+   "heading": "Ehlers-Danlos Syndrome: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what recent assessment he has made of the adequacy of NHS care pathways for patients with hypermobile Ehlers-Danlos Syndrome and associated co-morbidities.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1904879,
+   "uin": "801",
+   "heading": "Medical Treatments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if his Department will review funding and prescribing guidance for medical compression garments for conditions other than lipoedema, including Postural Orthostatic Tachycardia Syndrome.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1906531,
+   "uin": "2179",
+   "heading": "Sodium Valproate",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if he will make an assessment of the potential merits of appointing a (a) senior team and (b) tsar to support people affected by sodium valproate.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1905915,
+   "uin": "1594",
+   "heading": "Gaza: Death",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the potential impact of damage to civilian infrastructure in Gaza on numbers of indirect deaths.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905913,
+   "uin": "1592",
+   "heading": "Gaza: Water",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what representations she has made to her Israeli counterpart on restrictions on humanitarian supplies required to restore water infrastructure in Gaza.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905912,
+   "uin": "1591",
+   "heading": "Gaza: Temperature and Water",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the potential impact of extreme heat and lack of clean water on children in Gaza.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905911,
+   "uin": "1590",
+   "heading": "Gaza: Diseases",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of trends in the level of waterborne and skin diseases in displacement camps in Gaza.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905910,
+   "uin": "1589",
+   "heading": "Gaza: Sanitation and Water",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps she is taking to ensure the entry of water filtration systems and sanitation equipment into Gaza.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905909,
+   "uin": "1588",
+   "heading": "Gaza: Sanitation and Water",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of reports that more than 84% of Gaza’s water and sanitation infrastructure has been destroyed.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905908,
+   "uin": "1587",
+   "heading": "Gaza: Humanitarian Situation",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the potential impact of the destruction of water and sanitation infrastructure on the humanitarian situation in Gaza.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905900,
+   "uin": "1579",
+   "heading": "Israeli Settlements: Sanctions",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether she plans to introduce further sanctions against Israeli settlers involved in violence and illegal settlement expansion in the Occupied Palestinian Territories.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905896,
+   "uin": "1575",
+   "heading": "Israel: Capital Punishment",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether she plans to consider preventative sanctions in response to the passage of the Israeli death penalty bill.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905894,
+   "uin": "1573",
+   "heading": "Israel: Capital Punishment",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether she has considered using powers under the Global Human Rights Sanctions Regulations 2020 in relation to Israeli lawmakers connected to the death penalty bill.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905892,
+   "uin": "1571",
+   "heading": "Israel: Capital Punishment",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether she has made an assessment of the potential implications for her policies of the recommendations of the International Centre of Justice for Palestinians on sanctions ",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905899,
+   "uin": "1578",
+   "heading": "Palestine: Capital Punishment",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps whe is taking to oppose the use of the death penalty against Palestinians by Israel.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905897,
+   "uin": "1576",
+   "heading": "Israel: Capital Punishment",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the potential implications of the Israeli death penalty bill for the right to life of Palestinians in the Occupied Palestinian Territories.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1905893,
+   "uin": "1572",
+   "heading": "Palestine: Capital Punishment",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the potential impact of the Death Penalty for Terrorists Law on Palestinians.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1900910,
+   "uin": "128137",
+   "heading": "Shivat Zion",
+   "questionText": "To ask the Secretary of State for the Home Department, if her Department will take steps to ensure that Aliyah Day in May 2026 does not host the Israeli group Shivat Zion.",
+   "dateTabled": "2026-04-17T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1900887,
+   "uin": "128116",
+   "heading": "Psychiatric Hospitals: Autism and Learning Disability",
+   "questionText": "To ask the Secretary of State for Health and Social Care, pursuant to the answers of 3 and 7 July 2025 to questions 62380 and 62381, what figures his Department used as the 31 March 2024 baselines to measure progress on reducing the number of adults (i) w",
+   "dateTabled": "2026-04-17T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1903446,
+   "uin": "908893",
+   "heading": "First Time Buyers: Taxation",
+   "questionText": "To ask the Chancellor of the Exchequer, what steps she is taking through the tax system to support first time homebuyers.",
+   "dateTabled": "2026-04-22T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1880407,
+   "uin": "112386",
+   "heading": "Civil Servants: Workplace Pensions",
+   "questionText": "To ask the Minister for the Cabinet Office, what contract penalty clauses relating to delivery failures were included in the Civil Service Pension Scheme administration contract.",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1880395,
+   "uin": "112384",
+   "heading": "Civil Servants: Workplace Pensions",
+   "questionText": "To ask the Minister for the Cabinet Office, if he will set out the assurances his Department received from Capita on being able to meet their obligations under the contract to administer the Civil Service Pension Scheme prior to the contract being awarded",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1902528,
+   "uin": "129436",
+   "heading": "West Bank: Schools",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what diplomatic steps she is taking in response to the attack by Israeli settlers on Al-Mughayyir Boys School in the occupied West Bank on 21st April 2026.",
+   "dateTabled": "2026-04-22T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1895742,
+   "uin": "124237",
+   "heading": "NHS: Palantir",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether he has made recent assessment concerning NHS contracts awarded to Palantir.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1899024,
+   "uin": "126855",
+   "heading": "County Courts: Standards",
+   "questionText": "To ask the Secretary of State for Justice, whether his Department collects data on document handling errors or lost filings in County Court civil cases.",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1899023,
+   "uin": "126854",
+   "heading": "County Courts",
+   "questionText": "To ask the Secretary of State for Justice, whether his Department holds data on the outstanding caseload in the County Court in England and Wales.",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1895744,
+   "uin": "124239",
+   "heading": "Electric Vehicles: Charging Points",
+   "questionText": "To ask the Secretary of State for Transport, will the Government provide guidance to local authorities on permitting cross-pavement EV charging for residents.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1895743,
+   "uin": "124238",
+   "heading": "Electric Vehicles: Charging Points",
+   "questionText": "To ask the Secretary of State for Transport, what is the Government doing to ensure residents without off-street parking can access domestic-rate electric vehicle charging.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1895745,
+   "uin": "124240",
+   "heading": "Electric Vehicles: Charging Points",
+   "questionText": "To ask the Secretary of State for Transport, what funding is available to support local authorities in providing EV charging for residents without off-street parking.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1895748,
+   "uin": "124241",
+   "heading": "Electric Vehicles: Charging Points",
+   "questionText": "To ask the Secretary of State for Transport, how the Government plans to ensure cross-pavement EV charging solutions remain sustainable and avoid unnecessary costs in the event that properties change ownership.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1895749,
+   "uin": "124242",
+   "heading": "Electric Vehicles: Charging Points",
+   "questionText": "To ask the Chancellor of the Exchequer, if the Government reduce VAT on public electric vehicle charging to match the domestic rate.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1881359,
+   "uin": "113182",
+   "heading": "Immigration",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment her Department has made of the potential impact of recommendations in the Windrush Lessons Learned Review on its Earned Settlement proposals.",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1881357,
+   "uin": "113180",
+   "heading": "Immigration: Women",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment has her Department made of the potential impact of the earned settlement model on Black migrant women who face (a) labour market exclusion due to abuse, (b) caring responsibilities, (d",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1880280,
+   "uin": "112324",
+   "heading": "Police: Biometrics",
+   "questionText": "To ask the Secretary of State for the Home Department, if she will publish the risk assessments carried out on the use of facial recognition technology by Palantir Technologies in policing, especially on privacy and discrimination issues.",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1880279,
+   "uin": "112323",
+   "heading": "Biometrics",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps have been taken to ensure (a) transparency and (b) community accountability in trials of facial recognition technology involving Palantir in (i) Leicester and (ii) the UK.",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1880277,
+   "uin": "112321",
+   "heading": "Home Office: Palantir",
+   "questionText": "To ask the Secretary of State for the Home Department, whether her Department carried out a Public Sector Equality Duty assessment before signing a contract with Palantir.",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1880289,
+   "uin": "112329",
+   "heading": "Defence: Procurement",
+   "questionText": "To ask the Secretary of State for Defence, whether his Department has considered the potential implications of awarding contracts to companies reportedly providing technological support to military operations that are alleged to violate international huma",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1880287,
+   "uin": "112327",
+   "heading": "Palantir: Contracts",
+   "questionText": "To ask the Secretary of State for Defence, what steps his Department has taken to ensure that no UK public funds awarded to Palantir Technologies are used to support activities connected to violations of international law.",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1880294,
+   "uin": "112334",
+   "heading": "Police: Biometrics",
+   "questionText": "To ask the Secretary of State for the Home Department, whether any UK police forces have used Palantir software in conjunction with live or retrospective facial recognition systems since January 2020.",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1880290,
+   "uin": "112330",
+   "heading": "Home Office: Contracts",
+   "questionText": "To ask the Secretary of State for the Home Department, whether her Department has considered the potential implications of awarding contracts to companies reportedly providing technological support to military operations that are alleged to violate intern",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1880293,
+   "uin": "112333",
+   "heading": "Home Office: Palantir",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment her Department has made of the compatibility of Palantir Technologies’ contracts with UK government ethical procurement guidelines, in light of the company’s reported operational links",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1876150,
+   "uin": "109325",
+   "heading": "Pharmacy: Business Rates",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the potential merits of extending Business Rates reimbursements to Community Pharmacies.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1876146,
+   "uin": "109324",
+   "heading": "Pharmacy",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his department is taking to ensure community pharmacies are involved in formal policy discussions affecting the pharmacy sector.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1875113,
+   "uin": "108393",
+   "heading": "Palestine: Self-determination of States",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment her Department has made of the potential impact of the Board of Peace on Palestinian self determination and statehood.",
+   "dateTabled": "2026-01-26T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1873131,
+   "uin": "907374",
+   "heading": "West Bank: Israeli Settlements",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what discussions she has had with the government of Israel on its approval of the E1 settlement plan in occupied East Jerusalem.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1863666,
+   "uin": "99579",
+   "heading": "Diseases: Malnutrition",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the potential merits of a national clinical lead for disease related malnutrition within his Department.",
+   "dateTabled": "2025-12-12T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1859983,
+   "uin": "97009",
+   "heading": "Ophthalmic Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 25 November 2025 to Question 92292, what assessment his Department has made of the potential impact of the requirement for pre-visit notifications on the uptake of free ey",
+   "dateTabled": "2025-12-03T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1863670,
+   "uin": "99583",
+   "heading": "Diseases: Malnutrition",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to ensure people at risk of disease-related malnutrition are supported through the (a) implementation of the 10 Year Health Plan and (b) provision of neighbourho",
+   "dateTabled": "2025-12-12T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1863669,
+   "uin": "99582",
+   "heading": "Diseases: Malnutrition",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to ensure equitable regional access to malnutrition screening and support for disease-related malnutrition.",
+   "dateTabled": "2025-12-12T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1863667,
+   "uin": "99580",
+   "heading": "Diseases: Malnutrition",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to ensure that people at risk of disease-related malnutrition are identified early through screening tools in primary and community care.",
+   "dateTabled": "2025-12-12T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1863673,
+   "uin": "99585",
+   "heading": "Malnutrition",
+   "questionText": "To ask the Secretary of State for Health and Social Care, when his Department expects to publish new national hydration and nutrition guidance, further to the review conducted by NHS England’s Nursing Directorate; and if he will publish the findings of th",
+   "dateTabled": "2025-12-12T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1863671,
+   "uin": "99584",
+   "heading": "Malnutrition",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to update NHS England’s Guidance - Commissioning Excellent Nutrition and Hydration 2015-2018, including consultation that has taken place with stakeholders worki",
+   "dateTabled": "2025-12-12T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1859979,
+   "uin": "97006",
+   "heading": "Independent Review into Civil Unrest in Leicester",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, for what reason the independent review into civil unrest in Leicester in 2022 has not yet been published.",
+   "dateTabled": "2025-12-03T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1859978,
+   "uin": "97005",
+   "heading": "Independent Review into Civil Unrest in Leicester",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, when his Department will publish the findings from the independent review into civil unrest in Leicester in 2022, commissioned in 2023.",
+   "dateTabled": "2025-12-03T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1967417,
+   "uin": "48873",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department has made an assessment of the potential impact of digital monitoring on Royal Mail delivery staff; and what discussions his Department has had with the Infor",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  }
+ ],
+ "historyComplete": true
+}

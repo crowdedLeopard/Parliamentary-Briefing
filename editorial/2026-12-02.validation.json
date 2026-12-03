@@ -1,0 +1,290 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 421,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "Microsoft probe meets data-centre backlash",
+   "now": "Data centre planning faces cross-party scrutiny",
+   "reason": "The data centre debate and related planning, power and committee business form the dominant theme. The replacement is more neutral."
+  },
+  {
+   "where": "summary",
+   "was": "new questions also probed the DWP-LinkedIn partnership and vendor lock-in in public-sector software contracts",
+   "now": "questions tabled on 2 December probed the DWP-LinkedIn partnership, while written answers addressed vendor lock-in in public-sector software contracts",
+   "reason": "The vendor lock-in questions were tabled on 24 November and answered on 2 December, rather than newly tabled on 2 December."
+  },
+  {
+   "where": "very_important[0].who; very_important[3].who; debates[0].who; debates[1].who; debates[3].who",
+   "was": "Party labels attached to Stephanie Peacock, Martin McCluskey, the Prime Minister, Anneliese Dodds and Kate Dearden",
+   "now": "Names and supported roles retained without those party labels",
+   "reason": "The supplied records do not explicitly give these individuals' party affiliations."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "launched on 14 May 2026",
+   "now": "Collins referred to the CMA's decision of 14 May 2026 to open the investigation",
+   "reason": "The date appears in the question as the date of the decision to open the investigation. The answer confirms its ongoing status."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "The government will engage with the CMA, monitor progress and assess any policy implications.",
+   "now": "The government will engage with the CMA where appropriate, monitor progress and assess whether the findings have implications for relevant policies.",
+   "reason": "Restores the qualifications in the minister's answer."
+  },
+  {
+   "where": "very_important[1].title",
+   "was": "Microsoft outage cited as proof of weak digital resilience",
+   "now": "Collins links Microsoft outage to digital resilience",
+   "reason": "The evidence establishes Collins's argument, not independent proof of the underlying assessment."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "the proposed Longmarsh campus, which covers nearly 2,000 hectares",
+   "now": "the Longmarsh data centre and linked solar farm, describing the proposal as nearly 2,000 hectares",
+   "reason": "The proposal includes a linked solar farm. Attribution is necessary because another extract gives a conflicting area."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "the green-belt presumption in the draft NPS does not apply",
+   "now": "the draft NPS's presumption in favour of granting consent for data centres does not apply to green-belt land",
+   "reason": "The original wording could imply that green-belt protection is disapplied, reversing the minister's meaning."
+  },
+  {
+   "where": "very_important[2].why",
+   "was": "Local and national opposition to large data centre projects is growing.",
+   "now": "The debate combined calls for moratoriums with support for data centre investment and questions about planning safeguards.",
+   "reason": "The evidence supports the range of positions expressed, but not a measured trend in opposition."
+  },
+  {
+   "where": "very_important[3].date; very_important[5].date; questions[5].date; questions[7].date; questions[8].date; questions[9].date; questions[10].date; other[0].date",
+   "was": "Dates ranging from 10 to 30 November 2026",
+   "now": "2026-12-02",
+   "reason": "Uses the answer date consistently for items reporting written answers. The earlier tabling dates remain in the evidence links."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "The minister said such power is only for exceptionally strategic projects and will be time-limited and tightly controlled.",
+   "now": "The minister said temporary behind-the-meter generation may be available only for exceptionally strategic projects where other measures cannot secure capacity, with tight controls and mitigation conditions. He did not specify a maximum duration.",
+   "reason": "Restores the conditions and makes clear that the answer did not settle whether 15 years qualifies as temporary."
+  },
+  {
+   "where": "very_important[4].body",
+   "was": "the procurement advice behind the DWP-LinkedIn partnership announced on 15 June 2026",
+   "now": "whether procurement advice was obtained for the partnership described in DWP's press release of 15 June 2026",
+   "reason": "The question asks whether advice was obtained; it does not establish that advice existed. The supplied date is the press release's publication date."
+  },
+  {
+   "where": "very_important[5].body",
+   "was": "Ministers said such alternatives are widely available",
+   "now": "Peacock said such alternatives are widely available",
+   "reason": "Stephanie Peacock answered all three cited questions."
+  },
+  {
+   "where": "debates[0].body; debates[0].why",
+   "was": "the UK's G20 presidency; International AI governance commitments",
+   "now": "the UK's G20 presidency in 2027; proposed guardrails and the aim of a global compact in November 2027",
+   "reason": "The Prime Minister described the following year's presidency, an initial discussion and a hoped-for compact, not agreed international commitments."
+  },
+  {
+   "where": "debates[1].where; coverage[3]",
+   "was": "Lib Dem opposition day",
+   "now": "UK-EU Co-operation and Income Tax debate",
+   "reason": "The extracts support the debate title and Liberal Democrat motion, but do not explicitly establish the formal opposition-day designation."
+  },
+  {
+   "where": "debates[2].body",
+   "was": "the 2025 digital inclusion action plan, which has helped over 1m people get online",
+   "now": "Foxcroft said government work since the 2025 digital inclusion action plan had helped more than 1 million people get online",
+   "reason": "Preserves attribution and the minister's description of government work since publication, rather than asserting an independently verified effect of the plan alone."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "contract and negligence law apply",
+   "now": "existing frameworks, including contract and negligence, can provide routes of redress",
+   "reason": "The answer is conditional and does not establish liability in every case."
+  },
+  {
+   "where": "questions[1].body",
+   "was": "A Director of AI leads the GovAI Unit.",
+   "now": "A recently appointed Director of AI for the Civil Service will lead the GovAI Unit.",
+   "reason": "Matches the title and prospective wording in answer 45813."
+  },
+  {
+   "where": "questions[1].why",
+   "was": "the central AI buying budget",
+   "now": "GovAI funding and leadership",
+   "reason": "The allocations support access to tools, in-house capabilities and transformation, rather than being described solely as a buying budget."
+  },
+  {
+   "where": "questions[2].why",
+   "was": "pressure to direct public AI spending towards UK-owned firms",
+   "now": "questions about domestic AI industry growth, SME participation and intellectual property",
+   "reason": "The questions do not establish an ownership test for British firms or a decision to redirect spending."
+  },
+  {
+   "where": "questions[3].body",
+   "was": "Following his call for a moratorium in the debate, Burgon asks DSIT",
+   "now": "Alongside his call for a moratorium in the debate, Burgon asks the Department for Business, Innovation, Science and Trade",
+   "reason": "Question 49042 is addressed to BIST, not DSIT. The evidence does not establish the order of the debate and tabling."
+  },
+  {
+   "where": "questions[4].body",
+   "was": "a Vulnerability Management Service scanning 6,000 bodies",
+   "now": "a Vulnerability Management Service continuously scanning the websites of 6,000 UK public sector bodies",
+   "reason": "The answer specifies websites, not all systems or activities of those bodies."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "The answer said the June conduct requirements cover ranking, publisher controls and data portability",
+   "now": "The answer said the June conduct requirements cover fair ranking, publisher controls and data portability, rather than Google's advertising policies",
+   "reason": "Restores the distinction central to the question about automated advertising decisions."
+  },
+  {
+   "where": "questions[8].body",
+   "was": "developers must seek permission unless an exception applies",
+   "now": "AI developers must seek permission to use copyright-protected works unless an exception applies",
+   "reason": "Specifies the subject and scope of the legal statement."
+  },
+  {
+   "where": "questions[9].body",
+   "was": "The EU-UK Digital Partnership will launch in the new year",
+   "now": "The EU-UK Digital Partnership is intended to launch in the new year; its final scope and arrangements remain to be agreed",
+   "reason": "The answer states an intention, not a confirmed launch."
+  },
+  {
+   "where": "questions[10].who; member_notes.4253",
+   "was": "Seema Malhotra (Lab)",
+   "now": "Seema Malhotra (Lab/Co-op)",
+   "reason": "Uses the fuller affiliation in her member profile."
+  },
+  {
+   "where": "questions[10].body",
+   "was": "says details of the procurement timetable and privacy role will follow",
+   "now": "says further details of the forthcoming procurement process will be set out in due course; neither answer provides a timetable or details of privacy's role",
+   "reason": "The identical answers do not specifically promise either of the requested details."
+  },
+  {
+   "where": "questions[11].body",
+   "was": "whether Arondite and Doubleword, named in the MoD's 2 December press release, will be used",
+   "now": "whether either Arondite or Doubleword, named in the question with reference to the MoD's 2 December press release, will be used",
+   "reason": "Question 49185 asks about either company. The supplied evidence contains the question, not the press release itself."
+  },
+  {
+   "where": "questions[12].title; questions[12].body; today[1].why",
+   "was": "Parliament's own IT failures and cyber attacks; recent IT failures and cyber incidents",
+   "now": "A question seeking details of any parliamentary power, cyber or IT incidents, with no answer supplied; no specific IT topic is given in the oral questions listing",
+   "reason": "An unanswered question does not confirm that incidents occurred or that they will be discussed at oral questions."
+  },
+  {
+   "where": "committees[1].title; committees[1].who; committees[1].body",
+   "was": "New inquiry; Commons select committee",
+   "now": "Inquiry terms of reference; committee not identified in the supplied publication record",
+   "reason": "The record gives the title, publication type and date, but not the committee, House or launch date."
+  },
+  {
+   "where": "other[0].body",
+   "was": "Teachers' Pension portal errors",
+   "now": "Teachers' Pension Scheme record, payment and portal access problems",
+   "reason": "Collins's question concerns portal access; Green's questions concern records, payments and administration after the transfer to TCS."
+  },
+  {
+   "where": "today[3].lead",
+   "was": "Government",
+   "now": "Lead not listed",
+   "reason": "The supplied business listing does not identify a lead or sponsor."
+  },
+  {
+   "where": "very_important[0].why; very_important[1].why; very_important[5].why; debates[1].why; debates[2].why; debates[3].why; debates[4].why; debates[5].why; questions[0].why; questions[4].why; questions[5].why; questions[7].why; questions[8].why; questions[11].why; questions[12].why; questions[13].why; committees[0].why; committees[1].why; other[0].why; other[2].why; other[3].why; other[4].why; today[0].why; today[2].why; today[3].why; today[4].why; today[5].why",
+   "was": "Predictions about future questioning, wider policy trends, supplier opportunities, procurement requirements or regulatory effects",
+   "now": "Descriptions of the questions, answers, proposals or scheduled business actually recorded",
+   "reason": "The evidence supports the parliamentary activity, not the additional forecasts or inferred commercial and policy outcomes."
+  },
+  {
+   "where": "member_notes",
+   "was": "Question totals and topic counts without a stated time window, with some shortened topic labels",
+   "now": "Counts explicitly limited to the profiles' past-year records, using the full relevant topic categories",
+   "reason": "The evidence is not a lifetime record, and categories such as cloud, data centres and compute must not be reduced to cloud alone."
+  },
+  {
+   "where": "member_notes.4493",
+   "was": "Cloud and data centres appear to be his main technology interest.",
+   "now": "The record includes two questions on data protection and privacy and two on cloud, data centres and compute.",
+   "reason": "The two categories are tied, and the limited question history does not establish an overall specialism."
+  },
+  {
+   "where": "member_notes.4918",
+   "was": "data centres appear to be her main technology concern",
+   "now": "cloud, data centres and compute is the largest topic category in that record",
+   "reason": "Restricts the conclusion to the supplied question history."
+  },
+  {
+   "where": "member_notes.1796",
+   "was": "an arrangement that ended in January 2026",
+   "now": "the profile records the consultancy interest as having ceased on 30 January 2026",
+   "reason": "Uses the precise date and describes what the registered-interest evidence establishes."
+  },
+  {
+   "where": "member_notes.5343",
+   "was": "its Economic Security sub-committee",
+   "now": "the Business, Innovation, Science and Trade Sub-Committee on Economic Security, Arms and Export Controls",
+   "reason": "Restores the full committee remit."
+  },
+  {
+   "where": "member_notes.5447",
+   "was": "Green spokesperson for business, innovation, science and technology, and was elected in 2026",
+   "now": "Green spokesperson for Business, Innovation, Science and Trade and has served as an MP since February 2026",
+   "reason": "Corrects the portfolio and describes the membership start date actually supplied."
+  }
+ ],
+ "removed": [
+  {
+   "where": "questions[2].where: UIN 49060",
+   "reason": "This question concerns Defence Investment Unit finance for defence and dual-use technology companies, not the AI procurement programme described in this item."
+  },
+  {
+   "where": "questions[13].why: assertion about the application of Ofcom powers to particular company-owned services",
+   "reason": "The supplied questions do not establish the coverage of particular services."
+  },
+  {
+   "where": "member_notes.5201: leading parliamentary voice assessment",
+   "reason": "The profile gives her role and question history, not a comparative assessment of parliamentary leadership on competition or resilience."
+  },
+  {
+   "where": "member_notes.4785: most persistent questioner assessment",
+   "reason": "A single member's profile cannot support that comparison, particularly the narrower claim about government AI spending."
+  },
+  {
+   "where": "member_notes.5344: occasional rather than central interest assessment",
+   "reason": "The profile's counts do not establish the relative importance of technology in his overall work."
+  },
+  {
+   "where": "member_notes.5193: domestic AI industry and procurement focus assessment",
+   "reason": "The profile's broad topic categories do not establish this narrower focus."
+  },
+  {
+   "where": "member_notes.4131: broad engagement rather than specialisation assessment",
+   "reason": "The profile does not establish whether he specialises."
+  },
+  {
+   "where": "member_notes.5112: moderate engagement assessment",
+   "reason": "The profile supplies counts but no benchmark supporting this characterisation."
+  },
+  {
+   "where": "member_notes.5089; member_notes.4519: technology interest mainly through defence",
+   "reason": "Their defence roles are supported, but the profiles do not establish that their technology interests mainly arise through that brief."
+  },
+  {
+   "where": "member_notes.4613: inferred interest in digital and EU matters",
+   "reason": "Retains the supported shadow role without inferring personal policy interests from it."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 75,
+  "issues": []
+ }
+}

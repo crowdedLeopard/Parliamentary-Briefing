@@ -1,0 +1,817 @@
+{
+ "id": 4623,
+ "fetchedOn": "2026-12-03",
+ "core": {
+  "id": 4623,
+  "nameListAs": "Antoniazzi, Tonia",
+  "nameDisplayAs": "Tonia Antoniazzi",
+  "nameFullTitle": "Tonia Antoniazzi MP",
+  "nameAddressAs": "Tonia Antoniazzi",
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "F",
+  "latestHouseMembership": {
+   "membershipFrom": "Gower",
+   "membershipFromId": 4512,
+   "house": 1,
+   "membershipStartDate": "2017-06-08T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4623/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Gower",
+    "id": 4512,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Gower",
+    "id": 3499,
+    "startDate": "2017-06-08T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 2 times",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2017-06-08T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Tonia Antoniazzi",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Opposition Whip (Commons)",
+    "id": 10,
+    "startDate": "2022-10-31T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Whips Office (Commons)",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Northern Ireland)",
+    "id": 969,
+    "startDate": "2021-12-04T00:00:00",
+    "endDate": "2023-09-05T00:00:00",
+    "additionalInfo": "Northern Ireland Office",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/northern-ireland-office"
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2017-06-08T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Welsh Affairs Committee",
+    "id": 162,
+    "startDate": "2024-01-22T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Welsh Affairs Committee",
+    "id": 162,
+    "startDate": "2020-03-02T00:00:00",
+    "endDate": "2022-06-27T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Welsh Affairs Committee",
+    "id": 162,
+    "startDate": "2017-10-16T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Women and Equalities Committee",
+    "id": 328,
+    "startDate": "2017-11-20T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Petitions Committee",
+    "id": 326,
+    "startDate": "2020-06-08T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Select Committee on the Armed Forces Bill (2021)",
+    "id": 509,
+    "startDate": "2021-02-25T00:00:00",
+    "endDate": "2021-04-14T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Select Committee on the Armed Forces Bill (2021)",
+    "id": 509,
+    "startDate": "2021-02-22T00:00:00",
+    "endDate": "2021-02-22T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Commercial Rent (Coronavirus) Bill",
+    "id": 561,
+    "startDate": "2021-12-01T00:00:00",
+    "endDate": "2021-12-02T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Finance (No.2) Bill",
+    "id": 564,
+    "startDate": "2021-12-08T00:00:00",
+    "endDate": "2021-12-12T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Business, Innovation, Science and Trade Committee",
+    "id": 365,
+    "startDate": "2022-01-05T00:00:00",
+    "endDate": "2022-11-29T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Welsh Grand Committee",
+    "id": 575,
+    "startDate": "2022-01-18T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Pension Schemes (Conversion of Guaranteed Minimum Pensions) Bill",
+    "id": 584,
+    "startDate": "2022-01-26T00:00:00",
+    "endDate": "2022-02-02T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Employment (Allocation of Tips) Bill",
+    "id": 615,
+    "startDate": "2022-09-07T00:00:00",
+    "endDate": "2022-10-12T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Procedure Committee",
+    "id": 126,
+    "startDate": "2023-01-16T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Veterans Advisory and Pensions Committees Bill",
+    "id": 659,
+    "startDate": "2023-03-08T00:00:00",
+    "endDate": "2023-03-15T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Victims and Prisoners Bill",
+    "id": 674,
+    "startDate": "2023-06-14T00:00:00",
+    "endDate": "2023-07-11T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Finance Bill",
+    "id": 691,
+    "startDate": "2024-01-10T00:00:00",
+    "endDate": "2024-01-16T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Commonwealth Parliamentary Association and International Committee of the Red Cross (Status) Bill",
+    "id": 708,
+    "startDate": "2024-02-28T00:00:00",
+    "endDate": "2024-03-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "British Citizenship (Northern Ireland) Bill",
+    "id": 716,
+    "startDate": "2024-03-20T00:00:00",
+    "endDate": "2024-04-17T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Pensions (Special Rules for End of Life) Bill",
+    "id": 718,
+    "startDate": "2024-04-17T00:00:00",
+    "endDate": "2024-04-24T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Community and Suspended Sentences (Notification of Details) Bill",
+    "id": 729,
+    "startDate": "2024-05-08T00:00:00",
+    "endDate": "2024-05-15T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Finance (No.2) Bill",
+    "id": 733,
+    "startDate": "2024-05-15T00:00:00",
+    "endDate": "2024-05-21T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Northern Ireland Affairs Committee",
+    "id": 120,
+    "startDate": "2024-09-09T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Chair",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liaison Committee (Commons)",
+    "id": 103,
+    "startDate": "2024-12-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liaison Sub-Committee on Core Tasks of Select Committees",
+    "id": 841,
+    "startDate": "2026-10-20T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 4,
+   "name": "3. Gifts, benefits and hospitality from UK sources",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 12913,
+     "interest": "Name of donor: LTA Operations Limited\r\nAddress of donor: The National Tennis Centre, 100 Priory Lane, Roehampton, London SW15 5JQ\r\nAmount of donation or nature and value if donation in kind: Tickets to Wimbledon, value £540\r\nDate received: 10 July 2025 to 10 July 2025\r\nDate accepted: 10 July 2025\r\nDonor status: company, registration 07475460\r\n(Registered 16 July 2025; updated 10 June 2026)",
+     "createdWhen": "2026-06-16T08:57:44.1133333",
+     "lastAmendedWhen": "2025-08-05T09:51:11.3866667",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 13877,
+     "interest": "Name of donor: UK Hospitality Industries\r\nAddress of donor: 6th Floor 10 Bloomsbury Way, London, England, WC1A 2SL\r\nAmount of donation or nature and value if donation in kind: The Restaurant Association Gala Dinner and Awards, value £307.80\r\nDate received: 3 November 2025\r\nDate accepted: 3 November 2025\r\nDonor status: company, registration 11114077\r\n(Registered 14 November 2025)",
+     "createdWhen": "2025-11-18T10:10:16.8066667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 13944,
+     "interest": "Name of donor: Rugby Football Union\r\nAddress of donor: Rugby House, Twickenham Stadium,  200 Whitton Road, Twickenham  TW2 7BA\r\nAmount of donation or nature and value if donation in kind: Rugby ticket England v New Zealand and hospitality, value £369.60\r\nDate received: 15 November 2025\r\nDate accepted: 15 November 2025\r\nDonor status: company, registration IP27981R\r\n(Registered 24 November 2025)",
+     "createdWhen": "2025-12-02T09:18:26.1",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 14922,
+     "interest": "Name of donor: Welsh Rugby Union\r\nAddress of donor: Principality Stadium, Westgate Street, Cardiff CF10 1NS\r\nAmount of donation or nature and value if donation in kind: two tickets with hospitality at the Wales -v- Italy rugby match, value £403.20\r\nDate received: 14 March 2026 to 14 March 2026\r\nDate accepted: 14 March 2026\r\nDonor status: company, registration 3419514\r\n(Registered 31 March 2026)",
+     "createdWhen": "2026-04-14T09:26:38.34",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 15187,
+     "interest": "Name of donor: Rugby Football Union\r\nAddress of donor: Rugby House, Twickenham Stadium, 200 Whitton Road, Twickenham TW2 7BA\r\nAmount of donation or nature and value if donation in kind: Two tickets & hospitality to Red Roses v Wales match, value £246\r\nDate received: 25 April 2026\r\nDate accepted: 25 April 2026\r\nDonor status: company, registration IP27981R\r\n(Registered 7 May 2026)",
+     "createdWhen": "2026-05-19T09:45:15.27",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 16537,
+     "interest": "Name of donor: LTA Operations Limited\r\nAddress of donor: The National Tennis Centre 100 Priory Lane, Roehampton, London SW15 5JQ\r\nAmount of donation or nature and value if donation in kind: Tickets and hospitality for two people, value £720\r\nDate received: 14 June 2026 to 14 June 2026\r\nDate accepted: 14 June 2026\r\nDonor status: company, registration 07475460\r\n(Registered 21 July 2026; updated 5 August 2026)",
+     "createdWhen": "2026-08-18T09:11:33.93",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "4. Visits outside the UK",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 14264,
+     "interest": "Name of donor: Boston College\r\nAddress of donor: 140 Commonwealth Avenue, Chesnut Hill, MA 02467\r\nEstimate of the probable value (or amount of any donation): Flights, accommodation and meals, value £1,723.06\r\nDestination of visit: United States (Boston)\r\nDates of visit: 11 December 2025 to 17 December 2025\r\nPurpose of visit: Visit relating to my role as Chair of Northern Ireland Affairs Committee\r\n(Registered 5 January 2026)",
+     "createdWhen": "2026-01-06T10:53:49.5533333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 2,
+   "interests": [
+    {
+     "id": 5958,
+     "interest": "Director of the board of Scarlets Regional Ltd. This is an unpaid role.\r\nDate interest arose: 15 May 2024\r\n(Registered 9 July 2024)",
+     "createdWhen": "2024-08-16T15:04:03.5633333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 12751,
+     "interest": "Vice-chair of the British Irish Parliamentary Assembly. This is an unpaid role.\r\nDate interest arose: 24 January 2025\r\n(Registered 8 August 2025)",
+     "createdWhen": "2025-09-02T11:00:58.1233333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Tonia Antoniazzi is the Labour MP for <a href='/constituency/4512/overview'>Gower</a>, and has been an MP continually since 8 June 2017.",
+ "history": [
+  {
+   "id": 1963813,
+   "uin": "45844",
+   "heading": "House of Commons Commission: Windsor Framework",
+   "questionText": "To ask the hon. Member for Blaenau Gwent and Rhymney, representing the House of Commons Commission, if the Commission will make an estimate of the amount the House has spent on the preparation of (a) legal advice and (b) other policy papers relating to th",
+   "dateTabled": "2026-11-24T00:00:00",
+   "answeringBodyName": "House of Commons Commission"
+  },
+  {
+   "id": 1963815,
+   "uin": "45845",
+   "heading": "Block Grant",
+   "questionText": "To ask the Chancellor of the Exchequer, which of the devolved Administrations have completed their review of the Block Grant Transparency document following the Autumn Budget 2026.",
+   "dateTabled": "2026-11-24T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1951881,
+   "uin": "37144",
+   "heading": "Hospitality Industry and Tourism: Republic of Ireland",
+   "questionText": "To ask the Chancellor of the Exchequer, pursuant to the Answer of 20 October 2026 to Question 35191 on Hospitality Industry and Tourism: Republic of Ireland, when he last met his Irish counterpart to discuss the impact of the Irish VAT rate on the tourism",
+   "dateTabled": "2026-10-21T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1951879,
+   "uin": "37142",
+   "heading": "Immigration: Republic of Ireland",
+   "questionText": "To ask the Secretary of State for the Home Department, how many people who were returned to Ireland by Immigration Enforcement subsequently returned to the UK (a) once and (b) on multiple occasions in each year since 2020.",
+   "dateTabled": "2026-10-21T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1949797,
+   "uin": "35442",
+   "heading": "Winter Fuel Payment",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what assessment he has made of the eligibility of households that rely on heating oil as their primary source of home heating for support through the Winter Fuel Payment.",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1949798,
+   "uin": "35443",
+   "heading": "Fuel Oil: Rural Areas",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what steps her Department is taking to protect rural households that rely on heating oil to heat their homes from supply disruptions and price volatility.",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1949545,
+   "uin": "35190",
+   "heading": "Aviation: Northern Ireland",
+   "questionText": "To ask the Chancellor of the Exchequer, if he will make an assessment of the potential merits of negotiating a Memorandum of Understanding with the Irish government to remove taxation on air travel between Northern Ireland and the Republic of Ireland.",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1949547,
+   "uin": "35192",
+   "heading": "Aviation: Northern Ireland",
+   "questionText": "To ask the Secretary of State for Northern Ireland, if he will take steps to ensure that the taxation of air travel between Northern Ireland and the Republic of Ireland is included on agenda of the next meeting between the Prime Minister and the Taoiseach",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Northern Ireland Office"
+  },
+  {
+   "id": 1949546,
+   "uin": "35191",
+   "heading": "Hospitality Industry and Tourism: Republic of Ireland",
+   "questionText": "To ask the Chancellor of the Exchequer, whether he has had recent discussions with his Irish counterpart on introduction of a 9% VAT rate on the tourism and hospitality sectors in the Republic of Ireland; and if he will ask his Irish counterpart to publis",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1942205,
+   "uin": "29474",
+   "heading": "British Industrial Competitiveness Scheme: Northern Ireland",
+   "questionText": "To ask the Chancellor of the Exchequer, with reference to the Answer of 27 April 2026 to Question 128318 on Public Expenditure, how much funding he plans to provide to the Northern Ireland Executive for comparable support available through the British Ind",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1942202,
+   "uin": "29473",
+   "heading": "Independent Commission for Reconciliation and Information Recovery: Expenditure",
+   "questionText": "To ask the Secretary of State for Northern Ireland, how much (a) Departmental Expenditure Limit and (b) Annually Managed Expenditure funding has been spent by the Independent Commission for Reconciliation and Information Recovery in each financial year si",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Northern Ireland Office"
+  },
+  {
+   "id": 1939288,
+   "uin": "28003",
+   "heading": "Domestic Abuse: Courts",
+   "questionText": "To ask the Secretary of State for Justice, what progress has been made on expanding Specialist Domestic Abuse Courts, as recommended by the Independent Sentencing Review.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1938262,
+   "uin": "27268",
+   "heading": "Asylum: Sponsorship",
+   "questionText": "To ask the Secretary of State for the Home Department, what her planned timetable is for publishing the eligibility requirements for the new named sponsorship routes.",
+   "dateTabled": "2026-09-04T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1938025,
+   "uin": "26964",
+   "heading": "Business Rates: Northern Ireland",
+   "questionText": "To ask the Chancellor of the Exchequer, what the value is of the Barnett consequential arising for the Northern Ireland Executive from the additional 20% business rates relief for pubs, clubs and live music venues announced on 23 July 2026.",
+   "dateTabled": "2026-09-03T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1926963,
+   "uin": "18085",
+   "heading": "Data Centres: Water Supply",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what assessment she has made of the potential impact of the development of AI data centres on local energy and water resources.",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1926961,
+   "uin": "18084",
+   "heading": "Data Centres: Environment Protection",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what assessment she has made of the potential impact of AI data centres on the environment.",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1921685,
+   "uin": "13899",
+   "heading": "Plastics",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if her Department will make an assessment of the potential merits of introducing a ban on the import and sale of plastic flying rings.",
+   "dateTabled": "2026-06-29T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1921684,
+   "uin": "13898",
+   "heading": "Plastics: Seals",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has made an assessment of the potential impact of plastic flying rings on seal populations.",
+   "dateTabled": "2026-06-29T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1915318,
+   "uin": "9140",
+   "heading": "Charities: Women",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps she is taking to ensure that charities for women and girls have updated their charitable purposes in line with the Supreme Court ruling in the case of For Women Scotland v The Scottish",
+   "dateTabled": "2026-06-11T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1911859,
+   "uin": "6472",
+   "heading": "Cameroon: Politics and Government",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what her Department's policy is on the status of Southern Cameroon following the 2009 African Commission ruling in Gunme v Cameroon.",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1911858,
+   "uin": "6471",
+   "heading": "Cameroon: UN Charter",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment her Department has made of the potential implications for her policies of the absence of a registered Treaty of Union between the Republic of Cameroon and the",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1911862,
+   "uin": "6473",
+   "heading": "Asylum: Cameroon",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the potential impact of the legal status of Southern Cameroons on the number of asylum applications from that region since 2021.",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1906332,
+   "uin": "2022",
+   "heading": "Asylum: Northern Ireland",
+   "questionText": "To ask the Secretary of State for the Home Department, how many asylum claimants there are in Northern Ireland for which the latest data is available.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1906558,
+   "uin": "2206",
+   "heading": "Asylum: Northern Ireland",
+   "questionText": "To ask the Secretary of State for Northern Ireland, what assessment he has made of the potential implications for his policies of trends in the number of asylum seekers in Northern Ireland.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Northern Ireland Office"
+  },
+  {
+   "id": 1906331,
+   "uin": "2021",
+   "heading": "Asylum: Belfast",
+   "questionText": "To ask the Secretary of State for the Home Department, how many people made asylum applications at Drumkeen House in Belfast in each of the last three years.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1896912,
+   "uin": "124896",
+   "heading": "Dental Health: Antibiotics",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the potential merits of advising prophylactic antibiotics for those at risk of endocarditis from basic dental examinations.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1891951,
+   "uin": "121429",
+   "heading": "Liquefied Petroleum Gas",
+   "questionText": "To ask the Secretary of State for Work and Pensions, whether users of LPG can access the £53 million emergency support package for vulnerable households.",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1882789,
+   "uin": "114054",
+   "heading": "Alcoholic Drinks: Marketing",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment his Department has made of the potential implications for its policies of the Portman Group’s report entitled Protecting Consumers and Supporting Producers: Regulatory Report 2025, ",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1880770,
+   "uin": "112764",
+   "heading": "Public Expenditure: Northern Ireland",
+   "questionText": "To ask the Chancellor of the Exchequer, pursuant to the Answer of 4 February 2026 to Question 118047, which section of the most recent Block Grant Transparency publication details the Barnett consequentials allocated to the Northern Ireland Executive foll",
+   "dateTabled": "2026-02-11T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1879113,
+   "uin": "111184",
+   "heading": "Places of Worship Renewal Fund: Wales",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, pursuant to the Answer of 3 February 2026 to Question 109187 and Question 109186 on Religious Buildings: Wales, what additional funding was agreed with the Treasury to support the Places of Worsh",
+   "dateTabled": "2026-02-05T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1878737,
+   "uin": "110846",
+   "heading": "Police Service of Northern Ireland: Expenditure",
+   "questionText": "To ask the Secretary of State for Northern Ireland, what estimate he has made of UK Government funding allocated to the PSNI as Additional Security Funding in each financial year since 2011.",
+   "dateTabled": "2026-02-04T00:00:00",
+   "answeringBodyName": "Northern Ireland Office"
+  },
+  {
+   "id": 1878740,
+   "uin": "110848",
+   "heading": "Public Expenditure: Northern Ireland",
+   "questionText": "To ask the Chancellor of the Exchequer, what estimate she has made of the Barnett consequentials allocated to the Northern Ireland Executive from the £750,000 uplift provided in 2019 for an increase in officer numbers to 20,000 in England and Wales.",
+   "dateTabled": "2026-02-04T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1878738,
+   "uin": "110847",
+   "heading": "Public Expenditure: Northern Ireland",
+   "questionText": "To ask the Chancellor of the Exchequer, what estimate she has made of the Barnett consequentials allocated to the Northern Ireland Executive following increases in police funding to PCCs in England and Wales in each year since 2020.",
+   "dateTabled": "2026-02-04T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1877433,
+   "uin": "110038",
+   "heading": "Afghanistan: Women",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the potential implications for her policies of the Taliban's decision to permanently ban women and girls from education.",
+   "dateTabled": "2026-02-02T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1876132,
+   "uin": "109187",
+   "heading": "Religious Buildings: Wales",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps she is taking to secure adequate funding opportunities for places of worship in Wales.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1876120,
+   "uin": "109186",
+   "heading": "Religious Buildings: Wales",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, if she will make an assessment of the potential impact of recently announced changes to capital funding for places of worship on places of worship in Wales.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1875206,
+   "uin": "108270",
+   "heading": "Ecology: National Security",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions she has had with the Secretary of State for Defence on the National Security Assessment on Global Ecosystems, published on 20 January 2026.",
+   "dateTabled": "2026-01-26T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1875200,
+   "uin": "108269",
+   "heading": "Ecology: National Security",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will make an assessment of the potential implications for her department's policies of the National Security Assessment on Global Ecosystems, published 20th January 2026.",
+   "dateTabled": "2026-01-26T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1967568,
+   "uin": "48724",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Transport, what steps she is taking to ensure the Driver and Vehicle Standards Agency updates its GOV.UK practical test portal so that 16-year-old Personal Independence Payment recipients can view and book test slots onli",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1966392,
+   "uin": "48677",
+   "heading": "",
+   "questionText": "To ask the Minister for Women and Equalities, what discussions her Department has had with the Minister for Women and Equalities on the drafting of the proposed Conversion Practices Bill.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1966391,
+   "uin": "48676",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what discussions her Department has had with the Minister for Women and Equalities, on the drafting of the proposed Conversion Practices Bill.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1966390,
+   "uin": "48675",
+   "heading": "",
+   "questionText": "To ask the Attorney General, what discussions her Department has had with the Minister for Women and Equalities on the drafting of the proposed Conversion Practices Bill.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Attorney General's Office"
+  },
+  {
+   "id": 1966096,
+   "uin": "47835",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps have been taken since the publication of the June 2026 Patient Safety Investigation Report into the WellBN clinic in Brighton to (a) identify whether patient harm extended beyond the 78 ",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1966188,
+   "uin": "47828",
+   "heading": "",
+   "questionText": "To ask the Chancellor of the Exchequer, pursuant to the Answer of 27 November 2026 to Question 45845 on Block Grant, what responses have been received so far from each devolved Government.",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1963821,
+   "uin": "45848",
+   "heading": "Conversion Therapy",
+   "questionText": "To ask the Minister for Women and Equalities, what discussions her Department has had with the Attorney General's Office on the drafting of the proposed Conversion Practices Bill.",
+   "dateTabled": "2026-11-24T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1963819,
+   "uin": "45847",
+   "heading": "Conversion Therapy",
+   "questionText": "To ask the Minister for Women and Equalities, what recent discussions she has had with the Ministry for Justice on the drafting of the proposed Conversion Practices Bill.",
+   "dateTabled": "2026-11-24T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  }
+ ],
+ "historyComplete": true
+}

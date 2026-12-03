@@ -1,0 +1,924 @@
+{
+ "id": 5163,
+ "fetchedOn": "2026-12-03",
+ "core": {
+  "id": 5163,
+  "nameListAs": "Prinsley, Dr Peter",
+  "nameDisplayAs": "Dr Peter Prinsley",
+  "nameFullTitle": "Dr Peter Prinsley MP",
+  "nameAddressAs": "Dr Peter Prinsley",
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Bury St Edmunds and Stowmarket",
+   "membershipFromId": 3961,
+   "house": 1,
+   "membershipStartDate": "2024-07-04T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5163/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Bury St Edmunds and Stowmarket",
+    "id": 3961,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Dr Peter Prinsley",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Home Affairs Committee",
+    "id": 83,
+    "startDate": "2025-10-27T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Health Bill",
+    "id": 839,
+    "startDate": "2026-06-11T00:00:00",
+    "endDate": "2026-07-16T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Infants, Parents and Carers Bill",
+    "id": 852,
+    "startDate": "2026-10-14T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Highways (Financing) Bill",
+    "id": 854,
+    "startDate": "2026-10-22T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 12,
+   "name": "1. Employment and earnings",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 6315,
+     "interest": "Role, work or services: NHS consultant surgeon\r\nPayer: James Paget University Hospital, Great Yarmouth NR31 6LA\r\n(Registered 24 July 2024)",
+     "createdWhen": "2024-09-11T10:37:39.9607467",
+     "lastAmendedWhen": "2024-08-16T14:56:44.22",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 6322,
+     "interest": "Role, work or services: private medical practice\r\nPayer: Peter Prinsley private medical practice, Spire Hospital Old Watton Road, Norwich NR4 7TD\r\n(Registered 24 July 2024)",
+     "createdWhen": "2024-08-16T14:57:08.53",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 6943,
+     "interest": "Role, work or services: medical reports\r\nFrom: 17 July 2024.\r\nPayer: Premex Services (medical report agent), n/a\r\n(Registered 25 July 2024)",
+     "createdWhen": "2024-08-16T15:04:03.5633333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 7105,
+     "interest": "Role, work or services: medical practice\r\nFrom: 19 July 2024.\r\nPayer: Premex (medical report agent), n/a\r\n(Registered 25 July 2024)",
+     "createdWhen": "2024-08-16T15:04:03.5633333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 6941,
+     "interest": "Role, work or services: private medical practice\r\nFrom: 16 July 2024.\r\nPayer: Private patient payments, [private]\r\n(Registered 25 July 2024)",
+     "createdWhen": "2024-09-11T10:46:02.6952981",
+     "lastAmendedWhen": "2024-08-16T14:57:08.53",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "6. Land and property portfolio with a value over £100,000 and where indicated, the portfolio provides a rental income of over £10,000 a year",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 6329,
+     "interest": "Type of land/property: Residential property (flat)\r\nNumber of properties: 4\r\nLocation: London and Norwich\r\nOwnership details: co-owned with family member\r\nRental income: Yes\r\n(Registered 25 July 2024)",
+     "createdWhen": "2025-08-01T14:17:56.9738398",
+     "lastAmendedWhen": "2025-08-01T14:17:37.0733735",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Dr Peter Prinsley is the Labour MP for <a href='/constituency/3961/overview'>Bury St Edmunds and Stowmarket</a>, and has been an MP continually since 4 July 2024.",
+ "history": [
+  {
+   "id": 1956173,
+   "uin": "40498",
+   "heading": "Post-mortems",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department is taking to support the expansion of post-mortem CT services.",
+   "dateTabled": "2026-11-03T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1958257,
+   "uin": "41819",
+   "heading": "Domestic Abuse: Men",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the adequacy of funding and availability of specialist support services for male victims of domestic abuse, including coercive and controlling behaviour; and what steps",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1960484,
+   "uin": "43614",
+   "heading": "Mental Health Services: Finance",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her department is taking to promote transparency and accountability for investment in Mental Health Services; and if she will make a statement.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1960483,
+   "uin": "43613",
+   "heading": "Mental Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment her department has made on the potential impact of capacity pressures within NHS Mental Health Services on a) the prevalence of workforce burnout and b) moral injury among Clinician",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1960481,
+   "uin": "43611",
+   "heading": "Mental Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment her department has made of the potential impact of Mental Health inpatient capacity on a) clinical decision making in NHS mental health services; and b) what monitoring her departme",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1960480,
+   "uin": "43610",
+   "heading": "Psychiatric Patients: East of England",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment her department has made of the effectiveness of the use of Out of Area Placements for Mental Health patients who reside in a) the East of England; and b) the County of Suffolk; and ",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1960347,
+   "uin": "43477",
+   "heading": "Health Services: Weather",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps she has taken to mitigate the impact of winter pressures on elective treatment.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1960345,
+   "uin": "43475",
+   "heading": "Musculoskeletal Disorders: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, for what reason musculoskeletal conditions are not included in national health frameworks, such as Modern Services Frameworks and the Neighbourhood Health frameworks.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1960381,
+   "uin": "43511",
+   "heading": "Surgery: Training",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment was made before the decision to terminate funding for the Joint Committee on Surgical Training (JCST) Interface Fellowships.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1960346,
+   "uin": "43476",
+   "heading": "Health Services: Waiting Lists",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether she has made an assessment of trends in variations to improvements to waiting lists, such as the Trauma and Orthopaedic waiting list.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1960344,
+   "uin": "43474",
+   "heading": "Health Services: Waiting Lists",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether the NHS is on track for elective waiting lists reaching interim targets in 2027 as per the Medium Term Planning Framework.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1956043,
+   "uin": "40368",
+   "heading": "Refugees: Visas",
+   "questionText": "To ask the Secretary of State for the Home Department, if she will make an assessment of the potential merits of offering refugees under the proposed Refugee Work and Study Route a visa curtailment period of minimum six months, with respect to refugees wh",
+   "dateTabled": "2026-11-03T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1956042,
+   "uin": "40367",
+   "heading": "Refugees: Visas",
+   "questionText": "To ask the Secretary of State for the Home Department, what protections will be given to refugees under the proposed Refugee Work and Study Route who end or pause their studies, are at risk of dismissal, are at risk of redundancy or must leave their jobs ",
+   "dateTabled": "2026-11-03T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1957724,
+   "uin": "41342",
+   "heading": "Fires",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department is taking to ensure that farmers and land managers are involved and consulted in the development of England’s first Wildfire Action Plan.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1957986,
+   "uin": "41604",
+   "heading": "Refugees",
+   "questionText": "To ask the Secretary of State for the Home Department, what estimate she has made of the number of individuals with Refugee Status who will be moved to Core Protection status following the Earned Settlement Statement.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1956171,
+   "uin": "40496",
+   "heading": "Cancer: Diagnosis",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what recent assessment she has made of the adequacy of diagnostic capacity within cancer services; and what steps her Department is taking to address workforce shortages in radiology and pathology ",
+   "dateTabled": "2026-11-03T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1957612,
+   "uin": "41230",
+   "heading": "Audiology",
+   "questionText": "To ask the Secretary of State for Health and Social Care, which minister in her Department has lead responsibility for audiology services in England.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1957610,
+   "uin": "41228",
+   "heading": "Audiology: Children",
+   "questionText": "To ask the Secretary of State for Health and Social Care, when she plans to publish the Government’s response to the Kingdon review of children’s hearing services, published on 10 November 2025; and whether that response will include a timetable for imple",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1958595,
+   "uin": "902000",
+   "heading": "Women: Peers",
+   "questionText": "To ask the Minister for Women and Equalities, whether she has had discussions with Cabinet colleagues on increasing female representation in the House of Lords.",
+   "dateTabled": "2026-11-04T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1953156,
+   "uin": "37944",
+   "heading": "Hunting: Regulation",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when the Department plans to publish the consultation on proposals to prohibit trail-hunting in England and Wales.",
+   "dateTabled": "2026-10-26T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1954420,
+   "uin": "39031",
+   "heading": "Doctors: Training",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what discussions her Department has had with NHS England and the Academy of Medical Royal Colleges on establishing a successor to the Medical Training Initiative; and what steps she is taking to en",
+   "dateTabled": "2026-10-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1953155,
+   "uin": "37943",
+   "heading": "Chemicals and Poisons: Sales",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether his department has considered introducing or strengthening age restrictions on the sale and use of hazardous chemicals and poisons for amateur purposes and what measures are in",
+   "dateTabled": "2026-10-26T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1949624,
+   "uin": "35269",
+   "heading": "Health Services: Information",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether information standards in force under section 250 of the Health and Social Care Act 2012 will be (a) replaced by mandatory information standards made under the amended framework introduced b",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1951600,
+   "uin": "36864",
+   "heading": "Internet: Harassment",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the adequacy of regulations aimed at tackling abusive content towards LGBTQ+ people online; and whether she plans to introduce further measures to help in",
+   "dateTabled": "2026-10-21T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1948950,
+   "uin": "34737",
+   "heading": "Solar Power: Business Premises",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what steps she is taking to encourage the retrofitting of solar photovoltaic panels on existing commercial and industrial rooftops; what financial incentives are available to businesses to su",
+   "dateTabled": "2026-10-14T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1949791,
+   "uin": "35436",
+   "heading": "Asylum",
+   "questionText": "To ask the Secretary of State for the Home Department, with reference to the bespoke refugee work and study route, whether she plans to allow refugees to switch onto this route prior to the expiry of their 30-month protection grant.",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1945346,
+   "uin": "31454",
+   "heading": "Sustainable Farming Incentive",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department will publish advance notice of opening dates and times for future Sustainable Farming Incentive application windows; and what assessment she has made of the impa",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1946426,
+   "uin": "32646",
+   "heading": "Health Professions: Suicide",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department is taking to improve the accuracy and granularity of data on suicide among healthcare workers; and if she will convene relevant bodies to consider linking data from the Of",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1928909,
+   "uin": "19617",
+   "heading": "Police: Unmanned Air Systems",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps her department is taking to support police forces to develop drone-as-first-responder programmes, including through funding, shared operational standards and the evaluation and expansion of",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1928908,
+   "uin": "19616",
+   "heading": "Police: Unmanned Air Systems",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of how Beyond Visual Line of Sight (BVLOS) drone operations could improve police response times, operational efficiency, and public safety.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1928903,
+   "uin": "19615",
+   "heading": "Police: Rural Areas",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the value of drone technology in supporting police forces to prevent and investigate rural crime.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1928900,
+   "uin": "19614",
+   "heading": "Roads: Accidents",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the operational benefits of using drones to provide police officers with real time aerial intelligence when responding to road traffic collisions, searches for criminal",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1928898,
+   "uin": "19613",
+   "heading": "Police: Rural Areas",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the potential for drone technology to improve police response times and public safety in rural and geographically dispersed communities.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1928949,
+   "uin": "19618",
+   "heading": "Police: Unmanned Air Systems",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps her department is taking to support police forces to develop drone-as-first-responder programmes, including through funding, shared operational standards and the evaluation and expansion of",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1934095,
+   "uin": "23701",
+   "heading": "Domestic Abuse: Victim Support Schemes",
+   "questionText": "To ask the Secretary of State for the Home Department, how does procurement within the Home Office’s current funding opportunity, entitled 'Violence against women and girls advocacy support fund', align with the Government's commitment to specialist by-an",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1937664,
+   "uin": "26785",
+   "heading": "Audiology: Waiting Lists",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether she plans to reinstate the Referral to Treatment (RTT) waiting time data for audiology services.",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1934189,
+   "uin": "23706",
+   "heading": "Osteopathy",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential impact of the General Osteopathic Council’s proposed increase in registration fees on self-employed osteopaths and recruitment & retention within the p",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1934173,
+   "uin": "23705",
+   "heading": "International Fund for Israeli-Palestinian Peace",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what progress his Department has made on implementing the International Fund for Israeli-Palestinian Peace; and what steps his Department is taking to support Israeli and Pal",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1934190,
+   "uin": "23707",
+   "heading": "Armed Forces: Patient Choice Schemes",
+   "questionText": "To ask the Secretary of State for Defence, whether his Department has policy papers, impact assessments or other documents setting out (a) the original policy aims, (b) the anticipated merits, risks or cost savings and (c) the operational reasons for not ",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1934096,
+   "uin": "23702",
+   "heading": "Domestic Abuse: Victim Support Schemes",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps will be taken to ensure continued access to specialist deaf-led support for BSL users who are victims of domestic abuse.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1934094,
+   "uin": "23700",
+   "heading": "Domestic Abuse: Victim Support Schemes",
+   "questionText": "To ask the Secretary of State for the Home Department, what consultation was undertaken with deaf-led organisations before combining deaf and disabled services into a single contract.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1934093,
+   "uin": "23699",
+   "heading": "Victim Support Schemes: Hearing Impairment",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment has been made of the potential impact of trends in levels of funding available on deaf victims and survivors of crime.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1934158,
+   "uin": "23704",
+   "heading": "Cataracts: Waiting Lists",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment she has made of regional variation in access to cataract services, including waiting times for assessment and treatment.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1934157,
+   "uin": "23703",
+   "heading": "Ophthalmic Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential merits of increased use of optometrists to provide commissioned eye care services beyond the testing of sight, including post-operative cataract care, ",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1928567,
+   "uin": "19612",
+   "heading": "Prostate Cancer: Screening",
+   "questionText": "To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 9 July 2026 to Question 11285, and with reference to the report entitled UK National Screening Committee, Screening for prostate cancer, whether his Department is taking s",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1927702,
+   "uin": "18822",
+   "heading": "Chronic Obstructive Pulmonary Disease: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps he is taking to improve health outcomes for people living with COPD.",
+   "dateTabled": "2026-07-14T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1927704,
+   "uin": "18823",
+   "heading": "Lung Cancer: Screening",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the potential merits of using the NHS Lung Cancer Screening Programme to improve the earlier diagnosis of chronic respiratory diseases, including COPD.",
+   "dateTabled": "2026-07-14T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1917888,
+   "uin": "11286",
+   "heading": "Prostate Cancer: Screening",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what estimate he has made of the number of additional men expected to be eligible for prostate cancer screening each year under the UK National Screening Committee’s recommended criteria, when taki",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1917887,
+   "uin": "11285",
+   "heading": "Prostate Cancer: Screening",
+   "questionText": "To ask the Secretary of State for Health and Social Care, when he expects the Department’s analysis of the costs associated with identifying additional BRCA variant carriers to be completed.",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1922403,
+   "uin": "14606",
+   "heading": "Orthopaedics: Waiting Lists",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to help ensure that the Trauma and Orthopaedic waiting lists are improved in line with elective reform targets.",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1922402,
+   "uin": "14605",
+   "heading": "Arthritis",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to help ensure that people with arthritis are signposted to holistic support at the point of diagnosis.",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1922401,
+   "uin": "14604",
+   "heading": "Arthritis",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to help address variation in remission rates for inflammatory arthritis.",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1922524,
+   "uin": "14607",
+   "heading": "Working Conditions: Temperature",
+   "questionText": "To ask the Secretary of State for Work and Pensions, if he will make an assessment of the potential merits of a mandated upper temperature limit in the work place, including those working outside.",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1917428,
+   "uin": "10908",
+   "heading": "National Rural Crime Unit: Organised Crime",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment her Department has made of the potential impact of the National Rural Crime Unit on organised criminal networks involved in rural crime.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1917427,
+   "uin": "10907",
+   "heading": "Police: Rural Areas",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps her Department is taking to ensure that police forces maintain specialist rural crime capability under proposed policing reforms.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1911743,
+   "uin": "6508",
+   "heading": "Internet: Harassment",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what assessment she has made of the adequacy of regulations aimed at tackling hateful and abusive content towards LGBTQ+ people online; and whether she plans to introduce further measur",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1908021,
+   "uin": "3464",
+   "heading": "Doctors: Working Hours",
+   "questionText": "To ask the Secretary of State for Health and Social Care, when he plans to introduce self/preferential e-rostering for doctors.",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1908852,
+   "uin": "3949",
+   "heading": "Cochlear Implants",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps has his Department taken to help ensure that ICBs have policies in place to ensure that patients get access to cochlear implants in line with revisions made to NICE guidance in March 201",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1908851,
+   "uin": "3948",
+   "heading": "Cochlear Implants",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what data does his Department hold on the number of (a) children and (b) adults who were fitted with (i) unilateral and (ii) bilateral cochlear implants in each of the last eight years for which fi",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1908853,
+   "uin": "3950",
+   "heading": "Cochlear Implants: Research",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what research has his Department undertaken to understand the clinical and cost effectiveness of bilateral cochlear implantation.",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1906991,
+   "uin": "2535",
+   "heading": "Mesothelioma",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of how the National Cancer Plan will improve outcomes across all rare and less common cancers, in particular asbestos-related mesothelioma; whether he plans to engage wi",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1904695,
+   "uin": "617",
+   "heading": "Motor Insurance: Proof of Identity",
+   "questionText": "To ask the Chancellor of the Exchequer, what discussions her Department has had with the Financial Conduct Authority on the adequacy of online identity verification checks used by motor insurance providers to prevent fraudulent policies being issued using",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1904696,
+   "uin": "618",
+   "heading": "Alcoholic Drinks: Delivery Services",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the potential impact of rapid alcohol delivery services on the level of alcohol dependency and alcohol-related harm; and whether she plans to review existing licensing ",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1898970,
+   "uin": "126890",
+   "heading": "Personal Independence Payment: Internet",
+   "questionText": "To ask the Secretary of State for Work and Pensions, whether his Department has considered introducing an online system for Personal Independence Payment claimants to report a change in circumstances, in line with other Government departments that offer d",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1900403,
+   "uin": "127927",
+   "heading": "Cleft Palate: Surgery",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the potential impact of the removal of Training Interface Group (TIG) fellowships on the provision of specialist cleft surgery training; and what steps he is taking t",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1899681,
+   "uin": "127386",
+   "heading": "Doctors: Training",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to recognise clinical academic training undertaken during specialty training by doctors in England towards consultant salary seniority.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1900773,
+   "uin": "908805",
+   "heading": "Databases: Departmental Coordination",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what assessment his Department has made of the potential merits of the creation of a sovereign database to facilitate inter-government working.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1898276,
+   "uin": "126222",
+   "heading": "Asylum: Sponsorship",
+   "questionText": "To ask the Secretary of State for the Home Department, with reference to the Written Statement of 2 March 2026 on Asylum changes, HCWS1373, what assessment her Department has made of the potential merits of promoting a named community sponsorship scheme t",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1894919,
+   "uin": "123905",
+   "heading": "Asylum: Children",
+   "questionText": "To ask the Secretary of State for the Home Department, what action is the Home Secretary taking to implement the recommendations of the Independent Chief Inspector of Borders and Immigration report on age assessments to ensure that unaccompanied asylum-se",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1894916,
+   "uin": "123904",
+   "heading": "Undocumented Migrants: English Channel",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps she is taking to help implement the recommendations of the Cranston inquiry to help prevent avoidable deaths in the channel.",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1894914,
+   "uin": "123903",
+   "heading": "Visas: Iran",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the potential merits of reinstating family reunion visa routes for Iranians.",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1883909,
+   "uin": "115264",
+   "heading": "Civil Service: Workplace Pensions",
+   "questionText": "To ask the Minister for the Cabinet Office, what assessment he has made of the adequacy of Capita’s performance in administering the Civil Service Pension Scheme since 1 December 2025; what the number of outstanding cases is; what the average waiting time",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1900307,
+   "uin": "908581",
+   "heading": "Arts",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what assessment her Department has made of the potential merits of converting former industrial buildings into cultural activity centres.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1894921,
+   "uin": "123907",
+   "heading": "Housing: Heat Pumps",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what estimate his Department has made of the cost-savings to residents of the requirement of new homes to be fitted with heat pumps.",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1892110,
+   "uin": "121641",
+   "heading": "Doctors: Career Development",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether he plans to introduce a policy similar to those in NHS Scotland and NHS Wales to support the regrading of specialty doctors to the specialist grade where appropriate.",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1890764,
+   "uin": "120494",
+   "heading": "Social Services: Fees and Charges",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what guidance his Department issues to local authorities to on conducting consultations with recognised care provider associations when setting adult social care fee rates.",
+   "dateTabled": "2026-03-12T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1888000,
+   "uin": "118346",
+   "heading": "Fuel Oil: Prices",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment he has made of the potential impact of increases domestic heating oil prices following developments in the Middle East on households; what steps his Department is taking to mo",
+   "dateTabled": "2026-03-05T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1884095,
+   "uin": "115269",
+   "heading": "Homelessness",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what guidance his Department provides to local authorities and their partners on responding to rough sleeping in town centres, including engagement with local businesses, and on ",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1883332,
+   "uin": "114687",
+   "heading": "Sheltered Housing: Construction",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what consideration is given to the provision of bungalows and other accessible housing for older people in new housing developments; and whether he plans to strengthen national p",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1883301,
+   "uin": "114656",
+   "heading": "Property Management Companies: Regulation",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what steps the Government is taking to help tackle the use of estate management charges on new-build and privately managed housing estates in cases where freehold homeowners cont",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1881539,
+   "uin": "113271",
+   "heading": "NHS: Occupational Health",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what implementation metrics have been set for the introduction of Staff Treatment Hubs under the 10 Year Plan, including the number of hubs operational by the end of 2026, the regional coverage tar",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1880688,
+   "uin": "112715",
+   "heading": "Students: Loans",
+   "questionText": "To ask the Secretary of State for Education, what assessment her Department has made of the potential impact of Plan 2 student loan interest rates on graduates’ outstanding loan balances over time; and whether these rates will be reviewed as part of futur",
+   "dateTabled": "2026-02-11T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1880517,
+   "uin": "112463",
+   "heading": "Credit Cards: Regulation",
+   "questionText": "To ask the Chancellor of the Exchequer, whether consumer credit affordability and creditworthiness checks adequately prevent people with high levels of debt and known gambling-related financial risks from obtaining additional credit cards; and what steps ",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1880075,
+   "uin": "907804",
+   "heading": "Electricity Interconnectors",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what steps he is taking to help improve energy interconnection between the UK and the EU.",
+   "dateTabled": "2026-02-04T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1876358,
+   "uin": "109352",
+   "heading": "Environment Protection: Nuclear Power",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking to assess the potential impact of the recommendations from the Nuclear Regulatory Review on nature recovery targets set under the Environment Act.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1860735,
+   "uin": "97477",
+   "heading": "Dogs: Animal Welfare",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether she plans to introduce specific regulations or mandatory safety standards for commercial dog swimming pools, in the context of recent reports of dog injuries associated with un",
+   "dateTabled": "2025-12-04T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1966842,
+   "uin": "48227",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what plans the Department has to introduce a nationally coordinated approach to identifying people at high risk of undiagnosed chronic obstructive pulmonary disease.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1966841,
+   "uin": "48226",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps the Department is taking to ensure that all patients with suspected chronic obstructive pulmonary disease have timely access to quality-assured spirometry, regardless of where they live.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1966055,
+   "uin": "47887",
+   "heading": "Chronic Obstructive Pulmonary Disease: Medical Treatments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department is taking to improve the early diagnosis of chronic obstructive pulmonary disease, including through ensuring timely access to quality-assured spirometry and the identific",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1957725,
+   "uin": "41343",
+   "heading": "Fire and Rescue Services: Water Supply",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment her Department has made of the potential merits of providing all fire and rescue services with access to adaptors that enable them to connect to on-farm water bow",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1957583,
+   "uin": "41201",
+   "heading": "Public Sector: Contracts for Services",
+   "questionText": "To ask the Minister for the Cabinet Office, what plans her Department has to implement the Two-Tier Code on public sector outsourcing, planned to be launched in October 2026; and what her Department's revised timetable is for implementation.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  }
+ ],
+ "historyComplete": true
+}

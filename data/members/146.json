@@ -1,0 +1,1855 @@
+{
+ "id": 146,
+ "fetchedOn": "2026-12-03",
+ "core": {
+  "id": 146,
+  "nameListAs": "Gardiner, Barry",
+  "nameDisplayAs": "Barry Gardiner",
+  "nameFullTitle": "Barry Gardiner MP",
+  "nameAddressAs": "Barry Gardiner",
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Brent West",
+   "membershipFromId": 3938,
+   "house": 1,
+   "membershipStartDate": "1997-05-01T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/146/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Brent West",
+    "id": 3938,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Brent North",
+    "id": 3359,
+    "startDate": "2010-05-06T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 4 times",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "1997-04-09T00:00:00",
+    "constituencyEnd": "2010-04-12T00:00:00",
+    "house": 1,
+    "name": "Brent North",
+    "id": 425,
+    "startDate": "1997-05-01T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": "Elected 3 times",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "1997-05-01T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Barry Gardiner",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [
+   {
+    "house": 1,
+    "name": "Special Envoy for Forestry",
+    "id": 663,
+    "startDate": "2007-06-28T00:00:00",
+    "endDate": "2008-09-15T00:00:00",
+    "additionalInfo": "No Department",
+    "additionalInfoLink": ""
+   },
+   {
+    "house": 1,
+    "name": "Parliamentary Under-Secretary (Department for Environment, Food and Rural Affairs) (Biodiversity, Landscape and Rural Affairs)",
+    "id": 557,
+    "startDate": "2006-05-05T00:00:00",
+    "endDate": "2007-06-28T00:00:00",
+    "additionalInfo": "Department for Environment, Food and Rural Affairs",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs"
+   },
+   {
+    "house": 1,
+    "name": "Parliamentary Under-Secretary (Trade and Industry) (Delivery and Efficiency)",
+    "id": 574,
+    "startDate": "2005-05-10T00:00:00",
+    "endDate": "2006-05-05T00:00:00",
+    "additionalInfo": "Department of Trade and Industry",
+    "additionalInfoLink": "http://www.dti.gov.uk"
+   },
+   {
+    "house": 1,
+    "name": "Parliamentary Under-Secretary (Northern Ireland Office)",
+    "id": 420,
+    "startDate": "2004-04-02T00:00:00",
+    "endDate": "2005-05-10T00:00:00",
+    "additionalInfo": "Northern Ireland Office",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/northern-ireland-office"
+   }
+  ],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Shadow Minister (Department for Business, Energy and Industrial Strategy) (Energy and Climate Change)",
+    "id": 1316,
+    "startDate": "2016-07-14T00:00:00",
+    "endDate": "2020-04-06T00:00:00",
+    "additionalInfo": "Department for Business, Energy and Industrial Strategy",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-business-energy-and-industrial-strategy"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Secretary of State for International Trade",
+    "id": 1317,
+    "startDate": "2016-07-14T00:00:00",
+    "endDate": "2020-04-06T00:00:00",
+    "additionalInfo": "Department for Business and Trade",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-business-and-trade"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Secretary of State for Energy and Climate Change",
+    "id": 865,
+    "startDate": "2016-06-27T00:00:00",
+    "endDate": "2016-07-14T00:00:00",
+    "additionalInfo": "Department of Energy and Climate Change",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-of-energy-climate-change"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Energy and Climate Change)",
+    "id": 961,
+    "startDate": "2015-09-18T00:00:00",
+    "endDate": "2016-06-27T00:00:00",
+    "additionalInfo": "Department of Energy and Climate Change",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-of-energy-climate-change"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Environment, Food and Rural Affairs)",
+    "id": 962,
+    "startDate": "2013-10-07T00:00:00",
+    "endDate": "2015-09-18T00:00:00",
+    "additionalInfo": "Department for Environment, Food and Rural Affairs",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs"
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "1997-05-01T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Procedure Committee",
+    "id": 126,
+    "startDate": "1997-07-31T00:00:00",
+    "endDate": "2000-01-25T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Public Accounts Committee",
+    "id": 127,
+    "startDate": "2020-09-21T00:00:00",
+    "endDate": "2022-02-08T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Public Accounts Committee",
+    "id": 127,
+    "startDate": "1999-06-10T00:00:00",
+    "endDate": "2002-10-16T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Consolidation etc. Bills (Joint Committee)",
+    "id": 18,
+    "startDate": "2001-12-12T00:00:00",
+    "endDate": "2005-05-05T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Crossrail Bill",
+    "id": 22,
+    "startDate": "2007-11-14T00:00:00",
+    "endDate": "2007-11-18T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Energy and Climate Change Committee",
+    "id": 50,
+    "startDate": "2010-11-02T00:00:00",
+    "endDate": "2013-11-04T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Environment, Food and Rural Affairs Committee",
+    "id": 52,
+    "startDate": "2020-06-08T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Environment, Food and Rural Affairs Committee",
+    "id": 52,
+    "startDate": "2010-12-20T00:00:00",
+    "endDate": "2013-11-04T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Environmental Audit Committee",
+    "id": 62,
+    "startDate": "2024-10-28T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Environmental Audit Committee",
+    "id": 62,
+    "startDate": "2020-06-08T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Environmental Audit Sub-Committee on Polar Research",
+    "id": 650,
+    "startDate": "2023-01-18T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Energy Security and Net Zero Committee",
+    "id": 664,
+    "startDate": "2023-06-12T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Leasehold and Freehold Reform Bill",
+    "id": 693,
+    "startDate": "2024-01-10T00:00:00",
+    "endDate": "2024-01-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Zoological Society of London (Leases) Bill",
+    "id": 707,
+    "startDate": "2024-02-22T00:00:00",
+    "endDate": "2024-02-28T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Pensions (Special Rules for End of Life) Bill",
+    "id": 718,
+    "startDate": "2024-04-17T00:00:00",
+    "endDate": "2024-04-24T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Local Government (Pay Accountability) Bill",
+    "id": 732,
+    "startDate": "2024-05-15T00:00:00",
+    "endDate": "2024-05-22T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 12,
+   "name": "1. Employment and earnings",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 12101,
+     "interest": "Role, work or services: Media appearances\r\nFrom: 14 March 2025.\r\nPayer: GB News (Television news channel), Riverbank House 2 Swan Lane, London EC4R 3TT\r\n(Registered 27 March 2025)",
+     "createdWhen": "2025-04-08T08:47:15.0233333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": [
+      {
+       "id": 14028,
+       "interest": "Payment: £1,250 \r\nReceived on: 14 November 2025. Hours: 20 hrs estimated based on research required.\r\n(Registered 1 December 2025)",
+       "createdWhen": "2025-12-02T09:18:48.95",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 14274,
+       "interest": "Payment: £1,000 \r\nReceived on: 15 December 2025. Hours: 35 hrs estimated research time and travel.\r\n(Registered 6 January 2026)",
+       "createdWhen": "2026-01-20T11:05:23.71",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 14428,
+       "interest": "Payment: £650 \r\nReceived on: 16 January 2026. Hours: 20 hrs Estimated as time required for research and travel.\r\n(Registered 27 January 2026)",
+       "createdWhen": "2026-02-03T11:19:52.3066667",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 14675,
+       "interest": "Payment: £1,350 8 programme appearances\r\nReceived on: 13 February 2026. Hours: 40 hrs estimated including preparation time, travel and appearances.\r\n(Registered 5 March 2026)",
+       "createdWhen": "2026-03-10T14:51:06.16",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 14918,
+       "interest": "Payment: £645 approximate various appearances\r\nReceived on: 16 March 2026. Hours: 30 hrs.\r\n(Registered 31 March 2026)",
+       "createdWhen": "2026-04-14T09:26:38.34",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 15205,
+       "interest": "Payment: £950 \r\nReceived on: 18 April 2026. Hours: 40 hrs.\r\n(Registered 11 May 2026)",
+       "createdWhen": "2026-05-19T09:45:15.27",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 15324,
+       "interest": "Payment: £400 \r\nReceived on: 18 May 2026. Hours: 18 hrs.\r\n(Registered 29 May 2026)",
+       "createdWhen": "2026-06-03T10:07:29.87",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 15453,
+       "interest": "Payment: £1,200 \r\nReceived on: 12 June 2026. Hours: 40 hrs estimated, this includes research on current news.\r\n(Registered 15 June 2026)",
+       "createdWhen": "2026-06-16T15:07:29.0018213",
+       "lastAmendedWhen": "2026-06-16T08:57:56.3933333",
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 16549,
+       "interest": "Payment: £1,050 \r\nReceived on: 14 July 2026. Hours: 40 hrs estimated including research time.\r\n(Registered 21 July 2026)",
+       "createdWhen": "2026-08-18T09:11:10.8",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 16822,
+       "interest": "Payment: £1,150 \r\nReceived on: 14 August 2026. Hours: 30 hrs appearances and approximate  research time.\r\n(Registered 24 August 2026)",
+       "createdWhen": "2026-09-08T08:55:16.8066667",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 17124,
+       "interest": "Payment: £1,300 \r\nReceived on: 16 September 2026. Hours: 45 hrs.\r\n(Registered 2 October 2026)",
+       "createdWhen": "2026-10-13T09:27:22.13",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 17421,
+       "interest": "Payment: £1,000 \r\nReceived on: 15 October 2026. Hours: 35 hrs.\r\n(Registered 2 November 2026)",
+       "createdWhen": "2026-11-10T10:50:06.04",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      }
+     ]
+    },
+    {
+     "id": 12619,
+     "interest": "Role, work or services: Speaking Events on web seminars\r\nFrom: 3 June 2025.\r\nPayer: Asian Democracy Limited (Service activities), 34 South Molton Street, London W1K 5RG\r\n(Registered 12 June 2025)",
+     "createdWhen": "2025-06-17T09:22:28.6266667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": [
+      {
+       "id": 13818,
+       "interest": "Payment: £1,000 \r\nReceived on: 29 October 2025. Hours: 30 hrs estimated, includes research and speech preparation.\r\n(Registered 10 November 2025)",
+       "createdWhen": "2025-11-18T10:10:05.49",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 14032,
+       "interest": "Payment: £1,000 \r\nReceived on: 27 November 2025. Hours: 25 hrs estimated.\r\n(Registered 1 December 2025)",
+       "createdWhen": "2025-12-02T09:18:48.95",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 14275,
+       "interest": "Payment: £1,000 \r\nReceived on: 24 December 2025. Hours: 30 hrs.\r\n(Registered 6 January 2026)",
+       "createdWhen": "2026-01-20T11:05:23.71",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 14429,
+       "interest": "Payment: £1,000 \r\nReceived on: 22 January 2026. Hours: 40 hrs estimated includes preparation for seminar and speeches.\r\n(Registered 27 January 2026)",
+       "createdWhen": "2026-02-03T11:19:52.3066667",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 14676,
+       "interest": "Payment: £1,000 \r\nReceived on: 25 February 2026. Hours: 20 hrs.\r\n(Registered 4 March 2026)",
+       "createdWhen": "2026-03-10T14:51:06.16",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 14919,
+       "interest": "Payment: £1,000 various seminars\r\nReceived on: 23 March 2026. Hours: 40 hrs.\r\n(Registered 31 March 2026)",
+       "createdWhen": "2026-04-14T09:26:38.34",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 15206,
+       "interest": "Payment: £1,000 \r\nReceived on: 27 April 2026. Hours: 25 hrs.\r\n(Registered 11 May 2026)",
+       "createdWhen": "2026-05-19T09:45:15.27",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 15325,
+       "interest": "Payment: £1,000 \r\nReceived on: 21 May 2026. Hours: 40 hrs.\r\n(Registered 29 May 2026)",
+       "createdWhen": "2026-06-03T10:07:29.87",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 16154,
+       "interest": "Payment: £1,000 \r\nReceived on: 29 June 2026. Hours: 20 hrs.\r\n(Registered 6 July 2026)",
+       "createdWhen": "2026-07-14T09:29:40.0133333",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 16658,
+       "interest": "Payment: £1,000 Various speaking events\r\nReceived on: 24 July 2026. Hours: 35 hrs Estimated as research time also needed.\r\n(Registered 31 July 2026)",
+       "createdWhen": "2026-08-18T09:11:22.3633333",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 16938,
+       "interest": "Payment: £1,000 \r\nReceived on: 26 August 2026. Hours: 30 hrs.\r\n(Registered 10 September 2026)",
+       "createdWhen": "2026-09-22T11:01:39.1866667",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 17123,
+       "interest": "Payment: £1,000 \r\nReceived on: 29 September 2026. Hours: 35 hrs Estimated including research.\r\n(Registered 2 October 2026)",
+       "createdWhen": "2026-10-13T09:27:22.13",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 17423,
+       "interest": "Payment: £1,000 \r\nReceived on: 28 October 2026. Hours: 40 hrs.\r\n(Registered 2 November 2026)",
+       "createdWhen": "2026-11-10T10:50:06.04",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      }
+     ]
+    },
+    {
+     "id": 14030,
+     "interest": "Role, work or services: speaking and media appearances\r\nFrom: 20 November 2025.\r\nPayer: MATV Channel (Television Station), Unit 2 & 3 Stanley House, Orchard Close, Wembley HA0 1TZ\r\n(Registered 1 December 2025)",
+     "createdWhen": "2025-12-02T09:18:48.95",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": [
+      {
+       "id": 14031,
+       "interest": "Payment: £3,000 \r\nReceived on: 20 November 2025. Hours: 40 hrs approximate.\r\n(Registered 1 December 2025)",
+       "createdWhen": "2025-12-02T09:18:48.95",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "3. Gifts, benefits and hospitality from UK sources",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 16657,
+     "interest": "Name of donor: Environmental Justice Foundation\r\nAddress of donor: 2nd Floor Gensurco House, 3-5 Spatfield Street, London EC1R 4QB\r\nAmount of donation or nature and value if donation in kind: Trip to Lyme Bay Fisheries and Conservation Reserve travel and accommodation provided exact costs, value £668.69\r\nDate received: 15 July 2026 to 16 July 2026\r\nDate accepted: 15 July 2026\r\nDonor status: other (Registered Charity No 1088128)\r\n(Registered 31 July 2026)",
+     "createdWhen": "2026-08-18T09:11:22.3633333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "4. Visits outside the UK",
+   "sortOrder": 2,
+   "interests": [
+    {
+     "id": 13909,
+     "interest": "Name of donor: (1) International Conservation Caucus Foundation  (2) Luminary Networks  (3) Climate Parliament\r\nAddress of donor: (1) 2nd Floor Parkgates Buoy New Road, Prestwich, Manchester, M25 0TL  (2) 4 Artisan Place, Harrow HA3 5DS  (3) 21 The Cliff, Brighton East Sussex BN2 5RF\r\nEstimate of the probable value (or amount of any donation): (1) Accommodation Washington (£658), value £658  (2) Return flights UK to Washington (£2,086), value £2,086  (3) Return flights Washington to Rio De Janeiro (£1394.88), accommodation (£1730), value £3,124.88\r\nDestination of visit: United States (Washington) and Brazil (Rio de Janeiro)\r\nDates of visit: 25 October 2025 to 5 November 2025\r\nPurpose of visit: Climate change conferences in Washington and Rio De Janeiro in preparation for COP 30\r\n(Registered 18 November 2025)",
+     "createdWhen": "2025-12-02T09:18:14.72",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 15037,
+     "interest": "Name of donor: Borneo Orangutan Survival UK\r\nAddress of donor: 483 Green Lanes, London N13 4BS\r\nEstimate of the probable value (or amount of any donation): Flights and accommodation, value £2,818\r\nDestination of visit: Indonesia\r\nDates of visit: 24 March 2026 to 10 April 2026\r\nPurpose of visit: Study of Orangutans orphaned\r\n(Registered 17 April 2026)",
+     "createdWhen": "2026-04-29T09:39:41.7733333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 15452,
+     "interest": "Name of donor: Climate Parliament\r\nAddress of donor: 167 - 169 Great Portland Street, 5th Floor, London W1W 5PF\r\nEstimate of the probable value (or amount of any donation): Flights and accommodation, value £1,757.38\r\nDestination of visit: Seychelles\r\nDates of visit: 27 May 2026 to 31 May 2026\r\nPurpose of visit: Participate in a Climate Parliament Conference on the renewable energy transition in the Seychelles.\r\n(Registered 15 June 2026)",
+     "createdWhen": "2026-06-16T08:57:56.3933333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 17485,
+     "interest": "Name of donor: Climate Parliament\r\nAddress of donor: 167-169 Great Portland Street, London W1W 5PF\r\nEstimate of the probable value (or amount of any donation): Accommodation only in Yeveren, value £450\r\nDestination of visit: Armenia (Yeveran)\r\nDates of visit: 12 October 2026 to 23 October 2026\r\nPurpose of visit: Climate Parliament Workshop Conference on Nature Finance\r\n(Registered 9 November 2026)",
+     "createdWhen": "2026-11-10T10:50:17.8",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 3,
+   "interests": [
+    {
+     "id": 1947,
+     "interest": "Unremunerated director of GLOBE International AISBL, an international non-profit network devoted to legislative leadership on sustainable development and climate change.\r\nDate interest arose: 7 January 2016\r\n(Registered 3 February 2016)",
+     "createdWhen": "2024-04-18T15:20:25.03",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 1948,
+     "interest": "Trustee of Climate Parliament, which aims to educate and inform legislators about climate change and policy options for promoting renewable energy. This is an unpaid role.\r\nDate interest arose: 4 February 2019\r\n(Registered 28 February 2019)",
+     "createdWhen": "2024-04-18T15:16:03.7533333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 1951,
+     "interest": "A Member and Director of Stop Fire and Rehire Ltd, a company limited by guarantee set up to manage financial support for my Private Members Bill campaign. The company is a not for profit company and the position is entirely unpaid.\r\nDate interest arose: 6 July 2021\r\n(Registered 10 September 2021)",
+     "createdWhen": "2026-03-25T16:02:44.2170288",
+     "lastAmendedWhen": "2024-04-18T15:16:03.7533333",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 1955,
+     "interest": "A Member and Director of Together 2030, a company limited by guarantee. The company is a not for profit company and the position is entirely unpaid.\r\nDate interest arose: 18 November 2021\r\n(Registered 2 December 2021)",
+     "createdWhen": "2024-04-18T15:16:03.7533333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "9. Family members employed and paid from parliamentary expenses",
+   "sortOrder": 4,
+   "interests": [
+    {
+     "id": 2704,
+     "interest": "Name: Caroline Smith\r\nRelationship: Spouse\r\nRole: Executive Officer\r\nWorking pattern: Part time\r\n(Updated 5 June 2015, 30 June 2017 and 23 July 2024)",
+     "createdWhen": "2024-08-16T15:03:22.7066667",
+     "lastAmendedWhen": "2024-04-18T15:21:42.6633333",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "category": "Countries of interest",
+   "focus": [
+    "Brazil, China, Georgia, India, Russia, Sri Lanka"
+   ]
+  },
+  {
+   "category": "Political Interests",
+   "focus": [
+    "Environment, climate change, economic policy, trade and industry, education, foreign affairs"
+   ]
+  }
+ ],
+ "synopsis": "Barry Gardiner is the Labour MP for <a href='/constituency/3938/overview'>Brent West</a>, and has been an MP continually since 1 May 1997.",
+ "history": [
+  {
+   "id": 1964734,
+   "uin": "47084",
+   "heading": "Public Sector: Environment Protection",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the press release entitled Government unveils shift towards public control of vital utilities, published on 25 November 2026, if she will provide a list of the planne",
+   "dateTabled": "2026-11-26T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1964806,
+   "uin": "46956",
+   "heading": "Water Companies: Classification Schemes",
+   "questionText": "To ask the Chancellor of the Exchequer, pursuant to the answer of 25 November 2026 to UIN 45275, who initiated the ONS classification assessment of Water and Sewerage Companies in England and Wales.",
+   "dateTabled": "2026-11-26T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1964392,
+   "uin": "46485",
+   "heading": "Met Office: Air Pollution",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, pursuant to the Answer of 23 November 2026 to UIN 43981, if he will publish the Met Office mandate referred to; when that mandate was approved; and by whom.",
+   "dateTabled": "2026-11-25T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1964393,
+   "uin": "46486",
+   "heading": "Met Office: Air Pollution",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what types of public pollution (a) warnings and (b) alerts the Environment category in the Met Office’s entry of the World Meteorological Organization’s Register of Alerting Author",
+   "dateTabled": "2026-11-25T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1964314,
+   "uin": "46487",
+   "heading": "Air Pollution",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will publish any advance public air pollution warnings her Department issued for the episodes of 7 to 15 August 2026 and 6 to 10 November 2026 , showing when, how and to whom ea",
+   "dateTabled": "2026-11-25T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1962486,
+   "uin": "45275",
+   "heading": "Water Companies: Classification Schemes",
+   "questionText": "To ask the Chancellor of the Exchequer, whether the decision for the ONS to undertake a classification assessment of Water and Sewerage Companies in England and Wales (as stated in its November Forward Work Programme was initiated by ONS, by the HM Treasu",
+   "dateTabled": "2026-11-20T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1962078,
+   "uin": "44871",
+   "heading": "Carbon Offsetting and Reduction Scheme for International Aviation",
+   "questionText": "To ask the Secretary of State for Transport, what consideration she has given to cancelling airlines’ operating licences in cases where they do not meet their CORSIA undertakings.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1960930,
+   "uin": "43989",
+   "heading": "Gurkhas: Pay and Workplace Pensions",
+   "questionText": "To ask the Secretary of State for Defence, if he will confirm whether or not Gurkha pay and pension rates were historically based on British Indian Army rates rather than on British Military Standards.",
+   "dateTabled": "2026-11-17T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1960928,
+   "uin": "43987",
+   "heading": "Gurkhas: Workplace Pensions",
+   "questionText": "To ask the Secretary of State for Defence, if he will review the historic Gurkha Pension policies.",
+   "dateTabled": "2026-11-17T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1960922,
+   "uin": "43981",
+   "heading": "Met Office: Air Pollution",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, whether the publication category in the Met Office’s entry in the World Meteorological Organization’s Register of Alerting Authorities covers advance public alerts and/or warnings ",
+   "dateTabled": "2026-11-17T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1958772,
+   "uin": "42251",
+   "heading": "Air Pollution",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, further to the Answer of 22 October 2026 to Question 35228, if his Department will publish the Met Office’s episode specific notifications and advice to Defra concerning air pollut",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1958775,
+   "uin": "42254",
+   "heading": "Air Pollution: Death",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if the UK Health Security Agency will publish observed and expected deaths, by date of occurrence, in regions of England experiencing High or Very High air pollution during 6-10 November 2026 and a",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1958774,
+   "uin": "42253",
+   "heading": "Air Pollution",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether the UK Health Security Agency gave health-risk advice to Defra and NHS England concerning air pollution on 6-10 November 2026.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1958773,
+   "uin": "42252",
+   "heading": "Air Pollution",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what decisions were taken, by whom and when, in response to Met Office advice about air pollution in England on 6-10 November 2026 and if the Department will publish any resulting publ",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1957616,
+   "uin": "41234",
+   "heading": "Water Companies: Enforcement",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many of the cases in the backlog of water company enforcement cases in England identified by Independent Water Commission as of January 2025 a) have now been resolved and b) are no",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1949583,
+   "uin": "35228",
+   "heading": "Air Pollution: Warnings",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, whether the Met Office has a policy or is commissioned by his Department to issue and proactively send episode-specific air-quality warnings to news media, separately from supplyin",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1955231,
+   "uin": "39683",
+   "heading": "Bottom Trawling",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if the government will support the motion at the UN Fisheries Resolution to end bottom trawling on high seas seamounts.",
+   "dateTabled": "2026-10-30T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1953731,
+   "uin": "38441",
+   "heading": "Air Pollution: Greater London",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the Answer of 16 April 2012 to Question 100484 on Air Pollution: Greater London, Hansard Column 37W, who changed the arrangements for issuing a press release when the",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1953730,
+   "uin": "38440",
+   "heading": "Broadcasting: Air Pollution",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if her Department will work with DCMS, the Met Office and public service broadcasters to agree and publish a standing protocol for the rapid dissemination on television and radio of of",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1951067,
+   "uin": "36464",
+   "heading": "Department for Environment, Food and Rural Affairs: Written Questions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to answer WPQ 34451.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1953729,
+   "uin": "38439",
+   "heading": "Air Pollution: Warnings",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, pursuant to the Answer of 22 October 2026 to Question 35228, what changes to the Met Office’s remit, commissioning and funding would be necessary for it to issue air-pollution warn",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1952749,
+   "uin": "37677",
+   "heading": "Legacy Landscapes Fund",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has made an assessment of the potential merits of increasing the £9 million Tranche 2 international nature funding already approved for the Legacy Landscapes Fun",
+   "dateTabled": "2026-10-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1952743,
+   "uin": "37671",
+   "heading": "Convention on Biological Diversity",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether it is the Government's policy to commit £29m in support of the 30x30 initiative made at the CBD COP15 in 2022.",
+   "dateTabled": "2026-10-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1952752,
+   "uin": "37680",
+   "heading": "Water Companies: Inspections",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the Environment Agency inspections carried out at wastewater treatment works and at water-company-operated sewage pumping stations and combined sewer overflows in 202",
+   "dateTabled": "2026-10-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1948556,
+   "uin": "34451",
+   "heading": "Water Companies: Inspections",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, of the water company inspections that were due to take place in 2025/26 (a) how many enforcement notices were served following inspection and (b) how many improvement works were requir",
+   "dateTabled": "2026-10-13T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1953368,
+   "uin": "38156",
+   "heading": "Climate Security Taskforce",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether the Climate and Security Taskforce is still seeking new membership or whether the 'full list of members' on the Taskforce website is now fixed, and no new members are being sought.",
+   "dateTabled": "2026-10-26T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1953362,
+   "uin": "38150",
+   "heading": "Climate Security Taskforce",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether a second meeting of the Climate Security Taskforce will take place in 2026.",
+   "dateTabled": "2026-10-26T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1952741,
+   "uin": "37669",
+   "heading": "Darwin Initiative: Finance",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what the planned budget envelope for Round 32 of the Darwin Initiative is.",
+   "dateTabled": "2026-10-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1952746,
+   "uin": "37674",
+   "heading": "Darwin Initiative: Commonwealth",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether she intends to announce the restoration of eligibility to apply to the UK's Darwin Initiative to all Commonwealth developing countries prior to the 2026 Commonwealth Heads of G",
+   "dateTabled": "2026-10-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1952745,
+   "uin": "37673",
+   "heading": "Darwin Initiative: Commonwealth",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, for what reason some Commonwealth countries have been excluded from participation in the UK's Darwin Initiative to protect and restore international nature.",
+   "dateTabled": "2026-10-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1953365,
+   "uin": "38153",
+   "heading": "Climate Change",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether the Climate Security Taskforce will be publishing its 'Assessment of key gaps in the UK government response to the risks posed by climate change and nature loss', described as a 'deli",
+   "dateTabled": "2026-10-26T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1949584,
+   "uin": "35229",
+   "heading": "UK Health Security Agency: Air Pollution",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether the UK Health Security Agency (a) has a policy on issuing, (b) issues and (c) arranges for another body to issue proactive episode-specific air-quality warnings to news media; and if her De",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1949577,
+   "uin": "35222",
+   "heading": "Department for Environment, Food and Rural Affairs: Written Questions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to answer WPQ 29335.",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1952217,
+   "uin": "37353",
+   "heading": "Water Companies: Pollution Control",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions she has had with the Environment Agency on the failure of English water and sewerage companies to meet its requirements for their Pollution Incident Reduction Plans; a",
+   "dateTabled": "2026-10-22T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1952158,
+   "uin": "37294",
+   "heading": "Thames Water: Regulation",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether Ofwat has finished appointing an Independent Monitor for Thames Water.",
+   "dateTabled": "2026-10-22T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1949582,
+   "uin": "35227",
+   "heading": "Air Pollution: Warnings",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether it has been her Department's policy to proactively send episode-specific air-quality warnings to news media in each year from 1 January 2011 to 4 October 2026.",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1949581,
+   "uin": "35226",
+   "heading": "Air Pollution: Warnings",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has a policy that requires proactive air-quality warnings to be sent to news media ahead of forecast pollution episodes or when an Information alert threshold fo",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1949580,
+   "uin": "35225",
+   "heading": "Air Pollution: Warnings",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has a policy to proactively send episode-specific air-quality warnings directly to news media, distinct from publishing forecasts or providing opt-in public aler",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1952147,
+   "uin": "37283",
+   "heading": "Thames Water: Regulation",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether she has discussed with Ofwat the procurement process for the Independent Monitor for Thames Water, as agreed on 23 July 2026.",
+   "dateTabled": "2026-10-22T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1951016,
+   "uin": "36413",
+   "heading": "Climate Security Taskforce",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, if she will publish a) the list of attendees at the first meeting of the Climate Security Taskforce which met on Tuesday 20th October, and b) the minutes of the meeting.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1949550,
+   "uin": "35195",
+   "heading": "Armed Forces: Air Pollution",
+   "questionText": "To ask the Secretary of State for Defence, what guidance his Department issues to military personnel conducting endurance (a) exercises and (b) training in the UK when (i) 1-hour concentrations of tropospheric ozone exceeds 180 micrograms per cubic metre,",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1950594,
+   "uin": "36065",
+   "heading": "Water Companies: Inspections",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the answer of 19 October 2026 to WPQ 34448, what type of sites were inspected for the 6,130 carried out at sites other than wastewater treatment works.",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1946650,
+   "uin": "32782",
+   "heading": "Lynemouth Power Station",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether her Department has (a) had any communication with the Environment Agency regarding Lynemouth Power Station's March 2026 derogation request and (b) made any assessment of said derogati",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1942226,
+   "uin": "29335",
+   "heading": "Water: Reform",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to publish the Water Transition Plan.",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1945859,
+   "uin": "31964",
+   "heading": "Lynemouth Power Station",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment her Department has made of the extent to which its Contract for Difference with Lynemouth Power Station complies with the Environmental Principles within the Subsidy Control A",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1948553,
+   "uin": "34448",
+   "heading": "Water Companies: Inspections",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, from the 10000 water company inspections that were due to take place in 2025/26, how many were carried out at wastewater treatment works.",
+   "dateTabled": "2026-10-13T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1946259,
+   "uin": "32360",
+   "heading": "Biofuels",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether she has made an assessment of the potential impact on population health in England from high levels of Nox and particulate matter released by wood-pellet-fuelled biomass power.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1945858,
+   "uin": "31963",
+   "heading": "Non-native Species",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether she has assessed the potential merits of introducing a regular, scheduled review of the Great Britain list of Species of Special Concern.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1945444,
+   "uin": "31564",
+   "heading": "Non-native Species",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when the next update to the Great Britain list of Species of Special Concern will be published.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1944652,
+   "uin": "30748",
+   "heading": "Non-native Species",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, for what reason the Great Britain list of Species of Special Concern has not been updated recently.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1944251,
+   "uin": "30340",
+   "heading": "Biodiversity: Conservation",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the potential impact of the time taken to update the Great Britain list of Species of Special Concern on efforts to meet Target 6 of the Glob",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1945032,
+   "uin": "31156",
+   "heading": "Sewage: Pollution Control",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will publish the site-specific (a) rainfall, (b) flow and (c) network conditions used to check the compliance of sewage spills from (i) Foxton Water Recycling Centre, (ii) Mogde",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1938657,
+   "uin": "27385",
+   "heading": "Air Pollution",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 7 September 2026 to UIN 25951, whether additional local monitoring data gathered by cities and towns in England includes monitoring data collected by local au",
+   "dateTabled": "2026-09-07T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1938637,
+   "uin": "27384",
+   "heading": "Air Pollution: Warnings",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many sign ups there have been to the new air quality alert service since the 30 July 2026.",
+   "dateTabled": "2026-09-07T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1938542,
+   "uin": "27383",
+   "heading": "Air Pollution: Standards",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, which reporting zones are expected to show a deterioration in air quality in 2025; and for which pollutants.",
+   "dateTabled": "2026-09-07T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1937931,
+   "uin": "26887",
+   "heading": "Armed Forces: Air Pollution",
+   "questionText": "To ask the Secretary of State for Defence, what warnings were issued to military personnel on endurance or other training exercises about air pollution in the UK between May and August 2026 inclusive.",
+   "dateTabled": "2026-09-03T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1939809,
+   "uin": "28280",
+   "heading": "Department for Environment, Food and Rural Affairs: Written Questions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to answer Question 26883.",
+   "dateTabled": "2026-09-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1936703,
+   "uin": "25949",
+   "heading": "Air Pollution: Death",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many deaths were attributable to ozone, fine particular matter (PM2.5) and PM10 during each of the heatwaves between May and August 2026 inclusive.",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1939808,
+   "uin": "28279",
+   "heading": "Department for Environment, Food and Rural Affairs: Written Questions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to answer Question 25949.",
+   "dateTabled": "2026-09-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1940212,
+   "uin": "28674",
+   "heading": "Southern Water: Sewage",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what level of rainfall above which a water company such as Southern Water has been permitted by the Environment Agency to discharge storm sewage.",
+   "dateTabled": "2026-09-10T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1937927,
+   "uin": "26883",
+   "heading": "Air Pollution: Press Releases",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many (a) press releases on high air pollution episodes and (b) high air pollution alerts her Department sent to news media and weather desks in each of the last five years.",
+   "dateTabled": "2026-09-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1937928,
+   "uin": "26884",
+   "heading": "Air Pollution: Regulation",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what the latest indicative estimate is for the calendar year in which the UK will comply fully with the National Emissions Ceilings Regulations 2019 obligation for each regulated pollu",
+   "dateTabled": "2026-09-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1937929,
+   "uin": "26885",
+   "heading": "Air Pollution",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many non-disclosure agreements does her department have with individual members or advisory groups, agencies and public bodies that restrict their ability to speak on issues relate",
+   "dateTabled": "2026-09-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1937930,
+   "uin": "26886",
+   "heading": "Wood-burning Stoves: Public Consultation",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when she will publish her response to the consultation on wood burning.",
+   "dateTabled": "2026-09-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1936702,
+   "uin": "25948",
+   "heading": "Air Pollution",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether consideration was given to sending press releases to news media and weather reporters before each of the following ozone episodes: a) 25 and 27 May, b) 25 June, c) 9 July, and ",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1937375,
+   "uin": "26483",
+   "heading": "Air Pollution: Warnings",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when the table with health advice for each band of the Daily Air Quality Index was removed from the DEFRA UK AIR webpage; and for what reason.",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1937374,
+   "uin": "26482",
+   "heading": "Air Pollution: Warnings",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many people signed up to her Department's email air quality alerts in each calendar month from September 2025 to August 2026 inclusive.",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1937372,
+   "uin": "26480",
+   "heading": "Air Pollution: Warnings",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential merits of aligning air quality index bands of Moderate, High, and Very High with those of other public health warnings such as the Yellow,",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1937376,
+   "uin": "26484",
+   "heading": "Air Pollution",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will publish the annual Compliance Assessment Summary for air pollution in the UK for 2025 before 14 September 2026.",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1937373,
+   "uin": "26481",
+   "heading": "Air Pollution: UN Economic Commission for Europe",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what the UK's negotiating position is at the UNECE in relation to Annex IX of the Gothenburg Protocol.",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1936723,
+   "uin": "25952",
+   "heading": "Air Pollution: EU Law",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether she plans to align the UK Air Quality Regulations (2010) with the EU Directive 2024/2881 on ambient air quality.",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1936711,
+   "uin": "25951",
+   "heading": "Air Pollution",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what are the latest indicative estimates of when each of the UK's 43 reporting zones will become fully compliant with the nitrogen dioxide annual limit value based on DEFRA's national ",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1936704,
+   "uin": "25950",
+   "heading": "Air Pollution: Warnings",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many unique site visitors the Alert Bulletin page on the DEFRA UK AIR website received on each of the following dates: 25 May, 27 May, 9 July, 13 August, and 14 August 2026.",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1928680,
+   "uin": "19326",
+   "heading": "Water Companies: Company Administrations",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will provide a full list of licensed special administration practitioners in the UK who would be eligible to be appointed to undertake the special administration of a water comp",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1926122,
+   "uin": "17297",
+   "heading": "National Federation of Fishermen's Organisations",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, to list the meetings she and her ministers have had with the NFFO since 9 June 2025.",
+   "dateTabled": "2026-07-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1926121,
+   "uin": "17296",
+   "heading": "Marine Protected Areas",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when she will publish the response to the MMO's Stage 3 marine protected areas consultation.",
+   "dateTabled": "2026-07-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1926111,
+   "uin": "17295",
+   "heading": "Biodiversity",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will publish baseline data for the extent of degraded ecosystems in terrestrial, inland waters and the marine environments in the UK in line with Target 2 of the Global Biodiver",
+   "dateTabled": "2026-07-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1926103,
+   "uin": "17294",
+   "heading": "Biodiversity",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what progress she has made in delivering Target 2 of the Global Biodiversity framework.",
+   "dateTabled": "2026-07-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1914061,
+   "uin": "7978",
+   "heading": "Water Companies: Regulation",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether she agrees with Recommendation 46 of the Independent Water Commission.",
+   "dateTabled": "2026-06-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1914060,
+   "uin": "7977",
+   "heading": "Water Companies: Regulation",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether she has made an assessment of the potential merits of the inclusion of Recommendation 46 of the Independent Water Commission in full in the Water White Paper.",
+   "dateTabled": "2026-06-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1914062,
+   "uin": "7982",
+   "heading": "Thames Water: Insolvency",
+   "questionText": "To ask the Chancellor of the Exchequer, pursuant to UIN 5852, what advice her department has received from the ONS regarding the implications for ONS classification if Thames Water was taken into Special Administration.",
+   "dateTabled": "2026-06-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1912350,
+   "uin": "6713",
+   "heading": "Water Companies: Insolvency",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions her Department has had with the NAO on the use of the Special Administration Regime in the water sector.",
+   "dateTabled": "2026-06-04T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1912351,
+   "uin": "6714",
+   "heading": "Water Companies: Insolvency",
+   "questionText": "To ask the Chancellor of the Exchequer, what discussions her Department has had with the NAO on the use of the Special Administration Regime in the water sector.",
+   "dateTabled": "2026-06-04T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1911160,
+   "uin": "5852",
+   "heading": "Water Companies: Insolvency",
+   "questionText": "To ask the Chancellor of the Exchequer, what discussions her department has had with the ONS regarding the use of the Special Administration Regime in the water sector.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1910533,
+   "uin": "5286",
+   "heading": "Water",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department plans to designate bathing water status to the 2,487 recreationally-used freshwater sites identified by the Environment Agency which currently do not have such s",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1910528,
+   "uin": "5285",
+   "heading": "Water Companies: Insolvency",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions her department has had with the ONS regarding the use of the Special Administration Regime in the water sector.",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1908659,
+   "uin": "3741",
+   "heading": "Schools: Climate Change",
+   "questionText": "To ask the Secretary of State for Education, whether she has plans to meet with the Climate Change Committee to discuss the potential impact of climate change on the schools’ estate.",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1908660,
+   "uin": "3745",
+   "heading": "Assessments: Temperature",
+   "questionText": "To ask the Secretary of State for Education, whether she is taking steps to mitigate the potential impact of hot weather on examination results.",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1907366,
+   "uin": "2679",
+   "heading": "Data Centres: Public Consultation",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, when the National Policy Statement on data centres will be published for consultation.",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1907370,
+   "uin": "2680",
+   "heading": "Carbon Emissions: Data Centres",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether the Government plans to take steps to balance its updated emissions estimates of data centres with the decarbonisation required in the fifth carbon budget.",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1905556,
+   "uin": "1101",
+   "heading": "Water Companies: Standards",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what her Department's policy is on operator self-monitoring.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1900461,
+   "uin": "127785",
+   "heading": "Department for Environment, Food and Rural Affairs: Written Questions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to answer Written Parliamentary Question UIN 124051.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1895763,
+   "uin": "124051",
+   "heading": "Water Companies: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of to Question 122633, on Water Companies: Repairs and Maintenance, whether her Department will publish the initial cost information on ending operator self-moni",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1902316,
+   "uin": "129066",
+   "heading": "Thames Water",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what the principal statutory duties are of Thames Water Utilities Limited's licence.",
+   "dateTabled": "2026-04-22T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1901804,
+   "uin": "128631",
+   "heading": "Water Companies: Prosecutions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 21 April to Question 127788 on Water Companies: Prosecutions, of the 37 completed prosecutions against Water and Sewerage Companies since 27 March 2020, how m",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1900462,
+   "uin": "127786",
+   "heading": "Department for Environment, Food and Rural Affairs: Written Questions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to answer Written Parliamentary Question UIN 123113.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1896499,
+   "uin": "124437",
+   "heading": "Sewage: Waste Disposal",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, since 27 March 2020, how many offences relating to discharge of sewage from a water company asset have the Environment Agency prosecuted.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1900463,
+   "uin": "127788",
+   "heading": "Water Companies: Prosecutions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many prosecutions the Environment Agency has completed against Water and Sewerage Companies for offences that have taken place since 27 March 2020.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1894509,
+   "uin": "123113",
+   "heading": "Water: Regulation",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department plans to undertake a cost-benefit analysis of the (a) financial and (b) non-financial costs to the public between the privatised model and public ownership of th",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1893768,
+   "uin": "122632",
+   "heading": "Water Companies: Inspections",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what criteria her department used in its decision to aim to conduct 10,000 water company asset inspections by April 2026.",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1894822,
+   "uin": "123574",
+   "heading": "Thames Water",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will publish the most recent legal advice her Department has been given with regards to initiating a Special Administration procedure for Thames Water.",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1894828,
+   "uin": "123575",
+   "heading": "Thames Water: FTI Consulting",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will publish the most recent advice that FTI Consulting have given the Department on placing Thames Water into a Special Administration Regime.",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1894830,
+   "uin": "123576",
+   "heading": "Thames Water: FTI Consulting",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many meetings she has had with FTI consulting in which discussions took place regarding placing Thames Water into a Special Administration Regime.",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1894565,
+   "uin": "123122",
+   "heading": "Water Companies: Finance",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has undertaken an analysis to assess whether using Regulated Capital Value to measure water company values provides the most accurate measure of their value sinc",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1894512,
+   "uin": "123114",
+   "heading": "Water: Regulation",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her department has set a date by which it aims to have ended operator self-monitoring in the water industry.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1894564,
+   "uin": "123121",
+   "heading": "Water Companies: Finance",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has undertaken an analysis to assess whether using Regulated Capital Value to measure water company values provides the most accurate measure of their value sinc",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1893800,
+   "uin": "122642",
+   "heading": "Environment Agency: Legal Profession",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many solicitor vacancies there were in the Environment Agency Area facing legal services teams in 2008, 2014, 2020 and 2026.",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1893777,
+   "uin": "122635",
+   "heading": "Environment Agency: Legal Profession",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many solicitors were employed by the Environment Agency in the Area facing legal services teams in 2008, 2014, 2020 and 2026.",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1894296,
+   "uin": "123110",
+   "heading": "Water: Regulation",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what estimate her Department has made of the costs of the transition set out in the Water White Paper from four water regulators to one.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1894344,
+   "uin": "123112",
+   "heading": "Water: Regulation",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will provide the names of the members of the Working Groups cites in A New Vision for Water (2026).",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1894343,
+   "uin": "123111",
+   "heading": "Water: Regulation",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will publish the list of Working Groups cited in A New Vision for Water (2026).",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1893783,
+   "uin": "122637",
+   "heading": "Water Companies: Prosecutions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, for the 28 enforcement undertakings accepted by the Environment Agency from water companies between 26 July 2024 and 12 February 2026, if there was a recommendation to prosecute from t",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1893781,
+   "uin": "122636",
+   "heading": "Water Companies: Prosecutions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, for the 28 enforcement undertakings accepted by the Environment Agency from water companies between 26 July 2024 and 12 February 2026, what criteria was used in the decision not to pro",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1893770,
+   "uin": "122634",
+   "heading": "Water Companies: Standards",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has undertaken a cost-benefit analysis of ending operator self-monitoring in the water industry.",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1893769,
+   "uin": "122633",
+   "heading": "Water Companies: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has undertaken a cost-benefit analysis of requiring all water company incidents to be attended.",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1890782,
+   "uin": "120291",
+   "heading": "Water Companies: Finance",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what analysis her department has undertaken to assess whether using Regulated Capital Value to measure water company values provides the most accurate measure of their value.",
+   "dateTabled": "2026-03-12T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1890712,
+   "uin": "120287",
+   "heading": "Sewage: Waste Disposal",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the implications for her policies of the Office for Environmental Protection Investigation Report, published in December 2025.",
+   "dateTabled": "2026-03-12T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1890786,
+   "uin": "120292",
+   "heading": "Water Companies: Nationalisation",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department plans to undertake a cost-benefit analysis of the (a) financial and (b) non-financial costs to the public between the privatised model and public ownership of th",
+   "dateTabled": "2026-03-12T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1890935,
+   "uin": "120599",
+   "heading": "Sewage",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the Office for Environmental Protection’s report entitled Investigation Report addressed to the Secretary of State for Environment, Food and Rural Affairs in relation",
+   "dateTabled": "2026-03-13T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1890778,
+   "uin": "120290",
+   "heading": "Water: Standards",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if her department has set a date by which it aims to have ended operator self-monitoring in the water industry.",
+   "dateTabled": "2026-03-12T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1890717,
+   "uin": "120288",
+   "heading": "Water: Standards",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has formally responded to the Office for Environmental Protection's information notices regarding compliance with the Water Framework Directive.",
+   "dateTabled": "2026-03-12T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1888369,
+   "uin": "118492",
+   "heading": "UK Airspace Design Service",
+   "questionText": "To ask the Secretary of State for Transport, what work her department has taken to ensure overflown communities are represented in the governance structure of the UK Airspace Design Service.",
+   "dateTabled": "2026-03-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1888370,
+   "uin": "118493",
+   "heading": "UK Airspace Design Service",
+   "questionText": "To ask the Secretary of State for Transport, when she expects the UK Airspace Design Service to be fully operational.",
+   "dateTabled": "2026-03-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1888371,
+   "uin": "118494",
+   "heading": "UK Airspace Design Service",
+   "questionText": "To ask the Secretary of State for Transport, what environmental duties will be placed on the UK Airspace Design Service.",
+   "dateTabled": "2026-03-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1884471,
+   "uin": "115330",
+   "heading": "Per- and Polyfluorinated Alkyl Substances",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions her Department has had with the Health and Safety Executive on restricting PFAS in specific consumer product groups, as outlined in the PFAS Plan.",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1967100,
+   "uin": "49220",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what estimate she has made of the number of (a) historic buildings, (b) galleries, (c), museums, (d) monuments and (e) significant landscapes that are at risk from (i) flooding, (ii) ext",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1967099,
+   "uin": "49219",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, for what reason her Department excluded its associated galleries, museums, historic buildings and sporting facilities from inclusion in its 2021 to 2025 Greening Government Commitments.",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1967095,
+   "uin": "49215",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Education, on how many occasions in the summer term of 2026 classroom temperatures exceeded the recommended maximum of 26 degrees; and how many children were affected.",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1967094,
+   "uin": "49214",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Education, what assessment she has made of the potential impact of summer heatwaves on i) school closures, ii) pupil absences, iii) staff absences and iv) educational attainment.",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1967144,
+   "uin": "49200",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Education, for what reason her Department did not complete a climate risk assessment or develop a climate change action plan under the 2021 to 2025 Greening Government Commitments.",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1967133,
+   "uin": "49189",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the 2021 to 2025 Greening Government Commitments report, what discussions she has had with Cabinet colleagues leading departments that did not (a) complete a climate ",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1966650,
+   "uin": "48435",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to respond to Question 46513.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1966649,
+   "uin": "48434",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to respond to Question 46504.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1966853,
+   "uin": "48238",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to her Department's press release entitled Millions in water company fines to go to water clean-up projects across the country, published on 28 November 2026, if she wil",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1964807,
+   "uin": "46957",
+   "heading": "Water Companies",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether the ONS' classification assessment of Water and Sewerage Companies in England and Wales will be finished before the Water Bill is published.",
+   "dateTabled": "2026-11-26T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1964340,
+   "uin": "46513",
+   "heading": "Thames Water: Standards",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions she has had with Ofwat on whether Thames Water has (a) contravened and (b) is likely to contravene any principal duty as set out in (i) the Water Industry Act 1991 and",
+   "dateTabled": "2026-11-25T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1964331,
+   "uin": "46504",
+   "heading": "Water Companies: Reform",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, a) which of the 88 Cunliffe recommendations she considers as those which strengthen the parts of the water sector that work well and b) if she will list which of these recommendations ",
+   "dateTabled": "2026-11-25T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1903294,
+   "uin": "129793",
+   "heading": "Water Companies: Prosecutions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 27 April 2026 to Question 128631, how many of the 5 prosecutions related to offences which took place after 27 March 2020 were for sewage discharge offences.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1903277,
+   "uin": "129792",
+   "heading": "Water Companies: Prosecutions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 128631 to Question 27 April 2026, if she will list the 37 prosecutions by the (a) name of the water and/or sewage company prosecuted, (b) date of prosecution,",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  }
+ ],
+ "historyComplete": true
+}
