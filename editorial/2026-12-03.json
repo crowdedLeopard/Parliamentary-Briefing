@@ -1,0 +1,501 @@
+{
+ "title": "Encryption risks lead cyber scrutiny",
+ "headline": "Peers pressed ministers on AI-related risks to encryption, Conservative MPs tabled cryptography questions across departments, and the Government announced plans for a ransomware payment ban.",
+ "summary": "On 3 December, a Lords Private Notice Question examined the NSA's encryption warning. The minister reiterated NCSC migration guidance and said consultation on security and resilience requirements would follow reasonably shortly. Conservative MPs tabled 23 questions concerning cryptography and post-quantum migration. A written statement announced intended ransomware payment restrictions and reporting duties. Other items cover departmental cloud-based productivity platforms, a developing 'UK supplier' procurement definition and data-centre planning.",
+ "very_important": [
+  {
+   "title": "Lords question AI-related risks to encryption",
+   "who": "Lord Ahmad of Wimbledon (Con); Baroness Lloyd of Effra (Lab, minister); Lord Markham (Con); Lord Clement-Jones (LD); Lord Holmes of Richmond (Con); Lord Ravensdale (CB); Baroness Falkner of Margravine (CB)",
+   "where": "House of Lords, Private Notice Question: US National Security Agency: Encryption",
+   "date": "2026-12-03",
+   "body": "Lord Ahmad asked about the NSA warning urging companies to transition to post-quantum cryptography (PQC). Citing joint statements from leading technology companies, he said the previous 2031 deadline had become 'largely redundant' and asked what advance notice the UK had received through Five Eyes channels. Baroness Lloyd said the current assessment was that there was no immediate and widespread threat to cryptography. She reiterated NCSC guidance to understand the digital estate by 2028 and migrate priority services by 2031, stressing that these were 'by' dates, not target dates. She said a government-wide approach and roadmap were due by April 2027, that the Government believed around 70% of UK internet traffic was already PQC-protected, and that citizens' and small businesses' transition would be managed largely by their providers. Leaders should name a senior owner and work with suppliers to upgrade products and services. She said consultation on security and resilience requirements would follow 'reasonably shortly' and described the Prime Minister's work with G20 leaders on an international approach. Clement-Jones called for an AI Bill with mandatory security and safety standards; Markham challenged the timetable and absence of departmental guidance and a senior manager; Holmes sought a Computer Misuse Act update; Ravensdale sought PQC prioritisation in statements of strategic priorities; and Falkner proposed emergency loans for small businesses and additional NCSC resources. The minister reiterated the Government's commitment to updating the Computer Misuse Act.",
+   "why": "The exchange contrasts calls for faster action with the Government's reliance on NCSC guidance and a carefully prepared migration. It also identifies provider involvement and a forthcoming consultation on security and resilience requirements.",
+   "link": "https://hansard.parliament.uk/Lords/2026-12-03/debates/5C4DF494-20D9-4E9A-A797-0FABB5357490/x#contribution-BFF9E6D6-94C4-4F21-9D46-D7DD08814F2C",
+   "linkText": "Hansard: Lords PNQ on NSA encryption warning",
+   "tags": [
+    "cyber",
+    "post-quantum",
+    "AI safety",
+    "CSRB",
+    "regulation"
+   ]
+  },
+  {
+   "title": "Government plans ransomware payment ban and reporting duties",
+   "who": "Dan Jarvis (Minister of State for Security)",
+   "where": "Written ministerial statement HCWS533 / HLWS542: Update on tackling cybercrime",
+   "date": "2026-12-03",
+   "body": "The Government announced its intention to ban ransomware payments by public sector bodies and operators of critical national infrastructure. Medium and large organisations, as defined by the Companies Act 2006, would have to report ransomware attacks within 72 hours of discovery, with a further report required after 28 days. Organisations outside the payment ban that choose to pay would have to notify the Government within 24 hours of payment. The measures are intended for the National Security Bill announced at the King's Speech.",
+   "why": "The proposals would restrict payments by specified organisations and create reporting requirements. They are announced legislative intentions, not duties already in force.",
+   "link": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-03/HCWS533",
+   "linkText": "Written statement HCWS533",
+   "tags": [
+    "cyber",
+    "ransomware",
+    "regulation",
+    "public sector",
+    "CNI"
+   ]
+  },
+  {
+   "title": "Proposed cloud-provider duties under the cyber Bill",
+   "who": "David Chadwick (LD); answered by Ian Murray (DCMS)",
+   "where": "Written question 47140 (DCMS)",
+   "date": "2026-12-03",
+   "body": "Asked about AI-enabled cyber-attacks and data held by cloud providers, Murray cited the NCSC's November 2026 report 'Artificial intelligence and cyber intrusion'. It assesses that, by 2028, many systems will almost certainly remain vulnerable to AI-enabled cyber tools. He said cloud computing services are regulated under the NIS Regulations 2018. The Cyber Security and Resilience (Network and Information Systems) Bill would modernise definitions and duties applying to cloud providers and enable new security and resilience requirements. The Government proposes alignment with the NCSC Cyber Assessment Framework and introduction after appropriate consultation.",
+   "why": "The answer distinguishes existing cloud regulation from proposed stronger requirements and identifies consultation as part of their introduction.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47140",
+   "linkText": "Written question 47140",
+   "tags": [
+    "cloud",
+    "CSRB",
+    "cyber",
+    "regulation",
+    "AI"
+   ]
+  },
+  {
+   "title": "DCMS confirms cloud-based productivity move; switching costs questioned",
+   "who": "Martin Wrigley (LD)",
+   "where": "Written questions 46026 and 46028 (DCMS)",
+   "date": "2026-12-03",
+   "body": "Asked whether its main software provider had changed, DCMS said providers had changed through routine procurement and technology upgrades, 'including an ongoing move to modern, cloud-based productivity platforms'. A second question asked about switching costs, an assessment of the software estate and a dedicated Software Asset Management system. The answer said software asset management was central to regular review, with software assessed against business requirements, security and technical longevity and recorded in asset management systems. In separate answers to Wrigley's questions about Palantir's involvement in handling FOI requests, the Cabinet Office said it did not hold the requested information because it did not oversee all public authorities' FOI handling.",
+   "why": "The questions examine software-provider changes and asset management. The answers do not quantify switching costs or identify a main provider.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46026",
+   "linkText": "Written question 46026",
+   "tags": [
+    "supplier dependency",
+    "public sector",
+    "cloud",
+    "procurement"
+   ]
+  },
+  {
+   "title": "New 'UK supplier' procurement definition in development",
+   "who": "Mike Wood (Con)",
+   "where": "Written question 43155 (Cabinet Office)",
+   "date": "2026-12-03",
+   "body": "The Government said a new 'UK supplier' definition for public procurement would be 'based on genuine UK economic presence'. The exact criteria are still being developed. The answer described the purpose as improving procurement data, supply-chain transparency and resilience. Separately, the Public Procurement (British Goods and Services) Bill, a Private Member's Bill, is listed for Second Reading on 4 December.",
+   "why": "The definition remains under development; the answer does not establish eligibility cutoffs or preferential treatment for particular suppliers.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-13/43155",
+   "linkText": "Written question 43155",
+   "tags": [
+    "procurement",
+    "digital sovereignty",
+    "public sector"
+   ]
+  },
+  {
+   "title": "Wapseys Wood and data-centre planning questions",
+   "who": "Sarah Green (LD, Chesham and Amersham)",
+   "where": "Written questions 46664 (MHCLG), 46665 (DESNZ), 46686 (Defra), 46687 (BIST)",
+   "date": "2026-12-03",
+   "body": "Green asked about the assessment behind treating the proposed SDC M40 Campus at Wapseys Wood, Buckinghamshire, as a Nationally Significant Infrastructure Project. Matthew Pennycook referred her to the Secretary of State's Direction and the 2013 policy statement used to assess designation. Her other questions addressed data-centre policy more generally. Martin McCluskey said on-site generation would be limited to exceptionally strategic projects, temporary and tightly controlled, and available only where other measures could not provide the necessary capacity, with impact-mitigation conditions. He said the Data Centre Covenant expects investment supporting clean power. Green also asked about deep piling through former landfill in water-stressed areas and effects on groundwater and chalk streams. Defra said the Environment Agency assesses site-specific piling risks, including contaminant movement and groundwater effects. Kanishka Narayan said the draft National Policy Statement takes a site-specific approach to operational noise, requiring assessment and mitigation of adverse impacts.",
+   "why": "The answers describe designation procedures and site-specific environmental assessment. They do not establish that every question concerns the campus or that a local opposition campaign exists.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46664",
+   "linkText": "Written question 46664",
+   "tags": [
+    "data centres",
+    "planning",
+    "energy",
+    "water"
+   ]
+  }
+ ],
+ "debates": [
+  {
+   "title": "JCHR statement on Human Rights and the Regulation of AI",
+   "who": "Alex Sobel (Lab/Co-op); Jim Shannon (DUP)",
+   "where": "Westminster Hall, Select Committee statement",
+   "date": "2026-12-03",
+   "body": "Alex Sobel spoke on publication of the Joint Committee on Human Rights' second special report, 'Human Rights and the Regulation of AI' (HC844). He warned about recursive self-improvement and the risk of losing human control. Jim Shannon welcomed the recommendations and stressed the importance of controlling AI and retaining human interaction. Correspondence from the Minister for Artificial Intelligence regarding the report was also published on 3 December.",
+   "why": "The statement records parliamentary concerns about human control and AI regulation. The correspondence listing does not establish the Government's substantive response.",
+   "link": "https://hansard.parliament.uk/Commons/2026-12-03/debates/19F567A1-6DF3-438D-8E65-8ADE72E9FF1B/x#contribution-AC453136-95A5-4018-AC9E-2D29B748C7F4",
+   "linkText": "Hansard: Human Rights and the Regulation of AI",
+   "tags": [
+    "AI safety",
+    "regulation",
+    "human rights"
+   ]
+  },
+  {
+   "title": "MPs seek Chamber time on AI and encryption",
+   "who": "Gordon McKee (Lab, Glasgow South); Jesse Norman (shadow Leader of the House); Sir Alan Campbell (Leader of the House); Ann Davies (PC, Caerfyrddin)",
+   "where": "House of Commons, Business of the House",
+   "date": "2026-12-03",
+   "body": "Gordon McKee said 'a slew of tech companies warned' that morning about advanced AI's threat to standard encryption and asked for more Chamber time on AI. Jesse Norman requested a debate in Government time on AI's security implications and its effect on MPs' work. Sir Alan Campbell said there was now an AI Minister in the Cabinet and a dedicated AI Cabinet Committee. He said the Prime Minister would put AI centre stage during the UK's G20 presidency and work towards global principles and standards. He said there would be ample opportunity to raise the issues, without announcing a debate date. Separately, Ann Davies raised alleged 'shadow banning' of women's health content by large technology companies and requested a debate.",
+   "why": "The exchange brings encryption concerns into Commons business questions and records the Leader's account of AI governance arrangements and future opportunities for discussion.",
+   "link": "https://hansard.parliament.uk/Commons/2026-12-03/debates/C790094E-9D38-421A-8534-4B2C47176072/x#contribution-3BD58BA8-A3C3-4DA9-A4F7-B0E04E3022D8",
+   "linkText": "Hansard: Business of the House",
+   "tags": [
+    "AI",
+    "cyber",
+    "post-quantum",
+    "G20"
+   ]
+  },
+  {
+   "title": "Calls for statutory data-centre community benefits",
+   "who": "Luke Myer (Lab); Pippa Heylings (LD); Baroness Jones of Moulsecoomb (Green)",
+   "where": "Commons, Energy Independence Bill Second Reading; Lords, Renewable Energy Infrastructure: Local Consent",
+   "date": "2026-12-03",
+   "body": "Luke Myer said he would like some Data Centre Covenant provisions elevated to a statutory level for community benefit from energy schemes. Pippa Heylings said the Bill should mandate benefit requirements for all major energy projects, including data centres. In the Lords, Baroness Jones of Moulsecoomb urged solar arrays on the roofs of data centres and other buildings.",
+   "why": "These are proposals from parliamentarians for stronger community-benefit requirements and rooftop solar, not an announced adoption of those proposals.",
+   "link": "https://hansard.parliament.uk/Commons/2026-12-03/debates/4C7FE17D-FF61-498D-8F70-DFFB0B26BD4F/x#contribution-83513768-0E9D-4C6E-8FBF-F42D44FBE826",
+   "linkText": "Hansard: Energy Independence Bill",
+   "tags": [
+    "data centres",
+    "energy",
+    "community benefit"
+   ]
+  },
+  {
+   "title": "Peers question licence-fee scope and streaming",
+   "who": "Viscount Colville of Culross (CB); Lord Macintosh of Eastwood (Lab); Baroness Keeley (Lab); Baroness Twycross (Lab, minister)",
+   "where": "House of Lords, oral question: BBC: Global Streaming and Online Platforms",
+   "date": "2026-12-03",
+   "body": "Viscount Colville asked about extending licence-fee collection to video-sharing platforms such as YouTube. Lord Macintosh asked about broadening the licence fee to cover viewing of on-demand services such as Netflix and Amazon. These were questions about licence-fee scope, not proposals for the companies themselves to pay a levy. Baroness Keeley asked when the BBC charter review White Paper would appear. Baroness Twycross said legislation enables digital terrestrial television to continue until at least 2034.",
+   "why": "The exchange concerns BBC funding arrangements and television distribution; it does not establish a new platform levy or an adopted extension of the licence fee.",
+   "link": "https://hansard.parliament.uk/Lords/2026-12-03/debates/511B51C8-A5D3-49FE-BC4D-1565275D2160/x#contribution-FFE00B36-10C0-400F-B65D-F56BF89D63E3",
+   "linkText": "Hansard: BBC global streaming question",
+   "tags": [
+    "online platforms",
+    "media",
+    "BBC"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "title": "Shadow minister's 17-question series on cryptography migration",
+   "who": "David Reed (Con, Exmouth and Exeter East)",
+   "where": "Written questions to Cabinet Office, DCMS, MoD, Treasury, DESNZ, DfT and DHSC (including 49440)",
+   "date": "2026-12-03",
+   "body": "Reed's newly tabled questions ask whether DCMS and the NCSC have assessed the NSA announcement of 2 December; how many departments have approved migration plans, cost estimates, funded milestones and exercised contingencies; when the Government Cyber Unit expects to complete its first cross-government assessment and whether aggregate results will be published; and how accelerated transition would be coordinated, including shared services. They also cover NHS records, transport replacement cycles, energy operational technology, MoD contingency if a cryptographic standard is unsafe, NATO interoperability and expenditure counting, comparable departmental whole-life cost estimates, contingency funding arrangements and HMRC's externally managed services. The supplied records contain no answers to this series.",
+   "why": "The questions seek evidence on departmental readiness, migration costs, service continuity and supplier preparedness; they do not establish the current level of readiness.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49440",
+   "linkText": "Written question 49440",
+   "tags": [
+    "post-quantum",
+    "cyber",
+    "public sector",
+    "supplier dependency"
+   ]
+  },
+  {
+   "title": "AI discoveries affecting cryptographic security questioned",
+   "who": "Dr Ben Spencer (Con, Runnymede and Weybridge)",
+   "where": "Written questions 49241-49245 (Cabinet Office, DCMS)",
+   "date": "2026-12-03",
+   "body": "Spencer's newly tabled questions ask whether any AI developer has disclosed discoveries affecting the security of cryptographic systems; whether the 2031 deadline for departments' highest-priority systems will be brought forward; whether a senior responsible owner will be appointed; how many departments have begun discovering their cryptographic assets; and when the first transition guidance will be published. Neil O'Brien (Con) separately asked in question 49235 whether National Security Systems operators should accelerate the transition. Lord Raval (Lab) asked in HL6178 about AI-facilitated cyber-attacks on banks. No answers to these questions are supplied.",
+   "why": "The questions examine disclosure, accountability and migration timing without establishing that AI has broken cryptographic systems or that deadlines have changed.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49241",
+   "linkText": "Written question 49241",
+   "tags": [
+    "AI safety",
+    "post-quantum",
+    "cyber",
+    "disclosure"
+   ]
+  },
+  {
+   "title": "AISI testing and G20 AI guardrails",
+   "who": "David Reed (Con); Rupert Lowe (Restore Britain); John Slinger (Lab)",
+   "where": "Written questions 48006 (FCDO), 48008 (Cabinet Office), 49537 (BIST)",
+   "date": "2026-12-03",
+   "body": "Reed asked about a pause in release of Anthropic's next frontier model and proposed US powers to halt advanced AI development. Chris Elmore said AI had been discussed at the G7 Foreign Ministers' meeting on 9-10 November. He said AISI maintains relationships with frontier developers, including Anthropic, and tests the most capable models before deployment. He said the Prime Minister sought international agreement on 'four key guardrails' and would put AI safety at the top of the UK's G20 presidency agenda. AISI would publish details of new international technical standards for discussion before the G20 meeting in Miami. Lowe asked about statutory pre-deployment access powers for AISI; the answer referred him to the response of 19 October to question 30887. Slinger's newly tabled question asks about the adequacy of UK law in holding AI companies liable for harms.",
+   "why": "The answer sets out international coordination and testing activity. The supplied records do not announce new statutory access powers, final technical standards or a change to liability law.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48006",
+   "linkText": "Written question 48006",
+   "tags": [
+    "AI safety",
+    "regulation",
+    "AISI",
+    "G20"
+   ]
+  },
+  {
+   "title": "Eight questions on HMRC customer-service outsourcing",
+   "who": "Andy McDonald (Lab)",
+   "where": "Written questions 49603, 49604, 49607, 49614, 49617, 49619, 49620 and 49621 (Treasury/HMRC)",
+   "date": "2026-12-03",
+   "body": "Eight newly tabled questions examine managed providers of HMRC customer services, including its Online Services Helpdesk and PAYE helplines. They cover the proof-of-value trial, comparisons with directly employed staff, a five-year commercial contract, options for direct delivery and safeguards for taxpayers' personal data. No answers are supplied.",
+   "why": "The questions concern customer-service performance, staffing alternatives and data safeguards; they do not identify a cloud supplier or establish findings of provider failure.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49603",
+   "linkText": "Written question 49603",
+   "tags": [
+    "public sector",
+    "outsourcing",
+    "supplier dependency"
+   ]
+  },
+  {
+   "title": "Pension administration: performance and portal access",
+   "who": "Caroline Voaden (LD); also Dan Carden (Lab), Euan Stainbank (Lab), Rushanara Ali (Lab), Mike Wood (Con), Sir John Hayes (Con), Katrina Murray (Lab)",
+   "where": "Written question 46222 and Cabinet Office questions on the Civil Service Pension Scheme",
+   "date": "2026-12-03",
+   "body": "The Teachers' Pension Scheme's administration transferred from Capita to Tata Consultancy Services on 1 November 2026. The Department for Education acknowledged some members' difficulties accessing the new portal and described changes to registration and login. On the Civil Service Pension Scheme, ministers said the Government was withholding £9.9 million in Capita contract payments and had appointed Grant Thornton as an independent remedial adviser at Capita's expense. An options appraisal includes insourcing. The contract has 80 performance indicators, comprising KPIs and SPIs. The timetable for issuing Immediate Choice Remediable Service Statements under the McCloud remedy runs from Q2 2027 to August 2029.",
+   "why": "The answers describe separate pension-administration issues, contractual remedies and consideration of insourcing; they do not establish a wider change in government technology-procurement policy.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46222",
+   "linkText": "Written question 46222",
+   "tags": [
+    "outsourcing",
+    "public sector",
+    "procurement"
+   ]
+  },
+  {
+   "title": "MoJ reports Qwen research use and enterprise agreements",
+   "who": "Dr Ben Spencer (Con)",
+   "where": "Written question 46655 (MoJ), with related answers from BIST, DESNZ and Wales Office",
+   "date": "2026-12-03",
+   "body": "The Ministry of Justice said it had used Alibaba's open-source Qwen model for targeted analytical and research activities. It said models were accessed through approved AI gateways, tested and subject to human quality assurance. It stated: 'Our enterprise agreements have only been with UK and US technology providers.' BIST and the Wales Office said they did not use open-weight models published by developers based in China. DESNZ said it had not built or deployed tools using such models.",
+   "why": "The answers distinguish research use, deployment safeguards and enterprise agreements. They do not establish a government-wide model-origin ban or supplier preference.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46655",
+   "linkText": "Written question 46655",
+   "tags": [
+    "AI",
+    "digital sovereignty",
+    "public sector",
+    "China"
+   ]
+  },
+  {
+   "title": "Loot boxes and children's in-game spending questioned",
+   "who": "Lord Foster of Bath (LD); Dr Scott Arthur (Lab)",
+   "where": "Written questions HL6148 and 49320",
+   "date": "2026-12-03",
+   "body": "Foster's newly tabled question refers to a European Commission proposal under Article 15(3) of the Digital Fairness Act to prohibit paid variable reward systems, including loot boxes, for under-18s. He asks for an assessment and whether similar measures are planned. Arthur asks about risks from children's in-game gifting and spending and whether the functionality should be restricted for under-16s. No answers are supplied.",
+   "why": "These are requests for assessment and possible restrictions, not announcements of UK policy.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/HL6148",
+   "linkText": "Written question HL6148",
+   "tags": [
+    "gaming",
+    "online safety",
+    "children",
+    "consumer protection"
+   ]
+  },
+  {
+   "title": "Data-centre policy ownership and cooling",
+   "who": "Lord Empey (UUP)",
+   "where": "Written questions HL5600 and HL5598",
+   "date": "2026-12-03",
+   "body": "The Government said BIST leads data-centre policy, working with DESNZ, Defra, MHCLG, HMT and the Office for the Prime Minister and Cabinet's AI Taskforce. It said the Data Centre Covenant was published alongside the October Budget and a written statement on responsible water and energy use, and that BIST had published a draft National Policy Statement. Asked about smaller sites combining on-site renewables and closed-loop cooling, the Government encouraged proposals incorporating on-site renewable generation and water-efficient cooling technologies.",
+   "why": "The answers identify departmental responsibilities and the environmental features encouraged by the Covenant, without specifically endorsing smaller sites or mandating closed-loop cooling.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/HL5600",
+   "linkText": "Written question HL5600",
+   "tags": [
+    "data centres",
+    "policy",
+    "water",
+    "energy"
+   ]
+  },
+  {
+   "title": "CNI cyber resilience and the Cyber Resilience Pledge",
+   "who": "Stuart Anderson (Con)",
+   "where": "Written questions 37158 and 49256",
+   "date": "2026-12-03",
+   "body": "The Government said more than 230 businesses had signed the Cyber Resilience Pledge and that a National Cyber Action Plan would be published shortly. Anderson's newly tabled question 49256 asks how many critical national infrastructure operators have met Cyber Assessment Framework requirements. His supplied profile lists 22 questions tabled or answered in the period, including questions on CNI, defence and telecommunications resilience.",
+   "why": "The answer reports participation in a voluntary pledge; the unanswered question seeks a separate measure of CNI operators' compliance with the framework.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-21/37158",
+   "linkText": "Written question 37158",
+   "tags": [
+    "cyber",
+    "CNI",
+    "resilience"
+   ]
+  },
+  {
+   "title": "DWP cyber incident: restoration work continues",
+   "who": "Mr Andrew Snowden (Con)",
+   "where": "Written question 47648 (DWP)",
+   "date": "2026-12-03",
+   "body": "Asked about the cyber incident of Friday 27 November 2026, DWP said its immediate priority was working to bring services back as quickly as was safe. It had not estimated the incident's cost.",
+   "why": "The answer confirms restoration work and the absence of a cost estimate, without quantifying service recovery or identifying a cause or supplier.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47648",
+   "linkText": "Written question 47648",
+   "tags": [
+    "cyber",
+    "public sector",
+    "incident"
+   ]
+  },
+  {
+   "title": "Ofcom's speed in enforcing the Online Safety Act",
+   "who": "Wera Hobhouse (LD)",
+   "where": "Written question 49447",
+   "date": "2026-12-03",
+   "body": "A newly tabled question asks about Ofcom's timeliness in responding to Online Safety Act breaches, particularly potential platform failures involving reported priority-offence content. No answer is supplied.",
+   "why": "The question seeks scrutiny of enforcement timeliness; it does not establish a finding of breach against a named service.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49447",
+   "linkText": "Written question 49447",
+   "tags": [
+    "online safety",
+    "Ofcom",
+    "regulation"
+   ]
+  }
+ ],
+ "committees": [
+  {
+   "title": "AI Minister correspondence on JCHR regulation report",
+   "who": "Joint Committee on Human Rights; Minister for Artificial Intelligence",
+   "where": "Committee correspondence 56177",
+   "date": "2026-12-03",
+   "body": "Correspondence from the Minister for Artificial Intelligence regarding 'Human Rights and the Regulation of AI', dated 3 December, was published on the same date as Alex Sobel's Westminster Hall statement.",
+   "why": "The publication records ministerial correspondence on the report. Its listing does not establish the substantive response or any legislative commitment.",
+   "link": "https://committees.parliament.uk/publications/56177/",
+   "linkText": "Correspondence from the Minister for AI",
+   "tags": [
+    "AI safety",
+    "regulation",
+    "human rights"
+   ]
+  },
+  {
+   "title": "Correspondence with Meta on US court case published",
+   "who": "Meta",
+   "where": "Committee correspondence 55263 and 56161",
+   "date": "2026-12-03",
+   "body": "Correspondence with Meta about a US court case, dated 24 September and 15 October 2026, was published. The supplied publication listings do not identify the committee.",
+   "why": "The listings establish the correspondence subject and dates, but not the case details or the committee's conclusions.",
+   "link": "https://committees.parliament.uk/publications/56161/",
+   "linkText": "Correspondence from Meta",
+   "tags": [
+    "online platforms",
+    "big tech"
+   ]
+  },
+  {
+   "title": "ICO governance review and online-safety code correspondence",
+   "who": "DCMS Secretary of State; Information Commissioner's Office; Minister for Creative Industries, Media and Online Safety",
+   "where": "Committee correspondence 56081, 56082 and 56083",
+   "date": "2026-12-03",
+   "body": "Published listings cover correspondence on an independent review of culture, accountability and governance at the Information Commission, dated 26 November 2026, and correspondence on Online Safety Act code updates, dated 16 November 2026.",
+   "why": "The listings identify regulatory-governance and code-update subjects, but do not establish review findings or the content of any adopted changes.",
+   "link": "https://committees.parliament.uk/publications/56083/",
+   "linkText": "Correspondence on Online Safety Act codes",
+   "tags": [
+    "data protection",
+    "online safety",
+    "regulators"
+   ]
+  }
+ ],
+ "other": [
+  {
+   "title": "National Cyber Action Plan due 9 December",
+   "who": "Graeme Downie (Lab)",
+   "where": "Written question 46555",
+   "date": "2026-12-03",
+   "body": "The Government said the National Cyber Action Plan would be published on 9 December. Its stated priorities include supporting businesses' cyber-security investment, strengthening government tools against capable cyber actors and growing the UK cyber sector.",
+   "why": "The answer supplies a publication date and stated policy priorities, rather than the plan's detailed measures.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46555",
+   "linkText": "Written question 46555",
+   "tags": [
+    "cyber",
+    "policy",
+    "upcoming"
+   ]
+  },
+  {
+   "title": "Digital procurement standards and spending assessment explained",
+   "who": "Dame Chi Onwurah (Lab)",
+   "where": "Written question 45077",
+   "date": "2026-12-03",
+   "body": "The Government said GDS, within DCMS, sets functional standards for government digital procurements and contracts that all departments must follow. Where spending requires the Chief Secretary to the Treasury's approval, DCMS provides Treasury with an assessment against those standards.",
+   "why": "The answer identifies mandatory standards and a conditional assessment role, not a general power for GDS to approve every technology contract.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45077",
+   "linkText": "Written question 45077",
+   "tags": [
+    "procurement",
+    "public sector",
+    "GDS"
+   ]
+  },
+  {
+   "title": "AI financial-information regulatory perimeter clarified",
+   "who": "Mike Wood (Con)",
+   "where": "Written question 46933",
+   "date": "2026-12-03",
+   "body": "The answer said the FCA distinguishes information from general-purpose AI providers from financial advice provided by an authorised firm: it is not regulated in the same way. Complaints about advice directly provided by a non-FCA-regulated provider would not fall within the Financial Ombudsman Service's jurisdiction. The existing regulatory framework continues to apply to regulated AI-enabled services.",
+   "why": "The distinction is between types of activity and regulatory status, not a blanket exemption for all AI-generated financial advice.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46933",
+   "linkText": "Written question 46933",
+   "tags": [
+    "AI",
+    "financial services",
+    "regulation"
+   ]
+  },
+  {
+   "title": "Police AI registry under development",
+   "who": "Baroness Doocey (LD)",
+   "where": "Written question HL5595",
+   "date": "2026-12-03",
+   "body": "The Home Office said it did not hold a complete national record of AI and algorithmic tools deployed across the 43 territorial police forces in England and Wales. PoliceAI is developing a national deployment registry. Forces are not required to publish their use of these tools through the Algorithmic Transparency Recording Standard.",
+   "why": "The answer identifies an incomplete departmental record and work on a policing-specific registry, rather than establishing that no deployment information exists.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/HL5595",
+   "linkText": "Written question HL5595",
+   "tags": [
+    "AI",
+    "policing",
+    "transparency"
+   ]
+  },
+  {
+   "title": "Digital-device and AI guidance published for early years",
+   "who": "Department for Education",
+   "where": "Written ministerial statement HCWS534 / HLWS543",
+   "date": "2026-12-03",
+   "body": "The Government accepted an expert advisory panel's report in full and published guidance on digital-device safeguarding, AI and data protection in early years settings. The statement includes a video-surveillance research-pilot section. The panel concluded that mandating video surveillance was not proportionate at this time, citing the lack of strong deterrence evidence and risks when systems are poorly managed.",
+   "why": "The statement reports publication of guidance and acceptance of a time-qualified recommendation against mandatory video surveillance.",
+   "link": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-03/HCWS534",
+   "linkText": "Written statement HCWS534",
+   "tags": [
+    "education",
+    "AI",
+    "children"
+   ]
+  }
+ ],
+ "today": [
+  {
+   "time": "Private Members' Bills from 09:30; no individual time listed",
+   "venue": "House of Commons, Main Chamber",
+   "lead": "Sarah Champion",
+   "title": "Public Procurement (British Goods and Services) Bill: Second Reading",
+   "why": "The Bill is listed among multiple Private Members' Bills. The listing supplies no individual start time or completed reading outcome.",
+   "link": "https://whatson.parliament.uk/event/cal56683"
+  }
+ ],
+ "coverage": [
+  "Period: up to 3 December 2026, with no start date set; today's business is for Friday 4 December 2026.",
+  "Sittings: both Houses sat on Thursday 3 December.",
+  "Scan metadata: 1,058 written questions and 6 written statements scanned; 4 written-statement entries are supplied. Hansard extracts cover the Commons Chamber, Westminster Hall, a Public Bill Committee and the Lords Chamber. There are 20 committee publication listings and a business listing.",
+  "No new select committee inquiry or call for evidence is listed in the supplied material.",
+  "Limitations: the AI classifier reported 1 failed batch, so relevant items may have been missed. Several source extracts end mid-sentence. No source gaps are recorded in the sourceGaps field."
+ ],
+ "member_notes": {
+  "5347": "David Reed (Con) is a Shadow Parliamentary Under Secretary for Foreign, Commonwealth and Development Affairs and Shadow Defence Minister for Security and Resilience. His profile records 26 topic-related written questions out of 225 in the past year, including 19 in the cyber security and resilience category, and an Armed Forces APPG briefing dinner.",
+  "4785": "Dr Ben Spencer (Con) is a Shadow Cabinet Office Minister. His profile lists the Cyber Security and Resilience (Network and Information Systems) Bill committee, 274 topic-related written questions out of 364 in the past year, and 227 in the AI category. Registered public interests include techUK annual-dinner hospitality and a London Tech Week VIP pass.",
+  "4384": "Mike Wood (Con) is a Shadow Cabinet Office Minister. His profile records 300 topic-related written questions out of 3,486 in the past year.",
+  "4269": "Andy McDonald (Lab) has 57 topic-related written questions out of 133 in the past year, including 44 in the AI category.",
+  "5158": "Rupert Lowe (Restore Britain) sits on the Public Accounts Committee. His registered interests include directorships with data contractors.",
+  "4658": "Alex Sobel (Lab/Co-op) sits on the Joint Committee on Human Rights and the Commons Liaison Committee.",
+  "5111": "Martin Wrigley (LD) sits on the Commons Science and Technology Committee. His profile records 112 topic-related written questions out of 705 in the past year, including 49 in the data protection and privacy category.",
+  "4918": "Sarah Green (LD) sits on the Public Accounts Committee. Her profile records 6 topic-related written questions out of 62 in the past year, including 5 in the cloud, data centres and compute category.",
+  "4124": "Dame Chi Onwurah (Lab) sits on the Science and Technology Committee, the Joint Committee on the National Security Strategy and the National Policy Statement for Data Centres Committee. Her profile records 50 topic-related written questions out of 147 in the past year. She is a director of the Foundation for Science and Technology.",
+  "5284": "David Chadwick (LD) is the Liberal Democrat Wales spokesperson. His profile lists membership of the Cyber Security and Resilience (Network and Information Systems) Bill committee.",
+  "5275": "Graeme Downie (Lab) is Parliamentary Chair of the Campaign for Secure Technology, an unpaid registered role, and sits on the Energy Security and Net Zero and Defence committees.",
+  "4216": "Lord Empey (UUP) sits on the Justice and Home Affairs Committee. All 5 of his topic-related written questions, out of 40 in the past year, fall in the cloud, data centres and compute category.",
+  "214": "Lord Foster of Bath (LD) sits on the Justice and Home Affairs Committee and lists gambling among his policy interests.",
+  "5212": "Dr Scott Arthur (Lab) sits on the Transport Committee. His profile records 8 past-year written questions in the online safety and social media category.",
+  "4602": "Wera Hobhouse (LD) sits on the Energy Security and Net Zero Committee. Her profile records Google hospitality at Ditchley Park.",
+  "4882": "Lord Sarfraz (Con) has registered advisory roles with C3.ai and DigitalOcean, a cloud-computing business, and a venture-partner role with Draper Associates.",
+  "4638": "Mr Tanmanjeet Singh Dhesi (Lab, Slough) sits on the Joint Committee on the National Security Strategy. His profile records 10 past-year written questions in the cloud, data centres and compute category."
+ },
+ "today_date": "2026-12-04"
+}

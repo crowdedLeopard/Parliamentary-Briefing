@@ -1,0 +1,321 @@
+{
+ "id": 5274,
+ "fetchedOn": "2026-12-04",
+ "core": {
+  "id": 5274,
+  "nameListAs": "Kumar, Sonia",
+  "nameDisplayAs": "Sonia Kumar",
+  "nameFullTitle": "Sonia Kumar MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "F",
+  "latestHouseMembership": {
+   "membershipFrom": "Dudley",
+   "membershipFromId": 4019,
+   "house": 1,
+   "membershipStartDate": "2024-07-04T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5274/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Dudley",
+    "id": 4019,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Sonia Kumar",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Business, Innovation, Science and Trade Committee",
+    "id": 365,
+    "startDate": "2024-10-21T00:00:00",
+    "endDate": "2026-04-13T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Terrorism (Protection of Premises) Bill: Programming sub committee",
+    "id": 743,
+    "startDate": "2024-10-23T00:00:00",
+    "endDate": "2024-10-31T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Terrorism (Protection of Premises) Bill",
+    "id": 742,
+    "startDate": "2024-10-23T00:00:00",
+    "endDate": "2024-10-31T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Data (Use and Access) Bill [HL]",
+    "id": 781,
+    "startDate": "2025-02-26T00:00:00",
+    "endDate": "2025-03-11T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Business, Innovation, Science and Trade Sub-Committee on Economic Security, Arms and Export Controls",
+    "id": 783,
+    "startDate": "2025-03-05T00:00:00",
+    "endDate": "2026-05-13T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 12,
+   "name": "1. Employment and earnings",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 6240,
+     "interest": "Role, work or services: Physiotherapist\r\nPayer: Dudley Group NHS Foundation Trust, Russells Hall Hospital, Pensnett Road, Dudley DY1 2HQ\r\n(Registered 15 July 2024)",
+     "createdWhen": "2024-08-16T14:55:39.12",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "6. Land and property portfolio with a value over £100,000 and where indicated, the portfolio provides a rental income of over £10,000 a year",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 6243,
+     "interest": "Type of land/property: Residential property (House)\r\nNumber of properties: 1\r\nLocation: Birmingham\r\n(Registered 15 July 2024)",
+     "createdWhen": "2025-07-16T08:28:43.6516035",
+     "lastAmendedWhen": "2024-08-16T14:55:39.12",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Sonia Kumar is the Labour MP for <a href='/constituency/4019/overview'>Dudley</a>, and has been an MP continually since 4 July 2024.",
+ "history": [
+  {
+   "id": 1967672,
+   "uin": "902394",
+   "heading": "Recycling: Offices",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking with Cabinet colleagues to help ensure the provision of recyclable alternatives in office settings.",
+   "dateTabled": "2026-11-26T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1919553,
+   "uin": "900645",
+   "heading": "Domestic Abuse: Older People",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps she is taking with Cabinet colleagues to help support elderly domestic abuse victims.",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1918881,
+   "uin": "900575",
+   "heading": "Bank Services: Small Businesses",
+   "questionText": "To ask the Chancellor of the Exchequer, what steps her Department is taking to ensure SMEs have equitable access to finance from banks.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1887707,
+   "uin": "118070",
+   "heading": "Housing: Domestic Abuse",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether he has made an assessment of the potential merits of introducing mandatory, specialist domestic abuse training for all housing officers in England.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1880742,
+   "uin": "112745",
+   "heading": "Investment: Women",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether he is taking steps to (a) monitor and (b) report on the gender investment gap, such as tracking year-on-year venture capital and angel investment into female-founded companies; and whether targ",
+   "dateTabled": "2026-02-11T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1880741,
+   "uin": "112744",
+   "heading": "Investment: Women",
+   "questionText": "To ask the Secretary of State for Business and Trade, if he will make an assessment of the potential merits of establishing a co-investment fund with diverse angel investors.",
+   "dateTabled": "2026-02-11T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1880743,
+   "uin": "112746",
+   "heading": "Investment: Women",
+   "questionText": "To ask the Secretary of State for Business and Trade, what steps he is taking to ensure that support programmes provide meaningful access to all types of finance, as well as investment education and readiness support, such as training, mentoring, and guid",
+   "dateTabled": "2026-02-11T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1877355,
+   "uin": "907607",
+   "heading": "Armed Forces: Health Services",
+   "questionText": "To ask the Secretary of State for Defence, how he is using allied health professionals to support soldier rehabilitation.",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1873939,
+   "uin": "107584",
+   "heading": "Schools: Defibrillators",
+   "questionText": "To ask the Secretary of State for Education, what mental health support is available to school staff who experience psychological harm as a result of witnessing or administering the use of a workplace automated external defibrillator on a pupil or colleag",
+   "dateTabled": "2026-01-21T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1873942,
+   "uin": "107585",
+   "heading": "Schools: Defibrillators",
+   "questionText": "To ask the Secretary of State for Education, if she will take steps to help ensure that defibrillators which have reached the end of their operational life will in state-funded schools in England will be replaced and funded by her Department.",
+   "dateTabled": "2026-01-21T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1873137,
+   "uin": "907382",
+   "heading": "Iran: Children",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what diplomatic steps she is taking to help protect children in Iran from actions taken by the Iranian authorities.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1870602,
+   "uin": "907244",
+   "heading": "Autism and Learning Disability: Mental Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to ensure mental health support is provided to adults with autism and special needs.",
+   "dateTabled": "2026-01-07T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1865631,
+   "uin": "101296",
+   "heading": "Electrical Safety: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what steps his Department is taking to ensure that people are adequately protected from unsafe or unregulated electrical work in homes, particularly where such work is carried ou",
+   "dateTabled": "2025-12-17T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1865630,
+   "uin": "101295",
+   "heading": "Electricians: Registration",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether the Health and Safety Executive has assessed the potential merits of establishing a single mandatory national register of electricians under its statutory oversight, mode",
+   "dateTabled": "2025-12-17T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1865628,
+   "uin": "101294",
+   "heading": "Electrical Safety",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment he has made of the adequacy of enforcement mechanisms relating to electrical safety and compliance with Part P regulations; and whether his Department plans to st",
+   "dateTabled": "2025-12-17T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1865626,
+   "uin": "101292",
+   "heading": "Electrical Safety: Prosecutions",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, how many prosecutions have been brought under Part P of the Building Regulations in England and Wales in each year since their introduction in 2005; and if the Department will pu",
+   "dateTabled": "2025-12-17T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1863917,
+   "uin": "99964",
+   "heading": "Warm Homes Plan",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether his Department has made an assessment of the public health impacts of the Warm Homes Plan, especially regarding both indoor and outdoor air quality; and what metrics her Department pl",
+   "dateTabled": "2025-12-15T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1861173,
+   "uin": "97629",
+   "heading": "Students: Finance",
+   "questionText": "To ask the Secretary of State for Education, whether she plans to raise the maximum reimbursement Student Finance England can provide for incorrect advice above £500.",
+   "dateTabled": "2025-12-05T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1865137,
+   "uin": "906997",
+   "heading": "Social Media: Health",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what steps she is taking to help ensure freedom of expression for women's health publications on social media.",
+   "dateTabled": "2025-12-11T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  }
+ ],
+ "historyComplete": true
+}

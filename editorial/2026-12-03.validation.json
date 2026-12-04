@@ -1,0 +1,278 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 719,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "Lords encryption alarm",
+   "now": "Encryption risks lead cyber scrutiny",
+   "reason": "Reframed the title around the dominant theme supported by the briefing's items."
+  },
+  {
+   "where": "summary",
+   "was": "about 25 questions on post-quantum migration",
+   "now": "23 questions concerning cryptography and post-quantum migration",
+   "reason": "The supplied newly tabled questions comprise 17 from David Reed, five from Dr Ben Spencer and one from Neil O'Brien."
+  },
+  {
+   "where": "very_important[1].title and body",
+   "was": "Government announces ransomware payment ban and mandatory reporting; a fuller report within 28 days; Organisations outside the ban must notify",
+   "now": "Government plans ransomware payment ban and reporting duties; a further report after 28 days; payment notification would be required",
+   "reason": "The statement announces intended legislation, specifies 72 hours from discovery and says a further report is required after 28 days. It does not describe that report as fuller."
+  },
+  {
+   "where": "very_important[1].who; very_important[2].who; debates[1].who; today[0].lead",
+   "was": "Party labels attached to Dan Jarvis, Ian Murray, Jesse Norman, Sir Alan Campbell and Sarah Champion",
+   "now": "Names and supported roles retained without those party labels",
+   "reason": "Those party affiliations are not established in the supplied evidence."
+  },
+  {
+   "where": "very_important[2].title and body",
+   "was": "Cloud providers' new duties under the cyber Bill set out",
+   "now": "Proposed cloud-provider duties under the cyber Bill",
+   "reason": "Distinguished the existing NIS framework from proposed new requirements and their future consultation."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "A follow-up asked ... Cabinet Office FOI-style questions about Palantir, which the department says it does not hold.",
+   "now": "A second question asked ... The Cabinet Office said it does not hold the requested information about Palantir's involvement in handling FOI requests.",
+   "reason": "Both software questions were tabled on the same date; the evidence does not establish a follow-up sequence. The Cabinet Office lacks the requested information, not the questions."
+  },
+  {
+   "where": "very_important[4].body",
+   "was": "is listed for Second Reading today",
+   "now": "is listed for Second Reading on 4 December",
+   "reason": "The answer is dated 3 December, while the briefing's business listing is for 4 December."
+  },
+  {
+   "where": "very_important[5].title and body",
+   "was": "Opposition to Wapseys Wood data centre campus; In a cluster of questions on the SDC M40 Campus ... MHCLG ... confirmed it has been designated",
+   "now": "Wapseys Wood and data-centre planning questions; the campus question is distinguished from general policy questions, and MHCLG's referral to the Secretary of State's Direction is reported",
+   "reason": "The evidence does not establish organised opposition, does not tie every question to the campus and does not contain the claimed substantive ministerial confirmation."
+  },
+  {
+   "where": "very_important[5].body",
+   "was": "Defra said the Environment Agency assesses site-specific risk from deep piling through landfill in water-stressed chalk-stream areas.",
+   "now": "Green asked about piling, groundwater and chalk streams in water-stressed areas; Defra said the Environment Agency assesses site-specific piling risks, including contaminant movement and groundwater effects.",
+   "reason": "Separated the question's premises from the narrower answer."
+  },
+  {
+   "where": "debates[3].title, who and body",
+   "was": "Peers raised whether ... streaming services ... should contribute to licence fee funding.",
+   "now": "Peers asked about extending licence-fee collection to viewing on-demand streaming and video-sharing services.",
+   "reason": "The contributions concern the scope of licence-fee collection, not a levy payable by platform companies. Full peer names and the affiliations explicitly supplied in Hansard are used."
+  },
+  {
+   "where": "debates[3].body",
+   "was": "legislation secures digital terrestrial television until at least 2034",
+   "now": "legislation enables digital terrestrial television to continue until at least 2034",
+   "reason": "Preserved the minister's narrower formulation rather than implying an unconditional guarantee."
+  },
+  {
+   "where": "questions[0].title",
+   "was": "Shadow minister's 19-question series on post-quantum migration",
+   "now": "Shadow minister's 17-question series on cryptography migration",
+   "reason": "The profile's 19 entries include two answered questions outside this newly tabled migration series."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "what the Government Cyber Unit's first cross-government assessment found",
+   "now": "when the Government Cyber Unit expects to complete its first cross-government assessment and whether aggregate results will be published",
+   "reason": "Question 49444 does not establish that the assessment is complete."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "what the Treasury's whole-life cost and contingency funding are",
+   "now": "whether the Treasury will require comparable departmental whole-life cost estimates and what arrangements allow departments to seek additional funding",
+   "reason": "Questions 49449 and 49450 concern cross-government estimates and funding arrangements, not a stated Treasury migration cost."
+  },
+  {
+   "where": "questions[1].title and body",
+   "was": "cryptography-breaking discoveries; whether the 2031 PQC date will be brought forward",
+   "now": "discoveries affecting cryptographic security; whether the 2031 deadline for departments' highest-priority systems will be brought forward",
+   "reason": "The questions do not establish that encryption has been broken, and the 2031 question has a specific system-priority scope."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "Anthropic pausing release ... AISI tests models before deployment, including Anthropic's",
+   "now": "Reed asked about a pause in release; Elmore said AISI maintains relationships with developers including Anthropic and tests the most capable models before deployment",
+   "reason": "The pause appears in the question, not a ministerial confirmation. The answer does not explicitly identify an Anthropic model as having been tested."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "AISI will publish new international technical standards before the G20 meeting in Miami.",
+   "now": "AISI will publish details of new international technical standards for discussion before the G20 meeting in Miami.",
+   "reason": "Retained the distinction between publishing details for discussion and issuing final standards."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "Rupert Lowe asked whether AISI should have statutory powers",
+   "now": "Lowe asked about statutory pre-deployment access powers; the answer referred him to the response of 19 October to question 30887",
+   "reason": "Made clear that this question has a referral answer, while Slinger's liability question is newly tabled and unanswered."
+  },
+  {
+   "where": "questions[3].title, where and body",
+   "was": "Nine questions on HMRC's managed service providers and insourcing; Written questions 49603–49621",
+   "now": "Eight questions on HMRC customer-service outsourcing; Written questions 49603, 49604, 49607, 49614, 49617, 49619, 49620 and 49621",
+   "reason": "There are eight HMRC questions. The profile's ninth entry concerns Network Rail. These questions concern helpline/customer-service provision, not cloud-service contracts."
+  },
+  {
+   "where": "questions[4].title and body",
+   "was": "Outsourcing failures; the McCloud remedy timetable runs from Q2 2027 to August 2029",
+   "now": "Pension administration: performance and portal access; the timetable for issuing Immediate Choice Remediable Service Statements runs from Q2 2027 to August 2029",
+   "reason": "Used neutral wording and limited the timetable to the deliverable identified in the answer."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "BIST, DESNZ and the Wales Office said they do not use Chinese open-weight models.",
+   "now": "BIST and the Wales Office said they do not use those models; DESNZ said it has not built or deployed tools using them.",
+   "reason": "DESNZ's answer is narrower than a categorical statement about all use."
+  },
+  {
+   "where": "questions[6].body",
+   "was": "the EU Digital Fairness Act Article 15(3) proposal",
+   "now": "a European Commission proposal under Article 15(3) of the Digital Fairness Act referred to in Foster's question",
+   "reason": "Attributed the proposal's description to the question rather than treating its premise as independently verified legislation."
+  },
+  {
+   "where": "questions[7].title and body",
+   "was": "The Covenant encourages smaller data centres with on-site renewables and closed-loop cooling.",
+   "now": "Asked about smaller sites with on-site renewables and closed-loop cooling, the Government encouraged proposals incorporating on-site renewable generation and water-efficient cooling.",
+   "reason": "The answer does not specifically endorse smaller sites or require closed-loop cooling."
+  },
+  {
+   "where": "questions[8].body",
+   "was": "He tabled 22 questions in the period",
+   "now": "The supplied profile lists 22 questions tabled or answered in the period",
+   "reason": "The 22 entries include answers to questions tabled on earlier dates."
+  },
+  {
+   "where": "questions[9].title and body",
+   "was": "services being restored",
+   "now": "restoration work continues",
+   "reason": "The answer describes work to bring services back safely, not confirmed restoration outcomes."
+  },
+  {
+   "where": "committees[1].body",
+   "was": "The publications do not name the committee.",
+   "now": "The supplied publication listings do not identify the committee.",
+   "reason": "Only listing metadata, not the full correspondence, is supplied."
+  },
+  {
+   "where": "committees[0].why and committees[2].why",
+   "was": "The Government's position ... Changes at the data protection regulator and to Online Safety Act codes",
+   "now": "The listings establish the correspondence subjects, not the substantive positions, findings or adopted changes.",
+   "reason": "Publication titles alone do not support conclusions about the letters' contents or regulatory outcomes."
+  },
+  {
+   "where": "other[1].body and why",
+   "was": "GDS ... assesses digital spending for HM Treasury; gatekeeper on standards and spending controls",
+   "now": "GDS sets functional standards; where spending requires Chief Secretary approval, DCMS provides Treasury with an assessment against those standards.",
+   "reason": "Restored the approval condition and the department's stated assessment role without overstating decision-making authority."
+  },
+  {
+   "where": "other[2].title and body",
+   "was": "General-purpose AI not regulated as financial advice",
+   "now": "AI financial-information regulatory perimeter clarified",
+   "reason": "The answer distinguishes general-purpose information from authorised financial advice while expressly retaining regulation for regulated AI-enabled services."
+  },
+  {
+   "where": "other[3].title and body",
+   "was": "There is no national record of AI tools used by police.",
+   "now": "The Home Office does not hold a complete national record of AI and algorithmic tools across the 43 territorial police forces in England and Wales.",
+   "reason": "The answer is about a particular department's incomplete holdings and a defined territorial scope, not the absence of every national record."
+  },
+  {
+   "where": "other[4].body",
+   "was": "It will issue new guidance ... CCTV will not be mandated.",
+   "now": "It published new guidance on 3 December ... the panel concluded that mandating video surveillance was not proportionate at this time.",
+   "reason": "Corrected the publication tense and preserved the time-qualified recommendation accepted by the Government."
+  },
+  {
+   "where": "today[0].time",
+   "was": "After 09:30 (Private Members' Bills, order not fixed)",
+   "now": "Private Members' Bills from 09:30; no individual time listed",
+   "reason": "09:30 is supplied for the start of Commons business, not for this Bill. The evidence does not state that the order is unfixed."
+  },
+  {
+   "where": "coverage",
+   "was": "6 written statements",
+   "now": "6 written statements scanned; 4 statement entries supplied",
+   "reason": "Distinguished the scan metadata from the number of statement extracts actually available for review."
+  },
+  {
+   "where": "member_notes",
+   "was": "Unqualified relevant-question totals and inferred future interests",
+   "now": "Profile-supported roles, registered public interests and past-year topic-related written-question figures",
+   "reason": "Limited notes to the supplied profile evidence, clarified the statistical timeframe and removed predictions about motives or future conduct."
+  },
+  {
+   "where": "member_notes.214",
+   "was": "has a strong focus on gambling",
+   "now": "lists gambling among his policy interests",
+   "reason": "The profile establishes a self-declared interest, not its relative strength."
+  },
+  {
+   "where": "member_notes.4602",
+   "was": "as part of an AI-related parliamentary programme",
+   "now": "registered Google hospitality at Ditchley Park",
+   "reason": "The programme description is cut off in the profile; the donor and location are readable."
+  },
+  {
+   "where": "member_notes.4638",
+   "was": "10 questions on cloud",
+   "now": "10 past-year written questions in the cloud, data centres and compute category",
+   "reason": "Preserved the full category rather than treating every entry as specifically about cloud."
+  }
+ ],
+ "removed": [
+  {
+   "where": "title; headline; summary; very_important[0].title, body and tags; all why fields; selected member_notes",
+   "reason": "Removed company-specific references, commercial positioning and audience-directed engagement language from the public briefing and log."
+  },
+  {
+   "where": "very_important[5].title and why; summary",
+   "reason": "The evidence does not establish organised local opposition to the campus."
+  },
+  {
+   "where": "debates[0].body",
+   "reason": "The supplied extracts do not establish that the committee's inquiry continues."
+  },
+  {
+   "where": "debates[1].why",
+   "reason": "Removed an unsupported prediction that a Commons AI debate is likely and speculation about products being named."
+  },
+  {
+   "where": "questions[5].why",
+   "reason": "The answers do not establish a government-wide preference for suppliers from particular countries or a trend of growing scrutiny."
+  },
+  {
+   "where": "today[0].why",
+   "reason": "The listing establishes the Bill's title and proposed stage, not its detailed provisions, supplier effects or eventual progress."
+  },
+  {
+   "where": "member_notes.4210",
+   "reason": "No member-profile entry is supplied for this ID; the note therefore cannot meet the profile-only requirement."
+  },
+  {
+   "where": "member_notes.4384, member_notes.4269, member_notes.5111 and member_notes.4918",
+   "reason": "Removed inferred policy priorities or causal explanations not stated in the respective profiles."
+  },
+  {
+   "where": "member_notes.5347, member_notes.4785, member_notes.4658, member_notes.5158, member_notes.5284, member_notes.5275 and member_notes.214",
+   "reason": "Removed predictions about future activity, engagement characterisations and unsupported explanations of motivation."
+  },
+  {
+   "where": "why fields throughout",
+   "reason": "Removed unsupported claims of regulatory spillover, universal supplier obligations, market effects and changes already implemented; retained source-based public-policy significance."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 60,
+  "issues": []
+ }
+}

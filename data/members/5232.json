@@ -1,0 +1,654 @@
+{
+ "id": 5232,
+ "fetchedOn": "2026-12-04",
+ "core": {
+  "id": 5232,
+  "nameListAs": "Beavers, Lorraine",
+  "nameDisplayAs": "Lorraine Beavers",
+  "nameFullTitle": "Lorraine Beavers MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "F",
+  "latestHouseMembership": {
+   "membershipFrom": "Blackpool North and Fleetwood",
+   "membershipFromId": 3919,
+   "house": 1,
+   "membershipStartDate": "2024-07-04T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5232/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Blackpool North and Fleetwood",
+    "id": 3919,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Lorraine Beavers",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Highways (Financing) Bill",
+    "id": 854,
+    "startDate": "2026-10-22T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 6585,
+     "interest": "Deputy chair Fleetwood Beach wheelchairs.  This is an unpaid role.\r\n(Registered 18 July 2024)",
+     "createdWhen": "2025-07-18T10:45:17.3448805",
+     "lastAmendedWhen": "2024-08-16T14:55:55.4066667",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 14780,
+     "interest": "Unpaid directorship at REFURB (WYRE AND FYLDE) LTD. The company is in the process of being wound up.\r\n(Registered 18 March 2026)",
+     "createdWhen": "2026-03-24T10:21:44.42",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Lorraine Beavers is the Labour MP for <a href='/constituency/3919/overview'>Blackpool North and Fleetwood</a>, and has been an MP continually since 4 July 2024.",
+ "history": [
+  {
+   "id": 1963589,
+   "uin": "46120",
+   "heading": "Ghassan Najjar",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what representations he has made to his Israeli counterpart on the case of Ghassan Najjar following his administrative detention by Israeli authorities.",
+   "dateTabled": "2026-11-24T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1963588,
+   "uin": "46119",
+   "heading": "Ghassan Najjar",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what diplomatic steps he is taking to help ensure the release of Ghassan Najjar following his administrative detention by Israeli authorities.",
+   "dateTabled": "2026-11-24T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1961059,
+   "uin": "44118",
+   "heading": "Liver Diseases",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what guidance her Department has issued to Integrated Care Boards on commissioning early detection pathways for liver disease.",
+   "dateTabled": "2026-11-17T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1961057,
+   "uin": "44116",
+   "heading": "Liver Diseases",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential merits of a standardised patient care pathway for the early detection of liver disease across Integrated Care Boards in England.",
+   "dateTabled": "2026-11-17T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1956193,
+   "uin": "40518",
+   "heading": "Electricity: Infrastructure",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what discussions her Department has had with Ofgem regarding a) in what way Distribution Network Operators will be required to evaluate flexibility solutions against network reinforcement whe",
+   "dateTabled": "2026-11-03T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1951676,
+   "uin": "36940",
+   "heading": "Midwives and Nurses",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether she has had discussions with healthcare trade unions on strengthening safe staffing policy for nursing and midwifery services in England.",
+   "dateTabled": "2026-10-21T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1951674,
+   "uin": "36938",
+   "heading": "Midwives and Nurses",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department is taking to ensure that NHS trusts have adequate nursing and midwifery staff to provide safe patient care.",
+   "dateTabled": "2026-10-21T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1956753,
+   "uin": "40866",
+   "heading": "Liver Diseases: Transplant Surgery",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department is taking to ensure that NHS liver transplant centres have the capacity to meet demand for transplants.",
+   "dateTabled": "2026-11-04T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1956752,
+   "uin": "40865",
+   "heading": "Liver Diseases: Transplant Surgery",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what recent steps her Department has taken to reduce regional variation in access to liver transplant assessment and services.",
+   "dateTabled": "2026-11-04T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1956751,
+   "uin": "40864",
+   "heading": "Liver Diseases: Transplant Surgery",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if she will provide a breakdown by age of the average waiting time for a liver transplant.",
+   "dateTabled": "2026-11-04T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1951538,
+   "uin": "36802",
+   "heading": "Civil Servants: Workplace Pensions",
+   "questionText": "To ask the Minister for the Cabinet Office, what steps she is taking to a) verify how many Civil Service Pension Scheme cases have been closed, b) assess how many have resulted in payments and c) ensure unresolved cases are progressed.",
+   "dateTabled": "2026-10-21T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1951536,
+   "uin": "36800",
+   "heading": "Civil Servants: Workplace Pensions",
+   "questionText": "To ask the Minister for the Cabinet Office, what assessment she has made of the (a) adequacy and (b) consistency of the explanation, resolution, or payment provided when Civil Service Pension Scheme cases are closed on Capita’s online portal.",
+   "dateTabled": "2026-10-21T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1953953,
+   "uin": "38663",
+   "heading": "Access to Work Programme",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what a) number and b) proportion of applications to the Access to Work scheme were rejected between the financial years 2025/2026 and 2026/2027.",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1953950,
+   "uin": "38660",
+   "heading": "Access to Work Programme",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what the number of outstanding Access to Work scheme payments are as of October 2026, and if this has increased since May 2026.",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1953947,
+   "uin": "38657",
+   "heading": "Access to Work Programme",
+   "questionText": "To ask the Secretary of State for Work and Pensions, how many people are waiting for a decision on their Access to Work scheme claim as of October 2026, and whether this has increased since May 2026.",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1944871,
+   "uin": "31082",
+   "heading": "Apprentices: Ferries",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what recent discussions he has had with ministerial colleagues and officials in the Department for Transport regarding the future supply of seafarer Apprentices to the ferry industry from nautical colle",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1948606,
+   "uin": "34501",
+   "heading": "Liver Diseases: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps she is taking to improve the management of liver disease in primary care with respect to (a) destigmatising service delivery (b) increasing knowledge and awareness of liver disease.",
+   "dateTabled": "2026-10-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1948604,
+   "uin": "34499",
+   "heading": "Obesity",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment she has made of the impact on the nutrient profiling model on obesity.",
+   "dateTabled": "2026-10-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1950809,
+   "uin": "901601",
+   "heading": "Hospitals: Finance",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps she is taking to ensure hospitals receive adequate funding.",
+   "dateTabled": "2026-10-14T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1944467,
+   "uin": "30677",
+   "heading": "Shipping: Employment and Training",
+   "questionText": "To ask the Secretary of State for Education, what recent discussions she has had with ministerial colleagues regarding the adequacy of maritime (a) training and (b) employment opportunities in coastal communities.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1942690,
+   "uin": "29840",
+   "heading": "Access to Work Programme",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what steps his Department is taking with the Department of Health and Social Care to assess how changes to the Access to Work programme’s policy, implementation and claimant interactions could improve h",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1942688,
+   "uin": "29838",
+   "heading": "Disability: Departmental Coordination",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what assessment he has made of the effectiveness of cross-government working between the Disability Policy Unit, the Department of Health and Social Care and other relevant departments in improving outc",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1942608,
+   "uin": "29758",
+   "heading": "Liver Diseases: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department is taking to reduce health inequalities in (a) liver disease and (b) liver cancer outcomes.",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1938823,
+   "uin": "27776",
+   "heading": "Health Services: Liver Diseases",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the potential impact of the Liver Transformation Programme on reducing the impact of liver disease on health inequalities, mortality rates and variations ",
+   "dateTabled": "2026-09-07T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1938822,
+   "uin": "27775",
+   "heading": "Health Services: Liver Diseases",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what funding her Department plans to allocate to the Liver Transformation Programme.",
+   "dateTabled": "2026-09-07T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1937021,
+   "uin": "26306",
+   "heading": "Sodium Valproate: Compensation",
+   "questionText": "To ask the Chancellor of the Exchequer, if he will commit to introducing an interim redress scheme for victims of the Sodium Valproate scandal, as recommended in the Hughes Report.",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1925718,
+   "uin": "17178",
+   "heading": "Pupils: Disadvantaged",
+   "questionText": "To ask the Secretary of State for Education, what steps her Department is taking to tackle the under-achievement of persistently disadvantaged pupils.",
+   "dateTabled": "2026-07-08T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1923642,
+   "uin": "15626",
+   "heading": "Metabolic Dysfunction-associated Steatohepatitis",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to integrate steatotic liver disease indicators into non-communicable disease policy and frameworks to meet the World Health Assembly resolution on steatotic liv",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1923643,
+   "uin": "15627",
+   "heading": "Metabolic Dysfunction-associated Steatohepatitis",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the potential impact of retiring the OHID Liver Disease Fingertips Profiles on the UK's ability to monitor steatotic liver disease indicators and meet the World Healt",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1923220,
+   "uin": "15224",
+   "heading": "Smoking",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if he will publish a Roadmap to a Smokefree country to ensure that areas like Blackpool and Fleetwood, where smoking rates are higher than the national average, can support every smoker who wants t",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1923219,
+   "uin": "15223",
+   "heading": "Smoking",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether smokefree 2030 remains his Department's target.",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1914903,
+   "uin": "8834",
+   "heading": "Social Services: Armed Forces",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to prepare guidance on applying the Armed Forces Covenant Duty to adult social care.",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1914905,
+   "uin": "8836",
+   "heading": "Social Services: Armed Forces",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether he has made an assessment of the merits of expanding existing NHS England funding for (a) national Armed Forces programmes and (b) staff training programmes on Armed Forces community awaren",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1912056,
+   "uin": "6666",
+   "heading": "Access to Work Programme: Finance",
+   "questionText": "To ask the Secretary of State for Work and Pensions, whether the increase in the number of assessors to clear the Access to Work backlog will be funded from the current allocated fund for Access to Work.",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1911994,
+   "uin": "6604",
+   "heading": "Access to Work Programme",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what steps he is taking to develop the Access to Work Scheme.",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1910343,
+   "uin": "900122",
+   "heading": "Defence: Procurement",
+   "questionText": "To ask the Secretary of State for Defence, what steps he is taking to improve sovereign defence capability.",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1898993,
+   "uin": "126910",
+   "heading": "Assistance Animals",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what steps his Department is taking to ensure access to services for disabled people with assistance dogs.",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1899021,
+   "uin": "126911",
+   "heading": "Access to Work Programme: Neurological Diseases",
+   "questionText": "To ask the Secretary of State for Work and Pensions, how many people with (a) multiple sclerosis and (b) other progressive neurological conditions received Access to Work support in 2024-25 by provision type.",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1900308,
+   "uin": "908582",
+   "heading": "Football: Women",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps her Department is taking to help increase participation in women’s football.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1889623,
+   "uin": "119679",
+   "heading": "Liver Diseases: Disadvantaged",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what targeted interventions he plans to introduce to reduce the effects of metabolic dysfunction-associated steatohepatitis (MASH) in areas with high levels of deprivation.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1889621,
+   "uin": "119677",
+   "heading": "Liver Diseases: Blackpool",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to help tackle health inequalities in liver disease in Blackpool.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1893434,
+   "uin": "122626",
+   "heading": "Liver Diseases",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the potential impact of the decision to cease updates to fatty liver disease data on Office for Health Improvement and Disparities Fingertips profiles on trends in th",
+   "dateTabled": "2026-03-20T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1893435,
+   "uin": "122627",
+   "heading": "Alcoholic Drinks: Misuse",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the potential merits of a cross-government alcohol strategy.",
+   "dateTabled": "2026-03-20T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1890066,
+   "uin": "120205",
+   "heading": "Access to Work Programme: Hearing Aids",
+   "questionText": "To ask the Secretary of State for Work and Pensions, how many people received funding through an Access to Work grant to purchase hearing aids in the last 12 months.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1890064,
+   "uin": "120204",
+   "heading": "Access to Work Programme: Hearing Impairment",
+   "questionText": "To ask the Secretary of State for Work and Pensions, how many people who use Access to Work for the provision of British Sign Language interpretation receive funding for an additional condition to difficulty in hearing.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1890063,
+   "uin": "120203",
+   "heading": "Access to Work Programme: Hearing Impairment",
+   "questionText": "To ask the Secretary of State for Work and Pensions, how many users of Access to Work received funding for a British Sign Language interpreter in each of the last five years for which figures are available; and what was the average cost per person of thos",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1890068,
+   "uin": "120207",
+   "heading": "Access to Work Programme: Reform",
+   "questionText": "To ask the Secretary of State for Work and Pensions, how his Department is using data to inform proposals for reform of Access to Work.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1890062,
+   "uin": "120202",
+   "heading": "Access to Work Programme: Hearing Impairment",
+   "questionText": "To ask the Secretary of State for Work and Pensions, how many users of Access to Work who receive funding for British Sign Language interpreters have had their awards expire before their renewal is processed.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1889622,
+   "uin": "119678",
+   "heading": "Liver Diseases: Medical Treatments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps NHS England is taking, working with manufacturers of breakthrough treatments for fatty liver disease, to prepare the NHS to deliver such treatments as quickly as possible to eligible pat",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1889321,
+   "uin": "119673",
+   "heading": "Thermal Energy Storage",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment he has made of the potential impact of thermal energy storage within heat networks on the (a) need for grid reinforcement and (b) operation of the electricity system.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1889395,
+   "uin": "119676",
+   "heading": "Assistance Animals",
+   "questionText": "To ask the Secretary of State for Work and Pensions, if he will make an assessment of the potential merits of introducing a statutory definition for assistance dogs.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1889394,
+   "uin": "119675",
+   "heading": "Assistance Animals",
+   "questionText": "To ask the Secretary of State for Work and Pensions, if he will commission a review of the (a) clarity and (b) consistency of legislation relating to disabled people with assistance dogs.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1889393,
+   "uin": "119674",
+   "heading": "Assistance Animals: Public Places",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what steps his Department is taking to help ensure that constituents who are partnered with trained assistance dogs can access public spaces.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1890067,
+   "uin": "120206",
+   "heading": "Department for Work and Pensions: Hearing Impairment",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what steps he is taking to help ensure that digital projects, such as OneLogin, are accessible for deaf people and people with hearing loss who use his Department's services.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1883289,
+   "uin": "114644",
+   "heading": "Breast Cancer",
+   "questionText": "To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 12 February to Question 110590 on Breast Cancer: Screening, whether the National Inherited Cancer Predisposition Registry will include women assessed as being at moderate ",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1880312,
+   "uin": "112340",
+   "heading": "Access to Work Programme",
+   "questionText": "To ask the Secretary of State for Work and Pensions, how many outstanding Access to Work scheme payments there were in (a) February 2026, (b) October 2025 and (c) April 2025.",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1880314,
+   "uin": "112342",
+   "heading": "Access to Work Programme",
+   "questionText": "To ask the Secretary of State for Work and Pensions, how many people were waiting for decisions on Access to Work scheme claims as of (a) February 2026, (b) October 2025 and (c) April 2025.",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1879701,
+   "uin": "111975",
+   "heading": "Administration of Justice: Reading",
+   "questionText": "To ask the Secretary of State for Justice, how his Department plans to promote the National Year of Reading within the criminal justice system.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1879700,
+   "uin": "111974",
+   "heading": "Public Libraries: Reading",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, how her Department plans to promote the National Year of Reading within policy and strategy for public libraries.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1879699,
+   "uin": "111973",
+   "heading": "Pre-school Education: Reading",
+   "questionText": "To ask the Secretary of State for Education, how her Department plans to promote the National Year of Reading within early years policy and strategy.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1879698,
+   "uin": "111972",
+   "heading": "Reading",
+   "questionText": "To ask the Secretary of State for Education, how her Department plans to promote the National Year of Reading within early years policy and strategy.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1878115,
+   "uin": "110590",
+   "heading": "Breast Cancer: Screening",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if he will make an assessment of the potential merits of integrating all at risk screening for breast cancer into the National NHS Breast Screening Programme.",
+   "dateTabled": "2026-02-03T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1874887,
+   "uin": "108444",
+   "heading": "Local Government Finance: Disadvantaged",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what steps he is taking to ensure that local authorities within the most deprived decile receive above average increases in Core Spending Power in each year of the local governme",
+   "dateTabled": "2026-01-26T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1868703,
+   "uin": "103609",
+   "heading": "Driving under Influence: Blackpool North and Fleetwood",
+   "questionText": "To ask the Secretary of State for Transport, what information her Department holds on the number of drink-driving related (a) deaths and (b) serious injuries in Blackpool North and Fleetwood for each of the past 5 years.",
+   "dateTabled": "2026-01-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1967935,
+   "uin": "49436",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment the Department has made of the proportion of eligible patients in England receiving routine liver cancer surveillance following a diagnosis of (a) cirrhosis or (b) advanced fibrosis",
+   "dateTabled": "2026-12-03T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1967934,
+   "uin": "49435",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment the Department has made of waiting times for diagnostic imaging for suspected liver cancer.",
+   "dateTabled": "2026-12-03T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  }
+ ],
+ "historyComplete": true
+}
