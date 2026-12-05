@@ -1,0 +1,3108 @@
+{
+ "id": 4739,
+ "fetchedOn": "2026-12-05",
+ "core": {
+  "id": 4739,
+  "nameListAs": "Mayhew, Jerome",
+  "nameDisplayAs": "Jerome Mayhew",
+  "nameFullTitle": "Jerome Mayhew MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 4,
+   "name": "Conservative",
+   "abbreviation": "Con",
+   "backgroundColour": "0063ba",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": false,
+   "governmentType": 3,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Broadland and Fakenham",
+   "membershipFromId": 3951,
+   "house": 1,
+   "membershipStartDate": "2019-12-12T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4739/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Broadland and Fakenham",
+    "id": 3951,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Broadland",
+    "id": 3371,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Jerome Mayhew",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Shadow Solicitor General",
+    "id": 882,
+    "startDate": "2026-08-31T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Attorney General's Office",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/attorney-generals-office"
+   },
+   {
+    "house": 1,
+    "name": "Opposition Whip (Commons)",
+    "id": 10,
+    "startDate": "2024-11-20T00:00:00",
+    "endDate": "2026-08-31T00:00:00",
+    "additionalInfo": "Whips Office (Commons)",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Transport)",
+    "id": 971,
+    "startDate": "2024-11-06T00:00:00",
+    "endDate": "2026-08-31T00:00:00",
+    "additionalInfo": "Department for Transport",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-transport"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Parliamentary Under Secretary (Business and Trade)",
+    "id": 1684,
+    "startDate": "2024-07-19T00:00:00",
+    "endDate": "2024-11-06T00:00:00",
+    "additionalInfo": "Department for Business and Trade",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-business-and-trade"
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Conservative",
+    "id": 4,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Environmental Audit Committee",
+    "id": 62,
+    "startDate": "2020-03-02T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Elections Bill",
+    "id": 541,
+    "startDate": "2021-09-15T00:00:00",
+    "endDate": "2021-10-26T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Finance (No.2) Bill",
+    "id": 564,
+    "startDate": "2021-12-08T00:00:00",
+    "endDate": "2022-01-11T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Glue Traps (Offences) Bill",
+    "id": 573,
+    "startDate": "2022-01-12T00:00:00",
+    "endDate": "2022-01-19T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Backbench Business Committee",
+    "id": 202,
+    "startDate": "2022-03-15T00:00:00",
+    "endDate": "2022-11-21T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Public Accounts Commission",
+    "id": 207,
+    "startDate": "2022-07-04T00:00:00",
+    "endDate": "2023-07-11T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Shark Fins Bill",
+    "id": 624,
+    "startDate": "2022-11-09T00:00:00",
+    "endDate": "2022-11-16T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Environmental Audit Sub-Committee on Polar Research",
+    "id": 650,
+    "startDate": "2023-01-18T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Electricity and Gas Transmission (Compensation) Bill",
+    "id": 641,
+    "startDate": "2023-01-23T00:00:00",
+    "endDate": "2023-01-25T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Digital Markets, Competition and Consumers Bill",
+    "id": 671,
+    "startDate": "2023-06-07T00:00:00",
+    "endDate": "2023-07-11T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Finance Bill",
+    "id": 691,
+    "startDate": "2024-01-10T00:00:00",
+    "endDate": "2024-01-16T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Finance (No.2) Bill",
+    "id": 733,
+    "startDate": "2024-05-15T00:00:00",
+    "endDate": "2024-05-21T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Renters’ Rights Bill",
+    "id": 739,
+    "startDate": "2024-10-16T00:00:00",
+    "endDate": "2024-11-05T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Northern Ireland Affairs Committee",
+    "id": 120,
+    "startDate": "2024-10-21T00:00:00",
+    "endDate": "2024-12-16T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Water (Special Measures) Bill [HL]",
+    "id": 755,
+    "startDate": "2024-12-18T00:00:00",
+    "endDate": "2025-01-16T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Bus Services (No. 2) Bill [HL]",
+    "id": 804,
+    "startDate": "2025-06-24T00:00:00",
+    "endDate": "2025-07-03T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Sustainable Aviation Fuel Bill",
+    "id": 812,
+    "startDate": "2025-07-10T00:00:00",
+    "endDate": "2025-07-17T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Railways Bill",
+    "id": 823,
+    "startDate": "2026-01-07T00:00:00",
+    "endDate": "2026-02-10T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Committee of Selection",
+    "id": 381,
+    "startDate": "2026-03-24T00:00:00",
+    "endDate": "2026-09-08T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 12,
+   "name": "1. Employment and earnings",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 4033,
+     "interest": "Role, work or services: Non-executive director\r\nUntil: 19 August 2026.\r\nPayer: Walsingham Estate Management Ltd (property and land maintenance and development), Estate Office, 10 Common Place, Walsingham, NR22 6BP\r\n(Updated 26 August 2026)",
+     "createdWhen": "2026-09-08T08:55:16.8066667",
+     "lastAmendedWhen": "2024-04-18T15:18:46.1766667",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": [
+      {
+       "id": 4034,
+       "interest": "Remuneration: £3,000 a year \r\nUntil: 19 August 2026.\r\nHours: 20 hrs a year \r\n(Registered 7 January 2020; updated 10 September 2026)",
+       "createdWhen": "2026-09-22T11:01:39.1866667",
+       "lastAmendedWhen": "2024-04-18T15:18:53.22",
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "4. Visits outside the UK",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 17577,
+     "interest": "Name of donor: The Coalition for Global Prosperity (CGP)\r\nAddress of donor: 1 Horse Guards Avenue, London SW1A 2HU\r\nEstimate of the probable value (or amount of any donation): Flights (£917.51), accommodation (£1419.32), local transport (£768.78), food, refreshments and misc (£387.86)., value £3,493.47\r\nDestination of visit: Italy\r\nDates of visit: 1 November 2026 to 5 November 2026\r\nPurpose of visit: Cross-party visit to Italy to engage with government officials, political and civil society stakeholders on shared UK-Italy priorities, as well as Holy See priorities.\r\n(Registered 16 November 2026)",
+     "createdWhen": "2026-11-24T09:40:37.24",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "6. Land and property portfolio with a value over £100,000 and where indicated, the portfolio provides a rental income of over £10,000 a year",
+   "sortOrder": 2,
+   "interests": [
+    {
+     "id": 2419,
+     "interest": "Type of land/property: Residential property (house)\r\nNumber of properties: 1\r\nLocation: Co Cork, Ireland\r\nRental income: Yes\r\n(Registered 7 January 2020)",
+     "createdWhen": "2024-04-18T15:15:49.62",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 2418,
+     "interest": "Type of land/property: Agricultural land\r\nLocation: Suffolk\r\n(Registered 7 January 2020)",
+     "createdWhen": "2024-04-18T15:15:49.62",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 2421,
+     "interest": "Type of land/property: Residential property (house)\r\nNumber of properties: 1\r\nLocation: London\r\nOwnership details: Owned jointly with my spouse\r\nRental income: Yes\r\nRental income details: Received by my spouse\r\n(Registered 7 January 2020)",
+     "createdWhen": "2024-04-18T15:15:49.62",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 2420,
+     "interest": "Type of land/property: Residential property (houses)\r\nNumber of properties: 2\r\nLocation: Norfolk\r\nInterest held: until 4 September 2026\r\nOwnership details: Held on behalf of my dependent children\r\nRental income: until 4 September 2026\r\n(Registered 7 January 2020; updated 10 September 2026)",
+     "createdWhen": "2026-09-22T11:01:39.1866667",
+     "lastAmendedWhen": "2024-04-18T15:15:56.6866667",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 2422,
+     "interest": "Type of land/property: Residential property (house)\r\nNumber of properties: 1\r\nLocation: Suffolk\r\nOwnership details: Owned jointly with my spouse\r\n(Registered 7 January 2020)",
+     "createdWhen": "2024-04-18T15:15:49.62",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 5741,
+     "interest": "Type of land/property: Residential property (house)\r\nNumber of properties: 2\r\nLocation: Co Cork, Ireland\r\nInterest held: from 29 April 2024\r\nRental income: Yes\r\n(Registered 14 May 2024; updated 10 September 2026)",
+     "createdWhen": "2026-09-22T11:01:39.1866667",
+     "lastAmendedWhen": "2025-06-10T14:42:18.7181114",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "7. (i) Shareholdings: over 15% of issued share capital",
+   "sortOrder": 3,
+   "interests": [
+    {
+     "id": 2512,
+     "interest": "Name of company or organisation: Thorpe and Felthorpe Trust\r\nNature of business: Land and property management and development\r\n(Registered 7 January 2020)",
+     "createdWhen": "2024-04-18T15:16:10.8033333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "7. (ii) Other shareholdings, valued at more than £70,000",
+   "sortOrder": 4,
+   "interests": [
+    {
+     "id": 1353,
+     "interest": "Name of company or organisation: Walsingham Estate Co Ltd (beneficial interest)\r\nNature of business: Farming, land and property management, retail and finance\r\n(Registered 7 January 2020; updated 6 July 2020)",
+     "createdWhen": "2024-04-18T15:15:14.3266667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 5,
+   "interests": [
+    {
+     "id": 1531,
+     "interest": "Director of Walsingham Estate Company Ltd (farming, land and property management, retail and finance). I have not received any payment for this role. It will continue to be unpaid until further notice.\r\nDate interest arose: 25 June 2020\r\nDate interest ended: 19 August 2026\r\n(Registered 6 July 2020; updated 17 November 2021 and 26 August 2026)",
+     "createdWhen": "2026-09-08T08:55:16.8066667",
+     "lastAmendedWhen": "2024-04-18T15:14:24.64",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 1532,
+     "interest": "My shareholding in Adventure Forest Group Ltd (adventure leisure) was transferred into an employee ownership trust on 21 October 2021. As part of this agreement a value for my shareholding is scheduled to be repaid to me periodically over the next 10 years.\r\n(Registered 25 November 2021)",
+     "createdWhen": "2024-04-18T15:20:17.9633333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 14713,
+     "interest": "Unpaid director of Walsingham Estate Trading Ltd\r\nDate interest arose: 22 January 2026\r\nDate interest ended: 19 August 2026\r\n(Registered 25 February 2026; updated 26 August 2026)",
+     "createdWhen": "2026-09-08T08:55:16.8066667",
+     "lastAmendedWhen": "2026-03-10T14:51:06.16",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 14711,
+     "interest": "Unpaid director of Walsingham Estate Properties Ltd\r\nDate interest arose: 22 January 2026\r\nDate interest ended: 19 August 2026\r\n(Registered 25 February 2026; updated 26 August 2026)",
+     "createdWhen": "2026-09-08T08:55:16.8066667",
+     "lastAmendedWhen": "2026-03-10T14:51:06.16",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 14714,
+     "interest": "Director of Walsingham Estate Properties 2024 Limited\r\nDate interest arose: 27 November 2024\r\nDate interest ended: 19 August 2026\r\n(Registered 25 February 2026; updated 26 August 2026)",
+     "createdWhen": "2026-09-08T08:55:16.8066667",
+     "lastAmendedWhen": "2026-03-10T14:51:06.16",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 14712,
+     "interest": "Unpaid director of Walsingham Estate Farming Ltd\r\nDate interest arose: 22 January 2026\r\nDate interest ended: 19 August 2026\r\n(Registered 25 February 2026; updated 26 August 2026)",
+     "createdWhen": "2026-09-08T13:09:28.169654",
+     "lastAmendedWhen": "2026-09-08T08:55:16.8066667",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 14715,
+     "interest": "Director of Walsingham Estate Company 2024 Limited\r\nDate interest arose: 27 November 2024\r\nDate interest ended: 19 August 2026\r\n(Registered 9 March 2026; updated 26 August 2026)",
+     "createdWhen": "2026-09-08T08:55:16.8066667",
+     "lastAmendedWhen": "2026-03-10T14:51:06.16",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Jerome Mayhew is the Conservative MP for <a href='/constituency/3951/overview'>Broadland and Fakenham</a>, and has been an MP continually since 12 December 2019. \r\nHe currently undertakes the role of Shadow Solicitor General.",
+ "history": [
+  {
+   "id": 1941591,
+   "uin": "29155",
+   "heading": "Women: Public Places",
+   "questionText": "To ask the Minister for Women and Equalities, what assessment she has made of the implementation of the 2025 Supreme Court judgment in For Women Scotland Ltd v The Scottish Ministers on single-sex spaces and the subsequent Equality and Human Rights Commis",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1950185,
+   "uin": "901550",
+   "heading": "Defence: Finance",
+   "questionText": "To ask the Secretary of State for Defence, what discussions he has had with the Chancellor of Exchequer on meeting the NATO target of spending 5 per cent of GDP on defence and national security.",
+   "dateTabled": "2026-10-13T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1928270,
+   "uin": "19074",
+   "heading": "Sodium Valproate and Surgical Mesh Implants: Compensation",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if he will take urgent steps to respond to Professor Hughes’ deadline for the Government to commit to a compensation scheme for women harmed by pelvic mesh and sodium valproate.",
+   "dateTabled": "2026-07-15T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1931929,
+   "uin": "21430",
+   "heading": "Import Duties",
+   "questionText": "To ask the Chancellor of the Exchequer, whether his Department will consider the potential merits of bringing forward a deadline before October 2028 regarding the closure of the de minimis loophole.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1931928,
+   "uin": "21429",
+   "heading": "Energy: Retail Trade",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what plans the Government has to support retailers and their direct suppliers with energy bills, in particular addressing non commodity costs.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1928135,
+   "uin": "19073",
+   "heading": "East West Rail Line: Rolling Stock",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 14 April 2026 to Question 124216, whether the final modifications have been delivered and tested on the trains that will be used on East West Rail from West Midlands Trains.",
+   "dateTabled": "2026-07-15T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924930,
+   "uin": "16517",
+   "heading": "Railways: Standards",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 6 July 2026 to Question 14930 on Railways: Standards, whether her Department has requested management information from any state-owned Train Operating Company on service cancellations ",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1927003,
+   "uin": "18102",
+   "heading": "Rolling Stock",
+   "questionText": "To ask the Secretary of State for Transport, how many passenger services were cancelled due to rolling stock failure by each train operating company in each month since July 2024.",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1927005,
+   "uin": "18103",
+   "heading": "Rolling Stock",
+   "questionText": "To ask the Secretary of State for Transport, what information her Department holds on how many passenger services operated by each train operating company were affected by defective passenger doors in each month since July 2024.",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1927007,
+   "uin": "18104",
+   "heading": "Rolling Stock",
+   "questionText": "To ask the Secretary of State for Transport, which train operating company had the highest proportion of passenger services that were (a) cancelled because of rolling stock failures and (b) operated with fewer carriages than planned in the latest 12-month",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1927009,
+   "uin": "18105",
+   "heading": "South Eastern Main Line: Mobile Broadband",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 10 July 2026 to Question 15380 on South Eastern Main Line: Mobile Broadband, what the names and locations are of the (a) 57 railway tunnels and (b) 12 Network Rail-managed stations inc",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924925,
+   "uin": "16515",
+   "heading": "Motor Vehicles: Manufacturing Industries",
+   "questionText": "To ask the Minister for the Cabinet Office, what information his Department holds on the number of people who were employed in the automotive manufacturing sector in each month since May 2026 up to and including the most recent month for which figures are",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1926188,
+   "uin": "17403",
+   "heading": "Driving under Influence: Drugs",
+   "questionText": "To ask the Secretary of State for Transport, whether her Department has considered introducing powers for the courts to impose an interim driving disqualification on individuals charged with specified drug driving offences pending the outcome of criminal ",
+   "dateTabled": "2026-07-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1926186,
+   "uin": "17402",
+   "heading": "Driving under Influence: Drugs",
+   "questionText": "To ask the Secretary of State for Transport, whether her Department is assessing the potential use of Home Office-approved roadside evidential drug testing devices to replace laboratory analysis for specified drug driving offences.",
+   "dateTabled": "2026-07-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924942,
+   "uin": "16521",
+   "heading": "Euston Station: Regeneration",
+   "questionText": "To ask the Secretary of State for Transport, whether the Euston Masterplan will set out the anticipated number of (a) homes and (b) affordable homes to be delivered.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924933,
+   "uin": "16519",
+   "heading": "Euston Delivery Company: Operating Costs",
+   "questionText": "To ask the Secretary of State for Transport, what the estimated annual operating cost of the Euston Delivery Company will be once established as a public body.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924936,
+   "uin": "16520",
+   "heading": "Euston Station: Regeneration",
+   "questionText": "To ask the Secretary of State for Transport, when she expects the outline planning application for the redevelopment of Euston to be submitted.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1922797,
+   "uin": "14937",
+   "heading": "Department for Transport: Public Relations",
+   "questionText": "To ask the Secretary of State for Transport, how much each arm's length body sponsored by her Department has spent on (a) in-house external affairs or public affairs functions and (b) external public affairs or lobbying consultants since 4 July 2024.",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1926189,
+   "uin": "17404",
+   "heading": "British Transport Police: Railway Stations",
+   "questionText": "To ask the Secretary of State for Transport, how many British Transport Police officers were assigned to policing major rail interchange stations in each of the last five years; and if she will list the stations included in those figures.",
+   "dateTabled": "2026-07-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1926182,
+   "uin": "17399",
+   "heading": "Railways: Trespass",
+   "questionText": "To ask the Secretary of State for Transport, what estimate her Department has made of the number of passengers delayed as a result of rail trespass incidents in each of the last five years.",
+   "dateTabled": "2026-07-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924952,
+   "uin": "16523",
+   "heading": "Network Rail: Biodiversity",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 6 July 2026 to Question 15007 on Network Rail: Biodiversity, what guidance Network Rail has issued to its own staff on managing the impact of seasonal ecological survey windows and pro",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924946,
+   "uin": "16522",
+   "heading": "Restoring Your Railway Fund",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 6 July 2026 to Question 13561 on the Restoring Your Railway Fund, how much funding was spent on each individual scheme supported through the Restoring Your Railway programme; and what ",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924931,
+   "uin": "16518",
+   "heading": "Aviation",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 1 July 2026 to Question 12032, whether the public interest assessment was made on a case-by-case basis or as a general policy in respect of all flights funded for non-UK nationals.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924957,
+   "uin": "16524",
+   "heading": "Electric Vehicles: Manufacturing Industries",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 6 July 2026 to Question 14121 on Electric Vehicles: Manufacturing Industries, what assessment her Department has made of the impact on investor confidence of announcing a review of the",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1922799,
+   "uin": "14938",
+   "heading": "Network Rail: Biodiversity",
+   "questionText": "To ask the Secretary of State for Transport, whether Network Rail project account records, include additional expenditure arising from delays or rescheduling of vegetation management works following the identification of protected species.",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1922788,
+   "uin": "14932",
+   "heading": "Euston Station: Finance",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 22 June 2026 to Question 10915 on Euston Station: Finance, how many of the organisations that participated in preliminary market engagement indicated that they were interested in parti",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1926190,
+   "uin": "17405",
+   "heading": "Aviation: Alternative Fuels",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 8 July 2026 to Question 14435 on Aviation: Alternative Fuels, whether the cost-benefit analysis for the Sustainable Aviation Fuel Mandate modelled the potential impact of SAF complianc",
+   "dateTabled": "2026-07-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1926183,
+   "uin": "17400",
+   "heading": "Driving under Influence: Drugs",
+   "questionText": "To ask the Secretary of State for Transport, what estimate she has made of the number of people charged with drug driving offences who continued to hold a valid driving licence while awaiting trial in each of the last five years.",
+   "dateTabled": "2026-07-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1926184,
+   "uin": "17401",
+   "heading": "Driving under Influence: Drugs",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the potential impact of the time taken to receive toxicology results on the prosecution of drug driving offences.",
+   "dateTabled": "2026-07-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924918,
+   "uin": "16514",
+   "heading": "Railways: Tickets",
+   "questionText": "To ask the Secretary of State for Transport, what proportion of rail journeys used digital tickets in June 2026.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924387,
+   "uin": "16054",
+   "heading": "Centre for Connected and Autonomous Vehicles Accessibility Advisory Panel",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the written statement of 23 April 2026, to Question HCWS1537, on Automated Passenger Services, whether the APS Accessibility Advisory Panel will be a new Arm’s Length Body.",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924389,
+   "uin": "16056",
+   "heading": "Department for Transport: Government Communication Service",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the answer of 5 June 2026, to Question 3763, on Government Communications Service: Staff, and of 19 January 2026, to Question 104195, on Government Communication Service: Staff, how many headc",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924388,
+   "uin": "16055",
+   "heading": "Road Traffic Control: Oxford",
+   "questionText": "To ask the Secretary of State for Transport, what discussions her department has had with (a) Oxford City Council and (b) Oxfordshire County Council on the introduction of traffic filters in central Oxford from September 2026.",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1923951,
+   "uin": "15731",
+   "heading": "Roads: Development Consent Orders",
+   "questionText": "To ask the Secretary of State for Transport, how many road schemes with Development Consent Orders granted are under review by (a) her Department and (b) National Highways.",
+   "dateTabled": "2026-07-03T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924926,
+   "uin": "16516",
+   "heading": "Driving Tests",
+   "questionText": "To ask the Secretary of State for Transport, how many full-time equivalent driving examiners recruited by the Driver and Vehicle Standards Agency (DVSA) were (a) in post and (b) delivering practical car driving tests in June 2026.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1923505,
+   "uin": "15433",
+   "heading": "A46: Newark",
+   "questionText": "To ask the Secretary of State for Transport, for what reason National Highways cancelled its contract with Skanska for the A46 Newark Bypass scheme; and whether the scheme remains part of the strategic roads programme.",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1923394,
+   "uin": "15432",
+   "heading": "Railways: Belfast and Dublin",
+   "questionText": "To ask the Secretary of State for Transport, what consideration her Department has given to supporting the development of a high-speed rail connection between Belfast and Dublin capable of reducing end-to-end journey times to under two hours; and what dis",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1922791,
+   "uin": "14933",
+   "heading": "Large Goods Vehicles: Electric Vehicles",
+   "questionText": "To ask the Secretary of State for Transport, in which year does her Department expect upfront purchase costs of zero-emission heavy goods vehicles to reach parity with equivalent diesel vehicles.",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1922792,
+   "uin": "14934",
+   "heading": "Merchant Shipping (Fees) Regulations 2018",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 24 March 2026 to Question 119087 on Maritime and Coastguard Agency: Finance, when she expects the public consultation on the replacement for the Merchant Shipping (Fees) Regulati",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1922800,
+   "uin": "14939",
+   "heading": "Large Goods Vehicles: Electric Vehicles",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 22 June 2026 to Question 8653 on Large Goods Vehicles: Electric Vehicles, what estimate her Department has made of the average purchase price differential between a diesel heavy goods ",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924382,
+   "uin": "16051",
+   "heading": "Heathrow Airport: South West Main Line",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Draft Heathrow Expansion National Policy Statement, of June 2026, what steps are being taken by her department and its agencies to support the Heathrow Southern Railway proposal to link So",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924406,
+   "uin": "16057",
+   "heading": "Chris Gibb",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 15 June 2026 to Question 6815, on Chris Gibb, for what reason was the appointment of Mr Gibb terminated by Sir Andrew Haines.",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924384,
+   "uin": "16052",
+   "heading": "EGNOS",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 24 June 2026, to Question 10352, on EGNOS, whether the review is being undertaken in-house or by an external organisation; and whether HM Government would be required to pay the EU for",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1924385,
+   "uin": "16053",
+   "heading": "Parking Offences: Bournemouth, Christchurch and Poole",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 2 June 2026, to Question 3821, on Parking Offences: Bournemouth, Christchurch and Poole, if she will place in the Library a copy of the request from the Council to levy higher parking ",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1923393,
+   "uin": "15431",
+   "heading": "Minibuses: Accidents",
+   "questionText": "To ask the Secretary of State for Transport, how many reported road traffic collisions involving a minibus resulted in (a) fatalities, (b) serious injuries and (c) slight injuries in each of the last ten years, broken down by whether the minibus was being",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1923952,
+   "uin": "15732",
+   "heading": "Air Routes",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 30 June 2026 to Question 13301 on Air Routes, what metrics are used by her Department to monitor specialist workforce shortages affecting delivery of the Airspace Modernisation Strateg",
+   "dateTabled": "2026-07-03T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1923953,
+   "uin": "15733",
+   "heading": "Hammersmith Bridge: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Transport, what recent discussions he has had with (a) Hammersmith and Fulham Council and (b) Transport for London since on funding options for the restoration of Hammersmith Bridge since 1 January 2026.",
+   "dateTabled": "2026-07-03T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1923506,
+   "uin": "15434",
+   "heading": "Bus Services: Cycleways",
+   "questionText": "To ask the Secretary of State for Transport, how many members of the Disabled Persons Transport Advisory Committee who contributed to its submissions on floating bus stops dated (a) 24 October 2025 and (b) 2 December 2025 were blind or partially sighted.",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1923390,
+   "uin": "15428",
+   "heading": "Aviation: Training",
+   "questionText": "To ask the Secretary of State for Transport, if she will publish a list of airport-based training colleges and academies in the UK, together with the tuition fees or course costs for each programme where this information is held.",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1923391,
+   "uin": "15429",
+   "heading": "Aviation: Training",
+   "questionText": "To ask the Secretary of State for Transport, what assessment her Department has made of the proportion of students completing training at airport-based training colleges and academies who enter employment in the aviation sector within 12 months of complet",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1923507,
+   "uin": "15435",
+   "heading": "Large Goods Vehicles: Electric Vehicles",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 29 June 2026 to Question 12905 on Large Goods Vehicles: Electric Vehicles, which duty cycles and use cases will have a lower cost of ownership for battery-electric heavy goods vehicles",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1923389,
+   "uin": "15427",
+   "heading": "Railways: Fares",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Department's press release of 2 March 2026, how much her Department and its arm's-length bodies have spent on (a) advertising, (b) public relations, (c) advertising on their announcement r",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1923392,
+   "uin": "15430",
+   "heading": "Driving Tests",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 23 June 2026 to Question 11486 on Driving Tests, which existing criminal offence may be committed by a person who falsely asserts that they are another person when booking, amending, c",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1922784,
+   "uin": "14930",
+   "heading": "Railways: Standards",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 22 June 2026 to Question 7525 on Railways: Standards, whether each state-owned Train Operating Company records service cancellations attributable to (a) short-notice staff sickness and",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1922782,
+   "uin": "14929",
+   "heading": "Network Rail: Biodiversity",
+   "questionText": "To ask the Secretary of State for Transport, what data Network Rail holds on the number of vegetation management works that were rescheduled following the identification of protected species in each of the last five years, broken down by species type.",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1922795,
+   "uin": "14936",
+   "heading": "Air Traffic Control: Recruitment",
+   "questionText": "To ask the Secretary of State for Transport, what estimate her Department has made of the number of new air traffic controllers that will need to qualify each year over the next five years in order to maintain sufficient staffing levels.",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1922793,
+   "uin": "14935",
+   "heading": "Aviation: Crew",
+   "questionText": "To ask the Secretary of State for Transport, what estimate her Department has made of the average total cost of obtaining a UK Commercial Pilot Licence, including associated flight training and examination costs.",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1922785,
+   "uin": "14931",
+   "heading": "National Highways: Public Relations",
+   "questionText": "To ask the Secretary of State for Transport, what guidance her Department issues to National Highways on ensuring that expenditure on external affairs and public affairs activities complies with Cabinet Office guidance on the use of public funds for lobby",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1918430,
+   "uin": "11721",
+   "heading": "Department for Transport: Departmental Responsibilities",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 19 June to Question 9167 on Department for Transport: Departmental Responsibilities, whether she plans to publish the internal plan.",
+   "dateTabled": "2026-06-22T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1906107,
+   "uin": "1684",
+   "heading": "Department for Transport: Aviation",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 24 March 2026 to Question 120039, what the purpose was of each flight to Bangladesh; which Ministers and senior officials approved each visit; how many officials travelled on eac",
+   "dateTabled": "2026-05-15T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904291,
+   "uin": "267",
+   "heading": "Department for Transport",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the answer of 24 March 2026 to WPQ 120039, what the purpose was of each flight to Vietnam; which Ministers and senior officials approved each visit; how many officials travelled on each occasi",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1918944,
+   "uin": "12227",
+   "heading": "Liverpool Street Station: Construction",
+   "questionText": "To ask the Secretary of State for Transport, what the planned timetable is for the Liverpool Street Station redevelopment scheme from planning consent to commencement of construction; and what the timescales required are for (a) completion of Section 106 ",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1918948,
+   "uin": "12230",
+   "heading": "Freight",
+   "questionText": "To ask the Secretary of State for Transport, what ministerial decisions have been taken on the publication of the Freight Plan since 1 January 2026; and on what dates.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1919094,
+   "uin": "12231",
+   "heading": "Road Traffic Offences: Motor Insurance",
+   "questionText": "To ask the Secretary of State for Transport, how many motorists were convicted of driving without valid insurance in each of the last five years.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1918946,
+   "uin": "12229",
+   "heading": "Railways: Infrastructure",
+   "questionText": "To ask the Secretary of State for Transport, how many rail infrastructure projects in England with a capital value below £50 million are behind schedule.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1919095,
+   "uin": "12232",
+   "heading": "Safety Belts: Fixed Penalties",
+   "questionText": "To ask the Secretary of State for Transport, how many fixed penalty notices were issued for failure to wear a seat belt in each of the last five years.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1919097,
+   "uin": "12234",
+   "heading": "Railways: Crimes of Violence",
+   "questionText": "To ask the Secretary of State for Transport, how many assaults against railway staff were recorded in each of the last five years; and how many resulted in a prosecution.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1919096,
+   "uin": "12233",
+   "heading": "Railways: Fares",
+   "questionText": "To ask the Secretary of State for Transport, how many prosecutions were brought for fare evasion offences on the rail network in each of the last ten years.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1918943,
+   "uin": "12226",
+   "heading": "Euston Delivery Company",
+   "questionText": "To ask the Secretary of State for Transport, when the Euston Delivery Company will be stood up as a public body.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1918945,
+   "uin": "12228",
+   "heading": "Liverpool Street Station: Construction",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the potential impact of the establishment of Great British Railways on the governance and delivery of the Liverpool Street Station redevelopment scheme.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1918500,
+   "uin": "11722",
+   "heading": "Train Operating Companies",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 17 June to Question 9171, what the subsidy requirement was for each train operating company in 2025-26 compared with the forecast used in the Department's Main Estimate.",
+   "dateTabled": "2026-06-22T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1918501,
+   "uin": "11723",
+   "heading": "Driving Tests: Nottingham",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the impact on learner drivers of average practical driving test waiting times at Nottingham (Chilwell) Driving Test Centre; and what steps she is taking to reduce waiting times a",
+   "dateTabled": "2026-06-22T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1917819,
+   "uin": "11191",
+   "heading": "Air Routes: Public Service Obligations",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 15 June 2026 to Question 6200 on Air Routes: Public Service Obligations, whether it is her Department's policy that Public Service Obligation support should primarily facilitate connec",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1917815,
+   "uin": "11187",
+   "heading": "Great British Railways",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 12 June 2026 to Question 4598 on Great British Railways, what the objectives are; and whether those objectives will be published.",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1917817,
+   "uin": "11189",
+   "heading": "Greater Thameslink Railway: Crew",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 15 June 2026 to Question 7116, how many drivers were employed by Greater Thameslink Railway on (a) Thameslink and (b) Great Northern services on 1 January 2026.",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1917816,
+   "uin": "11188",
+   "heading": "Great British Railways",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 12 June 2026 to Question 4598 on Great British Railways, what innovations in passenger rail services will arise as a result of the establishment of Great British Railways that would no",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1917243,
+   "uin": "10713",
+   "heading": "Railways: CCTV",
+   "questionText": "To ask the Secretary of State for Transport, what estimate she has made of the cost of linking CCTV from railway stations, trackside CCTV and CCTV from train cabs together into a single platform.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1917818,
+   "uin": "11190",
+   "heading": "HM Coastguard: Conditions of Employment",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 15 June 2026 to Question 8407 on HM Coastguard: Conditions of Employment, what estimate the Maritime and Coastguard Agency has made of the total cost of backdated payments arising from",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1915957,
+   "uin": "9663",
+   "heading": "Freedom of Information: Information Sharing",
+   "questionText": "To ask the Secretary of State for the Home Department, whether she has had discussions with the National Police Chiefs' Council on the handling of data of those making FOI requests, including whether there is sharing of such data with other policing bodie",
+   "dateTabled": "2026-06-15T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1917813,
+   "uin": "11185",
+   "heading": "Railway Stations: Air Conditioning",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 15 June 2026 to Question 7215 on Railway Stations: Nitrogen Dioxide, at which Network Rail managed stations ventilation upgrades, air cleaning technologies or other engineering interve",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914620,
+   "uin": "8604",
+   "heading": "Electric Vehicles: Charging Points",
+   "questionText": "To ask the Secretary of State for Transport, whether it remains her target to have 300,000 public charge points by 2030.",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914621,
+   "uin": "8605",
+   "heading": "Electric Vehicles",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the oral evidence of Richard Bruce to the Transport Select Committee on 29 April 2026, what the evidential basis is that between 80 and 90 per cent of electric vehicle owners would recommend a",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1917812,
+   "uin": "11184",
+   "heading": "Network Rail: Biodiversity",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 15 June 2026 to Question 7211 on Network Rail: Biodiversity, what payments Network Rail has made to the consultancy arm of the Wildlife Trusts for work relating to habitat management p",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1917814,
+   "uin": "11186",
+   "heading": "Great British Railways",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 12 June 2026 to Question 4598 on Great British Railways, if Great British Railways will publish guidance setting out the criteria against which applications for open access passenger r",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1915961,
+   "uin": "9667",
+   "heading": "Tour de France: Finance",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what estimate she has made of the expected increase in cycling participation arising from the Government funding for the 2027 Tour de France and Tour de France Femmes Grand Départs; and what targ",
+   "dateTabled": "2026-06-15T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1915623,
+   "uin": "9359",
+   "heading": "Department for Transport: Written Questions",
+   "questionText": "To ask the Secretary of State for Transport, when she plans to respond to Question 4598 from the Hon. Member for Fylde.",
+   "dateTabled": "2026-06-12T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1915960,
+   "uin": "9666",
+   "heading": "Active Travel: Finance",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the potential risk of double-counting expenditure within the active travel investment figure in the Third Cycling and Walking Investment Strategy where individual schemes are fun",
+   "dateTabled": "2026-06-15T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1915622,
+   "uin": "9358",
+   "heading": "Department for Transport: Written Questions",
+   "questionText": "To ask the Secretary of State for Transport, when she plans to respond to Question 2649 from the Hon. Member for North Herefordshire.",
+   "dateTabled": "2026-06-12T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914616,
+   "uin": "8600",
+   "heading": "Driving Tests",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 8 June 2026 to Question 4297 on Driving Tests: Offices, which driving test centres were (a) added to, (b) removed from and (c) ceased conducting practical car driving tests between 1 J",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914623,
+   "uin": "8607",
+   "heading": "Railways: Nature Conservation",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 8 June 2026 to Question 5043 on Railways: Nature Conservation, what estimate her Department has made of the cost to Network Rail arising from vegetation clearance works being (i) delay",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914624,
+   "uin": "8608",
+   "heading": "Railways: Nature Conservation",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 8 June 2026 to Question 5044 on Railways: Nature Conservation, on how many occasions planned railway maintenance, vegetation management and infrastructure works were (a) delayed, (b) p",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1913377,
+   "uin": "7525",
+   "heading": "Railways: Standards",
+   "questionText": "To ask the Secretary of State for Transport, how many service cancellations by each state-owned Train Operating Company since January 2024 were attributed primarily to short-notice staff sickness or unavailability of crew.",
+   "dateTabled": "2026-06-08T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1915959,
+   "uin": "9665",
+   "heading": "Roads: Freight",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Minutes of the fourth meeting of the UK-EU Trade and Cooperation Agreement Partnership Council published on 6 May 2026, what discussions have taken place since 5 July 2024 on (a) exchanges",
+   "dateTabled": "2026-06-15T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1915958,
+   "uin": "9664",
+   "heading": "Freight: Crime",
+   "questionText": "To ask the Secretary of State for Transport, what assessment her Department has made of the extent of the relationship between HGV parking availability and freight crime levels.",
+   "dateTabled": "2026-06-15T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1915624,
+   "uin": "9360",
+   "heading": "Department for Transport: Written Questions",
+   "questionText": "To ask the Secretary of State for Transport, when she plans to respond to Question 4522 from the Hon. Member for Rushcliffe.",
+   "dateTabled": "2026-06-12T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914619,
+   "uin": "8603",
+   "heading": "Skills England: Staff",
+   "questionText": "To ask the Secretary of State for Work and Pensions, how many aviation sector employers, representative bodies and training providers have been formally engaged by Skills England since its establishment; and on what dates those engagements took place.",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1914617,
+   "uin": "8601",
+   "heading": "Ports",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the potential for UK ports to support increased dual-use civilian and military capability; and whether her Department is working with the Ministry of Defence on port resilience a",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1915353,
+   "uin": "9167",
+   "heading": "Department for Transport: Departmental Responsibilities",
+   "questionText": "To ask the Secretary of State for Transport, whether her Department maintains an internal Outcome Delivery Plan.",
+   "dateTabled": "2026-06-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1915354,
+   "uin": "9168",
+   "heading": "Department for Transport: Departmental Responsibilities",
+   "questionText": "To ask the Secretary of State for Transport, whether she plans to publish her Department’s Outcome Delivery Plan for 2025-26.",
+   "dateTabled": "2026-06-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1905444,
+   "uin": "1280",
+   "heading": "Department for Transport: Aviation",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the answer of 24 March 2026 to WPQ 120039, what the purpose was of each flight to Nigeria; which Ministers and senior officials approved each visit; how many officials travelled on each occasi",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914618,
+   "uin": "8602",
+   "heading": "Prisons: Electric Vehicles",
+   "questionText": "To ask the Secretary of State for Justice, whether his Department has set a target for the installation of electric vehicle charging points across the prison estate; and how many charging points have been installed to date.",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1914622,
+   "uin": "8606",
+   "heading": "British Transport Police Authority: Finance",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 8 June 2026 to Question 3238, what proportion of the £256.2 million in Police Service Agreements to be entered into by public sector companies is projected to be covered by passenger f",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1913374,
+   "uin": "7522",
+   "heading": "Network Rail: Biodiversity",
+   "questionText": "To ask the Secretary of State for Transport, what estimate her Department has made of the total projected expenditure required by Network Rail to achieve a 4 per cent biodiversity net gain by December 2029; and how much of that funding has been formally a",
+   "dateTabled": "2026-06-08T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914033,
+   "uin": "8117",
+   "heading": "HM Coastguard: Voluntary Work",
+   "questionText": "To ask the Secretary of State for Transport, what consultation the Maritime and Coastguard Agency undertook with a) Coastguard Rescue Officers, b) coastal communities, c) island communities and d) local resilience forums before introducing the revised vol",
+   "dateTabled": "2026-06-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1913380,
+   "uin": "7528",
+   "heading": "Roads: Finance",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the introduction of the Highways (Financing) Bill and the transition of the Lower Thames Crossing to a Regulated Asset Base model, what assessment she has made of the potential impact of speci",
+   "dateTabled": "2026-06-08T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1915210,
+   "uin": "9057",
+   "heading": "High Speed 2 Line: Euston Station",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 9 June 2026 to Question 6390 on Euston Station: Finance, what contingency measures her Department has put in place to deliver HS2 Euston if a public-private partnership is not secured.",
+   "dateTabled": "2026-06-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1911306,
+   "uin": "6002",
+   "heading": "Driving Tests",
+   "questionText": "To ask the Secretary of State for Transport, how many driving examiners ceased to practice in (a) April 2026 and (b) May 2026.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1913371,
+   "uin": "7519",
+   "heading": "A47: Dual Carriageways",
+   "questionText": "To ask the Secretary of State for Transport, what was the cost to the public purse of (a) scheme design and development, (b) environmental surveys, (c) ground investigations, (d) land acquisition, (e) legal and planning costs, (f) consultancy costs and (g",
+   "dateTabled": "2026-06-08T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1915356,
+   "uin": "9170",
+   "heading": "Great British Railways: Marketing",
+   "questionText": "To ask the Secretary of State for Transport, what expenditure has been incurred to date on the introduction of the Great British Railways brand; what estimate she has made of the cost of implementing that brand across the rail network; how much of that ex",
+   "dateTabled": "2026-06-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1915357,
+   "uin": "9171",
+   "heading": "Train Operating Companies: Finance",
+   "questionText": "To ask the Secretary of State for Transport, with reference to her Department's Main Estimate 2025-26, whether the forecast £464.6 million reduction in net subsidy to Train Operating Companies relative to 2024-25 will be achieved; and what contingency pla",
+   "dateTabled": "2026-06-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914031,
+   "uin": "8115",
+   "heading": "High Speed 2 Line",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 5 June 2026 to Question 3549 on High Speed 2 Line, when she expects the updating of the HS2 programme business case and the resetting of the benefits baseline to be completed; and whet",
+   "dateTabled": "2026-06-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914032,
+   "uin": "8116",
+   "heading": "Cumbrian Coast Line: Tunnels",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 22 May 2026 to Question 1278, whether Network Rail has submitted the necessary permit applications to (a) the Environment Agency and (b) the Coal Authority for the permanent repair wor",
+   "dateTabled": "2026-06-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1906106,
+   "uin": "1683",
+   "heading": "Department for Transport: Aviation",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the answer of 24 March 2026 to Question 120039, what the purpose was of each flight to Bahrain; which Ministers and senior officials approved each visit; how many officials travelled on each o",
+   "dateTabled": "2026-05-15T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1915355,
+   "uin": "9169",
+   "heading": "Department for Transport: Training",
+   "questionText": "To ask the Secretary of State for Transport, if she will publish a list of externally procured training programmes used by civil servants in her Department between 5 July and 31 December 2024.",
+   "dateTabled": "2026-06-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914671,
+   "uin": "8642",
+   "heading": "Large Goods Vehicles: Electric Vehicles",
+   "questionText": "To ask the Secretary of State for Transport, whether her Department has modelled the effect of increased axle weights associated with zero-emission heavy goods vehicles on pavement deterioration rates across the strategic and local road network; and what ",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1913373,
+   "uin": "7521",
+   "heading": "Driverless Vehicles: Disability and Older People",
+   "questionText": "To ask the Secretary of State for Transport, what specific guidance her Department has issued to operators joining the self-driving vehicles pilot scheme to help ensure that services are (a) fully accessible to and (b) meet the needs of older and disabled",
+   "dateTabled": "2026-06-08T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1913378,
+   "uin": "7526",
+   "heading": "Home Shopping: Electric Bicycles",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether his Department plans to strengthen market regulation and accountability for online marketplaces regarding the sale of non-EAPC electric bikes and high-powered conversion kits.",
+   "dateTabled": "2026-06-08T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1905445,
+   "uin": "1281",
+   "heading": "Department for Transport: Aviation",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the answer of 24 March 2026 to WPQ 120039, what the purpose was of the flight to Mozambique; which Ministers and senior officials approved the visit; how many officials travelled on that occas",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1905446,
+   "uin": "1282",
+   "heading": "Department for Transport: Aviation",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the answer of 24 March 2026 to WPQ 120039, what the purpose was of each flight to the Cayman Islands; which Ministers and senior officials approved each visit; how many officials travelled on ",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1913376,
+   "uin": "7524",
+   "heading": "Transport: Innovation",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the National Audit Office report Innovation in Transport cited in the Answer of 4 June 2026 to Question 5446, what central mechanisms her Department uses to track and evaluate the number of bu",
+   "dateTabled": "2026-06-08T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904292,
+   "uin": "268",
+   "heading": "Department for Transport",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the answer of 24 March 2026 to WPQ 120039, what the purpose was of each flight to Taiwan; which Ministers and senior officials approved each visit; how many officials travelled on each occasio",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904293,
+   "uin": "269",
+   "heading": "Department for Transport",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 24 March 2026 to Question 120039, what the purpose was of each flight to Serbia; which Ministers and senior officials approved each visit; how many officials travelled on each oc",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914670,
+   "uin": "8641",
+   "heading": "Large Goods Vehicles: Electric Vehicles",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment his Department has made of the implications for UK supply chain resilience of increased demand for critical minerals arising from the electrification of the heavy goods vehicle fleet.",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1913379,
+   "uin": "7527",
+   "heading": "Sizewell C Power Station: Staff",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, with reference to paragraph 3.12 of the National Audit Office report Sizewell C (HC 33), published in May 2026, what the funding model is for the proposed workforce academy.",
+   "dateTabled": "2026-06-08T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1913375,
+   "uin": "7523",
+   "heading": "Electric Vehicles",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 4 June 2026 to Question 4292, if she will list the specific automotive manufacturers, industry trade bodies, and consumer groups that have submitted representations requesting an accel",
+   "dateTabled": "2026-06-08T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914036,
+   "uin": "8120",
+   "heading": "Electric Vehicles: Manufacturing Industries",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 5 June 2026 to Question 3329 on Electric Vehicles: Grants, what proportion of vehicles purchased with support from the Electric Car Grant have been manufactured in the United Kingdom.",
+   "dateTabled": "2026-06-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1913370,
+   "uin": "7518",
+   "heading": "UK Emissions Trading Scheme: Shipping",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, how many unresolved (a) technical and (b) compliance queries his Department has identified relating to the maritime extension of the UK Emissions Trading Scheme; and what steps his Department",
+   "dateTabled": "2026-06-08T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1911817,
+   "uin": "6489",
+   "heading": "Roads: Public Consultation",
+   "questionText": "To ask the Secretary of State for Transport, what steps her Department is taking to ensure that local authority highways consultations are representative of the wider motoring public in circumstances where response rates comprise a statistically minor pro",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914034,
+   "uin": "8118",
+   "heading": "Aviation: Crew",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 5 June 2026 to Question 3885 on Aviation: Crew, whether mutual recognition of UK pilot licences forms part of the Government's discussions with the EU on strengthening the UK-EU relati",
+   "dateTabled": "2026-06-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914035,
+   "uin": "8119",
+   "heading": "Driving Licences: Health",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 5 June 2026 to Question 5014 on Driving Licences: Health, what the average processing time was for medical driving licence renewal applications in (a) January, (b) February, (c) March,",
+   "dateTabled": "2026-06-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1914038,
+   "uin": "8122",
+   "heading": "Centre for Connected and Autonomous Vehicles Expert Advisory Panel",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 5 June 2026 to Question 3807, how many times the CCAV Expert Advisory Panel has met since May 2024; and on how many occasions Unite the Union was present.",
+   "dateTabled": "2026-06-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1913372,
+   "uin": "7520",
+   "heading": "Thameslink Line: Rolling Stock",
+   "questionText": "To ask the Secretary of State for Transport, what the completion schedule is for the deep cleaning, minor repairs, and toilet resurfacing across all 115 Class 700 units on Thameslink: and what anti-graffiti measures are being introduced during this refres",
+   "dateTabled": "2026-06-08T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1911203,
+   "uin": "6000",
+   "heading": "Department for Transport: Cars",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to WPQ 1283, what proportion of car hires made by her Department through Enterprise in the last 12 months were for a duration of (a) 5 days or fewer and (b) more than 5 days; and what estimate she has ",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1913219,
+   "uin": "900281",
+   "heading": "Shoplifting",
+   "questionText": "To ask the Secretary of State for the Home Department, what recent assessment her Department has made of trends in levels of shoplifting.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1911305,
+   "uin": "6001",
+   "heading": "Railways: Tickets",
+   "questionText": "To ask the Secretary of State for Transport, what proportion of rail journeys used fully digital tickets in (a) April 2026 and (b) May 2026.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1908146,
+   "uin": "3389",
+   "heading": "London North Eastern Railway: Travel Information",
+   "questionText": "To ask the Secretary of State for Transport, what progress LNER has made on replacing passenger information screens at York and Newcastle stations since 17 December 2025; and what steps she is taking to enhance passenger information across LNER-managed st",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1908144,
+   "uin": "3387",
+   "heading": "TransPennine Express: Staff",
+   "questionText": "To ask the Secretary of State for Transport, what percentage increase there has been in station staffing levels on TransPennine Express services since 17 December 2025.",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1908145,
+   "uin": "3388",
+   "heading": "South Western Railway: Timetables",
+   "questionText": "To ask the Secretary of State for Transport, what progress SWR has made towards building a new timetable with public consultation in autumn 2026.",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1908141,
+   "uin": "3384",
+   "heading": "Blue Badge Scheme: ADHD",
+   "questionText": "To ask the Secretary of State for Transport, what guidance has been given to local authorities on the awarding of Blue Badges to individuals with self-diagnosed ADHD.",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1908143,
+   "uin": "3386",
+   "heading": "Network Rail: Public Relations",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the answer of 27 April 2026, to Question 127540, on Network Rail: Public Relations, if he will list the individual firms or contractors who were hired as part of the Stakeholder Engagement Ser",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1908142,
+   "uin": "3385",
+   "heading": "Parking: Databases",
+   "questionText": "To ask the Secretary of State for Transport, how many local authorities have signed up to the National Parking Platform.",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1908139,
+   "uin": "3382",
+   "heading": "Driving under Influence",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the potential impact of the lower drink driving threshold on the number of individuals who may be over the new lower limit when they drive a car the next day after consuming alco",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1908630,
+   "uin": "3822",
+   "heading": "Department for Transport: Public Relations",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the answer of 27 April 2026 to Question 127540 on Network Rail: Public Relations, whether the (a) Office of Rail and Road, (b) Great British Railways and (c) DFT Operator hires external (i) pu",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1907821,
+   "uin": "3326",
+   "heading": "Northern: Rolling Stock",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 24 March 2026 to Question 120876, for each Northern Trains route in each of the last 18 months, how many services were operated with fewer carriages than planned; and what percen",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1908140,
+   "uin": "3383",
+   "heading": "Airports: Immigration Controls",
+   "questionText": "To ask the Secretary of State for the Home Department, which UK airports with international flights do not have eGates.",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1909344,
+   "uin": "4299",
+   "heading": "Driving Tests: Recruitment",
+   "questionText": "To ask the Secretary of State for Transport, how many full-time equivalent driving examiners recruited by the Driver and Vehicle Standards Agency were (a) in post and (b) delivering practical car driving tests in April 2026.",
+   "dateTabled": "2026-05-29T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1909343,
+   "uin": "4298",
+   "heading": "Driving Tests: Waiting Lists",
+   "questionText": "To ask the Secretary of State for Transport, what the average waiting time for a practical car driving test was in April 2026.",
+   "dateTabled": "2026-05-29T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1908631,
+   "uin": "3823",
+   "heading": "Chris Gibb",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the answer of 28 April 2026 to Question HL16577 on Chris Gibb, whether Ministers requested that termination.",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1908632,
+   "uin": "3824",
+   "heading": "Government Departments: Aviation",
+   "questionText": "To ask the Minister for the Cabinet Office, with reference to the answer of 10 February 2026 to Question 108240 on Government Departments: Aviation, which Minister commissioned a helicopter through the Cabinet Office Central Travel Contract.",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1908628,
+   "uin": "3820",
+   "heading": "Shipping: Taxation",
+   "questionText": "To ask the Chancellor of the Exchequer, whether she has received representations from shipping companies, shipowners and maritime advisers on the potential impact of changes to the non-domicile tax regime on the relocation of (a) maritime businesses and (",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1908629,
+   "uin": "3821",
+   "heading": "Parking Offences: Bournemouth, Christchurch and Poole",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the answer of 24 April 2026 to Question 127281 on Parking Offences: Bournemouth, Christchurch and Poole, on what date the Bournemouth, Christchurch and Poole high penalty charge trial was appr",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1907817,
+   "uin": "3322",
+   "heading": "East West Rail: Carbon Emissions",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 9 January 2026 to Question 100955, if she will provide a breakdown of the specific programmes the East West Rail is undertaking to achieve its Net Zero target by 2050; and what t",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1907230,
+   "uin": "2814",
+   "heading": "Great British Railways",
+   "questionText": "To ask the Secretary of State for Transport, what activities GBRX has completed since its establishment in 2025; how much her Department has spent to date on GBRX; and what expenditure her Department projects for GBRX over the next five years.",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1907820,
+   "uin": "3325",
+   "heading": "Railways: Nationalisation",
+   "questionText": "To ask the Secretary of State for Transport, whether the estimated mobilisation and due diligence costs of rail franchise transfers include the (a) renegotiation and (b) absorption of Police Service Agreements; and whether the ongoing costs of public sect",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1907202,
+   "uin": "2731",
+   "heading": "Department for Transport: Cost Effectiveness",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 26 March 2026 to Question 122872, whether the Department is on track to deliver £52m of efficiencies from corporate initiatives in 2026-27.",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1907819,
+   "uin": "3324",
+   "heading": "Electric Vehicles: Excise Duties",
+   "questionText": "To ask the Chancellor of the Exchequer, what the evidential basis is for the determination on whether to include the proposed (a) implementation date, (b) scope and (c) mileage tariffs for the Electric Vehicle Excise Duty scheme in the consultation; and w",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1907227,
+   "uin": "2734",
+   "heading": "Driving Tests",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 26 March 2026 to Question 121843, what DVSA's planned timetable is for providing further information on the online booking process before the changes to driving test booking rule",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1907818,
+   "uin": "3323",
+   "heading": "Driver and Vehicle Licensing Agency: Carbon Emissions",
+   "questionText": "To ask the Secretary of State for Transport, what steps the Driver and Vehicle Licensing Agency is taking to reduce the carbon footprint and energy consumption of (a) its digital data centres and (b) Swansea estate; and how much public money is allocated ",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1905443,
+   "uin": "1279",
+   "heading": "Aviation: Fuels",
+   "questionText": "To ask the Secretary of State for Transport, whether any future temporary slot alleviation measures linked to aviation fuel supply concerns would require evidence of an actual fuel shortage before being activated.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1907229,
+   "uin": "2813",
+   "heading": "High Speed 2 Line: Birmingham",
+   "questionText": "To ask the Secretary of State for Transport, whether her Department has awarded the contract for the procurement of the Washwood Heath Depot for HS2.",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1907228,
+   "uin": "2812",
+   "heading": "Cycling and Walking: Finance",
+   "questionText": "To ask the Secretary of State for Transport, what her Department's planned timetable is for publishing the Cycling and Walking Investment Strategy 3.",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1906590,
+   "uin": "2238",
+   "heading": "Hammersmith Bridge Taskforce",
+   "questionText": "To ask the Secretary of State for Transport, on which day will the next meeting of the Hammersmith Bridge Taskforce take place.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1906595,
+   "uin": "2243",
+   "heading": "Speed Limits",
+   "questionText": "To ask the Secretary of State for Transport, whether the Department has begun work on updating the Setting Local Speed Limits and Red Light and Speed Camera guidance.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1906500,
+   "uin": "2148",
+   "heading": "High Speed 2 Line: Mid Cheshire",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 18 March 2026 to Question 119653, whether the Department has considered options regarding the HS2 safeguarding direction affecting the Mid-Cheshire constituency.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1906596,
+   "uin": "2244",
+   "heading": "Buses: Electric Vehicles",
+   "questionText": "To ask the Secretary of State for Transport, when she plans to update the Transport Select Committee on the reports on Yutong electric buses.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1906499,
+   "uin": "2147",
+   "heading": "European Company for the Financing of Railroad Rolling Stock",
+   "questionText": "To ask the Secretary of State for Transport, when the Department plans to make a decision on potential accession to the Eurofima Convention.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1906592,
+   "uin": "2240",
+   "heading": "Roads: Freight",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 19 March 2026 to Question 120940, on which day the Department expects the forthcoming change to update the road freight values of time in the Transport Analysis Guidance (TAG) to",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904396,
+   "uin": "372",
+   "heading": "London North Eastern Railway: WiFi",
+   "questionText": "To ask the Secretary of State for Transport, what steps she is taking to improve wifi on LNER; and what assessment she has made of the adequacy of that wifi performance over the past three years.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1905437,
+   "uin": "1273",
+   "heading": "Aviation: Regulation",
+   "questionText": "To ask the Secretary of State for Transport, what steps her Department has taken to ensure that the Civil Aviation Authority fulfils the Government’s commitment to reduce administrative regulatory burdens by 25% as set out in the Regulation Action Plan.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904406,
+   "uin": "382",
+   "heading": "Members: Correspondence",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 30 March 2026 to Question 120881, when Network Rail will write to the Rt. Hon. Member for Basildon and Billericay.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904395,
+   "uin": "371",
+   "heading": "Wrexham, Shropshire & Midlands Railway",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made with Cabinet colleagues of the potential impact of the Wrexham, Shropshire and Midlands Railway open access proposal on a) the level of employment, including direct job creation and",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1905439,
+   "uin": "1275",
+   "heading": "Electric Vehicles: Charging Points",
+   "questionText": "To ask the Secretary of State for Transport, what estimate her Department has made of the average cost per kWh of ultra-rapid public electric vehicle charging in (a) 2021, (b) 2022, (c) 2023, (d) 2024, (e) 2025 and (f) 2026; and if she will publish this i",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904394,
+   "uin": "370",
+   "heading": "Lower Thames Crossing: Finance",
+   "questionText": "To ask the Secretary of State for Transport, whether a new Accounting Officer Assessment for the Lower Thames Crossing will be published.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904398,
+   "uin": "374",
+   "heading": "Trams: Birmingham",
+   "questionText": "To ask the Secretary of State for Transport, what the status is of tram route designs between Digbeth and Birmingham International Airport.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1905442,
+   "uin": "1278",
+   "heading": "Cumbrian Coast Line: Tunnels",
+   "questionText": "To ask the Secretary of State for Transport, what the expected date is for the commencement of on-site works at Bransty Tunnel, and what the expected date is for the full reopening of the Cumbrian Coast Line at Bransty Tunnel.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904400,
+   "uin": "376",
+   "heading": "Railways: Staff",
+   "questionText": "To ask the Secretary of State for Transport, what minimum English language proficiency requirements apply to frontline rail staff responsible for passenger information and safety critical communications.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904407,
+   "uin": "383",
+   "heading": "Railways: Greater Manchester",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 19 March 2026 to Question 120882, in what month and year her Department expects discussions with the Greater Manchester Combined Authority on the detail and timing of work relati",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1906501,
+   "uin": "2149",
+   "heading": "Bus Services: Disability",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 30 March 2026 to Question 122568, when the Department plans to announce the next steps on Bus and coach accessibility and the Public Service Vehicles Accessibility Regulations 20",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1906593,
+   "uin": "2241",
+   "heading": "Bus Services: Fares",
+   "questionText": "To ask the Secretary of State for Transport, in which month does the Department expect to publish the full report on the Evaluation of the £3 single bus fare cap and its impacts.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1906594,
+   "uin": "2242",
+   "heading": "Freight: Crime",
+   "questionText": "To ask the Secretary of State for the Home Department, with reference to the answer of 23 March 2026 to Question 120733, when the Department will publish their assessment of the results of the pilot of the freight crime recording flag.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1906591,
+   "uin": "2239",
+   "heading": "Valuation Office Agency",
+   "questionText": "To ask the Chancellor of the Exchequer, on which day will the Valuation Office Agency will publish its final ratings list.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1905436,
+   "uin": "1272",
+   "heading": "Bus Services: Cycleways",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 9 March 2026 to Question 116589 on Cycling: Accidents, what the remit is of the research being undertaken by Active Travel England into floating bus stops; which organisations ha",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1905441,
+   "uin": "1277",
+   "heading": "Driver and Vehicle Standards Agency: Recruitment",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 25 March 2026 to Question 122247, what assessment her Department has made of the lessons learned from the recruitment of driving examiners via Jobcentre Plus referrals; and how t",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1906105,
+   "uin": "1682",
+   "heading": "Civil Servants: Travel",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, with reference to the answer of 28 April 2026 to Question 129518, how many additional journeys have been taken by civil servants since 4 July 2024; and what the total cost to",
+   "dateTabled": "2026-05-15T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1904405,
+   "uin": "381",
+   "heading": "Taxis: Licensing",
+   "questionText": "To ask the Secretary of State for Transport, a) what assessment she has made of the impact of requirements relating to the Disclosure and Barring Service Update Service on taxi and private hire driver licence renewals; b) whether her Department plans to r",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904402,
+   "uin": "378",
+   "heading": "Shipping: Automation",
+   "questionText": "To ask the Secretary of State for Transport, whether she plans to bring forward primary legislation to enable the safe and lawful operation of autonomous and remotely operated maritime vessels in UK waters during this parliamentary session.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1906108,
+   "uin": "1685",
+   "heading": "Taxis: Licensing",
+   "questionText": "To ask the Secretary of State for Transport, what recent assessment she has made of the potential implications for her policies of trends in the level of delays in the processing of taxi and private hire driver licence renewals by licensing authorities.",
+   "dateTabled": "2026-05-15T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904399,
+   "uin": "375",
+   "heading": "Trams: Birmingham",
+   "questionText": "To ask the Secretary of State for Transport, what her planned timetable is for completion of the East Birmingham tram extension from Digbeth through Birmingham Heartlands Hospital and Tile Cross to Birmingham International Airport, the NEC and Arden Cross",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904401,
+   "uin": "377",
+   "heading": "Railways: Noise",
+   "questionText": "To ask the Secretary of State for Transport, what her planned timetable is to conclude the Rail Safety and Standards Board research project entitled Cost Benefit Analysis of Noise Mitigation on the Rail Network; and whether she plans to publish its findin",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904403,
+   "uin": "379",
+   "heading": "Ports: Energy Supply",
+   "questionText": "To ask the Secretary of State for Transport, what plans she has to provide capital funding for large-scale port grid upgrades in addition to UK SHORE.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904404,
+   "uin": "380",
+   "heading": "Transport: Isle of Wight",
+   "questionText": "To ask the Secretary of State for Transport, what assessment her Department has made of the impact of (a) the expansion of the UK Emissions Trading Scheme to maritime, (b) rising fuel prices and (c) other increased transport costs on tourism to the Isle o",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904393,
+   "uin": "369",
+   "heading": "Railways",
+   "questionText": "To ask the Secretary of State for Transport, what steps her Department is taking under GBR to increase cross border rail connections, such as the Wrexham-Shropshire-Midlands Railway.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1905447,
+   "uin": "1283",
+   "heading": "Department for Transport: Official Cars",
+   "questionText": "To ask the Secretary of State for Transport, how many and what proportion of cars rented by her Department are (a) electric and (b) UK made; and what steps she is taking to encourage departmental travel conducted in cars manufactured in the UK.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904295,
+   "uin": "271",
+   "heading": "Great British Railways: Collective Bargaining",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 22 Apr 2026 to Question 127105, what the outcomes of each of the Rail Engagement Group's meetings were; and whether her Department plans to take steps as a result.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904294,
+   "uin": "270",
+   "heading": "British Transport Police: Finance",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Answer of 31 March 2026 to Question 123167 on British Transport Police: Finance, what proportion and monetary value of the British Transport Police’s budget was recovered from (a) Train Op",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1902457,
+   "uin": "129271",
+   "heading": "Department for Transport: Vietnam",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 24 March 2026 to WPQ 120039, what the purpose was of each flight to Vietnam; which Ministers and senior officials approved each visit; how many officials travelled on each occasion and",
+   "dateTabled": "2026-04-22T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1902459,
+   "uin": "129272",
+   "heading": "Department for Transport: Taiwan",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 24 March 2026 to WPQ 120039, what the purpose was of each flight to Taiwan; which Ministers and senior officials approved each visit; how many officials travelled on each occasion and ",
+   "dateTabled": "2026-04-22T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1902798,
+   "uin": "129538",
+   "heading": "Department for Transport: Bahrain",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 24 March 2026 to Question 120039, (a) what the purpose was of each flight to Bahrain; (b) which Ministers and senior officials approved each visit; (c) how many officials travelled on ",
+   "dateTabled": "2026-04-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1902463,
+   "uin": "129273",
+   "heading": "Department for Transport: Serbia",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 24 March 2026 to WPQ 120039, what the purpose was of each flight to Serbia; which Ministers and senior officials approved each visit; how many officials travelled on each occasion and ",
+   "dateTabled": "2026-04-22T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1902800,
+   "uin": "129540",
+   "heading": "Department for Transport: Bangladesh",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 24 March 2026 to WPQ 120039, (a) what the purpose was of each flight to Bangladesh; (b) which Ministers and senior officials approved each visit; (c) how many officials travelled on ea",
+   "dateTabled": "2026-04-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1902793,
+   "uin": "129536",
+   "heading": "Great British Railways: Collective Bargaining",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 22 Apr 2026 to Question 127105, what the outcomes of each of the Rail Engagement Group's meetings were; and whether her Department plans to take steps as a result.",
+   "dateTabled": "2026-04-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1902790,
+   "uin": "129535",
+   "heading": "British Transport Police: Finance",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 31 March 2026 to Question 123167 on British Transport Police: Finance, what proportion and monetary value of the British Transport Police’s budget is recovered from (a) Train Operating",
+   "dateTabled": "2026-04-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1901132,
+   "uin": "128309",
+   "heading": "Biodiversity: Planning Permission",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether funding for the Alpha phase of the BNG metric digitisation programme was based on the Equal Experts Discovery Report on error rates in BNG metric submissions.",
+   "dateTabled": "2026-04-20T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1899918,
+   "uin": "127480",
+   "heading": "Transport: Rural Areas",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 27 March to Question 121936, when her Department expects work to be completed on the transport poverty tool.",
+   "dateTabled": "2026-04-15T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1900528,
+   "uin": "127837",
+   "heading": "Driving Tests: Labour Turnover",
+   "questionText": "To ask the Secretary of State for Transport, how many driving examiners a) ceased to and b) started to practice in i) March and ii) April 2026.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1899478,
+   "uin": "127112",
+   "heading": "Unadopted Roads",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 26 March 2026 to Question 122307, whether her Department plans to collect data from local authorities on roads awaiting adoption.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1899415,
+   "uin": "127105",
+   "heading": "Great British Railways: Collective Bargaining",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 24 March 2026 to Question 120894, how many meetings of the Rail Engagement Group have taken place since its establishment.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1899414,
+   "uin": "127104",
+   "heading": "Department for Transport: Canada",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the flights listed to Canada in WPQ 120039, a) what the purpose was of each such visit; b) which Ministers or senior officials approved each visit; c) how many officials travelled on each occa",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1897290,
+   "uin": "125236",
+   "heading": "M6: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 20 January 2026 to Question 104661 on M6: Repairs and Maintenance, if she will publish the assessments undertaken by National Highways in (a) 2019 and (b) 2025 on the feasibility of te",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1895753,
+   "uin": "124243",
+   "heading": "Driving Tests: Recruitment",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 26 March 2026 to Question 122319, on Driving Tests: Vacancies, if she will provide, for each recruitment campaign undertaken by the Driver and Vehicle Standards Agency in each of the l",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1899917,
+   "uin": "127479",
+   "heading": "High Speed 2 Line",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 31 March 2026 to Question 122888, whether her Department has set a timetable for the further work required to develop plans for a North–South line between Birmingham and Manchester.",
+   "dateTabled": "2026-04-15T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1899927,
+   "uin": "127482",
+   "heading": "Electric Vehicles: Charging Points",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 14 April 2026 to Question 123864 on Electric Vehicles: Charging Points, if she will provide a breakdown of the funding allocated at (a) Autumn Budget 2024, (b) Spending Review 2025 and",
+   "dateTabled": "2026-04-15T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1899919,
+   "uin": "127481",
+   "heading": "Biodiversity: Planning Permission",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will publish the Equal Experts Discovery Report, including appendices and supporting research materials, before further public expenditure on the Alpha and Beta phases of the BN",
+   "dateTabled": "2026-04-15T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1897291,
+   "uin": "125237",
+   "heading": "M6: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Transport, what consultation National Highways has undertaken with (a) local authorities, (b) businesses and (c) residents regarding the proposed closure of junction 38 of the M6.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1899413,
+   "uin": "127103",
+   "heading": "Railways: Tickets",
+   "questionText": "To ask the Secretary of State for Transport, how many and what proportion of rail journeys used fully digital tickets in each month since January 2026 up to and including the most recent month for which figures are available.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1899474,
+   "uin": "127111",
+   "heading": "Railways: North of England",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 26 March 2026 to Question 122316, whether Network Rail plans to publish the further timetabling analysis and modelling referred to in that Answer; and if she will place a copy in the L",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1899417,
+   "uin": "127107",
+   "heading": "East West Rail Line",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 25 March 2026 to Question 122594, when she expects trains for the first EWR services between Oxford and Milton Keynes to have been modified for passenger services to commence.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1897125,
+   "uin": "125071",
+   "heading": "National Vehicle Crime Intelligence Service",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment her Department has made of the governance arrangements applying to the National Vehicle Crime Intelligence Service, including its funding model.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1897273,
+   "uin": "125219",
+   "heading": "Fuels: Shortages",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether his Department has a contingency plan for future fuel rationing schemes.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1899416,
+   "uin": "127106",
+   "heading": "East West Rail line",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 24 March 2026 to Question 119456, when the East West Rail Spring consultation will take place.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1897289,
+   "uin": "125235",
+   "heading": "Electric Vehicles: Charging Points",
+   "questionText": "To ask the Secretary of State for Transport, what plans she has with the Secretary of State for Housing, Communities and Local Government to expand permitted development rights to include pavement gullies for at-home EV charging.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1895661,
+   "uin": "124213",
+   "heading": "Driving Tests: Recruitment",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 25 March 2026 to Question 122543 on Driving Tests: Recruitment, what workforce planning model the Driver and Vehicle Standards Agency uses to determine when to initiate recruitment cam",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1894821,
+   "uin": "123747",
+   "heading": "Large Goods Vehicles and Vans: Carbon Emissions",
+   "questionText": "To ask the Secretary of State for Transport, what the planned annual expenditure profile is for the £1 billion Zero Emission Truck and Van funding package.",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1897033,
+   "uin": "125017",
+   "heading": "DfT Operator",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 30 March 2026 to Question 122220 on DfT Operator, how many staff will remain within the Department undertaking rail policy functions following the transfer to DfT Operator Ltd; and wha",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1895682,
+   "uin": "124219",
+   "heading": "East West Rail Line",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 25 March 2026 to Question 122594, when (a) Winslow station will be fully handed over and (b) future staffing arrangements will be agreed.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1895660,
+   "uin": "124212",
+   "heading": "Driving Tests: Recruitment",
+   "questionText": "To ask the Secretary of State for Transport, what data the Driver and Vehicle Standards Agency holds on the recruitment funnel for driving examiner roles, including (a) impressions, (b) click-throughs, (c) applications started, (d) applications completed,",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1895637,
+   "uin": "124196",
+   "heading": "Vehicle Certification Agency: Fees and Charges",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 25 March 2026 to Question 122545 on Vehicle Certification Agency: Fees and Charges, when she will respond to the consultation on the proposed fee increases.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1893148,
+   "uin": "122298",
+   "heading": "East West Rail Line",
+   "questionText": "To ask the Secretary of State for Transport, when the first East West Rail services are expected to operate from Bicester to Winslow.",
+   "dateTabled": "2026-03-19T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1894006,
+   "uin": "122866",
+   "heading": "Competition and Markets Authority: Costs",
+   "questionText": "To ask the Secretary of State for Business and Trade, pursuant to the answer of 18 March 2026 to question 120645, whether an estimate has been made of the overall expected resource requirements of the Competition and Markets Authority’s Sustainability Tas",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1889328,
+   "uin": "119455",
+   "heading": "Railways: Climate Change",
+   "questionText": "To ask the Secretary of State for Transport, when the long-term climate resilience strategy being developed by Network Rail is expected to be published.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1893369,
+   "uin": "122544",
+   "heading": "Driving Tests: Vacancies",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 10 March 2026 to Question 118042, whether she has had discussions with the Government Recruitment Service on enabling the Driver and Vehicle Standards Agency to access applicant referr",
+   "dateTabled": "2026-03-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1893366,
+   "uin": "122541",
+   "heading": "Driving Tests: Training",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 10 March 2026 to Question 118043, how many applicants were appointed to driving examiner roles in each of the last three years.",
+   "dateTabled": "2026-03-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1892954,
+   "uin": "122244",
+   "heading": "High Speed 2 Line: Finance",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 18 March 2026 to Question 120007, how much of the average annual real-terms reduction in HS2 capital spending between FY2025-26 and FY2029-30 is expected to be achieved through (a) eff",
+   "dateTabled": "2026-03-19T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1888852,
+   "uin": "118864",
+   "heading": "Navigation",
+   "questionText": "To ask the Secretary of State for Transport, what role her Department has in overseeing the safety and adequacy of compulsory pilotage arrangements in UK waters; and whether her Department holds or reviews records relating to pilotage incidents involving ",
+   "dateTabled": "2026-03-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1894366,
+   "uin": "123291",
+   "heading": "Places of Worship Renewal Fund: VAT",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, whether the new Places of Renewal Fund will function as a VAT reclaim scheme, in the same way as the Listed Places of Worship Grant Scheme previously worked.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1894365,
+   "uin": "123290",
+   "heading": "Places of Worship Renewal Fund",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, whether her Department plans to review the new Places of Worship Renewal Fund annually to consider its budget in line with inflation.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1894364,
+   "uin": "123289",
+   "heading": "Churches: Finance",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what financial support her Department will give to listed churches in Scotland, Wales and Northern Ireland once the Listed Places of Worship Grant Scheme has ended.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1894363,
+   "uin": "123288",
+   "heading": "Places of Worship Renewal Fund",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, when her Department will announce the full details of the new Places of Renewal Fund.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1894362,
+   "uin": "123287",
+   "heading": "Churches: Finance",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what financial support her Department will give to churches at risk of closure that cannot apply for VAT reclaims on repairs through the Listed Places of Worship Grant Scheme, since it has alloca",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1893086,
+   "uin": "122287",
+   "heading": "Motor Vehicles: Hire Services",
+   "questionText": "To ask the Secretary of State for Transport, whether the Government Fleet Commitment is achieving its intended objectives across all categories of departmental vehicle use.",
+   "dateTabled": "2026-03-19T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1893370,
+   "uin": "122545",
+   "heading": "Vehicle Certification Agency: Fees and Charges",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 16 March 2026 to Question 119471 on Vehicle Certification Agency, what estimate she has made of the additional annual revenue generated from proposed fee increases; what proportion of ",
+   "dateTabled": "2026-03-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1893368,
+   "uin": "122543",
+   "heading": "Driving Tests: Recruitment",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 10 March 2026 to Question 118043, what assessment she has made of the effectiveness of poster-based recruitment for driving examiner roles.",
+   "dateTabled": "2026-03-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1893367,
+   "uin": "122542",
+   "heading": "Driving Tests: Vacancies",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 10 March 2026 to Question 118043, which online job sites the Driver and Vehicle Standards Agency has used to advertise driving examiner vacancies in the last 12 months.",
+   "dateTabled": "2026-03-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1892634,
+   "uin": "121899",
+   "heading": "UK Emissions Trading Scheme: Shipping",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, when Ministers in his Department first assessed the relevance of the EU Carbon Border Adjustment Mechanism to the inclusion of maritime emissions within the UK Emissions Trading Scheme.",
+   "dateTabled": "2026-03-18T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1890610,
+   "uin": "120370",
+   "heading": "Ribble Valley Line: Standards",
+   "questionText": "To ask the Secretary of State for Transport, what recent assessment her Department has made of the impact of passenger demand and peak-time capacity on the effectiveness of Northern services operating on the Clitheroe–Manchester line.",
+   "dateTabled": "2026-03-12T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1892637,
+   "uin": "121901",
+   "heading": "Ferries: Isle of Wight",
+   "questionText": "To ask the Secretary of State for Transport, what estimate has been made of the annual cost to ferry operators serving the Isle of Wight arising from inclusion in the UK Emissions Trading Scheme.",
+   "dateTabled": "2026-03-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1892955,
+   "uin": "122245",
+   "heading": "Parking: Private Sector",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the Answer of 18 March 2026 to Question 120369, in which month he expects to publish the statutory Private Parking Code of Practice.",
+   "dateTabled": "2026-03-19T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1893133,
+   "uin": "122294",
+   "heading": "Hybrid Vehicles: Safety",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 9 March 2026 to Question 116554, whether she plans to assess the effectiveness of the analysis conducted by Thatcham Research.",
+   "dateTabled": "2026-03-19T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1889330,
+   "uin": "119456",
+   "heading": "Oxford-Cambridge Arc",
+   "questionText": "To ask the Secretary of State for Transport, what progress has been made on the Oxford–Cambridge Growth Corridor since January 2025.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1892052,
+   "uin": "121475",
+   "heading": "Roads: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Transport, a) how much funding has been allocated to local authorities for pothole repairs in each year since 2023–24; b) what estimate her Department has made of the number of potholes expected to be repaired as a result",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1891919,
+   "uin": "121423",
+   "heading": "Electric Vehicles: Charging Points",
+   "questionText": "To ask the Secretary of State for Transport, what proportion of motorway service areas have at least six ultra-rapid electric vehicle chargepoints; and what target she has set for full coverage.",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1891920,
+   "uin": "121424",
+   "heading": "Electricity: Prices",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what the average domestic electricity price per kWh was in each year since 2021.",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1891010,
+   "uin": "120646",
+   "heading": "Railways: Apprentices",
+   "questionText": "To ask the Secretary of State for Transport, whether 16- and 17-year-olds will be able to access Training Driver Level 3 apprenticeships.",
+   "dateTabled": "2026-03-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1891011,
+   "uin": "120647",
+   "heading": "Department for Transport: Civil Servants",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 6 March 2026 to WPQ 116586, whether her Department plans to publish details of the savings in fees otherwise payable to former private sector owners used to offset the increase in staf",
+   "dateTabled": "2026-03-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1892157,
+   "uin": "121501",
+   "heading": "Nitrogen Dioxide: Pollution Control",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 16 March 2026 to Question 119491 on Transport: Nitrogen Dioxide, how the £478 million whole-life cost of the NO2 Programme referenced by the National Audit Of",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1891918,
+   "uin": "121422",
+   "heading": "Batteries: Manufacturing Industries",
+   "questionText": "To ask the Secretary of State for Business and Trade, what estimate he has made of current and projected gigafactory battery production capacity in Europe; and what assessment he has made of the adequacy of that capacity for UK automotive demand.",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1891247,
+   "uin": "120925",
+   "heading": "Bus Services: Cycleways",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 5 March 2026 to Question 116791, what representations were made by organisations representing disabled people during engagement relating to the guidance entitled Floating Bus Stops: Pr",
+   "dateTabled": "2026-03-16T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1890608,
+   "uin": "120368",
+   "heading": "Parking: Private Sector",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment his Department has made of the (a) adequacy of the independence and (b) effectiveness of private parking appeals services.",
+   "dateTabled": "2026-03-12T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1890609,
+   "uin": "120369",
+   "heading": "Parking: Private Sector",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what progress his Department has made on implementing the statutory Private Parking Code of Practice provided for under the Parking (Code of Practice) Act 2019.",
+   "dateTabled": "2026-03-12T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1891009,
+   "uin": "120645",
+   "heading": "Competition and Markets Authority: Finance",
+   "questionText": "To ask the Secretary of State for Business and Trade, pursuant to the Answer of 12 March 2026 to Question 118863, what the annual estimated cost of the Competition and Markets Authority’s Sustainability Taskforce is in (a) 2025-26, (b) 2026-27, (c) 2027-2",
+   "dateTabled": "2026-03-13T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1889987,
+   "uin": "120007",
+   "heading": "High Speed 2 Line: Finance",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the National Audit Office's report entitled Department for Transport 2024-25, published in November 2025, whether capital spending on the High Speed Two programme is on track to fall by 7.9% i",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1889988,
+   "uin": "120008",
+   "heading": "East West Rail Line: Winslow",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 10 March 2026 to Question 118263 on East West Rail Line, in which month will the first services operate from the new station at Winslow.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1889323,
+   "uin": "119453",
+   "heading": "East West Rail Line",
+   "questionText": "To ask the Secretary of State for Transport, what estimate the Department for Transport has made of the lease costs written off by East West Rail following delays to testing of the route.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1889325,
+   "uin": "119454",
+   "heading": "Railways: Productivity",
+   "questionText": "To ask the Secretary of State for Transport, what the current level of rail industry productivity is as a percentage of pre-pandemic levels.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1888627,
+   "uin": "118862",
+   "heading": "Northern: Marketing",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 17 February 2026 to Question 108301, what the cost was of applying the temporary Bee Network promotional livery to that Northern train; and whether that cost was met by (a) her Departm",
+   "dateTabled": "2026-03-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1889304,
+   "uin": "119452",
+   "heading": "Airports: Fees and Charges",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 23 February 2026 to Question 112226 on Airports: Fees and Charges, whether her Department plans to collect information from airports on the level of kerbside drop-off charges paid by p",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1888596,
+   "uin": "118861",
+   "heading": "Driving Instruction: Standards",
+   "questionText": "To ask the Secretary of State for Transport, how many standards checks of approved driving instructor trainers have been carried out in each of the last five years; and what assessment she has made of the potential impact of periods of more than five year",
+   "dateTabled": "2026-03-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1888928,
+   "uin": "118865",
+   "heading": "Department for Transport: Public Expenditure",
+   "questionText": "To ask the Secretary of State for Transport, whether her Department will achieve an average 5% annual real-terms reduction in resource spending between 2025-26 and 2028-29.",
+   "dateTabled": "2026-03-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1888628,
+   "uin": "118863",
+   "heading": "Competition and Markets Authority: Costs",
+   "questionText": "To ask the Secretary of State for Business and Trade, what the annual cost was of the Competition and Markets Authority’s Sustainability Taskforce in 2024–25, including a) staff costs, b) external consultancy costs and c) other programme expenditure.",
+   "dateTabled": "2026-03-09T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1887940,
+   "uin": "118263",
+   "heading": "East West Rail Line",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 20 October 2025 to Question 78719 on East West Rail Line, when she expects (a) train testing, (b) driver training and (c) general works to be completed in order for the new station at ",
+   "dateTabled": "2026-03-05T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1887377,
+   "uin": "117876",
+   "heading": "Driving Instruction: Vacancies",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 24 February 2026 to Question 113313 on Driving Instruction: Vacancies, how many of those positions were individually advertised, how many were (a) full-time, and (b) part-time, and whe",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1885771,
+   "uin": "116554",
+   "heading": "Hybrid Vehicles: Safety",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 30 January 2026 to Question 107147 on Hybrid Vehicles: Safety, if he will place a copy in the Library of the insurance industry analysis; and what assessment her Department has made of",
+   "dateTabled": "2026-02-27T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1886220,
+   "uin": "116840",
+   "heading": "Taxis: Safety",
+   "questionText": "To ask the Secretary of State for Transport, whether the Government will specify a minimum pass mark for any safeguarding test required for taxi and private hire vehicle drivers.",
+   "dateTabled": "2026-03-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1885770,
+   "uin": "116553",
+   "heading": "Roads: Safety",
+   "questionText": "To ask the Secretary of State for Transport, whether she has made an assessment of the impact of the introduction on Rule H1 on the behaviour of pedestrians, cyclists and motorists since January 2022; what assessment she has made in trends in the level of",
+   "dateTabled": "2026-02-27T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1885035,
+   "uin": "115997",
+   "heading": "Transport and Environment: Finance",
+   "questionText": "To ask the Secretary of State for Transport, whether her Department has provided (a) funding and (b) advice to the European Federation for Transport and Environment since 4 July 2024.",
+   "dateTabled": "2026-02-25T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1885036,
+   "uin": "115998",
+   "heading": "Motor Vehicles: Excise Duties",
+   "questionText": "To ask the Chancellor of the Exchequer, whether her Department has conducted modelling since July 2024 on the potential revenue that could be raised from a weight-based system of Vehicle Excise Duty for cars.",
+   "dateTabled": "2026-02-25T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1884512,
+   "uin": "115554",
+   "heading": "Great British Railways: Finance",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 10 February 2026 to Question 108456 on Great British Railways: Finance, whether (a) internal modelling, (b) business case documentation and (c) analytical assessment underpins the comm",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1884509,
+   "uin": "115551",
+   "heading": "Great British Railways: Finance",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answers of 10 February 2026 to Questions 108456 and 108457 and 11 February 2026 to Question 108458, whether the corporate initiative efficiency saving in 2028–29 assumes changes in (a) passenger",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1882852,
+   "uin": "114117",
+   "heading": "Ministry of Defence: Tyres",
+   "questionText": "To ask the Secretary of State for Defence, if his Department has made an assessment of the potential merits of mandating a minimum of 30% retread tyres in the public procurement, both direct and indirect through commercial contractors, of tyres for Minist",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1882851,
+   "uin": "114116",
+   "heading": "Official Cars: Tyres",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has made and assessment of data from continental Europe and the United States on the potential benefits of mandating retread tyres in public procurement fleet co",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1884524,
+   "uin": "115559",
+   "heading": "Motorcycles: Accidents",
+   "questionText": "To ask the Secretary of State for Transport, how many motorcyclists have been (a) killed and (b) seriously injured following a collision with a wire rope safety barrier in each of the last 10 years.",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1876030,
+   "uin": "109209",
+   "heading": "Liverpool Street Station: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Transport, what the total expenditure has been to date by Network Rail, including Network Rail Property and any contractors engaged by it, on work related to the planning application for the redevelopment of London Liverp",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1875999,
+   "uin": "109208",
+   "heading": "Buses: Procurement",
+   "questionText": "To ask the Secretary of State for Transport, how many and what proportion of buses manufactured outside of the UK were procured using Government funding schemes in each of the last five years.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1882850,
+   "uin": "114115",
+   "heading": "Imports: Tyres",
+   "questionText": "To ask the Chancellor of the Exchequer, what data her Department holds on the volumes of imported single-life budget tyres for heavy good vehicles from 1 August 2025 through to 31 December 2025.",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1884053,
+   "uin": "115108",
+   "heading": "Motorways: Speed Limits",
+   "questionText": "To ask the Secretary of State for Transport, whether she has made an assessment of the potential impact of the ongoing technical fault affecting motorway enforcement cameras; and if she will state a) when she was first informed of the issue, b) which enfo",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1876031,
+   "uin": "109210",
+   "heading": "Liverpool Street Station: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Transport, what the programme is for the delivery of the Liverpool Street Station redevelopment; and what steps the Department has taken to ensure this timetable is achievable.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1876032,
+   "uin": "109211",
+   "heading": "Liverpool Street Station: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Transport, what assessment her Department has made of any compensation to be provided by Network Rail to Transport for London in respect of costs arising from disruption during the redevelopment of Liverpool Street Statio",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1879779,
+   "uin": "111811",
+   "heading": "Driving: Eyesight",
+   "questionText": "To ask the Secretary of State for Transport, whether her Department plans to include reminders about sight testing in driving licence renewal notices.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1870480,
+   "uin": "104847",
+   "heading": "Department for Transport: Location",
+   "questionText": "To ask the Secretary of State for Transport, what the net savings are expected to be from rationalising the Department’s London estate and expanding its presence in Leeds and Birmingham, after accounting for relocation, refurbishment and dual-running cost",
+   "dateTabled": "2026-01-12T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1880874,
+   "uin": "112817",
+   "heading": "Driving Tests: Waiting Lists",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the potential implications for her policies of the National Audit Office’s report entitled Investigation into car driving test waiting areas, published on 17 December 2025; and h",
+   "dateTabled": "2026-02-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1880872,
+   "uin": "112816",
+   "heading": "Driving Tests: Waiting Lists",
+   "questionText": "To ask the Secretary of State for Transport, whether she plans to reduce average waiting times for practical car driving tests to seven weeks by summer 2026.",
+   "dateTabled": "2026-02-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1880876,
+   "uin": "112818",
+   "heading": "Driving Tests",
+   "questionText": "To ask the Secretary of State for Transport, what assessment her Department has made of the potential impact of limiting learners and Driver Trainers to two practical car driving test changes from 31 March 2026 on failure-to-attend rates and unused test s",
+   "dateTabled": "2026-02-11T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1880096,
+   "uin": "112222",
+   "heading": "Taxis: Licensing",
+   "questionText": "To ask the Secretary of State for Transport, if she will amend statutory taxi and private hire vehicle licensing guidance to ensure that licensing authorities require taxi and private hire vehicle drivers to undertake safeguarding training and demonstrate",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1876266,
+   "uin": "109217",
+   "heading": "UK Emissions Trading Scheme: Shipping",
+   "questionText": "To ask the Secretary of State for Transport, what evidence the Department has that the inclusion of emissions at berth in the UK ETS will lead to emissions reductions in the absence of widespread shore power and alternative fuel availability.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1876033,
+   "uin": "109212",
+   "heading": "Liverpool Street Station: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the adequacy of Network Rail’s Liverpool Street station viability appraisal.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1876034,
+   "uin": "109213",
+   "heading": "Liverpool Street Station: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Transport, what assessment her Department has made of the potential future costs to the public purse of the Liverpool Street Station redevelopment.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1879818,
+   "uin": "111815",
+   "heading": "Technology: Investment",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 29 January 2026 to Question 108013, if she will list those technology investments and provide the Benefit-Cost Ratio for each of those investments.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1879780,
+   "uin": "111812",
+   "heading": "Driving: Eyesight",
+   "questionText": "To ask the Secretary of State for Transport, what discussions her Department has had with the Department of Health and Social Care on promoting regular sight tests for drivers as part of the Government’s road safety strategy.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1879781,
+   "uin": "111813",
+   "heading": "Driving: Accidents",
+   "questionText": "To ask the Secretary of State for Transport, what estimate her Department has made of the number of collisions and near misses in the last five years involved drivers with vision below the legal standard.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1880009,
+   "uin": "111819",
+   "heading": "Railways: Retail Trade",
+   "questionText": "To ask the Secretary of State for Transport, what forms of corrective action the Office of Rail and Road will be able to require where it finds non-compliance with the rail retail Code of Practice, including whether it will be able to impose directions, b",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1880008,
+   "uin": "111818",
+   "heading": "Railways: Retail Trade",
+   "questionText": "To ask the Secretary of State for Transport, whether the information safeguards referred to on page 88 of her Department's publication entitled A Railway Fit for Britain’s Future: Government Response, published 5 November 2025, will be defined within the ",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1879891,
+   "uin": "111817",
+   "heading": "UK Emissions Trading Scheme: Shipping",
+   "questionText": "To ask the Chancellor of the Exchequer, pursuant to the Answer of 3 February 2026 to Question 109207, whether she plans to publish a breakdown of UK Emissions Trading Scheme receipts derived from maritime emissions alongside Government expenditure support",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1879816,
+   "uin": "111814",
+   "heading": "National Highways and Network Rail: Finance",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 29 January 2026 to Question 108013, whether the Department has identified any financial year in which the cumulative efficiency savings attributed to Network Rail are expected to excee",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1876258,
+   "uin": "109214",
+   "heading": "Ferries: UK Emissions Trading Scheme",
+   "questionText": "To ask the Secretary of State for Transport, what assessment her Department has made of the potential impact of the UK ETS on lifeline ferry services outside Scotland, including routes serving the Isle of Wight, the Isles of Scilly and Northern Ireland.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1879777,
+   "uin": "111810",
+   "heading": "Railways: Tickets",
+   "questionText": "To ask the Secretary of State for Transport, how many and what proportion of rail journeys used fully digital tickets in January 2026.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1879890,
+   "uin": "111816",
+   "heading": "UK Emissions Trading Scheme: Shipping",
+   "questionText": "To ask the Chancellor of the Exchequer, pursuant to the Answer of 5 February 2026 to Question 109216, what estimate she has made of the annual amount of UK Emissions Trading Scheme revenue generated from domestic maritime emissions allocated to maritime d",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1876263,
+   "uin": "109216",
+   "heading": "UK Emissions Trading Scheme: Shipping",
+   "questionText": "To ask the Chancellor of the Exchequer, whether she has made an assessment of the potential merits of ringfencing UK ETS revenues generated from maritime emissions for investment in shore power, grid upgrades, vessel retrofits and alternative fuels.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1874632,
+   "uin": "108014",
+   "heading": "National Highways and Network Rail: Finance",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 19 January 2026 to Question 105895, what proportion of the £424 million efficiency saving attributed to regulated settlements in 2028–29 is expected to be delivered by Network Rail alo",
+   "dateTabled": "2026-01-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1876262,
+   "uin": "109215",
+   "heading": "UK Emissions Trading Scheme: Shipping",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what steps he plans to take to prevent the UK ETS from operating as a pay-to-pollute scheme for maritime operators unable to access decarbonisation infrastructure.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1875998,
+   "uin": "109207",
+   "heading": "UK Emissions Trading Scheme: Shipping",
+   "questionText": "To ask the Chancellor of the Exchequer, whether revenues generated by the inclusion of domestic maritime within the UK Emissions Trading Scheme will be ringfenced for maritime decarbonisation.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1874631,
+   "uin": "108013",
+   "heading": "National Highways and Network Rail: Finance",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 19 January 2026 to Question 105895, what the assumed payback period is for the major technology investments cited for Network Rail in delivering efficiency savings; and in which financ",
+   "dateTabled": "2026-01-23T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1873499,
+   "uin": "107139",
+   "heading": "Roads: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 21 November 2025 to Question 90407 on Roads: Repairs and Maintenance, whether the third Road Investment Strategy (RIS3) will include a breakdown of (a) forecast costs for each individu",
+   "dateTabled": "2026-01-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1870481,
+   "uin": "104848",
+   "heading": "Department for Transport: Cost Effectiveness",
+   "questionText": "To ask the Secretary of State for Transport, what proportion of the £663 million per year efficiency saving projected for 2028–29 has already been delivered; and what proportion remains uncontracted, unimplemented or subject to future business cases.",
+   "dateTabled": "2026-01-12T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1872441,
+   "uin": "106335",
+   "heading": "Electric Vehicles: Charging Points",
+   "questionText": "To ask the Secretary of State for Transport, how many public electric vehicle chargepoints have been installed but are not operational due to electricity grid connections.",
+   "dateTabled": "2026-01-16T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1872442,
+   "uin": "106336",
+   "heading": "Electric Vehicles: Charging Points",
+   "questionText": "To ask the Secretary of State for Transport, whether she plans to publish chargepoint reliability reports under the Public Chargepoint Regulations 2023 submitted by operators for 2025.",
+   "dateTabled": "2026-01-16T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1872444,
+   "uin": "106337",
+   "heading": "Electric Vehicles: Charging Points",
+   "questionText": "To ask the Secretary of State for Transport, what proportion of public electric vehicle chargepoints required to meet the 2030 target will be delivered by the private sector.",
+   "dateTabled": "2026-01-16T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1873663,
+   "uin": "907353",
+   "heading": "Agriculture: Wales",
+   "questionText": "To ask the Secretary of State for Wales, what assessment she has made of the potential impact of the Autumn Budget 2025 on family farms in Wales.",
+   "dateTabled": "2026-01-13T00:00:00",
+   "answeringBodyName": "Wales Office"
+  },
+  {
+   "id": 1870478,
+   "uin": "104846",
+   "heading": "Department for Transport: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the net financial impact of its AI programme, including implementation costs, staff training, data preparation and ongoing system support, relative to the efficiency savings outl",
+   "dateTabled": "2026-01-12T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1868295,
+   "uin": "103402",
+   "heading": "Railways: Tickets",
+   "questionText": "To ask the Secretary of State for Transport, what proportion of rail journeys used fully digital tickets in December 2025.",
+   "dateTabled": "2026-01-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1868297,
+   "uin": "103403",
+   "heading": "Railways: Freight",
+   "questionText": "To ask the Secretary of State for Transport, what volume of rail freight in tonne-kilometres was moved in December 2025.",
+   "dateTabled": "2026-01-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1868298,
+   "uin": "103404",
+   "heading": "Railways: Government Assistance",
+   "questionText": "To ask the Secretary of State for Transport, what estimate she has made of the level of net Government support to the rail sector per passenger journey in December 2025.",
+   "dateTabled": "2026-01-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1864591,
+   "uin": "100395",
+   "heading": "Rolling Stock: South West",
+   "questionText": "To ask the Secretary of State for Transport, what steps she is taking to ensure that the withdrawal of the Class 43 HST trains from services in the South West does not result in severe disruption and cancellations.",
+   "dateTabled": "2025-12-16T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1864590,
+   "uin": "100394",
+   "heading": "Rolling Stock: South West",
+   "questionText": "To ask the Secretary of State for Transport, what steps she is taking to ensure that there are sufficient replacement trains in operation following the withdrawal of the Class 43 HST trains from services in the South West.",
+   "dateTabled": "2025-12-16T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1863964,
+   "uin": "99840",
+   "heading": "Motor Vehicles: Carbon Emissions",
+   "questionText": "To ask the Secretary of State for Transport, what proportion of the identified in the Government’s October 2023 cost-benefit analysis of the Zero Emission Vehicle Mandate represents costs to the public purse; and if she will publish a breakdown of those G",
+   "dateTabled": "2025-12-15T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  }
+ ],
+ "historyComplete": true
+}

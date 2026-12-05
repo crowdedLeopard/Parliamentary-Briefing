@@ -1,0 +1,244 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 894,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "Anthropic disclosure and AI oversight scrutiny",
+   "now": "Parliament scrutinises AI governance and safety",
+   "reason": "The six-word title names the dominant theme supported across the briefing, without treating correspondence metadata as proof of a leading disclosure story."
+  },
+  {
+   "where": "headline",
+   "was": "A parliamentary committee's correspondence with Anthropic over the confidential disclosure of an unredacted METR report on its AI research led a day dominated by scrutiny of how government oversees AI, from the PM's AI Taskforce and the AI Security Institute to the MoJ's use of Alibaba's Qwen model.",
+   "now": "AI governance and safety featured in committee correspondence with Anthropic, written questions about the Prime Minister's AI Taskforce and the AI Security Institute, and debates about children's online lives. A newly tabled question asked whether the Ministry of Justice had informed the Cabinet Office about use of Alibaba's Qwen model; no answer is included.",
+   "reason": "The evidence does not establish which story led the day or independently confirm the Qwen question's premise."
+  },
+  {
+   "where": "summary",
+   "was": "Conservative frontbenchers pressed on AI governance (AI Taskforce advisers, AI Security Institute access to developers, an Alibaba model in the MoJ) and on Nscale and the North East AI Growth Zone.",
+   "now": "Conservative frontbench questions covered AI Taskforce advisers, AI Security Institute agreements with developers, whether the Ministry of Justice had informed the Cabinet Office about use of Alibaba's Qwen model, and Nscale and the North East AI Growth Zone.",
+   "reason": "Distinguishes a newly tabled question from an independently established fact or ministerial confirmation."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "Anthropic replied to the committee's letter of 27 November about METR's report on AI research and development at Anthropic. The committee then wrote to Anthropic about the confidential disclosure to it of the full, unredacted METR report.",
+   "now": "One letter was from Anthropic and related to the committee's letter of 27 November about METR's report on AI research and development at Anthropic. The other was to Anthropic and concerned confidential disclosure to the committee of the full, unredacted report.",
+   "reason": "Both letters are dated 4 December, but their metadata does not establish their sequence, substantive response or receipt of the report."
+  },
+  {
+   "where": "very_important[1].title",
+   "was": "Shadow minister probes AI Taskforce, AI Security Institute and MoJ use of Alibaba's Qwen",
+   "now": "Shadow minister asks about AI Taskforce, AI Security Institute and Qwen",
+   "reason": "Avoids presenting the premise of an unanswered question as confirmed model use."
+  },
+  {
+   "where": "very_important[1].body",
+   "was": "The Government would not confirm whether the Taskforce will report to the new Cabinet Committee on AI, which the PM announced on 30 November.",
+   "now": "Asked whether the Taskforce will report to the Cabinet Committee on AI announced by the Prime Minister on 30 November, the answer did not specify the reporting line. It said the Government does not routinely publish Cabinet committees' internal reporting lines or operational arrangements.",
+   "reason": "Reports the answer's actual explanation without imputing a refusal beyond its wording."
+  },
+  {
+   "where": "very_important[2].title",
+   "was": "Shadow Chancellor targets Nscale and the North East AI Growth Zone",
+   "now": "Shadow Chancellor asks about Nscale and the North East AI Growth Zone",
+   "reason": "Uses neutral language for the four written questions."
+  },
+  {
+   "where": "very_important[2].where/body; questions[1,4,5,8,14].where; other[7].where",
+   "was": "DBT",
+   "now": "Department for Business, Innovation, Science and Trade",
+   "reason": "The evidence names this department, not the Department for Business and Trade."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "He asked four questions.",
+   "now": "Four answers were published on 4 December.",
+   "reason": "The four questions were tabled on 1 December and answered on 4 December; the briefing date is the answer date."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "He also asked how many projects each regional NHS Secure Data Environment lists publicly, and what each has cost the public purse so far.",
+   "now": "He also asked, for each regional NHS Secure Data Environment, how many projects are publicly listed and what establishing and operating the environment has cost the public purse to date.",
+   "reason": "HL6215 asks for the costs of the environments, not the individual projects."
+  },
+  {
+   "where": "very_important[4].body",
+   "was": "It cites June's restrictions on strangers contacting children across online services, including gaming, delivered through 'highly effective age assurance'.",
+   "now": "It says restrictions on strangers communicating with children across online services, including gaming, were announced in June and will strengthen protections through greater implementation of 'highly effective age assurance'.",
+   "reason": "The statement describes an announcement and prospective implementation, not completed delivery."
+  },
+  {
+   "where": "very_important[4].body",
+   "was": "It also notes that PEGI now rates games with paid random items as 16+.",
+   "now": "It also says recent PEGI classification updates will rate games containing paid random items as 16+.",
+   "reason": "Preserves the statement's future tense; current implementation is not established."
+  },
+  {
+   "where": "debates[0].body",
+   "was": "Baroness Jenkin cited clinicians reporting weekly device-related harms to children.",
+   "now": "Baroness Jenkin cited clinicians seeing suspected harms from devices at least once a week.",
+   "reason": "Preserves the qualification that the reported harms were suspected."
+  },
+  {
+   "where": "debates[1].title",
+   "was": "MPs warn AI chatbots are becoming young people's 'unofficial curriculum'",
+   "now": "MPs raise concerns about AI and relationship advice",
+   "reason": "Steve Race's phrase applies to pornography, the manosphere and AI collectively, not specifically to chatbots."
+  },
+  {
+   "where": "questions[0].title",
+   "was": "DWP cyber attack: payments and statistics hit",
+   "now": "DWP cyber incident: payment impact unconfirmed",
+   "reason": "Holding answers do not confirm missed payments; the separate answer confirms Stat-Xplore's unavailability."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "how many payments have been missed each day since the attack began on 26 November, by payment type (Steve Darling)",
+   "now": "Steve Darling asked how many payments had been missed each day, by payment type, referring to 26 November 2026 as the attack's start date.",
+   "reason": "Attributes the date and missed-payment premise to the question rather than treating them as confirmed by a holding answer."
+  },
+  {
+   "where": "questions[1].title",
+   "was": "Shadow defence minister maps cyber resilience in critical national infrastructure",
+   "now": "Shadow defence minister asks about infrastructure cyber resilience",
+   "reason": "The evidence contains newly tabled questions, not completed findings."
+  },
+  {
+   "where": "questions[1].body",
+   "was": "the Atlantic Net unmanned system is 'sovereign by design', with the Royal Navy keeping operational direction of its data outputs",
+   "now": "Atlantic Net is being developed to be 'sovereign by design', with the Royal Navy retaining operational direction and oversight of its data outputs",
+   "reason": "The answer describes development, not an already achieved capability."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "He asked whether Defra or DESNZ should be represented on the new Cabinet Committee on Artificial Intelligence",
+   "now": "He asked about the potential merits of including Defra or DESNZ representation on the Cabinet Committee on Artificial Intelligence",
+   "reason": "Preserves the question's request for an assessment of potential merits."
+  },
+  {
+   "where": "questions[7].title",
+   "was": "Lib Dem asks about a tax on AI profits to offset job losses",
+   "now": "Lib Dem asks about a tax on AI-derived profits",
+   "reason": "The proposed assessment concerns offsetting possible reductions in tax receipts, not directly offsetting job losses."
+  },
+  {
+   "where": "questions[12].body",
+   "was": "DCMS gave a standard reply: 214 applications, independent assessment and an external evaluation.",
+   "now": "DCMS described 214 applications, independent assessment and a contracted external evaluation.",
+   "reason": "Uses neutral wording and accurately identifies the evaluation's status without implying completed results."
+  },
+  {
+   "where": "questions[13].body",
+   "was": "Jim Shannon asked what Defra is doing with the NCSC and supermarkets to protect refrigeration and freezer systems after attacks in France and elsewhere in Europe.",
+   "now": "Jim Shannon asked what Defra is doing with the NCSC and supermarkets to protect refrigeration and freezer systems, citing attacks in France and other European countries.",
+   "reason": "Attributes the overseas incidents to the question rather than implying independent confirmation."
+  },
+  {
+   "where": "other[0].body",
+   "was": "whether the ICO has reviewed it",
+   "now": "whether the ICO has reviewed the service's specific data-processing arrangements",
+   "reason": "Question 49945 concerns processing arrangements, not whether the ICO reviewed the impact assessment."
+  },
+  {
+   "where": "other[1].body",
+   "was": "He asked how many of 7,518 identified infringements were later remedied by the controllers involved.",
+   "now": "He asked whether the Information Commission holds information on how many of 7,518 identified infringements were subsequently remedied by the controllers involved.",
+   "reason": "Question 49765 asks whether this information is held."
+  },
+  {
+   "where": "other[2].body",
+   "was": "The Government said the Manchester Digital Campus is a Government Major Projects Portfolio project sponsored by the Cabinet Office and delivered by the Government Property Agency.",
+   "now": "Under the Government Major Projects Portfolio framework, the Government said the Manchester Digital Campus is sponsored by the Cabinet Office and delivered by the Government Property Agency.",
+   "reason": "Preserves the answer's precise description of the framework and delivery responsibilities."
+  },
+  {
+   "where": "other[3].where",
+   "was": "Commons written questions, MoD",
+   "now": "Commons written questions, MoD (newly tabled and answered)",
+   "reason": "Distinguishes the new Project Inaros question from the separate answered satellite question."
+  },
+  {
+   "where": "other[3].body",
+   "was": "The MoD would not comment on supplier options in the ongoing WSS satellite communications procurement, including Lockheed Martin's JP9102 Sovereign MilSatCom.",
+   "now": "In answer to a separate question about Lockheed Martin's JP9102 Sovereign MilSatCom, the MoD said the WSS procurement remains ongoing and it would be inappropriate to comment on specific supplier solutions or potential future capability options.",
+   "reason": "The answer does not establish that the named solution is a candidate in the procurement."
+  },
+  {
+   "where": "other[7].body",
+   "was": "The Government said a portfolio review reassured Diamond that the instruments with most impact for AI, life sciences and clean energy will not be deprioritised, despite flat-cash pressure.",
+   "now": "Asked about flat-cash operational pressures, the Government said a portfolio review reassured Diamond that the instruments with most impact for AI, life sciences and clean energy will not be deprioritised.",
+   "reason": "Attributes the funding-pressure premise to the question."
+  },
+  {
+   "where": "other[8].body",
+   "was": "earlier records would cost too much to extract",
+   "now": "extracting the requested information from earlier records would incur disproportionate cost",
+   "reason": "Preserves the answer's specific cost qualification."
+  },
+  {
+   "where": "coverage[3]",
+   "was": "Gap: one batch of the automated AI topic classifier failed, so some relevant questions may have been missed. No other source gaps were reported.",
+   "now": "Gap: one batch of the automated AI topic classifier failed, so some relevant questions may have been missed. The sourceGaps list is empty, but several supplied answers, statements and Hansard extracts end mid-sentence; the committee letters are supplied only as metadata.",
+   "reason": "Distinguishes an empty reported-gap list from limitations visible in the supplied evidence."
+  },
+  {
+   "where": "member_notes.5247",
+   "was": "AI questions are rare for him (2 of 39), so his G20 AI safety question appears to be a new interest.",
+   "now": "Two of his 39 written questions in the past year touched the reviewed topics; one was classified as artificial intelligence.",
+   "reason": "Two is the count across all reviewed topics; the AI count is one. The profile does not establish a new interest."
+  },
+  {
+   "where": "member_notes.4813",
+   "was": "He has registered hospitality from Google UK at a Ditchley Park AI event.",
+   "now": "He has registered travel, an overnight stay and hospitality from Google UK Ltd at Ditchley Park.",
+   "reason": "The supplied interest entry is truncated before the event description is complete."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[*].why; debates[*].why; questions[*].why; other[*].why",
+   "reason": "Removed unsupported impact forecasts, trend claims, commercial positioning and audience-facing advice. Rationales now describe the supplied parliamentary material neutrally."
+  },
+  {
+   "where": "very_important[0].why/tags",
+   "reason": "Removed claims of precedent, completed acquisition of the report and future disclosure requests; metadata alone cannot support them. Removed an unsupported competitive category."
+  },
+  {
+   "where": "very_important[4].why/tags",
+   "reason": "Removed unsupported platform-specific implications and the prediction of a future statutory-regulation decision."
+  },
+  {
+   "where": "debates[0].body",
+   "reason": "Removed the assertion about what the Prime Minister said concerning wider societal impact because the supplied extract stops before that clause is complete."
+  },
+  {
+   "where": "questions[3].body/why/tags",
+   "reason": "Removed the speculative data-centre connection. The questions establish only grid-connection enquiries about MoD Bicester."
+  },
+  {
+   "where": "questions[7].tags; other[5].tags",
+   "reason": "Removed categories that narrowed the possible tax's targets or inferred AI use where the question referred only to new technology."
+  },
+  {
+   "where": "member_notes",
+   "reason": "Removed profile commentary inferring motives, leadership, new interests, future behaviour or issue-specific priorities not established by each member's own profile. Retained supported roles, memberships, statistics and relevant public professional interests."
+  },
+  {
+   "where": "member_notes.4874",
+   "reason": "Removed personal-benefit commentary and unsupported conclusions about the longevity of an interest."
+  },
+  {
+   "where": "member_notes.5158; member_notes.3396; member_notes.5318",
+   "reason": "Removed company-specific monitoring commentary and unnecessary business references; retained other supported profile information."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 64,
+  "issues": []
+ }
+}

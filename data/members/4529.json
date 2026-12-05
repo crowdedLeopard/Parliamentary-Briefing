@@ -1,0 +1,721 @@
+{
+ "id": 4529,
+ "fetchedOn": "2026-12-05",
+ "core": {
+  "id": 4529,
+  "nameListAs": "Mackinlay of Richborough, L.",
+  "nameDisplayAs": "Lord Mackinlay of Richborough",
+  "nameFullTitle": "The Lord Mackinlay of Richborough",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 4,
+   "name": "Conservative",
+   "abbreviation": "Con",
+   "backgroundColour": "0063ba",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": false,
+   "governmentType": 3,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Life peer",
+   "membershipFromId": 4,
+   "house": 2,
+   "membershipStartDate": "2024-08-23T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-08-23T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4529/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "South Thanet",
+    "id": 3753,
+    "startDate": "2015-05-07T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 3 times",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [
+   {
+    "house": 1,
+    "name": "Gillingham",
+    "id": 1197,
+    "startDate": "2005-05-05T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Totnes",
+    "id": 2953,
+    "startDate": "2001-06-07T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Gillingham",
+    "id": 1197,
+    "startDate": "1997-05-01T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Gillingham",
+    "id": 1196,
+    "startDate": "1992-04-09T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "houseMemberships": [
+   {
+    "house": 2,
+    "name": "Lords",
+    "id": 2,
+    "startDate": "2024-08-23T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Lord Mackinlay of Richborough",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2015-05-07T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Craig Mackinlay",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Conservative",
+    "id": 4,
+    "startDate": "2015-05-07T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Work and Pensions Committee",
+    "id": 164,
+    "startDate": "2015-07-08T00:00:00",
+    "endDate": "2017-05-03T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "European Scrutiny Committee",
+    "id": 69,
+    "startDate": "2020-03-02T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "European Scrutiny Committee",
+    "id": 69,
+    "startDate": "2015-07-15T00:00:00",
+    "endDate": "2017-05-03T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Committee on the Future Relationship with the European Union",
+    "id": 366,
+    "startDate": "2017-09-11T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Committee on the Future Relationship with the European Union",
+    "id": 366,
+    "startDate": "2016-10-31T00:00:00",
+    "endDate": "2017-05-03T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Speaker's Committee on the Electoral Commission",
+    "id": 144,
+    "startDate": "2020-01-21T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Public Accounts Committee",
+    "id": 127,
+    "startDate": "2020-03-02T00:00:00",
+    "endDate": "2022-10-25T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Finance Committee (Commons)",
+    "id": 325,
+    "startDate": "2023-01-24T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Administration Estimate Audit and Risk Assurance Committee",
+    "id": 502,
+    "startDate": "2023-03-20T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Members Estimate Audit Committee",
+    "id": 501,
+    "startDate": "2023-03-20T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Restoration and Renewal Programme Board",
+    "id": 652,
+    "startDate": "2025-01-21T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 45195,
+     "interest": "Consultant on accountancy and tax (formerly partner), Beak Kemmenoe (chartered accountants and chartered tax advisers)",
+     "createdWhen": "2024-11-05T16:39:56",
+     "lastAmendedWhen": "2025-04-30T14:44:58.28",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 45932,
+     "interest": "Director, The Global Warming Policy Foundation",
+     "createdWhen": "2025-03-12T16:52:51",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 46871,
+     "interest": "Regular columnist, Kent Life magazine, part of the Newsquest Media Group, London",
+     "createdWhen": "2025-09-09T13:36:06",
+     "lastAmendedWhen": "2025-09-09T13:36:22.663",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 47400,
+     "interest": "Regular columnist, The Telegraph",
+     "createdWhen": "2026-01-28T15:05:45",
+     "lastAmendedWhen": "2026-01-28T15:06:01.65",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1002,
+   "name": "Category 2: Shareholdings etc. (a)",
+   "sortOrder": 1042,
+   "interests": [
+    {
+     "id": 45200,
+     "interest": "Mackinlay Ltd (property)",
+     "createdWhen": "2024-11-05T16:42:06",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1002,
+   "name": "Category 2: Shareholdings etc. (a)",
+   "sortOrder": 1042,
+   "interests": [
+    {
+     "id": 45201,
+     "interest": "Mama Airlines Limited (dormant)",
+     "createdWhen": "2024-11-05T16:42:18",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1002,
+   "name": "Category 2: Shareholdings etc. (a)",
+   "sortOrder": 1042,
+   "interests": [
+    {
+     "id": 45202,
+     "interest": "Sha Tin Consulting Limited (business consultancy; personal services company)",
+     "createdWhen": "2024-11-05T16:42:31",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1002,
+   "name": "Category 2: Shareholdings etc. (a)",
+   "sortOrder": 1042,
+   "interests": [
+    {
+     "id": 48076,
+     "interest": "Richborough Properties Limited (property)",
+     "createdWhen": "2026-09-02T13:19:03",
+     "lastAmendedWhen": "2026-09-02T13:20:20.98",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1006,
+   "name": "Category 3: Land and property",
+   "sortOrder": 1046,
+   "interests": [
+    {
+     "id": 45203,
+     "interest": "Five properties in Kent (three of which are owned jointly with wife, one of which is under joint family ownership) from which rental income is received",
+     "createdWhen": "2024-11-05T16:43:00",
+     "lastAmendedWhen": "2026-09-02T13:18:53.537",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1007,
+   "name": "Category 4: Sponsorship",
+   "sortOrder": 1047,
+   "interests": [
+    {
+     "id": 46791,
+     "interest": "The member receives research assistance with his parliamentary work on sepsis, including as co-chair of the APPG on Sepsis, which is funded by the UK Sepsis Trust",
+     "createdWhen": "2025-08-12T08:42:21",
+     "lastAmendedWhen": "2025-08-12T08:42:48.43",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1007,
+   "name": "Category 4: Sponsorship",
+   "sortOrder": 1047,
+   "interests": [
+    {
+     "id": 47208,
+     "interest": "The member receives research assistance with his parliamentary work on listed properties, including as co-chair of the APPG on Listed Properties, which is funded by the Listed Property Owners’ Club",
+     "createdWhen": "2025-11-27T10:38:46",
+     "lastAmendedWhen": "2025-11-27T10:40:29.37",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 46215,
+     "interest": "Extended loan of TASKA prosthetic hands from Steeper Group (prosthetics manufacturer and distributor)",
+     "createdWhen": "2025-04-30T14:47:33",
+     "lastAmendedWhen": "2025-04-30T14:49:14.63",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "category": "Concerns: Policy Interests",
+   "focus": [
+    "Asylum, immigration and nationality",
+    "Business, industry and consumers",
+    "Economy and finance",
+    "Energy and environment",
+    "European Union",
+    ""
+   ]
+  }
+ ],
+ "synopsis": "Lord Mackinlay of Richborough's full title is The Lord Mackinlay of Richborough. His name is Craig Mackinlay, and he is a current member of the House of Lords.",
+ "history": [
+  {
+   "id": 1963896,
+   "uin": "HL5777",
+   "heading": "Natural Gas: Standing Charges",
+   "questionText": "To ask His Majesty's Government what plans they have to introduce a structured energy bill discount, or maintain a lower unit-rate tariff, for residents of listed buildings to mitigate any additional costs arising from the removal of standing charges for ",
+   "dateTabled": "2026-11-24T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1963900,
+   "uin": "HL5776",
+   "heading": "Natural Gas: Standing Charges",
+   "questionText": "To ask His Majesty's Government whether they intend to assess the impact on owners of listed residential properties of any proposal to remove standing charges for gas supply and recover the resulting costs through increased unit rates for gas consumption.",
+   "dateTabled": "2026-11-24T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1957383,
+   "uin": "HL5081",
+   "heading": "Council Tax: Surcharges",
+   "questionText": "To ask His Majesty's Government, in the light of the publication of the High Value Council Tax Surcharge consultation outcome on 28 October, whether residential listed properties in England will be exempt or receive a discount from the High Value Council ",
+   "dateTabled": "2026-11-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1956362,
+   "uin": "HL4880",
+   "heading": "Listed Buildings: Repairs and Maintenance",
+   "questionText": "To ask His Majesty's Government, in light of the Digital, Culture, Media and Sport Select Committee report Protecting Built Heritage: Government response, published on 13 July, whether they intend to publish the evidence on which they based their statemen",
+   "dateTabled": "2026-11-03T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1944038,
+   "uin": "HL3836",
+   "heading": "Council Tax: Surcharges",
+   "questionText": "To ask His Majesty's Government when they expect to publish their response to the consultation on the high value council tax surcharge, which closed on 14 July.",
+   "dateTabled": "2026-10-05T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1944054,
+   "uin": "HL3835",
+   "heading": "Statistics of Trade Act 1947: Convictions",
+   "questionText": "To ask His Majesty's Government how many summary convictions have been recorded in the past three years relating to offences under section 4 of the Statistics of Trade Act 1947.",
+   "dateTabled": "2026-10-05T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1944140,
+   "uin": "HL3838",
+   "heading": "NHS: Carbon Emissions",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the likely health impacts of the requirement under the NHS net zero supplier roadmap for suppliers to report all relevant scope 3 greenhouse gas emissions from April 2027.",
+   "dateTabled": "2026-10-05T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1944141,
+   "uin": "HL3837",
+   "heading": "NHS: Carbon Emissions",
+   "questionText": "To ask His Majesty's Government whether requirements of the NHS net zero supplier roadmap to report all relevant Scope 3 emissions from April 2027 is a requirement under the Climate Change Act 2008.",
+   "dateTabled": "2026-10-05T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1943693,
+   "uin": "HL3632",
+   "heading": "Taxation: Electronic Government",
+   "questionText": "To ask His Majesty's Government what plans they have to extend the regime of no penalties for late submissions for the 2027–28 entrants to Making Tax Digital, as was the case for the first year of implementation.",
+   "dateTabled": "2026-09-16T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1940610,
+   "uin": "HL3413",
+   "heading": "Boiler Upgrade Scheme and Warm Homes Plan: Listed Buildings",
+   "questionText": "To ask His Majesty's Government how many listed properties have benefitted from energy efficiency support under each of the (1) Warm Homes: Local Grant, (2) Warm Homes: Social Housing Fund, and (3) Boiler Upgrade Scheme; and if they do not collect this da",
+   "dateTabled": "2026-09-10T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1936563,
+   "uin": "HL2899",
+   "heading": "Planning Authorities: Fees and Charges",
+   "questionText": "To ask His Majesty's Government whether they have written to each local planning authority in England in the last 12 months to remind them that charges for pre-application advice under section 93 of the Local Government Act 2003 must relate only to cost r",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1936620,
+   "uin": "HL2898",
+   "heading": "Sepsis: Health Education",
+   "questionText": "To ask His Majesty's Government what steps they are taking to improve awareness of the early signs of sepsis, particularly in high-risk populations; and how they plan to disseminate awareness resources.",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1936621,
+   "uin": "HL2897",
+   "heading": "Sepsis: Health Services",
+   "questionText": "To ask His Majesty's Government whether they support the creation of a permanent group bringing together the Department of Health, academia, and industry on sepsis, severe infection, and antimicrobial resistance to accelerate the development of life-savin",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1936623,
+   "uin": "HL2896",
+   "heading": "Sepsis: Health Services",
+   "questionText": "To ask His Majesty's Government when they plan to release their implementation plan for the Sepsis Modern Service Framework; and how they will fund the necessary improvements.",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1929826,
+   "uin": "HL2708",
+   "heading": "Electricity: VAT",
+   "questionText": "To ask His Majesty's Government, in light of the announcement by the Prime Minister's Office of 21 July, New PM cuts tax on household electricity bills to give breathing space on cost of living, whether the cut in VAT on electricity bills will last for on",
+   "dateTabled": "2026-07-23T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1929828,
+   "uin": "HL2707",
+   "heading": "Electricity: VAT",
+   "questionText": "To ask His Majesty's Government, in light of the announcement by the Prime Minister's Office of 21 July, New PM cuts tax on household electricity bills to give breathing space on cost of living, what assessment they have made of how cutting VAT on electri",
+   "dateTabled": "2026-07-23T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1929824,
+   "uin": "HL2709",
+   "heading": "Energy: Price Caps",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the likelihood of a rise in the Ofgem price cap after 30 September; and what assessment they have made of the impact of such a rise.",
+   "dateTabled": "2026-07-23T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1907102,
+   "uin": "HL214",
+   "heading": "Income Tax",
+   "questionText": "To ask His Majesty's Government how many late payment fines for late paid income tax in the estates of the dead who died before the normal tax due date have been raised in each of the past three years for which figures are available.",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1908394,
+   "uin": "HL331",
+   "heading": "Cultural Heritage: Buildings",
+   "questionText": "To ask His Majesty's Government, further to the Written Answer by the Minister of State at the Department for Culture, Media and Sport on 11 June 2025 (HC57195), whether they have published the analysis by industry experts to understand the causes behind ",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1905195,
+   "uin": "HL35",
+   "heading": "Income Tax: Self-assessment",
+   "questionText": "To ask His Majesty's Government how many letters about the requirement to file quarterly Making Tax Digital returns have been sent out in error to taxpayers whose qualifying income is below the initial £50,000 threshold; and if so, what has been the maili",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1902023,
+   "uin": "HL16631",
+   "heading": "Electricity: Carbon Emissions",
+   "questionText": "To ask His Majesty's Government whether they have made an estimate of the number of engineers required to decarbonise the supply of electricity by 2030.",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1902022,
+   "uin": "HL16632",
+   "heading": "Electricity: Carbon Emissions",
+   "questionText": "To ask His Majesty's Government what estimate they have made of the amount that will be spent on Chinese products to decarbonise the supply of electricity by 2030.",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1902020,
+   "uin": "HL16633",
+   "heading": "Electricity: Carbon Emissions",
+   "questionText": "To ask His Majesty's Government what estimate they have made of the tonnage of (1) steel, (2) copper, and (3) cement, that will be required to decarbonise the supply of electricity by 2030.",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1892771,
+   "uin": "HL15719",
+   "heading": "Livestock: UK Trade with EU",
+   "questionText": "To ask His Majesty's Government what plans they have to (1) keep, (2) amend, or (3) repeal the Animal Welfare (Livestock Exports) Act 2024 as part of the proposed UK–EU reset and reduction of trade barriers.",
+   "dateTabled": "2026-03-18T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1892772,
+   "uin": "HL15718",
+   "heading": "Livestock: UK Trade with EU",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact of the proposed UK–EU reset and reduction of barriers to trade on continuing the ban on exports of livestock for slaughter and fattening.",
+   "dateTabled": "2026-03-18T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1888281,
+   "uin": "HL15258",
+   "heading": "Employment: Disability",
+   "questionText": "To ask His Majesty's Government, further to the Written Answers by Baroness Sherlock on 6 February (HL14003 and HL14004), what plans they have to invite to the Operational Stakeholder Engagement Forum a civilian charity that assists amputees.",
+   "dateTabled": "2026-03-05T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1886415,
+   "uin": "HL15052",
+   "heading": "Listed Buildings: Insurance Premium Tax",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the cost of the standard rate of Insurance Premium Tax to (1) listed property homeowners, and (2) the homeowners of properties that are not listed; and what plans they have to (a) exempt, o",
+   "dateTabled": "2026-03-02T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1884705,
+   "uin": "HL14824",
+   "heading": "Taxation: Electronic Government",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact of Making Tax Digital, if any, on the tax gap attributable to intentional tax evasion; and what plans they have to implement such a scheme directly to address that issue.",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1883516,
+   "uin": "HL14734",
+   "heading": "Council Tax: Surcharges",
+   "questionText": "To ask His Majesty's Government when they plan to open the public consultation on the proposed High Value Council Tax Surcharge.",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1878257,
+   "uin": "HL14234",
+   "heading": "Energy Performance Certificates: Rented Housing",
+   "questionText": "To ask His Majesty's Government what plans they have to exempt listed properties from their proposals for rented homes to achieve a minimum Energy Performance Certificate (EPC) rating of C or equivalent by 2030.",
+   "dateTabled": "2026-02-03T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1876423,
+   "uin": "HL14069",
+   "heading": "Warm Homes Plan: Listed Buildings",
+   "questionText": "To ask His Majesty's Government whether listed property owners will benefit from the Warm Homes Plan; and, if so, how.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1875870,
+   "uin": "HL14004",
+   "heading": "Employment: Disability",
+   "questionText": "To ask His Majesty's Government what discussions they have had with amputee charities regarding helping amputees into work.",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1875871,
+   "uin": "HL14003",
+   "heading": "Employment: Disability",
+   "questionText": "To ask His Majesty's Government what support is available to amputees seeking work.",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1968649,
+   "uin": "HL6217",
+   "heading": "",
+   "questionText": "To ask His Majesty's Government why, where a taxpayer moves from Self Assessment to Simple Assessment, the record of an authorised agent acting for that taxpayer does not automatically transfer from the former to the latter.",
+   "dateTabled": "2026-12-04T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1967617,
+   "uin": "HL6110",
+   "heading": "Motability Scheme: China",
+   "questionText": "To ask His Majesty's Government (1) how many, and (2) what percentage of, cars supplied under the Motability scheme have been Chinese-made vehicles, over the past three years for which data is available.",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  }
+ ],
+ "historyComplete": true
+}

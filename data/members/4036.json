@@ -1,0 +1,654 @@
+{
+ "id": 4036,
+ "fetchedOn": "2026-12-05",
+ "core": {
+  "id": 4036,
+  "nameListAs": "Berger, B.",
+  "nameDisplayAs": "Baroness Berger",
+  "nameFullTitle": "The Baroness Berger",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "F",
+  "latestHouseMembership": {
+   "membershipFrom": "Life peer",
+   "membershipFromId": 4,
+   "house": 2,
+   "membershipStartDate": "2025-02-06T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2025-02-06T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4036/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Liverpool, Wavertree",
+    "id": 3583,
+    "startDate": "2010-05-06T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": "Elected 3 times",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [
+   {
+    "house": 1,
+    "name": "Finchley and Golders Green",
+    "id": 3487,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "houseMemberships": [
+   {
+    "house": 2,
+    "name": "Lords",
+    "id": 2,
+    "startDate": "2025-02-06T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Baroness Berger",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2010-05-06T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": "Luciana Berger",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Liberal Democrat Spokesperson (Health and Social Care)",
+    "id": 1512,
+    "startDate": "2019-10-21T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": "Opposition Department",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Mental Health)",
+    "id": 1266,
+    "startDate": "2015-09-14T00:00:00",
+    "endDate": "2016-06-27T00:00:00",
+    "additionalInfo": "Department of Health",
+    "additionalInfoLink": "http://www.dh.gov.uk"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Public Health)",
+    "id": 1003,
+    "startDate": "2013-10-07T00:00:00",
+    "endDate": "2015-09-14T00:00:00",
+    "additionalInfo": "Department of Health",
+    "additionalInfoLink": "http://www.dh.gov.uk"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Energy and Climate Change)",
+    "id": 961,
+    "startDate": "2010-10-08T00:00:00",
+    "endDate": "2013-10-07T00:00:00",
+    "additionalInfo": "Department of Energy and Climate Change",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-of-energy-climate-change"
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 2,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2025-02-06T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liberal Democrat",
+    "id": 17,
+    "startDate": "2019-09-05T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Independent",
+    "id": 8,
+    "startDate": "2019-06-04T00:00:00",
+    "endDate": "2019-09-05T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Change UK - The Independent Group",
+    "id": 1007,
+    "startDate": "2019-04-18T00:00:00",
+    "endDate": "2019-06-04T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Independent",
+    "id": 8,
+    "startDate": "2019-02-18T00:00:00",
+    "endDate": "2019-04-18T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2010-05-06T00:00:00",
+    "endDate": "2019-02-18T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Business, Innovation and Skills Committee",
+    "id": 9,
+    "startDate": "2010-07-12T00:00:00",
+    "endDate": "2010-11-02T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Finance and Services Committee",
+    "id": 77,
+    "startDate": "2010-07-26T00:00:00",
+    "endDate": "2010-11-08T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Health and Social Care Committee",
+    "id": 81,
+    "startDate": "2017-09-11T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Health and Social Care Committee",
+    "id": 81,
+    "startDate": "2016-10-31T00:00:00",
+    "endDate": "2017-05-03T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Terminally Ill Adults (End of Life) Bill Committee",
+    "id": 818,
+    "startDate": "2025-10-14T00:00:00",
+    "endDate": "2025-11-05T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 46060,
+     "interest": "Director, A to Z Communications and Strategy Ltd",
+     "createdWhen": "2025-04-01T16:34:49",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 46071,
+     "interest": "Strategic Adviser, gs8 (regenerative house-builder) (interest ceased 27 October 2026)",
+     "createdWhen": "2025-04-02T10:07:22",
+     "lastAmendedWhen": "2026-10-27T12:25:29.273",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 46344,
+     "interest": "Member of Advisory Board, Waverly Group (private investment group and business builder)",
+     "createdWhen": "2025-06-02T10:41:23",
+     "lastAmendedWhen": "2025-06-02T15:37:09.977",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 46679,
+     "interest": "Chair, Energy Storage Association (UK)",
+     "createdWhen": "2025-07-14T09:35:05",
+     "lastAmendedWhen": "2025-07-14T09:35:35.817",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1002,
+   "name": "Category 2: Shareholdings etc. (a)",
+   "sortOrder": 1042,
+   "interests": [
+    {
+     "id": 46064,
+     "interest": "A to Z Communications and Strategy Ltd",
+     "createdWhen": "2025-04-01T16:37:56",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1007,
+   "name": "Category 4: Sponsorship",
+   "sortOrder": 1047,
+   "interests": [
+    {
+     "id": 47316,
+     "interest": "The member receives research assistance from a scholar on the Royal College of Psychiatrists’ Parliamentary Scholar Programme",
+     "createdWhen": "2026-01-08T10:05:41",
+     "lastAmendedWhen": "2026-01-08T10:05:50.207",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 47918,
+     "interest": "Ticket and hospitality received from PRS for Music for Harry Styles concert at Wembley Stadium, 23 June 2026",
+     "createdWhen": "2026-06-26T10:17:20",
+     "lastAmendedWhen": "2026-09-03T14:53:01.78",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 48084,
+     "interest": "Ticket and hospitality received from Anschutz Sports Holdings Ltd for Ariana Grande Concert at The O2 Arena, London, 23 August 2026",
+     "createdWhen": "2026-09-03T14:52:23",
+     "lastAmendedWhen": "2026-09-03T14:53:12.42",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Baroness Berger's full title is The Baroness Berger. Her name is Luciana Clare Berger, and she is a current member of the House of Lords.",
+ "history": [
+  {
+   "id": 1957260,
+   "uin": "HL5011",
+   "heading": "Pregnancy: Mental Health Services",
+   "questionText": "To ask His Majesty's Government what steps they are taking to improve data collection into inequalities in maternal mental health outcomes for Black women and birthing people.",
+   "dateTabled": "2026-11-09T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1957261,
+   "uin": "HL5010",
+   "heading": "Maternity Services: Equality",
+   "questionText": "To ask His Majesty's Government how perinatal mental health inequities will feature in their plans to tackle maternity and neonatal inequities including the Maternity and Neonatal Equalities dashboard and plans for an anti-discrimination programme.",
+   "dateTabled": "2026-11-09T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1957262,
+   "uin": "HL5009",
+   "heading": "Pregnancy: Mental Health Services",
+   "questionText": "To ask His Majesty's Government what steps they are taking to ensure that NHS staff are trained to better screen and support mothers and birthing people experiencing perinatal mental health conditions.",
+   "dateTabled": "2026-11-09T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1947544,
+   "uin": "HL3913",
+   "heading": "Postnatal Care",
+   "questionText": "To ask His Majesty's Government what steps they are taking to ensure that women accessing perinatal mental health services are routinely offered information and counselling on contraception and pregnancy spacing where clinically appropriate.",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1929022,
+   "uin": "HL2176",
+   "heading": "ICT: National Security",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the resilience of computing infrastructure supporting critical national infrastructure in the UK against (1) remote disablement, or (2) restriction, by an entity based outside the UK.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1929466,
+   "uin": "HL2282",
+   "heading": "Health Hazards: Fire Resistant Materials",
+   "questionText": "To ask His Majesty's Government what assessment they have made of evidence linking chemical flame retardants to developmental and neurological impacts in children.",
+   "dateTabled": "2026-07-20T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1929024,
+   "uin": "HL2174",
+   "heading": "Government Departments: Digital Service Providers",
+   "questionText": "To ask His Majesty's Government what proportion of the computing and cloud services used by government departments are provided by suppliers that are (1) headquartered outside the UK, or (2) subject to the jurisdiction of a government outside the UK.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1929506,
+   "uin": "HL2388",
+   "heading": "Furniture: Incinerators",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the environmental impact of requiring sofas and other furniture containing persistent organic pollutants to be incinerated at 800°C alongside clinical waste as per Regulation (EU) 2019/1021",
+   "dateTabled": "2026-07-21T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1929505,
+   "uin": "HL2389",
+   "heading": "Fire Resistant Materials: Air Pollution",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the contribution of off-gassing flame retardants to indoor air contamination, particularly in mechanically ventilated homes.",
+   "dateTabled": "2026-07-21T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1929654,
+   "uin": "HL2477",
+   "heading": "Fire Resistant Materials: Costs",
+   "questionText": "To ask His Majesty's Government what assessment they have made of Fidra's estimate that disposing of sofas containing chemical flame retardants costs local authorities £135 million per year.",
+   "dateTabled": "2026-07-22T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1929468,
+   "uin": "HL2280",
+   "heading": "Health Hazards: Fire Resistant Materials",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the World Health Organisation’s designation of tris(chloropropyl) phosphate as a probable carcinogen; and what steps they are taking to reduce public exposure of this compound in domestic f",
+   "dateTabled": "2026-07-20T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1929469,
+   "uin": "HL2279",
+   "heading": "Health Hazards: Fire Resistant Materials",
+   "questionText": "To ask His Majesty's Government what assessment has been made of the average number of kilograms of tris(chloropropyl) phosphate and melamine present in sitting rooms across the UK.",
+   "dateTabled": "2026-07-20T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1929656,
+   "uin": "HL2476",
+   "heading": "Furniture: Fire Resistant Materials",
+   "questionText": "To ask His Majesty's Government what assessment they have made of reports in The Times on 4 April that domestic chemical flame-retardant requirements increase the cost of UK sofas compared with EU and global markets by up to 30 per cent.",
+   "dateTabled": "2026-07-22T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1929589,
+   "uin": "HL2390",
+   "heading": "Fire Resistant Materials: Costs",
+   "questionText": "To ask His Majesty's Government what discussions they have had with furniture manufacturers over the past two years regarding the costs of adding chemical flame retardants to products sold in the UK.",
+   "dateTabled": "2026-07-21T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1929590,
+   "uin": "HL2387",
+   "heading": "Fire Resistant Materials: Furniture",
+   "questionText": "To ask His Majesty's Government what steps they have taken in response to the 5,793 upholsterers who called for an end to chemical flame-retardant treatments in response to their 2023 consultation, Smarter Regulation: Fire safety of domestic upholstered f",
+   "dateTabled": "2026-07-21T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1929467,
+   "uin": "HL2281",
+   "heading": "Health Hazards: Fire Resistant Materials",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the risks posed by volatile chemical flame retardants that off-gas from upholstered furniture into household dust.",
+   "dateTabled": "2026-07-20T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1929025,
+   "uin": "HL2173",
+   "heading": "Cybersecurity",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the proportion of computing capacity located in the UK that could not be remotely disabled, restricted, or otherwise rendered unavailable by a supplier, government, or other entity based ou",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1929020,
+   "uin": "HL2178",
+   "heading": "Artificial Intelligence",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the time-criticality of enabling sovereign AI access.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1929021,
+   "uin": "HL2177",
+   "heading": "Cybersecurity",
+   "questionText": "To ask His Majesty's Government what steps they are taking to mitigate the risk that computing capacity relied upon in the UK could be remotely disabled, restricted, or otherwise rendered unavailable by an entity based outside the UK.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1929023,
+   "uin": "HL2175",
+   "heading": "Cybersecurity: Export Controls",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the risk that access by users in the UK to (1) computing services, (2) software, or (3) artificial intelligence models, could be withdrawn or restricted as a result of export controls impos",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1929462,
+   "uin": "HL2284",
+   "heading": "Health Hazards: Fire Resistant Materials",
+   "questionText": "To ask His Majesty's Government what steps they are taking to protect upholsterers and furniture sector workers from sustained exposure to chemical flame retardants.",
+   "dateTabled": "2026-07-20T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1929463,
+   "uin": "HL2283",
+   "heading": "Health Hazards: Fire Resistant Materials",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the health risks to upholsterers and furniture sector workers from the handling of flame retardant treated materials.",
+   "dateTabled": "2026-07-20T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1923276,
+   "uin": "HL1524",
+   "heading": "Antisemitism: International Cooperation",
+   "questionText": "To ask His Majesty's Government what actions they are taking with international partners (1) to combat antisemitism within (a) the United Nations, and (b) other international organisations; and (2) to ensure that allegations of antisemitism by UN official",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1911045,
+   "uin": "HL424",
+   "heading": "Iran: Violence",
+   "questionText": "To ask His Majesty's Government what discussions the Foreign Secretary has had with the Iranian Ambassador since 28 April regarding Iranian linked proxy violence in the United Kingdom; and what assessment they have made of the impact of such activity on s",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1895913,
+   "uin": "HL16063",
+   "heading": "Social Media",
+   "questionText": "To ask His Majesty's Government what assessment they have made of how many hours on average (1) adults, and (2) children and young people under 18 years old, spend on (a) Facebook, (b) Instagram, (c) TikTok, and (d) snapchat, per (i) day, (ii) week, and (",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1895914,
+   "uin": "HL16062",
+   "heading": "Mobile Phones",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the average amount of time spent using a smartphone by (1) adults, and (2) children and young people under 18 years old, broken down by (a) day, (b) week, and (c) annual averages.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1893496,
+   "uin": "HL15796",
+   "heading": "Pornography",
+   "questionText": "To ask His Majesty's Government, further to the remarks by Baroness Levitt on 2 March (HL Deb col 1066), what assessment they have made of the existing regulatory framework for on-demand programme services as a model to deliver regulatory parity between o",
+   "dateTabled": "2026-03-20T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1893498,
+   "uin": "HL15795",
+   "heading": "Pornography",
+   "questionText": "To ask His Majesty's Government, further to the remarks by Baroness Levitt on 2 March (HL Dec col 1066), what milestones they have established for the joint departmental team tasked with developing the delivery plan for online and offline pornography pari",
+   "dateTabled": "2026-03-20T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1881787,
+   "uin": "HL14568",
+   "heading": "Parents: Advisory Services",
+   "questionText": "To ask His Majesty's Government what lessons they have learned from the rollout of online evidence-based parenting programmes by the government of Australia in 2022.",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1881790,
+   "uin": "HL14567",
+   "heading": "Family Hubs: Digital Technology",
+   "questionText": "To ask His Majesty's Government, in regard to the policy paper Giving every child the best start in life, published on 7 July 2025, what is the timeline for the procurement and delivery of the national Best Start digital service.",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1880564,
+   "uin": "HL14470",
+   "heading": "Pornography",
+   "questionText": "To ask His Majesty's Government, in regard to the Freedom from violence and abuse volume 2: action plan, published on 18 December 2025, which minister has responsibility for the cross-departmental team on pornography policy.",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1880565,
+   "uin": "HL14469",
+   "heading": "Pornography Review",
+   "questionText": "To ask His Majesty's Government, in regard to the Freedom from violence and abuse volume 2: action plan, published on 18 December 2025, what is the timetable for the cross-departmental team's examination of the recommendations of Baroness Bertin's Indepen",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1863728,
+   "uin": "HL12914",
+   "heading": "Terminally Ill Adults (End of Life) Bill",
+   "questionText": "To ask His Majesty's Government, further to the remarks by Baroness Merron on 5 December (HL Deb col 2044), what distinction exists under Articles 2, 8 or 14 of the European Convention on Human Rights which means that a legal challenge would not arise for",
+   "dateTabled": "2025-12-12T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1968626,
+   "uin": "HL6195",
+   "heading": "",
+   "questionText": "To ask His Majesty's Government what steps they intend to take alongside the restriction of social media for under-16s to ensure children develop the skills to navigate online conspiracy belief, misinformation and disinformation.",
+   "dateTabled": "2026-12-04T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1968627,
+   "uin": "HL6194",
+   "heading": "",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the contribution of homework apps and school digital platforms to children's screen time.",
+   "dateTabled": "2026-12-04T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1968629,
+   "uin": "HL6193",
+   "heading": "",
+   "questionText": "To ask His Majesty's Government, in light of the Commission into Countering Online Conspiracies in Schools report Parents as Partners, published on 16 November, what steps they are taking to support schools to work with parents in helping children navigat",
+   "dateTabled": "2026-12-04T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  }
+ ],
+ "historyComplete": true
+}
