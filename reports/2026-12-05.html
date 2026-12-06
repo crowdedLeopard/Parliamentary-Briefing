@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive">
+<title>Parliamentary briefing 2026-12-05</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a daily brief edited like a newspaper graphics desk, calm and exact
+   IDEA the Commons Order Paper and Hansard daily part: ruled columns, the two Houses' own colours
+   PICTURE where the day's relevant business fell, by topic, Commons green and Lords red bars
+   COLOUR white ground, ink, Commons green #0b6b4b leading, Lords red #a2192f, green tint fields; night #0b1411
+   TYPE Source Serif 4 for headings, Source Sans 3 for text
+   LAYOUT green title band with the finding and figures; chart beside on laptop, beneath on phone; ruled sections */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1411);--ink:light-dark(#121417,#e8efeb);--mut:light-dark(#4d5752,#a9b8b0);--rule:light-dark(#d5ddd8,#24332c);--g:light-dark(#0b6b4b,#3fb487);--gd:light-dark(#0b6b4b,#0f3d2d);--r:light-dark(#a2192f,#e0566c);--tint:light-dark(#eaf4ef,#12231c);--card:light-dark(#fff,#0f1b16)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--g);text-underline-offset:2px}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.1;letter-spacing:-.01em;text-wrap:balance;margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px);border-top:1px solid var(--rule)}
+.top{background:var(--gd);color:#fff;padding:clamp(28px,4vw,52px) max(5vw,16px)}
+.top a{color:#fff}
+.grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.kick{font-size:15px;opacity:.85;margin:0 0 10px}
+h1{font-size:clamp(32px,4.2vw,48px);margin-bottom:14px}
+.dek{font-size:18px;max-width:62ch;opacity:.95;margin:0 0 22px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:2px;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.22)}
+.figs div{background:var(--gd);padding:12px 14px}.figs b{display:block;font:700 clamp(26px,3vw,34px)/1 "Source Serif 4",serif}.figs span{font-size:14px;opacity:.85}
+.pic{background:var(--bg);color:var(--ink);padding:20px 22px;border-radius:4px}
+.pic h2{font-size:20px;margin-bottom:4px}.pic .key{font-size:14px;color:var(--mut);margin:0 0 14px}
+.key i{display:inline-block;width:11px;height:11px;margin:0 5px -1px 10px;border-radius:2px}
+.bar{display:grid;grid-template-columns:minmax(0,12.5em) minmax(0,1fr) 2.2em;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.bt{display:flex;height:16px}.bt i{display:block;height:100%}.bt .c{background:var(--g)}.bt .l{background:var(--r)}
+.bn{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+nav.scroll{display:flex;gap:4px;overflow-x:auto;padding:10px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.scroll a{flex:none;padding:8px 12px;border-radius:3px;text-decoration:none;font-weight:600;font-size:15px}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--tint)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+html{scroll-padding-top:64px}
+h2{font-size:clamp(26px,3vw,34px);margin-bottom:18px}
+.item{display:grid;grid-template-columns:minmax(0,1fr);padding:16px 0;border-top:1px solid var(--rule);max-width:82ch}
+.item h3{font-size:21px;margin-bottom:4px}.item p{margin:4px 0}.meta{color:var(--mut);font-size:15px}
+.why{background:var(--tint);padding:8px 12px;border-left:3px solid var(--g)}
+.foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.src{font-weight:600}
+.tag{font-size:13px;padding:2px 8px;border:1px solid var(--rule);border-radius:99px;color:var(--mut)}
+#vi .item h3::before{content:"";display:inline-block;width:10px;height:10px;background:var(--r);margin-right:8px;border-radius:2px}
+.today{list-style:none;margin:0;padding:0;max-width:90ch}
+.today li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--rule)}
+.today .t{font:700 22px/1.1 "Source Serif 4",serif;color:var(--g);white-space:nowrap}.today p{margin:2px 0}
+.today .venue{font-size:14px;color:var(--mut)}.today .tt{font-weight:700}
+.grp{font-size:19px;margin:26px 0 8px}.grp small{color:var(--mut);font-family:"Source Sans 3",sans-serif;font-size:15px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}th{text-align:left;font-weight:600;color:var(--mut);border-bottom:2px solid var(--ink);padding:6px 8px}
+td{border-bottom:1px solid var(--rule);padding:8px;vertical-align:top}td:first-child{white-space:nowrap}.nw{white-space:nowrap}
+details summary{cursor:pointer;color:var(--g);font-size:14px;margin-top:4px}details p{margin:6px 0;font-size:15px}.ans{border-left:3px solid var(--g);padding-left:10px}
+.filter{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.filter input{font:16px "Source Sans 3",sans-serif;padding:10px 12px;min-width:min(100%,22em);border:1px solid var(--rule);border-radius:3px;background:var(--card);color:var(--ink)}
+.filter input:focus-visible{outline:2px solid var(--g)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--g);padding:16px;border-radius:3px}
+.card header{display:flex;gap:10px;align-items:flex-start}.dot{width:12px;height:12px;border-radius:50%;margin-top:7px;flex:none}
+.card h3{font-size:20px}.card .meta{margin:2px 0 0}.this{font-size:14px;color:var(--mut);margin:10px 0}
+.read{background:var(--tint);padding:8px 10px;margin:8px 0}
+.sig{margin:8px 0;padding-left:18px}.sig li{margin:3px 0}
+.stats p{margin:8px 0 4px;font-size:15px}.mini{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 2em;gap:8px;align-items:center;font-size:13px}
+.mini i{height:8px;background:var(--g);display:block}.mini b{text-align:right}
+.lab{font-weight:700;font-size:14px;margin:10px 0 2px}.pl{margin:0;padding-left:18px;font-size:15px}.small{font-size:15px;margin:0}
+.links{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px;margin:12px 0 0;padding-top:10px;border-top:1px solid var(--rule)}
+.vb{display:inline-block;margin:0 0 18px;padding:6px 12px;background:#fff;color:#0b6b4b;font-weight:700;border-radius:3px;font-size:15px}.vb.warn{color:#a2192f}
+.printonly{display:none}
+.cov{max-width:82ch}.cov li{margin:4px 0}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0}.bar{grid-template-columns:minmax(0,9em) minmax(0,1fr) 2em;font-size:14px}.today li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style></head><body>
+<header class="top"><div class="wrap grid">
+<div><p class="kick">Parliamentary briefing · Saturday 5 December 2026 · Parliament Today Sunday 6 December 2026</p>
+<h1>Quiet Saturday as neither House sits</h1><p class="dek"><b>Neither House sat on Saturday 5 December, and no relevant parliamentary activity was recorded in the period.</b></p><p class="dek">Neither the Commons nor the Lords sat on Saturday 5 December. No written questions, written statements, committee publications or Hansard debates were found in the evidence for the period.</p><p class="dek"><b>Parliament did not sit in this period.</b> Saturday 5 December: neither House sat. This edition covers written answers and statements, committee publications and today's business only.</p><p class="vb ">Validated with corrections: 24 claims checked, 1 corrected, 1 removed</p>
+<div class="figs"><div><b>0</b><span>written questions screened</span></div>
+<div><b>0</b><span>items screened in</span></div><div><b>0</b><span>members profiled</span></div>
+<div><b>0</b><span>relevant statements of 0</span></div></div></div>
+<div class="pic"><h2>Where the matches fell</h2><p class="key">Written questions and statements by first topic<i style="background:var(--g)"></i>Commons<i style="background:var(--r)"></i>Lords</p></div>
+</div></header>
+<nav class="scroll" aria-label="Sections"><a href="#questions">Questions</a><a href="#other">Other sources</a><a href="#members">Who asked</a><a href="#coverage">Coverage</a></nav>
+
+
+
+<section class="band" id="questions"><div class="wrap"><h2>Questions</h2>
+<div class="allq"><h3 class="grp" style="margin-top:28px">All screened written questions, by topic</h3><p class="meta">Every item the screening layers caught, including some that review shows are only incidentally relevant. Open a row for the full text.</p><p>No matching written questions in this period.</p></div>
+<p class="printonly meta">The full list of all 0 screened written questions, with question and answer text, is in the HTML edition of this briefing.</p></div></section>
+
+<section class="band" id="other"><div class="wrap"><h2>Other sources</h2>
+<h3 class="grp">Written ministerial statements</h3><p>None of the 0 written statements made in the period touched these topics.</p></div></section>
+<section class="band" id="members"><div class="wrap"><h2>Who asked: member profiles</h2>
+<p class="meta" style="max-width:82ch">Built from Parliament's public record: the Members API (roles, committees, registered interests, self-declared focus) and each member's written questions over the past 12 months. Signals are readings of that evidence, not statements of fact about motives.</p>
+<div class="filter"><label for="mf">Filter members</label><input id="mf" type="search" placeholder="Name, party, seat or topic"><span id="mc" class="meta"></span></div>
+<div class="cards" id="cards"></div></div></section>
+<section class="band" id="coverage"><div class="wrap cov"><h2>Coverage note</h2>
+<p>Period covered: Saturday 5 December 2026. Generated 2026-12-06T04:34:14Z from the UK Parliament written questions and statements service and Members API.</p>
+<p>Screened 0 written questions answered or newly tabled in the period (Commons and Lords), using full question and answer text, and 0 written statements.</p>
+<p><b>Sitting days</b> (What's On and the Hansard index): Saturday 5 December: neither House sat.</p><p>Period covered: Saturday 5 December 2026. Neither House sat.</p><p>The evidence records 0 written questions scanned and 0 written statements scanned. The written-question, written-statement, Hansard, committee-publication and today&#x27;s-business lists are empty.</p><p>No data warnings or source gaps were reported.</p><p><b>Validation.</b> Drafted by the writer agent (claude-opus-5.5) and checked claim by claim against the same source material by a separate validator agent (gpt-6.1-sol) via GitHub Copilot. Verdict: Validated with corrections.</p><details><summary>Corrections and removals</summary><ul><li><b>coverage[1]</b>: Screened: written questions (0 scanned), written statements (0 scanned), Hansard, committee publications and today&#x27;s business. None returned any items. &rarr; The evidence records 0 written questions scanned and 0 written statements scanned. The written-question, written-statement, Hansard, committee-publication and today&#x27;s-business lists are empty. <small>(Empty lists do not establish that all listed sources were screened. Only written-question and written-statement scan counts are supplied.)</small></li><li><b>summary, final sentence</b> removed <small>(Removed an unsupported relevance assessment.)</small></li></ul></details><p><b>Rule checks.</b> 0 links, UINs and member parties checked against the official data: all correct.</p><p>No data warnings: every request completed.</p></div></section>
+<script>{const i=document.getElementById('mf'),c=[...document.querySelectorAll('#cards .card')],n=document.getElementById('mc');
+const f=()=>{const q=i.value.trim().toLowerCase();let k=0;for(const x of c){const s=!q||x.dataset.q.toLowerCase().includes(q);x.hidden=!s;if(s)k++}n.textContent=k+' of '+c.length+' members'};
+i.addEventListener('input',f);f();}</script>
+</body></html>

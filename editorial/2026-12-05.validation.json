@@ -1,0 +1,26 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 24,
+ "fixes": [
+  {
+   "where": "coverage[1]",
+   "was": "Screened: written questions (0 scanned), written statements (0 scanned), Hansard, committee publications and today's business. None returned any items.",
+   "now": "The evidence records 0 written questions scanned and 0 written statements scanned. The written-question, written-statement, Hansard, committee-publication and today's-business lists are empty.",
+   "reason": "Empty lists do not establish that all listed sources were screened. Only written-question and written-statement scan counts are supplied."
+  }
+ ],
+ "removed": [
+  {
+   "where": "summary, final sentence",
+   "reason": "Removed an unsupported relevance assessment."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 0,
+  "issues": []
+ }
+}
