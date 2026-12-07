@@ -1,0 +1,228 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 513,
+ "fixes": [
+  {
+   "where": "headline",
+   "was": "correspondence with Anthropic over confidential access to the full, unredacted METR report",
+   "now": "letters to and from Anthropic about the METR report, including correspondence on confidential disclosure of the full, unredacted report",
+   "reason": "The publication titles establish the subject of correspondence, not a request for access or an outcome."
+  },
+  {
+   "where": "summary",
+   "was": "AI governance dominated a short sitting week",
+   "now": "AI governance is a prominent theme in these items",
+   "reason": "No period start or evidence about the whole sitting week is supplied. The unanswered departmental-model question is also distinguished from a confirmed finding."
+  },
+  {
+   "where": "very_important[0].title",
+   "was": "Committee seeks confidential copy of full METR report on Anthropic's AI R&D",
+   "now": "Committee publishes Anthropic correspondence on METR report",
+   "reason": "Publication titles do not establish that the committee requested or received a copy."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "Anthropic replied to the committee's letter of 27 November; the committee then wrote back",
+   "now": "Publication 56190 is a letter from Anthropic relating to the committee's letter of 27 November; publication 56191 is a letter to Anthropic relating to confidential disclosure of the report.",
+   "reason": "Both publications are dated 4 December. Their titles do not establish the sequence of exchanges or the letters' contents."
+  },
+  {
+   "where": "very_important[1].title; very_important[1].body; today[2].why",
+   "was": "reaches ping-pong in the Lords today; This is the final stage, when the two Houses settle the remaining differences.",
+   "now": "is scheduled for Lords consideration of Commons amendments today; no outcome or final wording is established.",
+   "reason": "The calendar establishes scheduled business only, not a first occurrence, completion of legislative stages or agreement between the Houses."
+  },
+  {
+   "where": "very_important[1].body; questions[0].body",
+   "was": "a live cyber attack on DWP; since the cyber attack began on 26 November",
+   "now": "DWP reported an ongoing response to a cyber incident in answers dated 4 December; Steve Darling's question described the attack as starting on 26 November.",
+   "reason": "The start date is a question's premise, not confirmed in a substantive answer. An ongoing response on 4 December does not establish an active attack on 7 December."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "whether any developer had given it information; how the Taskforce reports to the new Cabinet Committee; standards the AI Security Institute is developing",
+   "now": "whether any developer had agreed to give it access to information; whether the Taskforce will report to the committee; standards to be developed",
+   "reason": "Questions 48350, 48352 and 49925 concern agreements, an unconfirmed reporting relationship and future standards respectively. The minister described the policy on publishing internal arrangements, rather than confirming a reporting line."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "how many projects are publicly listed and what each has cost so far",
+   "now": "how many projects are publicly listed and the public cost of establishing and operating each Secure Data Environment to date",
+   "reason": "HL6215 asks about the cost of each environment, not the cost of each project."
+  },
+  {
+   "where": "very_important[4].body",
+   "was": "June's restrictions on strangers contacting children",
+   "now": "restrictions announced in June on strangers communicating with children",
+   "reason": "The statement reports an announcement; it does not establish when the restrictions took effect."
+  },
+  {
+   "where": "debates[0].body",
+   "was": "survey evidence on device-related harms; little about its wider effects",
+   "now": "survey evidence on suspected device-related harms; the claim about wider effects is omitted",
+   "reason": "Jenkin described suspected harms. Kidron's supplied excerpt ends mid-word before identifying the wider effects."
+  },
+  {
+   "where": "debates[1].body",
+   "was": "She also mentioned Grok being misused in January. Cat Eccles and Samantha Niblett also referred to young people turning to AI chatbots.",
+   "now": "The unsupported characterisation of Grok's use is omitted. Eccles discussed young people turning to chatbots; Niblett quoted Cindy Gallop about young people forming relationships with chatbots.",
+   "reason": "Asato's excerpt ends before describing the use of Grok. Niblett's chatbot passage is a quotation and concerns relationships, not specifically advice-seeking."
+  },
+  {
+   "where": "questions[1].where; questions[1].body",
+   "was": "Written questions to the Department for Business, Innovation, Science and Trade and DCMS; the Atlantic Net system is 'sovereign by design'",
+   "now": "Written questions to those departments and the Ministry of Defence; Atlantic Net is being developed to be sovereign by design",
+   "reason": "The separate Atlantic Net answer came from the Ministry of Defence. It describes a development objective, not a completed capability."
+  },
+  {
+   "where": "questions[2].title; questions[2].body",
+   "was": "Green MP wants energy and environment departments on the Cabinet AI committee",
+   "now": "Green MP asks about energy and environment representation on Cabinet AI committee",
+   "reason": "49760 asks whether the merits of representation have been assessed. It does not establish opposition to data-centre growth or a settled demand."
+  },
+  {
+   "where": "questions[3].body",
+   "was": "meetings are declared in transparency releases; the Treasury gave a similar answer",
+   "now": "The departmental answer referred to routine transparency publications. The Treasury described general AI-industry engagement and quarterly Cabinet Office releases, without listing Nscale meetings.",
+   "reason": "48224 does not confirm specific meetings with Nscale or give meeting details."
+  },
+  {
+   "where": "questions[4].body; questions[4].why",
+   "was": "how trade unions will help set and uphold job-creation standards; Labour backbenchers are pushing for a role for unions",
+   "now": "what steps are being taken to involve trade unions; the answer describes broad stakeholder engagement",
+   "reason": "46720 establishes one member's question and a general answer, not a guaranteed union role or a wider backbench campaign."
+  },
+  {
+   "where": "questions[6].who; member_notes.5310",
+   "was": "Liberal Democrat Shadow Leader of the House",
+   "now": "Liberal Democrat Shadow Leader of the House of Commons",
+   "reason": "The fuller role is given in the member's profile."
+  },
+  {
+   "where": "questions[11].body",
+   "was": "how much homework apps and school digital platforms add to children's screen time; alongside restricting social media for under-16s",
+   "now": "what assessment has been made of those platforms' contribution to screen time; alongside the restriction described in the question",
+   "reason": "HL6194 seeks an assessment, not a specified numerical measure. HL6195's premise is not independent evidence that restrictions have been implemented."
+  },
+  {
+   "where": "questions[12].body",
+   "was": "guidance on screen use in early years, published in July 2026, now has statutory backing through the EYFS framework",
+   "now": "From 1 September 2026 the statutory EYFS framework requires practitioners to have regard to the guidance published in July 2026.",
+   "reason": "HL5629 specifies a duty to have regard to guidance, rather than making every recommendation a statutory prohibition."
+  },
+  {
+   "where": "questions[13].why; questions[13].tags",
+   "was": "Worth watching in case the site turns out to have a compute or data-centre link.",
+   "now": "Neither question identifies the proposed use or establishes a data-centre link; the data-centre tag is removed.",
+   "reason": "50018 and 50024 concern grid connections only. A possible link in source topic labels is not evidence of the site's intended use."
+  },
+  {
+   "where": "committees[0].title; committees[0].body; today[0].why",
+   "was": "Data Centres NPS committee takes evidence this afternoon; Will shape the planning framework",
+   "now": "Data Centres NPS committee is scheduled to take evidence this afternoon; the session scrutinises the draft NPS.",
+   "reason": "The evidence establishes the date, time, venue and inquiry, not attendance, recommendations, planning effects or eventual outcomes."
+  },
+  {
+   "where": "other[0].title; other[0].body",
+   "was": "Opposition questions on the private rented sector database and data protection; regional rollout on 15 December",
+   "now": "Rental register database and data protection questions; rollout described in the question as beginning on 15 December 2026",
+   "reason": "One listed peer is non-affiliated. The rollout date is a question's premise, and the supplied questions remain unanswered."
+  },
+  {
+   "where": "other[1].title; other[1].body; other[1].linkText",
+   "was": "ICO enforcement follow-through; how many of 7,518 identified infringements were remedied",
+   "now": "Information Commission enforcement follow-through; whether the Commission holds information on how many of the 7,518 infringements cited in an earlier answer were remedied",
+   "reason": "49765-49767 name the Information Commission. The figure is attributed to the earlier answer cited in the question, rather than independently verified."
+  },
+  {
+   "where": "other[3].body",
+   "was": "Defra says it is working with the NCSC on the cyber security of supermarket refrigeration systems",
+   "now": "In response to the refrigeration question, Defra described work with the NCSC and industry forums on cyber risks across the wider food sector.",
+   "reason": "48722's answer describes general food-sector resilience work, not a specific refrigeration-system programme."
+  },
+  {
+   "where": "today[1].why",
+   "was": "Secondary legislation under the DMCC Act, the regime that governs digital markets and consumer protection for tech platforms",
+   "now": "Listed regulations concerning alternative dispute resolution under the Digital Markets, Competition and Consumers Act 2024.",
+   "reason": "The calendar gives the instrument's title, not its text or platform-specific effects."
+  },
+  {
+   "where": "coverage[3]; coverage[4]",
+   "was": "Screened 789 written questions and 7 written statements; No data warnings or source gaps were reported.",
+   "now": "Source metadata records 789 written questions and 7 written statements scanned. The warning and source-gap lists are empty, but several supplied excerpts are truncated.",
+   "reason": "Scanning totals are metadata, not counts of complete records supplied. Empty warning lists must not imply complete substantive evidence."
+  },
+  {
+   "where": "member_notes.4785; member_notes.4874; member_notes.4742; member_notes.5320; member_notes.4909",
+   "was": "Inferences about deliberate frontbench strategy, delivery-testing motives, sector engagement and the reasons for individual questions.",
+   "now": "Profile-supported roles, committee memberships, question-history figures and registered professional hospitality only.",
+   "reason": "Profiles support the listed facts but not the additional personal motivations or strategic conclusions."
+  },
+  {
+   "where": "member_notes.5032; member_notes.5284; member_notes.5318; member_notes.3396",
+   "was": "Inferences about support for local media, frontbench-driven small-business interests and being a well-informed questioner.",
+   "now": "Profile-supported roles, committee memberships, policy focus and question-history figures only.",
+   "reason": "The profiles do not establish those motives or an assessment of expertise. Committee membership is described without inferring its historical end date."
+  },
+  {
+   "where": "member_notes.5066; member_notes.5177; member_notes.5086; member_notes.4764",
+   "was": "Inferences about the causes of cyber and scam questions, constituent concerns and benefits-assessment context.",
+   "now": "Profile-supported roles, committees, question-history figures and the recorded Eastbourne constituency angle only.",
+   "reason": "Individual question text is not profile evidence. The profiles do not establish the motives attributed to these members."
+  },
+  {
+   "where": "member_notes.4036; member_notes.4167; member_notes.5310; member_notes.5025",
+   "was": "Inferences about children's digital lives, AI's effect on children, broader interests and jobs or union motives.",
+   "now": "Profile-supported roles, policy focus and question-history figures only.",
+   "reason": "The profiles support topic histories but not those specific motives or combined policy positions."
+  },
+  {
+   "where": "member_notes.5348; member_notes.5247",
+   "was": "His outsourcing code question appears to be a follow-up to an earlier answer. His G20 AI safety question appears to be a new line of inquiry.",
+   "now": "Profile-supported committee memberships and occasional topic histories only.",
+   "reason": "The follow-up description is outside the profile. Joseph's profile records previous AI-related questioning, so a new line cannot be established."
+  },
+  {
+   "where": "member_notes.5158; member_notes.4932; member_notes.5361; member_notes.5141; member_notes.4131",
+   "was": "Inferences about familiarity with infrastructure, scrutiny strategies, value-for-money motives and the reasons for bus or refrigeration questions.",
+   "now": "Profile-supported roles, committees, professional registered interests, policy focus and question-history figures only.",
+   "reason": "The profiles do not establish those causal or competency claims."
+  },
+  {
+   "where": "member_notes.4813; member_notes.5351; member_notes.5072; member_notes.2000; member_notes.318",
+   "was": "Inferences about why particular questions were asked and advice about engagement.",
+   "now": "Profile-supported roles, committees, professional hospitality, policy focus and topic histories only.",
+   "reason": "Motives and engagement advice go beyond the profiles. The truncated hospitality entry is not used to infer further event details."
+  }
+ ],
+ "removed": [
+  {
+   "where": "editorial throughout, including commercial references, product-specific implications, comparative positioning, selected tags and member_notes",
+   "reason": "Removed organisation-specific commercial and engagement material that is unsuitable for a public, neutral parliamentary briefing. Public departmental-post questions are retained without corporate platform references."
+  },
+  {
+   "where": "very_important[*].why; debates[*].why; questions[*].why; committees[0].why; other[*].why; today[*].why",
+   "reason": "Removed unsupported predictions about precedents, future questions, regulatory scope, legislative completion, taxes, procurement effects, international commitments and planning requirements. Replaced them with evidence-grounded descriptions of the existing items."
+  },
+  {
+   "where": "debates[0].body; debates[1].body",
+   "reason": "Removed conclusions that depend on the missing ends of the Kidron and Asato excerpts."
+  },
+  {
+   "where": "member_notes throughout",
+   "reason": "Removed unsupported motives, expertise assessments, interpretations of individual question text and engagement advice. Retained only public professional facts supported by each member's own profile; no private-life material is included."
+  },
+  {
+   "where": "very_important[2].tags; very_important[3].tags; committees[0].tags",
+   "reason": "Removed labels implying procurement, infrastructure dependency or specific planning concerns not established by the questions or event listing. Retained labels describing the evidenced subjects."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 58,
+  "issues": []
+ }
+}
