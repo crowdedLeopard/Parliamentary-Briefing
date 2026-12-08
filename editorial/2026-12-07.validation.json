@@ -1,0 +1,198 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 465,
+ "fixes": [
+  {
+   "where": "headline",
+   "was": "peers cited a Microsoft outage during the final stages",
+   "now": "Lord Birt cited an outage during the Lords' consideration of the Bill",
+   "reason": "The supplied outage quotation is from one speaker. The excerpts do not establish the final procedural outcome."
+  },
+  {
+   "where": "very_important[0].title",
+   "was": "Government admits cloud concentration risk",
+   "now": "Government acknowledges cloud concentration risk",
+   "reason": "Uses neutral language for the written answer."
+  },
+  {
+   "where": "very_important[1].who",
+   "was": "Labour, DSIT/BIST",
+   "now": "Labour, BIST",
+   "reason": "Hansard identifies the minister's department as Business, Innovation, Science and Trade."
+  },
+  {
+   "where": "very_important[1].body",
+   "was": "Lord Birt, moving an amendment in lieu that asks for a review of the regime's effectiveness",
+   "now": "Lord Birt said; Lord Tarassenko supported Birt's amendment in lieu seeking an effectiveness review",
+   "reason": "Separates Birt's supplied remarks from Tarassenko's description of the amendment; the extract does not show Birt formally moving it."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "DHSC and NHS England do not use open-weight models from Chinese developers (44446, 46683).",
+   "now": "DHSC said it does not use open-weight AI models developed in China (44446). The answer about NHS England referred back to that departmental answer (46683).",
+   "reason": "The NHS England answer is a cross-reference, not a separate explicit confirmation about NHS England."
+  },
+  {
+   "where": "debates[0].body and why",
+   "was": "warned of legislative creep from the EU on AI; the possibility that EU AI rules could apply in the UK through this Bill",
+   "now": "Reports Bhatti's account that the minister said the Bill did not cover AI, alongside his warning; identifies the implications for AI rules as disputed.",
+   "reason": "Preserves the distinction between political arguments and an established legal effect, and includes the contrary position already reported in the same contribution."
+  },
+  {
+   "where": "debates[1].who",
+   "was": "Wes Streeting (Labour, Secretary of State for Defence)",
+   "now": "Wes Streeting (Secretary of State for Defence)",
+   "reason": "The supplied evidence identifies his ministerial role but does not state his party."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "It said decision makers will weigh cumulative effects on water, grid capacity, farmland, Green Belt, noise and air quality case by case (28748).",
+   "now": "Asked about those cumulative effects, MHCLG said the relevant decision maker determines the weight of national and local policies in the circumstances of each case (28748).",
+   "reason": "The list of effects is in the question. The answer gives a general statement about weighing policies."
+  },
+  {
+   "where": "questions[0].why",
+   "was": "Planning policy for data centres is being set through the draft National Policy Statement and the Covenant tests rather than new guidance.",
+   "now": "Distinguishes planning guidance, the draft National Policy Statement's water-use provisions, and Covenant tests for projects seeking government support.",
+   "reason": "The Covenant answer concerns eligibility for government support, not a replacement planning-policy framework."
+  },
+  {
+   "where": "questions[1].body",
+   "was": "since the attack began on 26 November",
+   "now": "since 26 November",
+   "reason": "The start date is a premise of the question, not independently confirmed by the answer."
+  },
+  {
+   "where": "questions[2].where",
+   "was": "Lords written questions to BIST and DCMS",
+   "now": "Lords written questions to BIST, DCMS, the Home Office and Treasury",
+   "reason": "The newly tabled series includes questions to the Home Office and Treasury."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "will not record individual decisions",
+   "now": "is not designed to record decisions about individual people or cases",
+   "reason": "Reflects the stated purpose of the standard rather than asserting an unconditional future policy."
+  },
+  {
+   "where": "questions[3].body",
+   "was": "will not give a single figure for defence AI spending",
+   "now": "did not provide a single aggregate figure for defence AI investment at this stage",
+   "reason": "The answer is time-limited and concerns investment since publication of the Defence Investment Plan."
+  },
+  {
+   "where": "questions[4].body",
+   "was": "48144–48148",
+   "now": "48144, 48146, 48147 and 48148",
+   "reason": "Question 48145 is not supplied and should not be implied by an inclusive range."
+  },
+  {
+   "where": "questions[4].body",
+   "was": "The Home Office said a Palantir pilot in regional organised crime units reduced the time taken for some safeguarding processes",
+   "now": "The Home Office cited Bedfordshire Police's report that the platform reduced the time taken for certain safeguarding processes during the trial",
+   "reason": "Preserves the answer's attribution of the reported result."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "interest will be paid automatically on delayed benefits",
+   "now": "Temporary arrangements are being put in place for automatic interest on qualifying delayed benefits processed from 1 December 2025, subject to specified delay thresholds; work on the process remains ongoing.",
+   "reason": "The draft omitted eligibility conditions and implied an already operational, universal payment arrangement."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "frozen milestone payments until technical standards are met",
+   "now": "commercial milestone payments relating to user readiness and security remain frozen until technical standards are validated",
+   "reason": "The answer does not say that all milestone payments are frozen. It describes the monthly Security Working Group as chaired by the Cabinet Office, not as a stated contract provision."
+  },
+  {
+   "where": "questions[6].body",
+   "was": "how copyright holders will be paid",
+   "now": "whether the government has plans to ensure copyright holders are compensated",
+   "reason": "The unanswered question seeks plans, rather than confirming a payment scheme."
+  },
+  {
+   "where": "very_important[1].body and questions[7].why",
+   "was": "rejected a statutory role; ministers rejected putting the Institute on a statutory footing",
+   "now": "Baroness Lloyd of Effra argued against a statutory role, saying it risked undermining voluntary relationships with AI labs.",
+   "reason": "The evidence records her argument about a statutory role, not a procedural outcome or a decision on the Institute's entire legal status."
+  },
+  {
+   "where": "questions[8].why",
+   "was": "early signs of parliamentary interest in sovereign compute",
+   "now": "The questions address domestic hardware capacity and specialist skills.",
+   "reason": "The profiles show prior technology-related questioning; the evidence does not establish that this interest is new."
+  },
+  {
+   "where": "questions[9].body",
+   "was": "listed six losses of incoming power supply",
+   "now": "listed six entries for losses of incoming power supply",
+   "reason": "Two entries share the same date and time and overlap in the property affected, so six distinct outages cannot safely be inferred."
+  },
+  {
+   "where": "other[1].title",
+   "was": "Consumer dispute resolution regulations under the DMCC Act approved",
+   "now": "Commons approves DMCC consumer dispute resolution regulations",
+   "reason": "The evidence shows Commons approval and Lords Grand Committee consideration, not completion of every approval stage."
+  },
+  {
+   "where": "today[5].time",
+   "was": "From 14:30 (Lords oral questions)",
+   "now": "During Lords oral questions, which begin at 14:30; individual time not listed",
+   "reason": "14:30 is supplied for the first oral question, not for Lord Moraes's question."
+  },
+  {
+   "where": "coverage[4]",
+   "was": "neither had a digital angle in the extracts provided",
+   "now": "no explicit digital-policy passage is included in those truncated extracts",
+   "reason": "Avoids a categorical relevance judgment about incomplete material."
+  },
+  {
+   "where": "member_notes.4515",
+   "was": "an occasional interest in technology and data",
+   "now": "The profile records a sustained interest: seven of 75 written questions in the past year touch technology-related topics.",
+   "reason": "Matches the profile's classification and figures."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[0].why",
+   "reason": "Removed the unsupported claim that the answer itself explicitly names a supplier, predictions about market share, and the assumption that MPs will have access to dashboard dependency data."
+  },
+  {
+   "where": "very_important[*].why; debates[*].why; questions[*].why; other[*].why; today[*].why",
+   "reason": "Removed unsupported commercial implications, competitive framing, assumed supplier roles, rankings of parliamentary influence and predictions about future scrutiny. Replaced these with evidenced public-policy relevance."
+  },
+  {
+   "where": "committees[*].why",
+   "reason": "Removed speculation about the substance or consequences of correspondence whose contents are not supplied."
+  },
+  {
+   "where": "questions[4].why",
+   "reason": "Removed the implication that new successor-procurement safeguards have already been adopted; the answers only refer to earlier material."
+  },
+  {
+   "where": "member_notes",
+   "reason": "Removed inferred motives, ideological labels, assumed constituency casework and causal links between registered interests and parliamentary activity. Notes now use only documented public roles and each profile's question record."
+  },
+  {
+   "where": "member_notes.4785; member_notes.1796; member_notes.5158; member_notes.5164; member_notes.5156",
+   "reason": "Omitted non-essential hospitality, travel, financial-interest and litigation details and unsupported interpretations of what they imply."
+  },
+  {
+   "where": "debates[2].tags",
+   "reason": "Removed the relative commercial label 'competitors' and used the evidenced subject, business rates."
+  },
+  {
+   "where": "committees[2].tags",
+   "reason": "Replaced 'growth duty' with 'government response'; the publication title does not establish that the letter discusses a specific regulatory duty."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 60,
+  "issues": []
+ }
+}

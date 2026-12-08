@@ -1,0 +1,1336 @@
+{
+ "id": 4853,
+ "fetchedOn": "2026-12-08",
+ "core": {
+  "id": 4853,
+  "nameListAs": "Hudson, Dr Neil",
+  "nameDisplayAs": "Dr Neil Hudson",
+  "nameFullTitle": "Dr Neil Hudson MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 4,
+   "name": "Conservative",
+   "abbreviation": "Con",
+   "backgroundColour": "0063ba",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": false,
+   "governmentType": 3,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Epping Forest",
+   "membershipFromId": 4041,
+   "house": 1,
+   "membershipStartDate": "2019-12-12T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4853/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Epping Forest",
+    "id": 4041,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Penrith and The Border",
+    "id": 3677,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [
+   {
+    "house": 1,
+    "name": "Edinburgh South",
+    "id": 1047,
+    "startDate": "2010-05-06T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Newcastle upon Tyne North",
+    "id": 2066,
+    "startDate": "2005-05-05T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Dr Neil Hudson",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Shadow Minister (Environment, Food and Rural Affairs)",
+    "id": 962,
+    "startDate": "2026-08-31T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Department for Environment, Food and Rural Affairs",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Parliamentary Under Secretary (Environment, Food and Rural Affairs)",
+    "id": 1709,
+    "startDate": "2024-11-08T00:00:00",
+    "endDate": "2026-08-31T00:00:00",
+    "additionalInfo": "Department for Environment, Food and Rural Affairs",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs"
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Conservative",
+    "id": 4,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Environment, Food and Rural Affairs Committee",
+    "id": 52,
+    "startDate": "2020-03-02T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Animal Welfare (Kept Animals) Bill",
+    "id": 551,
+    "startDate": "2021-11-03T00:00:00",
+    "endDate": "2021-11-18T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Leasehold Reform (Ground Rent) Bill [HL]",
+    "id": 559,
+    "startDate": "2021-12-01T00:00:00",
+    "endDate": "2021-12-09T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Trade (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Bill [HL]",
+    "id": 705,
+    "startDate": "2024-02-07T00:00:00",
+    "endDate": "2024-02-20T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Zoological Society of London (Leases) Bill",
+    "id": 707,
+    "startDate": "2024-02-21T00:00:00",
+    "endDate": "2024-02-28T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Water (Special Measures) Bill [HL]",
+    "id": 755,
+    "startDate": "2024-12-18T00:00:00",
+    "endDate": "2025-01-16T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Animal Welfare (Import of Dogs, Cats and Ferrets) Bill",
+    "id": 790,
+    "startDate": "2025-05-13T00:00:00",
+    "endDate": "2025-05-14T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Dogs (Protection of Livestock) (Amendment) Bill",
+    "id": 794,
+    "startDate": "2025-05-21T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 12,
+   "name": "1. Employment and earnings",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 13003,
+     "interest": "Role, work or services: Independent Non-Executive Board Member\r\nFrom: 15 July 2025. Until: 30 June 2028.\r\nPayer: British Horseracing Authority's Horse Welfare Board, Holborn Gate, 26 Southampton Buildings, London WC2A 1AN\r\n(Registered 25 July 2025)",
+     "createdWhen": "2025-08-05T09:51:33.9966667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": [
+      {
+       "id": 13004,
+       "interest": "Remuneration: £416.67 a month (£5000 per annum)\r\nFrom: 15 July 2025. Until: 30 June 2028.\r\nHours: 7 hrs a month \r\n(Registered 25 July 2025)",
+       "createdWhen": "2025-08-05T09:51:33.9966667",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 1974,
+     "interest": "Fellow of the Royal College of Veterinary Surgeons.\r\n(Registered 7 January 2020)",
+     "createdWhen": "2024-04-18T15:20:17.9633333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 1976,
+     "interest": "Member of the British Equine Veterinary Association.\r\n(Registered 7 January 2020)",
+     "createdWhen": "2024-04-18T15:20:17.9633333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Dr Neil Hudson is the Conservative MP for <a href='/constituency/4041/overview'>Epping Forest</a>, and has been an MP continually since 12 December 2019. \r\nHe currently undertakes the role of Shadow Minister (Environment, Food and Rural Affairs).",
+ "history": [
+  {
+   "id": 1965297,
+   "uin": "47532",
+   "heading": "Food Supply",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions she has had with the Secretary of State for Energy Security and Net Zero on the potential impact of the outcome of the COP31 discussions and agreements on food securit",
+   "dateTabled": "2026-11-27T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1965298,
+   "uin": "47533",
+   "heading": "Green Belt: Planning Permission",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what information her Department holds on the number of planning applications for developments on Green Belt land in the last 12 months.",
+   "dateTabled": "2026-11-27T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1965294,
+   "uin": "47529",
+   "heading": "Poundland: Insolvency",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what steps his Department is taking to help protect the employment of workers in Epping Forest employed by Poundland following its entering administration.",
+   "dateTabled": "2026-11-27T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1965295,
+   "uin": "47530",
+   "heading": "Private Education: Special Educational Needs",
+   "questionText": "To ask the Secretary of State for Education, what assessment she has made of the potential impact of VAT on independent schools on the number of pupils with Special Educational Needs leaving the independent sector in Epping Forest constituency.",
+   "dateTabled": "2026-11-27T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1965296,
+   "uin": "47531",
+   "heading": "Pensioners: Income Tax",
+   "questionText": "To ask the Chancellor of the Exchequer, whether his Department have made an assessment of the number of people in receipt of the State Pension who (a) are paying tax on their pension income and (b) will be paying tax on their pension income following the ",
+   "dateTabled": "2026-11-27T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1962255,
+   "uin": "45048",
+   "heading": "West Nile Virus: Disease Control",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department has taken to produce preparedness and contingency plans for a possible outbreak of West Nile Virus in horses in the UK.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1962223,
+   "uin": "45016",
+   "heading": "Tapeworms: Dogs",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment the Government has made of the potential impact to human and animal health of tapeworm infections (Echinococcus multilocularis) in dogs being moved into the UK from Eur",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1962189,
+   "uin": "44982",
+   "heading": "Brucellosis: Dogs",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department has taken to produce preparedness and contingency plans for a possible outbreak of Brucella Canis in the UK.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1962188,
+   "uin": "44981",
+   "heading": "Rabies: Disease Control",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department has taken to produce preparedness and contingency plans for a possible outbreak of Rabies in the UK.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1962183,
+   "uin": "44976",
+   "heading": "African Horse Sickness: Disease Control",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department has taken to produce preparedness and contingency plans for a possible outbreak of African Horse Sickness in the UK.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1962180,
+   "uin": "44973",
+   "heading": "African Swine Fever: Disease Control",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department has taken to produce preparedness and contingency plans for a possible outbreak of African Swine Fever in the UK.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1962176,
+   "uin": "44969",
+   "heading": "Foot and Mouth Disease: Disease Control",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department has taken to produce preparedness and contingency plans for a possible outbreak of Foot and Mouth Disease in the UK.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1962253,
+   "uin": "45046",
+   "heading": "West Nile Virus: Disease Control",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department has taken to produce preparedness and contingency plans for a possible outbreak in people of West Nile Virus in the UK.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1961117,
+   "uin": "44176",
+   "heading": "Respiratory Diseases: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether her department has considered the potential merits of introducing a respiratory Modern Services Framework.",
+   "dateTabled": "2026-11-17T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1961115,
+   "uin": "44174",
+   "heading": "Respiratory Diseases: Epping Forest",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps are being taken to protect people living in Epping Forest from lung conditions this winter.",
+   "dateTabled": "2026-11-17T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1958451,
+   "uin": "41979",
+   "heading": "Storms",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking to support households and businesses affected by Storm Boelo.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1960464,
+   "uin": "43594",
+   "heading": "Dogs: Brucellosis",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will provide an update on the current situation of cases and outbreaks in the UK of Brucella canis.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1960463,
+   "uin": "43593",
+   "heading": "Shamonda Virus",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will provide an update on the current situation of cases and outbreaks in the UK of Shamonda Virus.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1960461,
+   "uin": "43591",
+   "heading": "Avian Influenza",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will provide an update on the current situation of cases and outbreaks in the UK of Avian Influenza.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1960459,
+   "uin": "43589",
+   "heading": "Bluetongue Disease",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will provide an update on the current situation of cases and outbreaks in the UK of Bluetongue Virus.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1960465,
+   "uin": "43595",
+   "heading": "Slaughterhouses",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will conduct an assessment of the resilience of the UK's abattoir network.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1950587,
+   "uin": "36058",
+   "heading": "Data Centres: Planning Permission",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the adequacy of the planning process to fully consider the a) environmental impacts and b) energy impacts of data centre proposals.",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1958454,
+   "uin": "41982",
+   "heading": "Planning Permission: Epping Forest",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, when she plans to reassess the decision to enforce Section 62A powers from the Country and Town Planning Act 1990 on Epping Forest District Council.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1958455,
+   "uin": "41983",
+   "heading": "Data Centres: Planning Permission",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, if she will make an assessment of the potential merits of prohibiting data centre proposals from being submitted to the Planning Inspectorate in areas where the local authority h",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1958453,
+   "uin": "41981",
+   "heading": "Data Centres",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what his planned timetable is for the requirements of the Data Centre Covenant to come into force.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1958452,
+   "uin": "41980",
+   "heading": "Water Supply",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions she has had with water companies on their capacity to meet consumer demand for water.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1953985,
+   "uin": "38695",
+   "heading": "Palliative Care: Epping Forest",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department are taking to support the palliative care sector in Epping Forest.",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1953727,
+   "uin": "38437",
+   "heading": "Fire and Rescue Services",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the adequacy of the fire and rescue services funding floor calculation in meeting operational demands and inflationary pressures; and if she will ",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1953984,
+   "uin": "38694",
+   "heading": "Data Centres: Water Supply",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the potential impact on data centre proposals on national water supply levels.",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1953983,
+   "uin": "38693",
+   "heading": "Hospitality Industry: Epping Forest",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what estimate she has made of the change in the level of financial viability of hospitability businesses in Epping Forest since July 5th 2024.",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1952111,
+   "uin": "37247",
+   "heading": "Animal Welfare: Smuggling",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to bring forward the further necessary commencement order under the Animal Welfare (Import of Dogs, Cats and Ferrets) Act 2025.",
+   "dateTabled": "2026-10-22T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1950588,
+   "uin": "36059",
+   "heading": "Water: Epping Forest",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions her Department have had with Thames Water regarding its response to water outages experienced in the Epping Forest constituency this Summer.",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1950589,
+   "uin": "36060",
+   "heading": "State Retirement Pensions: Uprating",
+   "questionText": "To ask the Secretary of State for Work and Pensions, whether his Department have made an assessment of the potential impact of the Government's plans to abolish the Triple Lock on the living standards of people in receipt of the State Pension.",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1950590,
+   "uin": "36061",
+   "heading": "Infant Mortality: Epping Forest",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department are taking to support those who experience (a) miscarriage and (b) baby loss in Epping Forest constituency.",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1939819,
+   "uin": "28433",
+   "heading": "Princess Alexandra Hospital and Whipps Cross Hospital: Finance",
+   "questionText": "To ask the Secretary of State for Health and Social Care, when will (a) Princess Alexandra Hospital and (b) Whipps Cross Hospital receive their allocations from the Estates Safety Fund.",
+   "dateTabled": "2026-09-09T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1939817,
+   "uin": "28432",
+   "heading": "Whipps Cross Hospital: Finance",
+   "questionText": "To ask the Secretary of State for Health and Social Care, how much of the £27,693,000 allocated to Barts Health NHS Trust through the Estates Safety Fund has been allocated to Whipps Cross Hospital.",
+   "dateTabled": "2026-09-09T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1932507,
+   "uin": "22033",
+   "heading": "Barbecues: Safety",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department is taking to help reduce the potential impacts of the incorrect use of disposable barbecues.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1932509,
+   "uin": "22035",
+   "heading": "Delivery Services: Robots",
+   "questionText": "To ask the Secretary of State for Transport, whether her Department has made an assessment of the potential impact of autonomous delivery robots on accessibility for people with disabilities.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1932510,
+   "uin": "22036",
+   "heading": "Bus Services: Greater London",
+   "questionText": "To ask the Secretary of State for Transport, if she will have discussions with TFL on the potential impact of stopping the provision of bus services between Waltham Abbey and Chingford on levels of accessibility for people in Waltham Abbey.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1932508,
+   "uin": "22034",
+   "heading": "Animal Products: Import Controls",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department is taking to ban the importation of hunting trophies.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1928676,
+   "uin": "19492",
+   "heading": "Visitor Levy",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, if his department has made an assessment of the potential impact of the visitor levy on the fishing industry.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1928661,
+   "uin": "19490",
+   "heading": "Agriculture: Water",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how much money is left in the Water Management Grant Fund.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1928659,
+   "uin": "19489",
+   "heading": "Agriculture: Water",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how much money has been awarded through the Water Management Grant since 5 July 2024.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1928658,
+   "uin": "19488",
+   "heading": "Agriculture: Water",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, much money has been awarded through the Water Management Grant between its inception and 4 July 2024.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1928674,
+   "uin": "19491",
+   "heading": "Hospital Beds: Epping Forest",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department are taking to improve the availability of hospital beds in Epping Forest and neighbouring constituencies.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1928168,
+   "uin": "19129",
+   "heading": "Climate Change",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what steps his Department is taking to support greater public awareness around the impacts of climate change.",
+   "dateTabled": "2026-07-15T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1928167,
+   "uin": "19128",
+   "heading": "Water Companies: Emergencies",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking to ensure that water companies support those on the Priority Services Register during emergency incidents.",
+   "dateTabled": "2026-07-15T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1928166,
+   "uin": "19127",
+   "heading": "Water Companies: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking to ensure that water companies communicate effectively with consumers during maintenance work projects.",
+   "dateTabled": "2026-07-15T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1928165,
+   "uin": "19126",
+   "heading": "Water Supply: Temperature",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department is taking to help improve access for consumers to water supply during extremely warm weather in a) Epping Forest constituency and b) England and Wales.",
+   "dateTabled": "2026-07-15T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1928164,
+   "uin": "19125",
+   "heading": "Biodiversity: Epping Forest",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department is taking to support biodiversity in Epping Forest constituency.",
+   "dateTabled": "2026-07-15T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1925490,
+   "uin": "17050",
+   "heading": "Livestock: Emergencies",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment they have made of the effectiveness of the Civil Contingencies Act to enable livestock owners and farmers to support their livestock during emergencies such as water ou",
+   "dateTabled": "2026-07-08T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1919374,
+   "uin": "12474",
+   "heading": "Mental Health Services: Children and Young People",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his department is taking to reduce waiting times for access to Children and Adolescent Mental Health Services in Epping Forest.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1924835,
+   "uin": "16617",
+   "heading": "Agriculture: Water",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many projects have been funded through the Water Management Grant since 5th July 2024.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1924829,
+   "uin": "16616",
+   "heading": "Agriculture: Water",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many projects were funded through the Water Management Grant between its inception and 4th July 2024 inclusive.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1925488,
+   "uin": "17049",
+   "heading": "Special Educational Needs: Travel",
+   "questionText": "To ask the Secretary of State for Education, what steps they are taking to support local councils to be able to provide young people with Special Educational Needs with school transport.",
+   "dateTabled": "2026-07-08T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1925492,
+   "uin": "17051",
+   "heading": "Plastics: Pollution Control",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps they are taking to tackle plastic pollution.",
+   "dateTabled": "2026-07-08T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1924827,
+   "uin": "16615",
+   "heading": "Slaughterhouses: Finance",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how much funding has been provided to abattoirs through the Smaller Abattoir Fund since July 5th 2024.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1924825,
+   "uin": "16614",
+   "heading": "Slaughterhouses: Finance",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how much funding was provided to abattoirs through the Smaller Abattoir Fund between its inception and July 4th 2024 inclusive.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1919370,
+   "uin": "12470",
+   "heading": "Disability: Employment",
+   "questionText": "To ask the Minister for Women and Equalities, what steps she is taking to help ensure that people with disabilities are treated fairly in employment application processes.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1916537,
+   "uin": "10259",
+   "heading": "Gastroparesis: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to help improve diagnostic pathways and patient safety for individuals presenting with symptoms of gastroparesis.",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1916536,
+   "uin": "10258",
+   "heading": "Gastroparesis: Medical Treatments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether his Department has made a comparative assessment of access to gastric electrical stimulation for gastroparesis patients in England, Scotland, Wales and Northern Ireland; and what steps he i",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1919879,
+   "uin": "12813",
+   "heading": "Rare Diseases: Epping Forest",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to help improve outcomes for those living with rare diseases including Friedrich's Ataxia in Epping Forest.",
+   "dateTabled": "2026-06-24T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1919372,
+   "uin": "12472",
+   "heading": "Litter: Nitrous Oxide",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department are taking to help tackle the discarding in the environment of nitrous oxide canisters.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1919373,
+   "uin": "12473",
+   "heading": "Nitrous Oxide",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps her department is taking to tackle the illegal use of nitrous oxide.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1919371,
+   "uin": "12471",
+   "heading": "Plastics: Pollution Control",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her department is taking to help reduce plastic pollution.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1916540,
+   "uin": "10262",
+   "heading": "Special Educational Needs: Essex",
+   "questionText": "To ask the Secretary of State for Education, what estimate she has made of the number of mediation cases and SEND Tribunal appeals arising from delays to Education, Health and Care Plans in Essex.",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1916539,
+   "uin": "10261",
+   "heading": "Special Educational Needs: Essex",
+   "questionText": "To ask the Secretary of State for Education, what assessment she has made of the potential impact of the time taken for Education, Health and Care Plan assessments in Essex on children’s access to appropriate educational support.",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1916538,
+   "uin": "10260",
+   "heading": "Special Educational Needs: Essex",
+   "questionText": "To ask the Secretary of State for Education, what recent assessment her Department has made of the level of delays in issuing Education, Health and Care Plans in Essex.",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1908118,
+   "uin": "3561",
+   "heading": "Plants: Import Controls",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what percentage of consignments of products of plant-origin were taken, after being flagged, from Dover to the Border Control Post in Sevington from December 2025 to May 2026.",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1908117,
+   "uin": "3560",
+   "heading": "Animal Products: Import Controls",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what percentage of consignments of products of animal-origin were taken, after being flagged, from Dover to the Border Control Post in Sevington from December 2025 to May 2026.",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1912272,
+   "uin": "6852",
+   "heading": "Horticulture",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the (a) prevailing market conditions and (b) trends in the level of input costs for the horticultural sector.",
+   "dateTabled": "2026-06-04T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1912270,
+   "uin": "6851",
+   "heading": "Arable Farming",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the (a) prevailing market conditions and (b) trends in the level of input costs for the arable farming sector.",
+   "dateTabled": "2026-06-04T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1912269,
+   "uin": "6850",
+   "heading": "Fisheries",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the (a) prevailing market conditions and (b) trends in the level of input costs for the fishing industry.",
+   "dateTabled": "2026-06-04T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1912019,
+   "uin": "6629",
+   "heading": "Poultry",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of trends in the level of a) market conditions and b) input costs for the poultry sector.",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1912018,
+   "uin": "6628",
+   "heading": "Dairy Farming",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of trends in the level of a) market conditions and b) input costs for the dairy sector.",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1912017,
+   "uin": "6627",
+   "heading": "Cattle: Livestock Industry",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the potential impact of (a) current market conditions and (b) input costs on the UK beef sector.",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1912015,
+   "uin": "6625",
+   "heading": "Sheep: Livestock Industry",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the impact of (a) current market conditions and (b) input costs on the UK sheep sector.",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1912014,
+   "uin": "6624",
+   "heading": "Pigs: Livestock Industry",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the impact of (a) current market conditions and (b) input costs on the UK pig sector.",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1911429,
+   "uin": "6153",
+   "heading": "Fire Stations: Standards",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether he plans to introduce minimum availability standards for on-call fire stations to ensure that communities such as Waltham Abbey are not left without immediate fire cover.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1911428,
+   "uin": "6152",
+   "heading": "Fire and Rescue Services: Waltham Abbey",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether his Department has conducted a recent risk assessment of fire service provision in Waltham Abbey.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1911432,
+   "uin": "6156",
+   "heading": "London Underground: Strikes",
+   "questionText": "To ask the Secretary of State for Transport, what contingency arrangements are in place for passengers affected by this week's London Underground strike action.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1911431,
+   "uin": "6155",
+   "heading": "London Underground: Strikes",
+   "questionText": "To ask the Secretary of State for Transport, what discussions she has had with the Mayor of London and Transport for London regarding this week's London Underground strike action.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1911430,
+   "uin": "6154",
+   "heading": "Immigration: Turkey",
+   "questionText": "To ask the Secretary of State for the Home Department, what are the reasons for delays in decisions on ECAA ILR applications.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1908116,
+   "uin": "3559",
+   "heading": "Meat: Smuggling",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 10 June 2025 to Question 57744 on Meat: Smuggling, how much illegally imported meat has been seized between the period of 1 January 2026 and 20 May 2026.",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1908115,
+   "uin": "3558",
+   "heading": "Meat: Smuggling",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 10 June 2025 to Question 57744 on Meat: Smuggling, how much illegally imported meat has been seized between the period of 19 April 2025 and 31 December 2025.",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1902035,
+   "uin": "128831",
+   "heading": "Green Belt: Epping Forest",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what recent assessment he has made of the level of proposed development on Green Belt land in the Epping Forest District, and what steps his Department is taking to protect the G",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1897427,
+   "uin": "125373",
+   "heading": "Proof of Identity: Digital Technology",
+   "questionText": "To ask the Minister for the Cabinet Office, if he will make an assessment of the potential impact of publishing a Data Protection Impact Assessment on the quality of public responses to the consultation on digital identity.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1899689,
+   "uin": "127257",
+   "heading": "Dementia: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his department is taking to ensure that Advance Care Planning for people with dementia is a) proactive, b) effective and c) regularly reviewed.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1899687,
+   "uin": "127255",
+   "heading": "Dementia: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps he is taking to ensure that the Modern Service Framework for Frailty and Dementia includes a clear, defined pathway for post-diagnostic support for people with dementia.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1899688,
+   "uin": "127256",
+   "heading": "Dementia: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, how the Modern Service Framework for Frailty and Dementia will reflect the complexity of dementia within system design, including coordination across health and social care services.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1897428,
+   "uin": "125374",
+   "heading": "Electronic Government: Data Protection",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, whether he plans to publish a Data Protection Impact Assessment for GOV.UK One Login before 5 May 2026.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1897426,
+   "uin": "125372",
+   "heading": "Proof of Identity: Digital Technology",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, whether a Data Protection Impact Assessment has been completed in relation to the UK Digital Identity and Attributes Trust Framework.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1888917,
+   "uin": "118932",
+   "heading": "Special Educational Needs: Reform",
+   "questionText": "To ask the Secretary of State for Education, what steps she is taking to ensure that further education colleges are included in the design and implementation of the SEND reforms set out in the Schools White Paper, including the new Individual Support Plan",
+   "dateTabled": "2026-03-09T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1894528,
+   "uin": "123348",
+   "heading": "National Fly-tipping Prevention Group",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many times, since 5 July 2024, the Government has attended meetings of the National Fly-Tipping Prevention Group.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1893198,
+   "uin": "122315",
+   "heading": "Housing: Construction",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what estimate he has made of the number of approved planning permissions in England that have not yet been built out.",
+   "dateTabled": "2026-03-19T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1890451,
+   "uin": "908330",
+   "heading": "Fly-tipping: Prosecutions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking with Cabinet colleagues to support criminal prosecution of fly-tipping.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1889314,
+   "uin": "119506",
+   "heading": "Schools: CPR",
+   "questionText": "To ask the Secretary of State for Education, what steps her Department is taking to embed CPR training in schools in a) Epping Forest constituency and b) England.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1888915,
+   "uin": "118931",
+   "heading": "Further Education: VAT",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment she has made of the potential impact of VAT liability on further education colleges’ capacity to deliver the skills priorities set out in the Industrial Strategy; and whether her Department plans to ",
+   "dateTabled": "2026-03-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1887342,
+   "uin": "117914",
+   "heading": "Chagos Islands: Marine Environment",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether she has made an assessment of the adequacy of the capability of Mauritius to support and protect the marine environment and ecosystems of the Chagos Islands.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1887340,
+   "uin": "117913",
+   "heading": "Waitrose: Mackerel",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if her Department will make an assessment of the potential impact of Waitrose's withdrawal of mackerel from sale on the UK fishing industry.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1886457,
+   "uin": "116929",
+   "heading": "Foot and Mouth Disease: Disease Control",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what state of readiness is the UK for a possible incursion of Foot and Mouth Disease in terms of vaccine stocks and outbreak response.",
+   "dateTabled": "2026-03-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1887338,
+   "uin": "117912",
+   "heading": "Mackerel: Fishing Catches",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the sustainability of mackerel stocks in UK waters.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1886458,
+   "uin": "116930",
+   "heading": "Foot and Mouth Disease: Cyprus",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, in light of the Foot and Mouth Outbreak in Cyprus, what additional biosecurity measures are in place for people travelling to the UK from Cyprus.",
+   "dateTabled": "2026-03-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1886456,
+   "uin": "116928",
+   "heading": "Foot and Mouth Disease: Cyprus",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, in light of the Foot and Mouth Outbreak in Cyprus, what restrictions are now in place for the movement of animals, food and agricultural products from Cyprus to the UK.",
+   "dateTabled": "2026-03-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1886454,
+   "uin": "116927",
+   "heading": "Foot and Mouth Disease: Cyprus",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what animals, food and agricultural products were moving from Cyprus to the UK a) prior to the UK Government announcement on 20/2/26 of the Foot and Mouth Outbreak and b) after the ann",
+   "dateTabled": "2026-03-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1886453,
+   "uin": "116926",
+   "heading": "Foot and Mouth Disease: Cyprus",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential impact of Foot and Mouth in Cyprus on the UK.",
+   "dateTabled": "2026-03-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1883013,
+   "uin": "114278",
+   "heading": "Respiratory Diseases: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment his Department has made of (a) the prevalence of respiratory disease and (b) the number of emergency hospital admissions for respiratory conditions in Epping Forest; and what steps ",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1884324,
+   "uin": "115472",
+   "heading": "Places of Worship Renewal Fund",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, if she will set out a timeline for when and how Places of Worship can apply for the Places of Worship Renewal Fund.",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1884326,
+   "uin": "115474",
+   "heading": "Poultry: Animal Welfare",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential impact of the recent withdrawal of companies from the Better Chicken Commitment on the welfare of farmed chickens.",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1884325,
+   "uin": "115473",
+   "heading": "Poultry: Animal Welfare",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether she has had discussions with businesses that have withdrawn from the Better Chicken Commitment on the sourcing of chickens that ensures the highest animal welfare standards.",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1876595,
+   "uin": "109614",
+   "heading": "Police: Finance",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps she is taking to ensure that police forces receive adequate resources to tackle crime effectively.",
+   "dateTabled": "2026-01-29T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1876594,
+   "uin": "109613",
+   "heading": "Essex Police: Finance",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the adequacy of the funding settlement for Essex Police.",
+   "dateTabled": "2026-01-29T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1876596,
+   "uin": "109615",
+   "heading": "Fly-tipping: Epping Forest",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking to help tackle the crime of fly tipping in Epping Forest.",
+   "dateTabled": "2026-01-29T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1862744,
+   "uin": "98911",
+   "heading": "Brain Cancer: Human Tissue",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps he is taking to improve access to routine tissue freezing for brain cancer patients in a) Epping Forest and b) England for even access to advanced treatments, diagnostics and research.",
+   "dateTabled": "2025-12-10T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1873266,
+   "uin": "107181",
+   "heading": "Agriculture: Disease Control",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions she has had with the Chancellor of the Exchequer on the potential merits of providing further funding for its planned National Biosecurity Centre to meet the required ",
+   "dateTabled": "2026-01-20T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1873265,
+   "uin": "107180",
+   "heading": "Special Educational Needs: Epping Forest",
+   "questionText": "To ask the Secretary of State for Education, what steps her Department is taking to support pupils with SEND in Epping Forest.",
+   "dateTabled": "2026-01-20T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1870729,
+   "uin": "105310",
+   "heading": "Pets: Tagging",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what she is taking to help support the enforcement of legislation on the compulsory microchipping of (a) cats and (b) dogs.",
+   "dateTabled": "2026-01-13T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1870728,
+   "uin": "105309",
+   "heading": "Animal Welfare",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking to support animal rescue and rehoming centres.",
+   "dateTabled": "2026-01-13T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1870727,
+   "uin": "105308",
+   "heading": "Listed Places of Worship Grant Scheme",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what assessment she has made of the potential impact o changes to the Listed Places of Worship Scheme on the number of places of worship in England and Wales.",
+   "dateTabled": "2026-01-13T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1870726,
+   "uin": "105307",
+   "heading": "Electric Bicycles: Pedestrian Areas",
+   "questionText": "To ask the Secretary of State for Transport, what steps she is taking to help address safety risks from the abandonment of e-bikes on pavements.",
+   "dateTabled": "2026-01-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1861878,
+   "uin": "97928",
+   "heading": "Fires: Urban Areas",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether he has had discussions with the National Fire Chiefs Council on the potential risk of wildfires crossing into urban areas.",
+   "dateTabled": "2025-12-08T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1861879,
+   "uin": "97929",
+   "heading": "Housing: Fire Prevention",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what steps he is taking to help stop wildfires setting homes on fire.",
+   "dateTabled": "2025-12-08T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1862136,
+   "uin": "98434",
+   "heading": "Crops: Production",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the potential impact of UK weather patterns on crop production in 2025.",
+   "dateTabled": "2025-12-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1969250,
+   "uin": "50317",
+   "heading": "",
+   "questionText": "To ask the Minister for the Cabinet Office, if her Department has a timeline for when they expect people affected by the Capita Civil Service Pension Scheme issue to be resolved.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1968897,
+   "uin": "50082",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential health and economic benefits of support to accelerate the development of more effective treatments for epilepsy.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1968896,
+   "uin": "50081",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department is taking to support research to identify the underlying causes of treatment-resistant epilepsy.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1968109,
+   "uin": "49309",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, on what date the new Water Watchdog was formally launched.",
+   "dateTabled": "2026-12-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1968108,
+   "uin": "49308",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the Minister for Water and Flooding’s answer to an Oral Question on 3 December 2026, when each of the eight Regional Water Councils referred to was formally establish",
+   "dateTabled": "2026-12-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1967536,
+   "uin": "48793",
+   "heading": "Agriculture: UK Trade with EU",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what mechanisms will enable British (a) veterinary professionals and (b) government officials to influence proposed changes to EU animal health and welfare rules before those changes b",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1967535,
+   "uin": "48792",
+   "heading": "Agriculture: UK Trade with EU",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether she plans to take steps to ensure that (a) the British Veterinary Association, (b) the Royal College of Veterinary Surgeons and (c) practising veterinary surgeons are consulted",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1967533,
+   "uin": "48790",
+   "heading": "Agriculture: UK Trade with EU",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what provision the UK–EU SPS Agreement makes for British (a) veterinary professionals and (b) government officials to be represented on (i) joint committees and (ii) technical working ",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1950591,
+   "uin": "36062",
+   "heading": "Special Educational Needs: Epping Forest",
+   "questionText": "To ask the Secretary of State for Education, what assessment she has made of the potential impact of reforms to the SEND system on the educational attainment of pupils in Epping Forest constituency.",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1903336,
+   "uin": "129889",
+   "heading": "Bank Services: Epping Forest",
+   "questionText": "To ask the Chancellor of the Exchequer, what steps they are taking to support access to in-person banking services in Epping Forest.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1903335,
+   "uin": "129888",
+   "heading": "Post Offices: Epping Forest",
+   "questionText": "To ask the Secretary of State for Business and Trade, what steps he is taking to support access to Post Offices in Epping Forest.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  }
+ ],
+ "historyComplete": true
+}

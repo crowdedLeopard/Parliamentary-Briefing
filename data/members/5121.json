@@ -1,0 +1,360 @@
+{
+ "id": 5121,
+ "fetchedOn": "2026-12-08",
+ "core": {
+  "id": 5121,
+  "nameListAs": "Tufnell, Henry",
+  "nameDisplayAs": "Henry Tufnell",
+  "nameFullTitle": "Henry Tufnell MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Mid and South Pembrokeshire",
+   "membershipFromId": 4515,
+   "house": 1,
+   "membershipStartDate": "2024-07-04T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5121/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Mid and South Pembrokeshire",
+    "id": 4515,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Henry Tufnell",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Environment, Food and Rural Affairs Committee",
+    "id": 52,
+    "startDate": "2024-10-28T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Welsh Affairs Committee",
+    "id": 162,
+    "startDate": "2024-10-28T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "National Policy Statement for Data Centres Committee",
+    "id": 862,
+    "startDate": "2026-11-11T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 7,
+   "name": "6. Land and property portfolio with a value over £100,000 and where indicated, the portfolio provides a rental income of over £10,000 a year",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 16883,
+     "interest": "Type of land/property: Residential property\r\nNumber of properties: 1\r\nLocation: London\r\nInterest held: from 18 August 2026\r\nOwnership details: co-owned with a family member\r\n(Registered 3 September 2026)",
+     "createdWhen": "2026-09-08T08:55:29.0066667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 6836,
+     "interest": "Trustee of the Carlie Tufnell Charitable Trust. This is an unpaid role.\r\n(Registered 22 July 2024)",
+     "createdWhen": "2025-07-29T11:04:11.085147",
+     "lastAmendedWhen": "2024-08-16T14:56:19.8233333",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 11687,
+     "interest": "Chair of the Commission for Carbon Competitiveness (a small group of MPs, former MPs and industry experts researching and producing reports on industrial competitiveness). Hanover Communications is appointed by the Commission to provide Secretariat duties, but Commissioners are not part of a formal contractual arrangement and do not appoint Hanover.\r\nDate interest arose: 14 October 2024\r\n(Registered 23 January 2025)",
+     "createdWhen": "2026-01-23T14:56:17.8233895",
+     "lastAmendedWhen": "2025-02-04T13:36:34.6666667",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Henry Tufnell is the Labour MP for <a href='/constituency/4515/overview'>Mid and South Pembrokeshire</a>, and has been an MP continually since 4 July 2024.",
+ "history": [
+  {
+   "id": 1958038,
+   "uin": "41656",
+   "heading": "Pet Travel Scheme",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what progress her Department has made on establishing a multiuse pet passport valid for travel to the EU; and when she expects such a scheme to be available to pet owners.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1957449,
+   "uin": "901919",
+   "heading": "Probation: Wales",
+   "questionText": "To ask the Secretary of State for Justice, what discussions he has had with the Welsh Government on the future of probation services in Wales.",
+   "dateTabled": "2026-11-04T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1955147,
+   "uin": "39599",
+   "heading": "Fuel Oil: Debts",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment has she made of making households with heating oil debts eligible for support under the Debt Relief Scheme.",
+   "dateTabled": "2026-10-30T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1955148,
+   "uin": "39600",
+   "heading": "British Industrial Competitiveness Scheme: Heating",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment has he made of the potential merits of making manufacturers of products falling under HS code 851629 eligible for support under the British Industrial Competitivene",
+   "dateTabled": "2026-10-30T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1945214,
+   "uin": "31438",
+   "heading": "Minibuses: Driving Licences",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the potential impact of the Category D1 minibus licensing regime on Community Transport provision.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1944564,
+   "uin": "30612",
+   "heading": "Manufacturing Industries: British Industrial Competitiveness Scheme",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential merits of making manufacturers operating under SIC codes 2599 and 2790 eligible for support under the British Industrial Competitivenes",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1949370,
+   "uin": "901518",
+   "heading": "British Industrial Competitiveness Scheme",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, whether he has made an assessment of the potential merits of expanding the scope of the British Industrial Competitiveness Scheme to include oil refineries.",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1943429,
+   "uin": "30241",
+   "heading": "Meat: Smuggling",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what recent discussions she has had with Border Force, the Animal and Plant Health agency and Port Health Authorities on strengthening control against illegal meat imports.",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1943428,
+   "uin": "30240",
+   "heading": "Meat: Smuggling",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, how many seizures of illegally imported meat products have been made at UK borders in each of the last three years.",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1939447,
+   "uin": "28150",
+   "heading": "Civil Servants: Workplace Pensions",
+   "questionText": "To ask the Minister for the Cabinet Office, what assessment she has made of the potential merits of insourcing the Civil Service Pensions Scheme.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1928780,
+   "uin": "19600",
+   "heading": "Overseas Trade: Israeli Settlements",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential merits of (a) banning imports into the UK of goods and services originating from illegal settlements in the West Bank and (b) prohibiti",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1938368,
+   "uin": "27325",
+   "heading": "Universal Credit",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what assessment has he made of the potential impact of the different rates of Universal Credit standard allowance payable to single claimants and to couples on a) incentives for fraudulent claims and b)",
+   "dateTabled": "2026-09-04T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1938372,
+   "uin": "27326",
+   "heading": "Universal Credit",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what assessment he has made of the potential impact on Debt Management and debt recovery of making advance payments to Universal Credit claimants before the conclusion of their assessment period.",
+   "dateTabled": "2026-09-04T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1938093,
+   "uin": "27084",
+   "heading": "Horizon IT System: Compensation",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential merits of providing wrongly convicted applicants to the Horizon Convictions Redress Scheme with the £600,000 fixed-sum award as an upfr",
+   "dateTabled": "2026-09-03T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1934266,
+   "uin": "23599",
+   "heading": "Army Reserve and University Officers Training Corps: Housing",
+   "questionText": "To ask the Secretary of State for Defence, what engagement his Department has had with a) recognised trade unions and b) affected staff regarding the potential impact of the proposals to remove caretaker posts from the Army Reserve and University Officers",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1924142,
+   "uin": "900826",
+   "heading": "Defence: Finance",
+   "questionText": "To ask the Secretary of State for Defence, what steps his Department is taking through the Defence Investment Plan to support defence supply chains in Mid and South Pembrokeshire constituency.",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1908866,
+   "uin": "3957",
+   "heading": "Aviation: Alternative Fuels",
+   "questionText": "To ask the Secretary of State for Transport, whether she has considered the potential merits of reviewing the Sustainable Aviation Fuel (SAF) Mandate to ensure it supports the competitiveness of the SAF industry.",
+   "dateTabled": "2026-05-21T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904728,
+   "uin": "650",
+   "heading": "Carbon Capture, Utilisation and Storage: Wales",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what steps he is taking to support the decarbonisation of industry in South West Wales through the development of non-pipeline carbon capture, utilisation and storage projects.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1904727,
+   "uin": "649",
+   "heading": "Large Goods Vehicles: Methanol",
+   "questionText": "To ask the Secretary of State for Transport, what steps her Department is taking to support the development and use of green methanol in the road haulage sector.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1873908,
+   "uin": "107540",
+   "heading": "Carbon Emissions: Taxation",
+   "questionText": "To ask the Chancellor of the Exchequer, what recent discussions she has had with the Secretary of Stare for Energy Security and Net Zero, on the potential inclusion of refined petroleum products within the UK Carbon Border Adjustment Mechanism; and when t",
+   "dateTabled": "2026-01-21T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1873907,
+   "uin": "107539",
+   "heading": "Carbon Emissions: Taxation",
+   "questionText": "To ask the Chancellor of the Exchequer, when she plans to begin a formal assessment of the potential addition of refined petroleum products to the scope of the UK Carbon Border Adjustment Mechanism.",
+   "dateTabled": "2026-01-21T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1868607,
+   "uin": "103544",
+   "heading": "Mobile Phones: Pembrokeshire",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what steps he is taking to improve mobile connectivity in a) Mid and South Pembrokeshire and b) Tenby.",
+   "dateTabled": "2026-01-06T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1969179,
+   "uin": "50346",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Education, what steps she is taking to address service failures affecting members of the Teachers’ Pension Scheme following the transfer of scheme administration to Tata Consultancy Services.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1966466,
+   "uin": "48574",
+   "heading": "",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment he has made of the risk of football agents avoiding tax on the commissions they earn by acting on behalf of both the football club and the player.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1966720,
+   "uin": "48308",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what assessment he has made of the potential merits of requiring surpluses from pension schemes to be used to compensate members who have seen the value of their pre-1997 pension eroded by inflation.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  }
+ ],
+ "historyComplete": true
+}

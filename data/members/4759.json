@@ -1,0 +1,677 @@
+{
+ "id": 4759,
+ "fetchedOn": "2026-12-08",
+ "core": {
+  "id": 4759,
+  "nameListAs": "Morrissey, Joy",
+  "nameDisplayAs": "Joy Morrissey",
+  "nameFullTitle": "Joy Morrissey MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 4,
+   "name": "Conservative",
+   "abbreviation": "Con",
+   "backgroundColour": "0063ba",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": false,
+   "governmentType": 3,
+   "isIndependentParty": false
+  },
+  "gender": "F",
+  "latestHouseMembership": {
+   "membershipFrom": "Beaconsfield",
+   "membershipFromId": 3897,
+   "house": 1,
+   "membershipStartDate": "2019-12-12T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4759/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Beaconsfield",
+    "id": 3897,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Beaconsfield",
+    "id": 3311,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [
+   {
+    "house": 1,
+    "name": "Ealing Central and Acton",
+    "id": 3455,
+    "startDate": "2017-06-08T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Joy Morrissey",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [
+   {
+    "house": 1,
+    "name": "Government Whip, Lord Commissioner of HM Treasury",
+    "id": 1230,
+    "startDate": "2023-11-14T00:00:00",
+    "endDate": "2024-07-05T00:00:00",
+    "additionalInfo": "Whips Office (Commons)",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Assistant Whip",
+    "id": 1206,
+    "startDate": "2022-07-08T00:00:00",
+    "endDate": "2023-11-14T00:00:00",
+    "additionalInfo": "Whips Office (Commons)",
+    "additionalInfoLink": null
+   }
+  ],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Shadow Minister for Women and Equalities",
+    "id": 1667,
+    "startDate": "2026-08-31T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Department for Education",
+    "additionalInfoLink": "http://www.education.gov.uk/"
+   },
+   {
+    "house": 1,
+    "name": "Opposition Deputy Chief Whip (Commons)",
+    "id": 8,
+    "startDate": "2024-11-06T00:00:00",
+    "endDate": "2026-08-31T00:00:00",
+    "additionalInfo": "Whips Office (Commons)",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Energy Security and Net Zero)",
+    "id": 1679,
+    "startDate": "2024-07-19T00:00:00",
+    "endDate": "2024-11-06T00:00:00",
+    "additionalInfo": "Department for Energy Security and Net Zero",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero"
+   },
+   {
+    "house": 1,
+    "name": "Opposition Whip (Commons)",
+    "id": 10,
+    "startDate": "2024-07-19T00:00:00",
+    "endDate": "2024-11-06T00:00:00",
+    "additionalInfo": "Whips Office (Commons)",
+    "additionalInfoLink": null
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Conservative",
+    "id": 4,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Financial Services and Markets Bill",
+    "id": 613,
+    "startDate": "2022-10-12T00:00:00",
+    "endDate": "2022-11-03T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Retained EU Law (Revocation and Reform Bill)",
+    "id": 621,
+    "startDate": "2022-11-02T00:00:00",
+    "endDate": "2022-11-29T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Lifelong Learning (Higher Education Fee Limits) Bill",
+    "id": 662,
+    "startDate": "2023-03-15T00:00:00",
+    "endDate": "2023-03-23T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Energy Bill [HL]",
+    "id": 669,
+    "startDate": "2023-05-17T00:00:00",
+    "endDate": "2023-06-29T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Committee of Selection",
+    "id": 381,
+    "startDate": "2024-10-14T00:00:00",
+    "endDate": "2025-04-28T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Committee of Selection",
+    "id": 381,
+    "startDate": "2023-11-21T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Paternity Leave (Bereavement) Bill (Formerly known as Shared Parental Leave and Pay (Bereavement) Bill)",
+    "id": 713,
+    "startDate": "2024-03-19T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Modernisation Committee",
+    "id": 736,
+    "startDate": "2024-09-09T00:00:00",
+    "endDate": "2025-09-15T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Great British Energy Bill",
+    "id": 737,
+    "startDate": "2024-09-11T00:00:00",
+    "endDate": "2024-10-15T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Procedure Committee",
+    "id": 126,
+    "startDate": "2024-10-28T00:00:00",
+    "endDate": "2025-09-15T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Work and Pensions Committee",
+    "id": 164,
+    "startDate": "2025-10-21T00:00:00",
+    "endDate": "2026-11-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 3,
+   "name": "2. (a) Support linked to an MP but received by a local party organisation or indirectly via a central party organisation",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 17623,
+     "interest": "Name of donor: Mr Michael Wilkinson\r\nAddress of donor: private\r\nAmount of donation or nature and value if donation in kind: £10,000\r\nDonor status: individual\r\n(Registered 23 November 2026)",
+     "createdWhen": "2026-11-24T09:40:52.78",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 17624,
+     "interest": "Name of donor: Catherine C Martin\r\nAddress of donor: private\r\nAmount of donation or nature and value if donation in kind: £5,000\r\nDonor status: individual\r\n(Registered 23 November 2026)",
+     "createdWhen": "2026-11-24T09:40:52.78",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Joy Morrissey is the Conservative MP for <a href='/constituency/3897/overview'>Beaconsfield</a>, and has been an MP continually since 12 December 2019. \r\nShe currently undertakes the role of Shadow Minister for Women and Equalities.",
+ "history": [
+  {
+   "id": 1941600,
+   "uin": "29158",
+   "heading": "Gender Based Violence: Undocumented Migrants",
+   "questionText": "To ask the Minister for Women and Equalities, what assessment she has made of the potential impact of crimes committed by asylum seekers on the safety of women and girls.",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1941620,
+   "uin": "29167",
+   "heading": "Gender Based Violence: Undocumented Migrants",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the effectiveness of current measures to protect women and girls from violence and sexual offences committed by individuals who have entered or remained in the UK unlaw",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1941612,
+   "uin": "29164",
+   "heading": "Gender Based Violence: Undocumented Migrants",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps she is taking to help ensure that women and girls living near asylum accommodation are adequately protected from violence, sexual offences and harassment.",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1942245,
+   "uin": "29500",
+   "heading": "Social Mobility Commission",
+   "questionText": "To ask the Minister for Women and Equalities, if she will set out how she intends to maintain external scrutiny of the Government’s performance in relation to policy related to social mobility following the closure of the Social Mobility Commission.",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1942244,
+   "uin": "29499",
+   "heading": "Class Unit",
+   "questionText": "To ask the Minister for Women and Equalities, how the new Class Unit will define “class”.",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1942241,
+   "uin": "29496",
+   "heading": "Class Unit",
+   "questionText": "To ask the Minister for Women and Equalities, if she will set out the intended structure and civil service reporting lines of the proposed Class Unit.",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1942240,
+   "uin": "29495",
+   "heading": "Class Unit: Staff",
+   "questionText": "To ask the Minister for Women and Equalities, if she will set out the intended headcount of the proposed Class Unit.",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1942239,
+   "uin": "29494",
+   "heading": "Class Unit: Costs",
+   "questionText": "To ask the Minister for Women and Equalities, what estimate she has made of the costs to the public purse of implementing the proposed Class Unit.",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1942238,
+   "uin": "29493",
+   "heading": "Social Mobility Commission",
+   "questionText": "To ask the Minister for Women and Equalities, what meetings she has held since taking office with representatives of the Social Mobility Commission; and if she will provide the dates of those meetings.",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1942237,
+   "uin": "29492",
+   "heading": "Social Mobility Commission",
+   "questionText": "To ask the Minister for Women and Equalities, what assessment she has made of the costs to the public purse of closing down the Social Mobility Commission.",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1942243,
+   "uin": "29498",
+   "heading": "Procurement: Equality",
+   "questionText": "To ask the Minister for Women and Equalities, what assessment she has made of the potential costs and impact of the new Socio-Economic Duty on businesses involved in public procurement.",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1942242,
+   "uin": "29497",
+   "heading": "Public Bodies: Equality",
+   "questionText": "To ask the Minister for Women and Equalities, what estimate she has made of the costs to the public purse of implementing the new Socio-Economic Duty on public bodies.",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1941602,
+   "uin": "29159",
+   "heading": "Gender Based Violence: Undocumented Migrants",
+   "questionText": "To ask the Secretary of State for the Home Department, what data her Department holds on the number of women and girls who have been victims of crimes committed by asylum seekers in each of the last five years, broken down by age of victim and type of off",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1941617,
+   "uin": "29166",
+   "heading": "Gender Based Violence: Undocumented Migrants",
+   "questionText": "To ask the Secretary of State for the Home Department, what data is collected on the immigration status of alleged perpetrators of violence against women and girls, and whether she plans to publish such data by offence and age of victim.",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1941614,
+   "uin": "29165",
+   "heading": "Gender Based Violence: Undocumented Migrants",
+   "questionText": "To ask the Secretary of State for the Home Department, what estimate she has made of the number of women and girls who have been victims of violence or sexual offences allegedly committed by people who entered the UK illegally in small boats in each of th",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1941610,
+   "uin": "29163",
+   "heading": "Victims: Women",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of whether the age profile of female victims of crimes allegedly committed by asylum seekers differs from that of female victims of comparable offences committed by the wi",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1941604,
+   "uin": "29160",
+   "heading": "Gender Based Violence: Undocumented Migrants",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the prevalence of violence against women and girls among crimes committed by people who are in the UK without legal immigration status.",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1941605,
+   "uin": "29161",
+   "heading": "Offences against Children: Asylum",
+   "questionText": "To ask the Secretary of State for Justice, how many female victims of sexual offences in each of the last five years were under the age of 18, where the alleged perpetrator was an asylum seeker.",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1921449,
+   "uin": "900683",
+   "heading": "Personal Independence Payment: Means-tested Benefits",
+   "questionText": "To ask the Secretary of State for Work and Pensions, if he will make an assessment of the potential merits of means testing PIP to ensure targeted support.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1916662,
+   "uin": "10224",
+   "heading": "Thames Water",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will make representations to Thames Water to continue to deliver (a) the Little Marlow Sewage Treatment Works upgrades and (b) other upgrades they have committed to.",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1900557,
+   "uin": "127900",
+   "heading": "CAFCASS: Complaints",
+   "questionText": "To ask the Secretary of State for Justice, how many complaints have been made against CAFCASS in each of the last five years alleging (a) discrimination and (b) bias against fathers; and how many such complaints were upheld.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1900562,
+   "uin": "127904",
+   "heading": "CAFCASS: Training",
+   "questionText": "To ask the Secretary of State for Justice, what guidance is issued to Children and Family Court Advisory and Support Service officers on ensuring neutrality between parents in family court proceedings.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1900561,
+   "uin": "127903",
+   "heading": "Custody",
+   "questionText": "To ask the Secretary of State for Justice, how CAFCASS ensures that safeguarding considerations are balanced with the rights of both parents to maintain meaningful relationships with children.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1900556,
+   "uin": "127899",
+   "heading": "CAFCASS: Training",
+   "questionText": "To ask the Secretary of State for Justice, what training is provided to staff of CAFCASS on unconscious bias, with particular reference to fathers in family court proceedings.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1900564,
+   "uin": "127906",
+   "heading": "CAFCASS",
+   "questionText": "To ask the Secretary of State for Justice, what discussions his Department has had with fathers’ advocacy groups on the practices of CAFCASS.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1900558,
+   "uin": "127901",
+   "heading": "Family Proceedings: Fathers",
+   "questionText": "To ask the Secretary of State for Justice, whether he plans to commission an independent review into the practices of CAFCASS to assess whether fathers are treated equitably in family court proceedings.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1900563,
+   "uin": "127905",
+   "heading": "Family Procedings",
+   "questionText": "To ask the Secretary of State for Justice, whether he has assessed trends in the level of regional variations in recommendations made by CAFCASS including differing outcomes for fathers.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1900560,
+   "uin": "127902",
+   "heading": "Custody",
+   "questionText": "To ask the Secretary of State for Justice, what proportion of cases involving CAFCASS resulted in recommendations for primary residence with (a) mothers and (b) fathers in the most recent year for which data is available.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1900555,
+   "uin": "127898",
+   "heading": "CAFCASS",
+   "questionText": "To ask the Secretary of State for Justice, whether his Department collects data on the recommendations made by CAFCASS disaggregated by the gender of each parent.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1900554,
+   "uin": "127897",
+   "heading": "Family Proceedings",
+   "questionText": "To ask the Secretary of State for Justice, what comparative assessment he has made of the adequacy of case outcomes involving the Children and Family Court Advisory and Support Service for (a) fathers and (b) mothers.",
+   "dateTabled": "2026-04-16T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1897147,
+   "uin": "125093",
+   "heading": "Circumcision",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what is the minimum age requirement for practitioner of male circumcision for non-medical purposes.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1897148,
+   "uin": "125094",
+   "heading": "Circumcision",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what data her Department holds on complications arising from male circumcision for non-medical purposes.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1894480,
+   "uin": "123318",
+   "heading": "Asylum: Housing",
+   "questionText": "To ask the Secretary of State for the Home Department, if she will ensure that hon. Members are consulted on proposals for provision of asylum accommodation within their constituencies.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1882785,
+   "uin": "114050",
+   "heading": "Solar Power: Procurement",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment his Department has made of the potential impact of solar procurement decisions on UK-based manufacturing capacity and employment within the domestic solar supply chain.",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1882788,
+   "uin": "114053",
+   "heading": "Energy: Manufacturing Industries",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what steps he is taking to support the development of domestic energy manufacturing capability, particularly where companies are willing to invest in UK production subject to demand visibilit",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1882787,
+   "uin": "114052",
+   "heading": "Small Businesses: Procurement",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment he has made of the adequacy of public procurement guidance in supporting SME participation and the domestic economy; and what steps he is taking to help mitigate market concen",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1882786,
+   "uin": "114051",
+   "heading": "Manufacturing Industries: Procurement",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, if he will ensure that UK-based firms offering comparable pricing and British-backed warranties are prioritised in procurement processes over Chinese manufacturers.",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1969226,
+   "uin": "50293",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Education, what powers does the Keeping Children Safe ministerial board have to hold government departments and local authorities accountable for repeated failures to safeguard vulnerable children.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1969225,
+   "uin": "50292",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for the Home Department, how many investigations into group-based child sexual exploitation have involved offenders operating across multiple police force areas; and what steps are being taken to prevent intelligence-sharing ",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1969224,
+   "uin": "50291",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Justice, what assessment he has made of the length of waiting times for specialist trauma therapy for survivors of historical child sexual exploitation; and what action is being taken to address delays.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1969221,
+   "uin": "50288",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for the Home Department, if she will publish a department-by-department tracker showing which recommendations from the national Child Sexual Exploitation Inquiry have been implemented and which remain outstanding.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1969219,
+   "uin": "50286",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the effectiveness of police measures to protect Jewish schools, synagogues and communities from intimidation and harassment linked to public demonstrations.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1969217,
+   "uin": "50284",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, if she will require Arts Council England to publish the objectives, expenditure and measurable outcomes of grants awarded to organisations promoting gender identity-related programmes.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1969216,
+   "uin": "50283",
+   "heading": "",
+   "questionText": "To ask the Minister for Women and Equalities, what assessment she has made of trends in the level of discrimination against authors and publishing professionals on the grounds of legally protected philosophical beliefs under the Equality Act 2010.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1969215,
+   "uin": "50282",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Education, if she will require schools to publish a searchable register of external organisations, teaching resources and educational materials used to discuss gender identity with pupils.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1969214,
+   "uin": "50281",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Education, what monitoring is undertaken to ensure that books and educational materials containing explicit sexual content are age-appropriate for children in state schools.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1941622,
+   "uin": "29168",
+   "heading": "Gender Based Violence: Undocumented Migrants",
+   "questionText": "To ask the Minister for Women and Equalities, what assessment she has made of trends in the age of female victims of violence against women and girls over the last five years.",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1941608,
+   "uin": "29162",
+   "heading": "Gender Based Violence: Undocumented Migrants",
+   "questionText": "To ask the Minister for Women and Equalities, whether she has had discussions with the Home Secretary on risks to women and girls arising from the presence of asylum seekers in asylum accommodation, including risks of sexual violence, harassment and explo",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  }
+ ],
+ "historyComplete": true
+}

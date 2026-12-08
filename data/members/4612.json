@@ -1,0 +1,780 @@
+{
+ "id": 4612,
+ "fetchedOn": "2026-12-08",
+ "core": {
+  "id": 4612,
+  "nameListAs": "Stone, Jamie",
+  "nameDisplayAs": "Jamie Stone",
+  "nameFullTitle": "Jamie Stone MP",
+  "nameAddressAs": "Jamie Stone",
+  "latestParty": {
+   "id": 17,
+   "name": "Liberal Democrat",
+   "abbreviation": "LD",
+   "backgroundColour": "fc7d0b",
+   "foregroundColour": "FFFFFF",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": false,
+   "governmentType": null,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Caithness, Sutherland and Easter Ross",
+   "membershipFromId": 4458,
+   "house": 1,
+   "membershipStartDate": "2017-06-08T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4612/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Caithness, Sutherland and Easter Ross",
+    "id": 4458,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "2005-04-12T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Caithness, Sutherland and Easter Ross",
+    "id": 543,
+    "startDate": "2017-06-08T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 2 times",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2017-06-08T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Jamie Stone",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Liberal Democrat Spokesperson (Digital, Culture, Media and Sport)",
+    "id": 1513,
+    "startDate": "2020-09-07T00:00:00",
+    "endDate": "2024-09-18T00:00:00",
+    "additionalInfo": "Opposition Department",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liberal Democrat Spokesperson (Scotland)",
+    "id": 1425,
+    "startDate": "2019-02-07T00:00:00",
+    "endDate": "2020-01-06T00:00:00",
+    "additionalInfo": "Opposition Department",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liberal Democrat Spokesperson (Defence)",
+    "id": 1249,
+    "startDate": "2017-10-12T00:00:00",
+    "endDate": "2022-07-10T00:00:00",
+    "additionalInfo": "Opposition Department",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liberal Democrat Spokesperson (Scotland)",
+    "id": 1425,
+    "startDate": "2017-06-16T00:00:00",
+    "endDate": "2017-10-12T00:00:00",
+    "additionalInfo": "Opposition Department",
+    "additionalInfoLink": null
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Liberal Democrat",
+    "id": 17,
+    "startDate": "2017-06-08T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Scottish Affairs Committee",
+    "id": 136,
+    "startDate": "2019-10-21T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Protection from Redundancy (Pregnancy and Family Leave) Bill",
+    "id": 620,
+    "startDate": "2022-10-26T00:00:00",
+    "endDate": "2022-11-02T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Child Support (Enforcement) Bill",
+    "id": 654,
+    "startDate": "2023-02-22T00:00:00",
+    "endDate": "2023-03-01T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Secure 16 to 19 Academies Bill",
+    "id": 723,
+    "startDate": "2024-04-24T00:00:00",
+    "endDate": "2024-05-01T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Petitions Committee",
+    "id": 326,
+    "startDate": "2024-09-09T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Chair",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liaison Committee (Commons)",
+    "id": 103,
+    "startDate": "2024-12-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Space Industry (Indemnities) Bill",
+    "id": 803,
+    "startDate": "2025-06-18T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 5,
+   "name": "4. Visits outside the UK",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 12253,
+     "interest": "Name of donor: Falkland Isles Government\r\nAddress of donor: Falkland Isles Government, London Office, Falkland House, 14 Broadway, London SW1H 0BH\r\nEstimate of the probable value (or amount of any donation): Flights (£1,572.00), accommodation (£589.35), UK taxis (£310.80), FI transport (£218.68), meals (£235.28), wreaths (£28.08), insurance (£25.00), Wi-Fi (£56.00), gifts (£37.30) and museum (£5.00), value £3,077.49\r\nDestination of visit: Falkland Islands\r\nDates of visit: 16 February 2025 to 21 February 2025\r\nPurpose of visit: Strengthen relationship between Falkland Isles and UK\r\n(Registered 8 June 2026)",
+     "createdWhen": "2026-06-16T08:57:31.9033333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 15391,
+     "interest": "Name of donor: Nuclear Industry Association\r\nAddress of donor: 4th Floor, York House, 23 Kingsway, London WC2B 6UJ\r\nEstimate of the probable value (or amount of any donation): Return flights to Helsinki, hotel accommodation, transport and meals, value £882\r\nDestination of visit: Finland (Helsinki and Rauma)\r\nDates of visit: 27 October 2025 to 29 October 2025\r\nPurpose of visit: To visit the Olkiluoto 3 Nuclear Power Plant, Onkalo Geological Disposal Facility and Radiation and Nuclear Safety Authority (STUK) as part of a Nuclear Energy APPG Visit.\r\n(Registered 8 June 2026)",
+     "createdWhen": "2026-06-16T08:57:31.9033333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "6. Land and property portfolio with a value over £100,000 and where indicated, the portfolio provides a rental income of over £10,000 a year",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 2196,
+     "interest": "Type of land/property: Residential property (flat)\r\nNumber of properties: 1\r\nLocation: Edinburgh\r\nRental income: Yes\r\n(Registered 7 July 2017)",
+     "createdWhen": "2024-04-18T15:15:28.4566667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "7. (i) Shareholdings: over 15% of issued share capital",
+   "sortOrder": 2,
+   "interests": [
+    {
+     "id": 2542,
+     "interest": "Name of company or organisation: Highland Fine Houses Ltd\r\nNature of business: Property company\r\n(Registered 7 July 2017)",
+     "createdWhen": "2024-04-18T15:16:10.8033333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 3,
+   "interests": [
+    {
+     "id": 2093,
+     "interest": "Company director (unpaid), Highland Fine Houses Ltd, in which I have a majority shareholding.\r\n(Registered 7 July 2017)",
+     "createdWhen": "2024-04-18T15:15:14.3266667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Jamie Stone is the Liberal Democrat MP for <a href='/constituency/4458/overview'>Caithness, Sutherland and Easter Ross</a>, and has been an MP continually since 8 June 2017.",
+ "history": [
+  {
+   "id": 1947685,
+   "uin": "33668",
+   "heading": "Infected Blood Compensation Scheme",
+   "questionText": "To ask the Minister for the Cabinet Office, what eligibility criteria apply to the payment made under the Infected Blood Compensation Scheme in respect of unethical research involving Factor VIII and Factor IX blood products; and what treatment and infect",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1947677,
+   "uin": "33660",
+   "heading": "Infected Blood Compensation Scheme",
+   "questionText": "To ask the Minister for the Cabinet Office, what categories of people treated with Factor VIII or Factor IX blood products prior to the introduction of viral inactivation are regarded as having been subjected to unethical research for the purposes of the ",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1958848,
+   "uin": "42327",
+   "heading": "Energy: Regional Planning and Development",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, how the assessment of Strategic Spatial Energy Plan pathways will take account of the interdependence of existing and committed investment in cable manufacturing, transmission infrastructure ",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1958847,
+   "uin": "42326",
+   "heading": "Energy: Regional Planning and Development",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, how her Department is assessing the contribution of different Strategic Spatial Energy Plan pathways to UK reindustrialisation, including domestic manufacturing, skilled employment, industria",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1958846,
+   "uin": "42325",
+   "heading": "Electric Cables: Manufacturing Industries",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, how her Department is ensuring that energy policy and regulatory decisions support existing investment in UK cable manufacturing, including Sumitomo Electric’s facility at Nigg and provide ce",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1958845,
+   "uin": "42324",
+   "heading": "Electric Cables: Manufacturing Industries",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what discussions her Department has had with transmission network operators and Ofgem about securing a sustained pipeline of work for UK cable manufacturing, including Sumitomo Electric’s fac",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1956176,
+   "uin": "40501",
+   "heading": "Broadband",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the potential impact of premises being excluded from Ofcom's revised second copper retirement threshold on the likelihood of those premises obtaining giga",
+   "dateTabled": "2026-11-03T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1956174,
+   "uin": "40499",
+   "heading": "Driving Tests: Rural Areas",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the resilience of practical driving test provision in remote and rural communities, and what steps her Department is taking to ensure that candidates in areas served by unmanned ",
+   "dateTabled": "2026-11-03T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1956175,
+   "uin": "40500",
+   "heading": "Broadband",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of whether Ofcom's revised copper retirement threshold is consistent with the Government's objective of achieving nationwide gigabit-capable broadband covera",
+   "dateTabled": "2026-11-03T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1951397,
+   "uin": "901569",
+   "heading": "Climate Change: Northern Ireland",
+   "questionText": "To ask the Secretary of State for Northern Ireland, what recent discussions he has had with Cabinet colleagues on tackling climate change in Northern Ireland.",
+   "dateTabled": "2026-10-13T00:00:00",
+   "answeringBodyName": "Northern Ireland Office"
+  },
+  {
+   "id": 1945408,
+   "uin": "31663",
+   "heading": "Nuclear Power: Scotland",
+   "questionText": "To ask the Secretary of State for Scotland, with reference to the Nuclear Industry Association’s 2026 Jobs Map, what assessment he has made of the impact of no new nuclear development in Scotland on civil nuclear employment.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Scotland Office"
+  },
+  {
+   "id": 1944608,
+   "uin": "30857",
+   "heading": "Nuclear Power: Scotland",
+   "questionText": "To ask the Secretary of State for Scotland, what discussions he has had with the Scottish Government on supporting people employed in Scotland’s civil nuclear sector.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Scotland Office"
+  },
+  {
+   "id": 1944607,
+   "uin": "30856",
+   "heading": "Nuclear Power: Dounreay",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment she has made of the potential for new nuclear development at Dounreay to increase civil nuclear employment in Caithness, Sutherland and Easter Ross constituency.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1928611,
+   "uin": "19404",
+   "heading": "Wearable Technology: Privacy",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the potential impact of wearable recording technology on the adequacy of levels of privacy and safeguarding for children, young people and vulnerable adul",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1928609,
+   "uin": "19402",
+   "heading": "Wearable Technology: Privacy",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, whether her Department has made an assessment of the potential impact of increasing availability of wearable recording devices capable of discreet audio and video recording on regulation",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1938547,
+   "uin": "27503",
+   "heading": "Fuel Oil: Prices",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what comparative assessment her Department has made of domestic heating oil prices between in (a) Scotland and (b) other parts of the UK following publication of the Competition and Markets A",
+   "dateTabled": "2026-09-07T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1938548,
+   "uin": "27504",
+   "heading": "Fuel Oil",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what progress has her Department made in implementing the recommendations arising from the Competition and Markets Authority's heating oil market study.",
+   "dateTabled": "2026-09-07T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1928607,
+   "uin": "19401",
+   "heading": "Health Services: Information Sharing",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what recent discussions he has had with the devolved administrations on establishing a UK-wide framework for the secure sharing of NHS patient data between health services.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1928606,
+   "uin": "19400",
+   "heading": "NHS England and NHS Scotland: Information Sharing",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what discussions he has had with the Scottish Government on improving the sharing of patient medical records between NHS England and NHS Scotland when patients require emergency treatment outside t",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1928618,
+   "uin": "19407",
+   "heading": "Post Office: Finance",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, whether Post Office Ltd has provided his Department with estimates of the average annual financial impact of the June 2026 remuneration changes on individual postmaster incomes.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1928617,
+   "uin": "19406",
+   "heading": "Post Offices: Finance",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential impact of changes in remuneration for Royal Mail parcel transactions on the viability of rural Post Office branches.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1928616,
+   "uin": "19405",
+   "heading": "Post Office: Finance",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential impact of changes to Post Office remuneration for Royal Mail parcel transactions on the income of sub-postmasters.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1928785,
+   "uin": "19409",
+   "heading": "Bank Services: Post Offices",
+   "questionText": "To ask the Chancellor of the Exchequer, whether the independent Access to Banking Services Review is considering leveraging existing infrastructure like the Post Office network to support the provision of banking services.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1928783,
+   "uin": "19408",
+   "heading": "Bank Services: Post Offices",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment the Government's Access to Banking Services Review is making of the role that the Post Office's network could play in providing access to in-person banking services for people requiring face-to-face ",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1928809,
+   "uin": "19412",
+   "heading": "Entry Clearances: Families",
+   "questionText": "To ask the Secretary of State for the Home Department, what consideration is given by Entry Clearance Officers to evidence of family responsibilities, including spouses and dependent children remaining overseas, when assessing whether an applicant intends",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1928806,
+   "uin": "19411",
+   "heading": "Agriculture: Visas",
+   "questionText": "To ask the Secretary of State for the Home Department, What assessment has been made of whether applicants employed in the agriculture sector face particular difficulties in evidencing their financial circumstances for the purposes of obtaining a Standard",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1928802,
+   "uin": "19410",
+   "heading": "Agriculture: Visas",
+   "questionText": "To ask the Secretary of State for the Home Department, what documentary evidence does UK Visas and Immigration normally expect to see from self-employed farmers applying for Standard Visitor Visas, where income is not received on an a regular monthly basi",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1928610,
+   "uin": "19403",
+   "heading": "Wearable Technology: Privacy",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, whether he has considered the potential merits of introducing requirements for wearable recording devices, including smart glasses, to display a visual indicator when video or audi",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1924479,
+   "uin": "16024",
+   "heading": "Peatlands: Fire Prevention",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the scientific evidence on rewetting peatland and other habitats and resilience to wildfire; and what her Department's strategy is for reduci",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1922318,
+   "uin": "14404",
+   "heading": "Nuclear Power Stations: Scotland",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether his Department plans to support further assessment of Dounreay as a site for future nuclear deployment following the publication of Great British Energy – Nuclear's Technical Advice o",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1922316,
+   "uin": "14403",
+   "heading": "Nuclear Power Stations: Dounreay",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, with reference to Great British Energy – Nuclear's Technical Advice on Potential Future Nuclear Power Plant Siting in Scotland report, what assessment he has made of the potential impact of n",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1922315,
+   "uin": "14402",
+   "heading": "Nuclear Power Stations: Dounreay",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, with reference to Great British Energy – Nuclear's Technical Advice on Potential Future Nuclear Power Plant Siting in Scotland report, what discussions he has had with the Scottish Government",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1917183,
+   "uin": "10696",
+   "heading": "Public Service Broadcasting",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, if she will review the public service broadcasting framework to increase protections for local and regional news provision.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1917182,
+   "uin": "10695",
+   "heading": "Local Broadcasting",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what discussions she has had with Ofcom on ensuring that changes to regional broadcasting licences do not lead to a disproportionate concentration of news production in central urban areas.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1917163,
+   "uin": "10694",
+   "heading": "Public Service Broadcasting",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what plans her Department has to ensure that distinct local voices continue to be represented in public service broadcasting.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1917162,
+   "uin": "10693",
+   "heading": "Local Broadcasting: Scotland",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, whether she has made an assessment of the potential impact on local democratic engagement and accountability of reductions in dedicated regional news services in the north of Scotland.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1917157,
+   "uin": "10692",
+   "heading": "Local Broadcasting: Scotland",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps she is taking to ensure that viewers in areas such as the Highlands and Islands are not impacted by the centralisation of broadcast news production.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1917156,
+   "uin": "10691",
+   "heading": "Local Broadcasting: Scotland",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what assessment her Department has made of the impact of Ofcom's approval of changes to STV's regional news programming on access to locally relevant news for rural and remote communities.",
+   "dateTabled": "2026-06-17T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1909446,
+   "uin": "4401",
+   "heading": "Nuclear Power: Dounreay",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, in reference to Great British Energy – Nuclear’s large-scale nuclear siting study which includes Scottish sites, what nuclear technologies have been identified as suitable for deployment at D",
+   "dateTabled": "2026-05-29T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1906653,
+   "uin": "2101",
+   "heading": "Aviation",
+   "questionText": "To ask the Secretary of State for Transport, what steps she is taking to help tackle strategic issues affecting domestic air travel, including (a) airport capacity and regional connectivity, (b) the resilience and availability of aircraft, (c) the regulat",
+   "dateTabled": "2026-05-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1900048,
+   "uin": "127517",
+   "heading": "Community Councils: Insurance",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether their Department intends to explore mechanisms, such as pooled schemes, indemnity funds, or shared-risk arrangements, to ensure that Community Councils can access protect",
+   "dateTabled": "2026-04-15T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1900047,
+   "uin": "127516",
+   "heading": "Community Councils: Insurance",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether their Department has issued guidance to Local Authorities regarding the procurement or negotiation of insurance policies for Community Councils, specifically in relation ",
+   "dateTabled": "2026-04-15T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1900046,
+   "uin": "127515",
+   "heading": "Community Councils: Insurance",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment they have made of the adequacy of insurance provision available to Community Councils and other volunteer-run civic bodies, particularly regarding the availabilit",
+   "dateTabled": "2026-04-15T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1892144,
+   "uin": "121491",
+   "heading": "Ammonia: Standards",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether his Department intends to develop a standard for low carbon ammonia.",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1892142,
+   "uin": "121384",
+   "heading": "Ammonia",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what estimate he has made of the near-term and long-term i) demand for and ii) supply of ammonia in the UK.",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1892145,
+   "uin": "121492",
+   "heading": "Ammonia",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether he has made an assessment of the potential merits of providing revenue support for ammonia-to-power projects (a) under the Hydrogen to Production Business Model and (b) through a besp",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1892146,
+   "uin": "121493",
+   "heading": "Ammonia: Storage",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment he has made of the potential merits of low-carbon ammonia as a flexible energy store, including to provide seasonal energy storage and dispatchable power.",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1892143,
+   "uin": "121385",
+   "heading": "Ammonia",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment he has made of the potential implications of low-carbon ammonia for UK energy security, in the context of rising natural gas prices linked to the US-Israel conflict with Iran.",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1892148,
+   "uin": "121495",
+   "heading": "Ammunition: Ammonia",
+   "questionText": "To ask the Secretary of State for Defence, what assessment he has made of the levels of imported ammonia required for munitions manufacturing.",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1884567,
+   "uin": "115576",
+   "heading": "Infected Blood Inquiry: Medical Records",
+   "questionText": "To ask the Secretary of State for Health and Social Care, with reference to the final report of the Infected Blood Inquiry, published on 20 May 2024, whether any ongoing access to (a) patient notes, (b) tissue samples and (c) post-mortem material is being",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1892141,
+   "uin": "121383",
+   "heading": "Ammonia: Carbon Emissions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her department is taking to ensure the Environment Agency has the necessary direction and resource to develop permitting guidance for novel low-carbon ammonia projects, to s",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1892140,
+   "uin": "121382",
+   "heading": "Ammonia",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment he has made of i) the levels of the ammonia production in the UK ii) the security of supply of imported ammonia and iii) the rising costs of fertilisers as a result of the US-Israel con",
+   "dateTabled": "2026-03-17T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1890644,
+   "uin": "120372",
+   "heading": "Flexible Working",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment his Department has made of the potential impact of flexible and hybrid working arrangements on workforce participation, productivity, and retention, particularly for parents, carers, di",
+   "dateTabled": "2026-03-12T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1884566,
+   "uin": "115575",
+   "heading": "Haemophilia: Research",
+   "questionText": "To ask the Secretary of State for Health and Social Care, with reference to the final report of the Infected Blood Inquiry, published on 20 May 2024, what information his Department holds on whether the use of haemophilia patients and their families for r",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1882131,
+   "uin": "113569",
+   "heading": "Motor Vehicles: Registration",
+   "questionText": "To ask the Secretary of State for Transport, whether her Department has made an assessment of trends in the level of vehicle registrations sold at DVLA auctions being immediately resold for profit; what safeguards are in place to prevent speculative purch",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1879650,
+   "uin": "111786",
+   "heading": "Development Aid: Tropical Diseases",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps her Department is taking to maintain global leadership on neglected tropical diseases, including fulfilling commitments under the Kigali Declaration and supporting",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1879649,
+   "uin": "111785",
+   "heading": "Development Aid: Tropical Diseases",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the potential impact of reductions in Official Development Assistance on global efforts to eliminate neglected tropical diseases; and what ste",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1879648,
+   "uin": "111784",
+   "heading": "Africa: Tropical Diseases",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps her Department is taking to continue funding for the elimination of lymphatic filariasis in Africa; how she plans to uphold commitments under the Kigali Declaratio",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1875478,
+   "uin": "108736",
+   "heading": "Public Expenditure: Scotland",
+   "questionText": "To ask the Secretary of State for Scotland, how much the Scottish Government received in Barnett consequential funding from English funding to support stop smoking services in 2025-26.",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Scotland Office"
+  },
+  {
+   "id": 1868556,
+   "uin": "103369",
+   "heading": "Roads: Caravans and Motorhomes",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the potential impact of the discrepancy between traffic regulations that encourage drivers to use lay-bys for rest breaks to improve road safety and caravan site licensing regula",
+   "dateTabled": "2026-01-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1868557,
+   "uin": "103370",
+   "heading": "Roads: Caravans and Motorhomes",
+   "questionText": "To ask the Secretary of State for Transport, whether her Department plans to consult with local authorities, road safety bodies and the caravan and motorhome industry to ensure that any guidance or regulatory changes balance road safety with compliance an",
+   "dateTabled": "2026-01-06T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1969192,
+   "uin": "50359",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment her Department has made of the potential impact of divergence between the UK and the European Union in the regulation of 2 GHz mobile satellite services (MSS) spectrum on",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1969191,
+   "uin": "50358",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her Department is taking to achieve regulatory alignment between the UK and the EU on 2 GHz mobile satellite services (MSS) spectrum.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  }
+ ],
+ "historyComplete": true
+}
