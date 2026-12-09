@@ -1,0 +1,1028 @@
+{
+ "id": 4040,
+ "fetchedOn": "2026-12-09",
+ "core": {
+  "id": 4040,
+  "nameListAs": "Evans, Chris",
+  "nameDisplayAs": "Chris Evans",
+  "nameFullTitle": "Chris Evans MP",
+  "nameAddressAs": "Chris Evans",
+  "latestParty": {
+   "id": 15,
+   "name": "Labour (Co-op)",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Caerphilly",
+   "membershipFromId": 4503,
+   "house": 1,
+   "membershipStartDate": "2010-05-06T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4040/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Caerphilly",
+    "id": 4503,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Islwyn",
+    "id": 3551,
+    "startDate": "2010-05-06T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 4 times",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [
+   {
+    "house": 1,
+    "name": "Cheltenham",
+    "id": 643,
+    "startDate": "2005-05-05T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2010-05-06T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Chris Evans",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Shadow Minister (Tech and Digital Economy)",
+    "id": 1661,
+    "startDate": "2023-11-28T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Department for Science, Innovation and Technology",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Work and Pensions)",
+    "id": 974,
+    "startDate": "2023-09-05T00:00:00",
+    "endDate": "2023-11-28T00:00:00",
+    "additionalInfo": "Department for Work and Pensions",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-work-pensions"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Defence)",
+    "id": 959,
+    "startDate": "2021-05-14T00:00:00",
+    "endDate": "2023-09-05T00:00:00",
+    "additionalInfo": "Ministry of Defence",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/ministry-of-defence"
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2010-05-06T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Justice Committee",
+    "id": 102,
+    "startDate": "2010-07-12T00:00:00",
+    "endDate": "2012-12-10T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Draft Defamation Bill (Joint Committee)",
+    "id": 215,
+    "startDate": "2011-03-24T00:00:00",
+    "endDate": "2011-10-12T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Environmental Audit Committee",
+    "id": 62,
+    "startDate": "2012-12-10T00:00:00",
+    "endDate": "2014-03-18T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Public Accounts Committee",
+    "id": 127,
+    "startDate": "2017-09-11T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Public Accounts Committee",
+    "id": 127,
+    "startDate": "2015-10-26T00:00:00",
+    "endDate": "2017-05-03T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Petitions Committee",
+    "id": 326,
+    "startDate": "2020-03-02T00:00:00",
+    "endDate": "2021-07-13T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Public Administration and Constitutional Affairs Committee",
+    "id": 327,
+    "startDate": "2020-03-02T00:00:00",
+    "endDate": "2020-09-21T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Speaker's Advisory Committee on Works of Art",
+    "id": 301,
+    "startDate": "2020-05-20T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Welsh Grand Committee",
+    "id": 575,
+    "startDate": "2022-01-18T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Procurement Bill [HL]",
+    "id": 643,
+    "startDate": "2023-01-25T00:00:00",
+    "endDate": "2023-02-21T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Dogs (Protection of Livestock) (Amendment) Bill",
+    "id": 719,
+    "startDate": "2024-04-17T00:00:00",
+    "endDate": "2024-04-24T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Welsh Affairs Committee",
+    "id": 162,
+    "startDate": "2024-10-28T00:00:00",
+    "endDate": "2025-01-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 12,
+   "name": "1. Employment and earnings",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 3715,
+     "interest": "Role, work or services: Writing a book\r\nPayer: David Luxton Associates Ltd, 23 Hillcourt Avenue, London N12 8EY\r\nAdditional information: Any payments will be listed below",
+     "createdWhen": "2026-11-27T15:23:24.8409971",
+     "lastAmendedWhen": "2024-04-18T15:21:14.44",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 5320,
+     "interest": "Role, work or services: Royalties for a book\r\nPayer: David Luxton (Literary Agent), First Floor, Jebsen House, 53-61 High Street, Ruislip, Middlesex, England, HA4 7BD\r\nAdditional information: Any payments will be listed below",
+     "createdWhen": "2026-04-01T10:02:14.7813853",
+     "lastAmendedWhen": "2024-05-02T15:43:34.2133333",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": [
+      {
+       "id": 15054,
+       "interest": "Payment: £329.06 Royalties from the book, Don Revie the biogrpahy\r\nReceived on: 2 April 2026. Hours: no hours entered.\r\nUltimate payer: Bloomsbury Publishing PLC (Publisher), 50 Bedford Square, London WC1B 3DP\r\n(Registered 20 April 2026)",
+       "createdWhen": "2026-04-29T09:39:53.27",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "3. Gifts, benefits and hospitality from UK sources",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 15158,
+     "interest": "Name of donor: The Football Association\r\nAddress of donor: Wembley Stadium, Wembley, London HA9 0WS\r\nAmount of donation or nature and value if donation in kind: Two tickets and hospitality for the FA Cup semi-final Chelsea v Leeds United, value £500\r\nDate received: 26 April 2026\r\nDate accepted: 26 April 2026\r\nDonor status: company, registration 00077797\r\n(Registered 1 May 2026)",
+     "createdWhen": "2026-05-19T09:45:02.0966667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 2,
+   "interests": [
+    {
+     "id": 1904,
+     "interest": "Administrative Steward and Director (unpaid) of the British Boxing Board of Control. From time to time I attend contests where I undertake my voluntary duties as Steward.\r\nDate interest arose: 11 April 2018\r\nDate interest ended: 12 November 2025\r\n(Registered 24 April 2018; updated 10 October 2018 and 7 December 2025)",
+     "createdWhen": "2025-12-16T10:57:41.7166667",
+     "lastAmendedWhen": "2024-04-18T15:15:56.6866667",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Chris Evans is the Labour (Co-op) MP for <a href='/constituency/4503/overview'>Caerphilly</a>, and has been an MP continually since 6 May 2010.",
+ "history": [
+  {
+   "id": 1958656,
+   "uin": "42135",
+   "heading": "Barnett Formula",
+   "questionText": "To ask the Chancellor of the Exchequer, what Barnett consequentials have arisen from additional spend in England on a) smoking cessation, b) the smokefree generation policy and c) youth vaping measures since 2024/25.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1958655,
+   "uin": "42134",
+   "heading": "Tobacco and Vapes Act 2026",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps she is taking to ensure the effective implementation of the Tobacco and Vapes Act across the four nations of the UK; and what funding and resources have been allocated to support each na",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1958652,
+   "uin": "42131",
+   "heading": "Social Security Benefits: Disability",
+   "questionText": "To ask the Secretary of State for Work and Pensions, if his Department will review the eligibility criteria for disability- and health-related benefits.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1958651,
+   "uin": "42130",
+   "heading": "Social Security Benefits: Disability",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what steps his Department is taking to ensure that claimants of disability- and health-related benefits engage in physical activity.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1958650,
+   "uin": "42129",
+   "heading": "Social Security Benefits: Disability",
+   "questionText": "To ask the Secretary of State for Work and Pensions, whether his Department has assessed the potential impact of claiming disability- and health-related benefits on levels of physical activity.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1958669,
+   "uin": "42148",
+   "heading": "Co-ownership: Regulation",
+   "questionText": "To ask the Chancellor of the Exchequer, whether he has made a recent assessment of the adequacy of regulation regarding fractional property ownership products.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1958668,
+   "uin": "42147",
+   "heading": "Bingo: Licensing",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, whether her Department plans to review the eligibility criteria for bingo licences.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1958653,
+   "uin": "42132",
+   "heading": "Gambling: Rehabilitation",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what mechanisms are in place to hold NHS England and the Office for Health Improvement and Disparities accountable for the commissioning, oversight and delivery of gambling harm preventi",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1958658,
+   "uin": "42137",
+   "heading": "Mental Health Services: Suicide",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what role suicide prevention will have in the mental health strategy.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1958657,
+   "uin": "42136",
+   "heading": "Suicide",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what plans her Department has to help reduce suicide rates.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1958654,
+   "uin": "42133",
+   "heading": "Alcoholic Drinks: Advertising",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the potential impact of proposals to ban point-of-sale displays and advertising of nicotine products on levels of alcohol marketing and point-of-sale disp",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1950874,
+   "uin": "36271",
+   "heading": "Fair Work Agency",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, whether he has any plans to extend the remit of the Fair Work Agency.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1950869,
+   "uin": "36266",
+   "heading": "Low Incomes: Wales",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what recent steps his Department has taken to support workers on low incomes in Wales.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1950871,
+   "uin": "36268",
+   "heading": "Employment: Mental Health",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what steps he is taking to support workers’ mental health in Wales.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1950877,
+   "uin": "36274",
+   "heading": "Gambling: Taxation",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, when her Department plans to publish its first annual report on statutory gambling levy finances and progress against levy objectives.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1950876,
+   "uin": "36273",
+   "heading": "Gambling: Addictions",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what arrangements are in place for voluntary sector providers and people with lived experience of gambling harm to inform the work of the Gambling Levy Programme Board and Gambling Levy ",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1950878,
+   "uin": "36275",
+   "heading": "Gambling: Addictions",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what estimate her Department has made of the number of people whose referrals to gambling harm treatment services have been disrupted by changes to commissioning arrangements since 1 April 2026.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1950875,
+   "uin": "36272",
+   "heading": "Gambling: Addictions",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department is taking with devolved Governments to ensure that changes to gambling harm commissioning arrangements do not create gaps in referral pathways between England, Scotland an",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1950870,
+   "uin": "36267",
+   "heading": "Living Wage: Wales",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what steps he is taking to ensure work provides a sufficient, secure and reliable income for workers in Wales.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1950872,
+   "uin": "36269",
+   "heading": "Job Creation: Wales",
+   "questionText": "To ask the Secretary of State for Wales, what recent discussions he has had on supporting the creation of good-quality jobs in parts of Wales with high rates of economic inactivity.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Wales Office"
+  },
+  {
+   "id": 1950873,
+   "uin": "36270",
+   "heading": "Cost of Living: Wales",
+   "questionText": "To ask the Secretary of State for Wales, what support is being provided to households in Wales to help with essential living costs.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Wales Office"
+  },
+  {
+   "id": 1939115,
+   "uin": "27910",
+   "heading": "Equitable Life Assurance Society: Compensation",
+   "questionText": "To ask the Chancellor of the Exchequer, what estimate his Department has made of the number of people affected by the Equitable Life scandal who are yet to be traced.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1939114,
+   "uin": "27909",
+   "heading": "Equitable Life Assurance Society: Compensation",
+   "questionText": "To ask the Chancellor of the Exchequer, what steps his Department is taking to distribute the remainder of the funding allocation to those affected by the Equitable Life scandal.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1939113,
+   "uin": "27908",
+   "heading": "King's Guards: Uniforms",
+   "questionText": "To ask the Secretary of State for Defence, whether his Department has put a contract out to tender for potential suppliers of faux-fur King's Guard caps.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1939112,
+   "uin": "27907",
+   "heading": "King's Guards: Uniforms",
+   "questionText": "To ask the Secretary of State for Defence, what steps his Department is taking to introduce faux-fur King's Guard caps.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1939111,
+   "uin": "27906",
+   "heading": "King's Guards: Uniforms",
+   "questionText": "To ask the Secretary of State for Defence, which industry experts have been consulted and which materials have been tested in considering replacing the bearskin King's Guard caps with a faux-fur alternative.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1939110,
+   "uin": "27905",
+   "heading": "King's Guards: Uniforms",
+   "questionText": "To ask the Secretary of State for Defence, what criteria he is using to measure the suitability of faux-fur alternatives to bearskin King's Guards caps.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1939118,
+   "uin": "27912",
+   "heading": "Education: Artificial Intelligence and Numeracy",
+   "questionText": "To ask the Secretary of State for Education, what steps she is taking to improve (a) numeracy skills and (b) AI skills.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1939116,
+   "uin": "27911",
+   "heading": "Natural Gas: Engineers",
+   "questionText": "To ask the Secretary of State for Work and Pensions, whether his Department is taking steps to help protect gas engineers from customers who have had a past of being abusive to engineers.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1925370,
+   "uin": "16870",
+   "heading": "Administration of Justice: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Justice, what standards have been set to measure the safe and ethical use of AI legal assistants during its trial period.",
+   "dateTabled": "2026-07-08T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1925369,
+   "uin": "16869",
+   "heading": "Ajax Vehicles",
+   "questionText": "To ask the Secretary of State for Defence, what is the estimated cost for the Ajax 2 package of upgrades.",
+   "dateTabled": "2026-07-08T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1925368,
+   "uin": "16868",
+   "heading": "Furs: Wales",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department is taking to help tackle the import of unethical fur products to Wales.",
+   "dateTabled": "2026-07-08T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1911146,
+   "uin": "5898",
+   "heading": "Gambling: Men",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what assessment she has made of the impact of prediction markets on young men.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1911149,
+   "uin": "5901",
+   "heading": "Gambling: Advertising",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what assessment she has made of the potential merits of replicating Australia’s proposed gambling advertising reforms.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1911150,
+   "uin": "5902",
+   "heading": "Coroners: Appeals",
+   "questionText": "To ask the Secretary of State for Justice, whether he has considered the potential merits of introducing a more accessible appeals mechanism for coroners’ rulings.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1911159,
+   "uin": "5904",
+   "heading": "Genomics",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the implications for his policies of the evidence base that underpins the use of tissue stabilisers - as an alternative to fresh frozen tissue - for whole genome sequ",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1911148,
+   "uin": "5900",
+   "heading": "Ajax Vehicles: Procurement",
+   "questionText": "To ask the Secretary of State for Defence, if he will provide a breakdown of the funding allocated to the Ajax programme between December 2025 and April 2026.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1911158,
+   "uin": "5903",
+   "heading": "Conditions of Employment: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Business and Trade, with reference to the report 'Strike while AI is hot' by the Institute for Public Policy Research, whether his Department plans to give employees new rights to shape AI's deployment in the workplace.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1911147,
+   "uin": "5899",
+   "heading": "Supply Chains",
+   "questionText": "To ask the Secretary of State for Business and Trade, what steps his Department is taking to promote supply-chain resilience.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1889947,
+   "uin": "119854",
+   "heading": "Alcoholic Drinks: Misuse",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what discussions he has had with Cabinet colleagues on the effectiveness of licensing regulations to protect people from alcohol-related harms.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1889946,
+   "uin": "119853",
+   "heading": "Alcoholism: Medical Treatments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to help reduce the number of people needing treatment for alcohol use disorders.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1887254,
+   "uin": "117691",
+   "heading": "Gambling: Children",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps he is taking to fund NHS early-intervention services for children exhibiting gambling-related harm.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1889942,
+   "uin": "119849",
+   "heading": "Alcoholic Drinks: Advertising",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps he is taking to ensure that (a) alcohol advertising and (b) websites selling alcoholic products provide reference to addiction support platforms.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1889950,
+   "uin": "119857",
+   "heading": "Alcoholism and Drugs: Rehabilitation",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to allow CQC-registered drug and alcohol treatment providers, including charities, to use the NHS Electronic Prescription Service in place of paper instalment pr",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1889949,
+   "uin": "119856",
+   "heading": "Alcoholism and Drugs: Rehabilitation",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to help support the routine use of digital consultations in community drug and alcohol treatment services.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1889948,
+   "uin": "119855",
+   "heading": "Alcoholic Drinks: Advertising",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what discussions her Department has had on the need for an independent regulator of alcohol advertising.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1889943,
+   "uin": "119850",
+   "heading": "Alcoholic Drinks: Advertising",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps she is taking to limit the exposure of (a) children and (b) young people to alcohol advertising on popular (i) social media apps and (ii) streaming platforms.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1889941,
+   "uin": "119848",
+   "heading": "Alcoholic Drinks: Advertising",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps her Department is taking to ensure that (a) alcohol advertising and (b) alcoholic products are not directed at (i) children and (ii) young people.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1889940,
+   "uin": "119847",
+   "heading": "Alcoholic Drinks: Advertising",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what recent progress she has made on reducing exposure to alcohol advertising by (a) children and (b) young people.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1887261,
+   "uin": "117698",
+   "heading": "Suicide",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what recent assessment his Department has made of the potential impact of wealth inequality on levels of suicide.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1889944,
+   "uin": "119851",
+   "heading": "Business: Operating Costs",
+   "questionText": "To ask the Secretary of State for Business and Trade, what steps his Department can take to communicate with businesses about rising operating costs in a clearer and more timely manner.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1889945,
+   "uin": "119852",
+   "heading": "Small Businesses: Government Assistance",
+   "questionText": "To ask the Secretary of State for Business and Trade, what steps his Department is taking to support small and medium-sized businesses.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1887266,
+   "uin": "117703",
+   "heading": "Human Tissue: Refrigeration",
+   "questionText": "To ask the Secretary of State for Health and Social Care, pursuant to the answer of 21 November to question 90178, what assessment his Department has made of the potential merits of introducing a standardised approach to tissue freezing.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1887265,
+   "uin": "117702",
+   "heading": "Human Tissue",
+   "questionText": "To ask the Secretary of State for Health and Social Care, pursuant to the answer of 21 November 2025 to question 90178, what steps his Department is taking to develop standard operating procedures for the handling and freezing of fresh tissue samples.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1887264,
+   "uin": "117701",
+   "heading": "Tumours: Human Tissue",
+   "questionText": "To ask the Secretary of State for Health and Social Care, pursuant to the answer of 21 November 2025 to question 90178, if his Department will make an assessment of the adequacy of the capacity of NHS pathology services for fresh-freezing brain cancer and",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1887255,
+   "uin": "117692",
+   "heading": "Gambling: Mental Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, how much funding has been allocated from the statutory gambling levy to (a) NHS specialist gambling treatment clinics, (b) third-sector treatment providers, (c) local authorities and (d) other orga",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1887263,
+   "uin": "117700",
+   "heading": "Gambling: Regulation",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether he plans to develop a national fixed framework for the treatment of gambling-related harm.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1887257,
+   "uin": "117694",
+   "heading": "Gambling: Addictions",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what definitions his Department uses for the purposes of determining which activities constitute (a) prevention and (b) treatment in relation to gambling-related harms when allocating funding from ",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1887256,
+   "uin": "117693",
+   "heading": "Gambling: Clinics",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what process NHS specialist gambling treatment clinics are required to follow in order to access funding from the statutory gambling levy; and if he will set out the criteria and decision-making fr",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1887270,
+   "uin": "117707",
+   "heading": "Railways: South Wales",
+   "questionText": "To ask the Secretary of State for Transport, whether she is planning to improve rail links between South Wales and a) Gatwick and b) Heathrow.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1887269,
+   "uin": "117706",
+   "heading": "Social Rented Housing: Young People",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether his Department plans to prioritise the development of housing suitable for single young people within wider social housing programmes.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1887268,
+   "uin": "117705",
+   "heading": "Social Rented Housing: Young People",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what steps his Department is taking to increase the supply of one-bedroom social rented homes for young people facing homelessness.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1887259,
+   "uin": "117696",
+   "heading": "Railways: South Wales",
+   "questionText": "To ask the Secretary of State for Transport, what recent discussions her Department has had with relevant stakeholders on the potential for a direct rail link between South Wales and Heathrow Airport.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1887253,
+   "uin": "117690",
+   "heading": "Gambling: Video Games",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, whether her Department plans to bring loot boxes under gambling regulation.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1887271,
+   "uin": "117708",
+   "heading": "Gambling: Regulation",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what assessment she has made of the potential implications for her policies of Chapter One's report entitled Ten Point Plan for Gambling Harm Prevention.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1887262,
+   "uin": "117699",
+   "heading": "Gambling: Addictions and Advertising",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps she is taking to raise awareness of gambling-related harms and mitigate the impact of gambling advertisements.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1887272,
+   "uin": "117709",
+   "heading": "Gambling: Taxation",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps her Department is taking to ensure that the statutory gambling levy takes a public health approach.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1887267,
+   "uin": "117704",
+   "heading": "Samaritans: Suicide",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what assessment she has made of the potential implications for her policies of the Samaritan's media guidelines for reporting suicide; and if her Department will take steps to promote those guide",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1887260,
+   "uin": "117697",
+   "heading": "Alcoholic Drinks: Licensing",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps she will take to support a) local newspapers and b) digitally excluded adults in the context of the proposed removal of the legal requirement for alcohol licensing notices.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1887258,
+   "uin": "117695",
+   "heading": "Public Transport: Staff",
+   "questionText": "To ask the Secretary of State for Transport, what steps her Department is taking to mitigate risks posed to public transport workers who are lone working.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1969476,
+   "uin": "50594",
+   "heading": "",
+   "questionText": "To ask the Chancellor of the Exchequer, whether he has has estimated the cost to firms of providing basic bank accounts.",
+   "dateTabled": "2026-12-08T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1969575,
+   "uin": "50593",
+   "heading": "",
+   "questionText": "To ask the Chancellor of the Exchequer, whether his Department has made an assessment of the potential merits of enabling credit unions to convert into building societies.",
+   "dateTabled": "2026-12-08T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1969566,
+   "uin": "50584",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, when she plans to confirm the funding and commissioning arrangements for gambling harm prevention programmes beyond March 2028; and what steps she is taking to ensure continuity of servi",
+   "dateTabled": "2026-12-08T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1969565,
+   "uin": "50583",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment her Department has made of the effectiveness of the Office for Health Improvement and Disparities; and what criteria she uses to evaluate its performance.",
+   "dateTabled": "2026-12-08T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1969561,
+   "uin": "50579",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Defence, what assessment his Department has made of the implications for his Department's policies of the report from the National Audit Office entitled Affordability of the Defence Investment Plan.",
+   "dateTabled": "2026-12-08T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1969545,
+   "uin": "50563",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her Department is taking to tackle online casinos that misappropriate the identities of prominent academics.",
+   "dateTabled": "2026-12-08T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1903477,
+   "uin": "130060",
+   "heading": "Alcoholic Drinks: Misuse",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether his Department is taking steps to reduce the availability of cheap alcohol.",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1903476,
+   "uin": "130059",
+   "heading": "Alcoholic Drinks: Misuse",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to help increase access to alcohol treatment services for people not currently engaged with support.",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1903475,
+   "uin": "130058",
+   "heading": "Driving under Influence",
+   "questionText": "To ask the Secretary of State for Transport, if she will consider the potential merits of reducing the drink driving limit to 9µg of alcohol per 100ml of breath.",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1903474,
+   "uin": "130057",
+   "heading": "Sovereign AI Fund: Wales",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what steps her department is taking to ensure that Welsh companies benefit from the sovereign AI fund.",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1903470,
+   "uin": "130056",
+   "heading": "Civil Proceedings: Email",
+   "questionText": "To ask the Secretary of State for Justice, when the Civil Procedure Rule Committee plans to publish their response to the Electronic Service Consultation.",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1903469,
+   "uin": "130049",
+   "heading": "Homelessness: Wales",
+   "questionText": "To ask the Secretary of State for the Home Department, what discussions her department has had with the Welsh Government on their new homelessness 'ask, act and co-operate' duties on public services in Wales, particularly regarding including further bodie",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1903468,
+   "uin": "130048",
+   "heading": "Local Housing Allowance: Wales",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what assessment his department has made of the impact of the decision not to uprate Local Housing Allowance on the affordability of the private rented sector for people in receipt of benefits in Wales.",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1903467,
+   "uin": "130047",
+   "heading": "Prisoners' Release: Homelessness",
+   "questionText": "To ask the Secretary of State for Justice, what steps his department is taking to a) fulfil its target to halve homelessness on release from prison, as set out in the National Plan to End Homelessness and b) how this work can improve support for prison le",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1903466,
+   "uin": "130046",
+   "heading": "Prisoners' Release: Homelessness",
+   "questionText": "To ask the Secretary of State for Justice, what assessment he has made of the potential merits of a) Critical Time Intervention b) Built for Zero programmes in reducing homelessness on release from prisons.",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1903458,
+   "uin": "130045",
+   "heading": "Sports: Clubs",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, (a) what assessment has her department made of the mental health awareness training offered by UK Coaching and Mind to sports clubs across Wales, and (b) whether she plans to support a similar in",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1903457,
+   "uin": "130044",
+   "heading": "16-19 Bursary Fund",
+   "questionText": "To ask the Secretary of State for Education, following the extension of the Education Maintenance Allowance programme in Wales, does her department plan to widen eligibility for the 16 to 19 Bursary Fund in England.",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1903456,
+   "uin": "130043",
+   "heading": "Artificial Intelligence: Copyright",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, when her Department will set out a timeline for developing a new policy position on the use of copyrighted works to train AI models.",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1903455,
+   "uin": "130042",
+   "heading": "Artificial Intelligence: Copyright",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, how her Department is working with stakeholders to develop a new policy position on the use of copyrighted works to train AI models.",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  }
+ ],
+ "historyComplete": true
+}

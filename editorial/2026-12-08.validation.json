@@ -1,0 +1,260 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 896,
+ "fixes": [
+  {
+   "where": "headline",
+   "was": "Ministers move to bring AI chatbots under the Online Safety Act",
+   "now": "Ministers consulted on extending online safety duties to AI chatbots as parliamentarians scrutinised social media age restrictions and children's safety in gaming.",
+   "reason": "Leads with the dominant theme and avoids treating an unanswered question about deployment as confirmation of hosting arrangements."
+  },
+  {
+   "where": "summary",
+   "was": "a national cloud infrastructure programme will look at government cloud demand on a consolidated basis",
+   "now": "the national cloud infrastructure programme is bringing people together to consider government cloud demand on a consolidated basis",
+   "reason": "The minister described action already taken, not merely a future programme."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "published on 8 December. He highlights its warning",
+   "now": "His question describes the report as published on 8 December and cites a risk",
+   "reason": "The evidence supplies the parliamentary question, not the report itself; the publication date and description of its contents are attributed accordingly."
+  },
+  {
+   "where": "very_important[1].body",
+   "was": "the tools' data protection impact assessments (April and August 2025)",
+   "now": "the data protection impact assessments completed on 11 August 2025 for Asylum Case Summarisation and 2 April 2025 for Asylum Policy Search",
+   "reason": "Makes the dates and their association with each tool unambiguous."
+  },
+  {
+   "where": "very_important[3].title",
+   "was": "Social media age of access raised to 16",
+   "now": "Under-16 social media restrictions set out",
+   "reason": "The evidence describes regulations and future implementation, not a restriction already in force."
+  },
+  {
+   "where": "very_important[3].who",
+   "was": "Lisa Nandy (Lab), Secretary of State for Culture, Media and Sport",
+   "now": "Lisa Nandy (Lab), Secretary of State for Digital, Culture, Media and Sport",
+   "reason": "Uses the departmental title given in the evidence."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "a comprehensive ban on social media for under-16s",
+   "now": "regulations intended to restrict under-16s' access to social media",
+   "reason": "Avoids implying a universal ban on all access despite the exclusions and access-without-an-account issue raised in the debate."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "switching off algorithmic feeds by default",
+   "now": "a default feed switch-off",
+   "reason": "Uses the wording supported by the available contribution rather than implying all algorithmic feeds are disabled."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "A second set of regulations covering stranger contact and livestreaming is promised by May.",
+   "now": "Nandy said a second set of regulations would be brought forward by May 2027, highlighting stranger contact and livestreaming as areas of greatest harm.",
+   "reason": "Attributes the undertaking, makes the year explicit and does not complete the truncated description of the regulations' scope."
+  },
+  {
+   "where": "very_important[4].body",
+   "was": "Tom Rutland argued games differ from social media and welcomed confirmation that matchmaking will continue.",
+   "now": "Tom Rutland argued that games differ from social media and that safeguards should distinguish risky features from features fundamental to play, such as matchmaking.",
+   "reason": "The contribution ends mid-sentence after 'matchmaking will continue to be'; the corrected account does not supply the missing outcome."
+  },
+  {
+   "where": "very_important[6].title",
+   "was": "Government to pool its cloud demand; post-quantum deadlines restated",
+   "now": "Consolidated cloud demand and post-quantum migration",
+   "reason": "Considering demand collectively does not establish a commitment to pooled purchasing."
+  },
+  {
+   "where": "very_important[6].body",
+   "was": "a national cloud infrastructure programme will look at government cloud demand on a consolidated basis and use government spending power differently",
+   "now": "the national cloud infrastructure programme has brought people together to consider government cloud demand on a consolidated basis and try to use government spending power differently",
+   "reason": "Preserves both the timing and the qualification in the minister's account."
+  },
+  {
+   "where": "very_important[6].body",
+   "was": "the national cyber action plan will be published today",
+   "now": "on 8 December, she said the national cyber action plan would be published the following day, 9 December",
+   "reason": "Distinguishes the date of the minister's statement from the briefing's publication date."
+  },
+  {
+   "where": "very_important[6].link",
+   "was": "https://hansard.parliament.uk/Lords/2026-12-08/debates/39EB5C39-92DD-4065-A642-D86B5E6962B5/x",
+   "now": "https://hansard.parliament.uk/Lords/2026-12-08/debates/39EB5C39-92DD-4065-A642-D86B5E6962B5/x#contribution-71D4B8D5-0EF9-4C01-8139-7F7B1E762772",
+   "reason": "The replacement URL appears verbatim in the evidence and supports the cloud-demand and roadmap claims."
+  },
+  {
+   "where": "debates[0].body",
+   "was": "no further legislation is needed",
+   "now": "she did not believe additional legislative change was necessary to address the amendment's central objectives",
+   "reason": "Limits the minister's assessment to the amendment under discussion."
+  },
+  {
+   "where": "questions[0].where",
+   "was": "Commons written questions to DBT and HM Treasury (50921–50923)",
+   "now": "Commons written questions to the Department for Business, Innovation, Science and Trade and HM Treasury (50921–50923)",
+   "reason": "The evidence names a different department from DBT."
+  },
+  {
+   "where": "questions[1].who",
+   "was": "Sir Oliver Dowden (Con); Alex Sobel (Lab)",
+   "now": "Sir Oliver Dowden (Con); Alex Sobel (Lab/Co-op)",
+   "reason": "The member profile identifies Sobel as Labour (Co-op)."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "data centres account for about 0.2% of non-household water demand",
+   "now": "data centres account for an estimated 0.2% of non-household water demand in England",
+   "reason": "Restores the geographical scope and the estimate qualification."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "strategically important projects must have a Local Benefit Plan under the Data Centre Covenant",
+   "now": "strategically important projects seeking enhanced government support will be required to agree a Local Benefit Plan under the Data Centre Covenant",
+   "reason": "Restores the condition on the requirement and its future tense."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "options for a Fair Work Charter under the draft National Policy Statement for Data Centres are being explored",
+   "now": "asked about a Fair Work Charter under the draft National Policy Statement for Data Centres, the government said it was exploring how to deliver the Covenant's employment commitments and uphold job-creation standards",
+   "reason": "The answer does not specifically confirm that a charter is being developed."
+  },
+  {
+   "where": "questions[4].body",
+   "was": "Other frameworks had similarly late publication.",
+   "now": "Redacted contracts for Outsourced Services and Construction Professional Services 2 were also omitted from the original notices and added between 9 and 16 September 2026.",
+   "reason": "States the evidenced publication sequence without implying an established breach of a publication deadline."
+  },
+  {
+   "where": "questions[6].body",
+   "was": "David Reed asks about Ministry of Defence plans for post-quantum cryptography following an NSA announcement on 2 December 2026.",
+   "now": "In answers to David Reed's questions, including one referring to the NSA announcement of 2 December 2026, Luke Pollard said the Ministry of Defence was assessing its cryptographic dependencies and developing plans in line with NCSC guidance. He declined to disclose specific transition milestones, systems or supplier assessments on national security grounds.",
+   "reason": "Questions 49437–49439 had been answered on 8 December; they were not awaiting a response."
+  },
+  {
+   "where": "questions[8].body",
+   "was": "Sarah Olney asks what consumer protections apply when general-purpose AI tools give financial guidance that falls outside the regulatory perimeter.",
+   "now": "Sarah Olney asks what assessment the Chancellor has made of the adequacy of consumer protections where general-purpose AI tools provide financial guidance outside the regulatory perimeter.",
+   "reason": "The question seeks an assessment of adequacy, not simply a list of applicable protections."
+  },
+  {
+   "where": "questions[10].where",
+   "was": "Commons written questions to the Home Office (47792, 47793; 44585–44587)",
+   "now": "Commons written answers: Home Office (47792, 47793) and Cabinet Office (44585–44587)",
+   "reason": "Wrigley's questions were addressed to the Cabinet Office, not the Home Office."
+  },
+  {
+   "where": "questions[10].body",
+   "was": "Martin Wrigley has raised overdue answers to freedom of information requests about Palantir.",
+   "now": "Martin Wrigley asked when parliamentary Questions 34333, 34335 and 34336 about Palantir and freedom of information would be answered; the Cabinet Office said responses had been issued on 3 December 2026.",
+   "reason": "Distinguishes overdue parliamentary answers from overdue FOI responses and includes the recorded answer."
+  },
+  {
+   "where": "committees[0].who",
+   "was": "Commons select committee (international agreements scrutiny)",
+   "now": "Committee not identified in the publication record",
+   "reason": "The evidence does not identify the committee or its House."
+  },
+  {
+   "where": "committees[3].body",
+   "was": "Committees published two Cabinet Office letters dated 26 November",
+   "now": "Two Cabinet Office letters dated 26 November were published",
+   "reason": "The records do not establish that different committees published the two letters."
+  },
+  {
+   "where": "today[4].time",
+   "was": "After 15:00",
+   "now": "Time not specified",
+   "reason": "The individual event has no time in the evidence; 15:00 is attached to a different oral question."
+  },
+  {
+   "where": "coverage[3]",
+   "was": "Gaps: no source gaps or data warnings were reported. Some Hansard contributions are truncated in the source, so some speeches are summarised from partial text.",
+   "now": "Gaps: no source gaps or data warnings were reported. Some written answers, statements and Hansard contributions are truncated; committee reports and correspondence are represented by publication metadata rather than their full contents.",
+   "reason": "Describes limitations across the evidence, not just Hansard."
+  },
+  {
+   "where": "member_notes.4882",
+   "was": "chairing AI security firm OnSiren",
+   "now": "a non-executive chairmanship at OnSiren Limited, which uses artificial intelligence in the private security industry",
+   "reason": "The profile describes AI for private security, not a business securing AI systems."
+  },
+  {
+   "where": "member_notes.4882, member_notes.5102, member_notes.1796, member_notes.56, member_notes.631",
+   "was": "this year",
+   "now": "in the past year",
+   "reason": "The profile statistics cover the past year, not the calendar year."
+  },
+  {
+   "where": "member_notes.5351",
+   "was": "many of his questions concern data protection",
+   "now": "16 of his 421 written questions in the past year touched data protection and privacy",
+   "reason": "Replaces an imprecise characterisation with the supplied figures."
+  }
+ ],
+ "removed": [
+  {
+   "where": "title",
+   "reason": "Replaced emotive framing and a secondary theme with a six-word title naming the dominant online-safety story."
+  },
+  {
+   "where": "very_important[*].why",
+   "reason": "Removed commercial framing, advocacy and predictions about future policy or market effects; replaced them with evidence-based descriptions of the scrutiny."
+  },
+  {
+   "where": "debates[*].why",
+   "reason": "Removed unsupported predictions about contracting and service delivery; retained the evidenced subjects of debate."
+  },
+  {
+   "where": "questions[*].why",
+   "reason": "Removed speculative political, commercial and regulatory consequences, including partisan characterisation of scrutiny as an attack."
+  },
+  {
+   "where": "committees[*].why",
+   "reason": "Removed claims about effects or obligations not established by publication metadata."
+  },
+  {
+   "where": "other[0].why",
+   "reason": "Removed a speculative commercial opportunity; retained the statement's stated modernisation and security purposes."
+  },
+  {
+   "where": "today[0].why, today[2].why, today[3].why, today[5].why",
+   "reason": "Removed predictions about debate content, policy influence and commercial relevance not supported by the calendar."
+  },
+  {
+   "where": "today[1].why",
+   "reason": "The evidence does not establish that this committee received both cited letters or that either will be discussed at its private meeting."
+  },
+  {
+   "where": "today[4].why",
+   "reason": "The calendar does not establish the terms of any government data-sharing arrangement; it supplies only the listed subject of the question."
+  },
+  {
+   "where": "questions[7].body",
+   "reason": "Removed an unsupported sequence between the member's oral and written questions; both are dated 8 December."
+  },
+  {
+   "where": "committees[3].who, other[0].who",
+   "reason": "Removed party labels not established for these ministers in the supplied evidence; their names and ministerial roles are retained."
+  },
+  {
+   "where": "member_notes",
+   "reason": "Removed inferred personal motivations, causal explanations and strategic intentions not established by the individual profiles; retained public roles, registered professional interests, declared policy interests and question statistics."
+  },
+  {
+   "where": "member_notes.5102",
+   "reason": "Removed an implied overlap between two topic categories that their separate profile totals do not establish."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 61,
+  "issues": []
+ }
+}

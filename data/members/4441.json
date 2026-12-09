@@ -1,6 +1,6 @@
 {
  "id": 4441,
- "fetchedOn": "2026-11-24",
+ "fetchedOn": "2026-12-09",
  "core": {
   "id": 4441,
   "nameListAs": "Dowden, Sir Oliver",
@@ -446,6 +446,15 @@
        "deletedWhen": null,
        "isCorrection": false,
        "childInterests": []
+      },
+      {
+       "id": 17599,
+       "interest": "Payment: £12,500 \r\nReceived on: 6 November 2026. Hours: 20 hrs two and a half days.\r\n(Registered 25 November 2026)",
+       "createdWhen": "2026-12-08T10:16:00.09",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
       }
      ]
     }
@@ -508,15 +517,6 @@
    "name": "4. Visits outside the UK",
    "sortOrder": 2,
    "interests": [
-    {
-     "id": 13815,
-     "interest": "Name of donor: Embassy of the United Arab Emirates\r\nAddress of donor: 1-2 Grosvenor Crescent, London SW1X 7EE\r\nEstimate of the probable value (or amount of any donation): Flights (£3,750) and accommodation (£3,500), value £7,250\r\nDestination of visit: United Arab Emirates (Abu Dhabi)\r\nDates of visit: 28 October 2025 to 31 October 2025\r\nPurpose of visit: Attending the UAE-UK Business Council Plenary Conference\r\n(Registered 18 November 2025)",
-     "createdWhen": "2025-12-02T09:18:14.72",
-     "lastAmendedWhen": null,
-     "deletedWhen": null,
-     "isCorrection": false,
-     "childInterests": []
-    },
     {
      "id": 14231,
      "interest": "Name of donor: BRIDGE\r\nAddress of donor: Office 2902, Unit D30, Floor 29, Sky Tower, Shams Abu Dhabi, Al Reem Island, Abu Dhabi, United Arab Emirates\r\nEstimate of the probable value (or amount of any donation): Return flights (approx £6,100), Accommodation (approx £10,200), Transfers and local transport (approx £200), Hospitality and access to the Formula 1 Grand Prix (approx £4,100), Gift box (£250), value £20,850\r\nDestination of visit: United Arab Emirates (Abu Dhabi)\r\nDates of visit: 6 December 2025 to 11 December 2025\r\nPurpose of visit: Speaker at BRIDGE Summit 2025\r\n(Registered 29 December 2025)",
@@ -584,6 +584,22 @@
  "focus": [],
  "synopsis": "The Rt Hon Sir Oliver Dowden is the Conservative MP for <a href='/constituency/4099/overview'>Hertsmere</a>, and has been an MP continually since 7 May 2015.",
  "history": [
+  {
+   "id": 1960410,
+   "uin": "43540",
+   "heading": "Science and Technology Facilities Council: Information Sharing",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what mechanisms exist for the sharing of findings from international expert advisory panels between UK Research and Innovation, the Science and Technology Facilities Council, and h",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1960409,
+   "uin": "43539",
+   "heading": "Science and Technology Facilities Council: Finance",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, if he will publish the Science and Technology Facilities Council Science Board community report concerning 2026–2030 prioritisation outcomes.",
+   "dateTabled": "2026-11-16T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
   {
    "id": 1946751,
    "uin": "32863",
@@ -2345,20 +2361,28 @@
    "answeringBodyName": "Department for Environment, Food and Rural Affairs"
   },
   {
-   "id": 1960410,
-   "uin": "43540",
-   "heading": "Science and Technology Facilities Council: Information Sharing",
-   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what mechanisms exist for the sharing of findings from international expert advisory panels between UK Research and Innovation, the Science and Technology Facilities Council, and h",
-   "dateTabled": "2026-11-16T00:00:00",
-   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+   "id": 1969470,
+   "uin": "50688",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what the effect would be, under the low-carbon dispatchable Contract for Difference with Drax Power Station as signed, on (a) difference payments and (b) the annual generation collar, of that",
+   "dateTabled": "2026-12-08T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
   },
   {
-   "id": 1960409,
-   "uin": "43539",
-   "heading": "Science and Technology Facilities Council: Finance",
-   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, if he will publish the Science and Technology Facilities Council Science Board community report concerning 2026–2030 prioritisation outcomes.",
-   "dateTabled": "2026-11-16T00:00:00",
-   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+   "id": 1969469,
+   "uin": "50687",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether a data centre supplied with electricity by private wire from Drax Power Station would need to meet the test in the Data Centre Covenant that private data centres pay the share of the ",
+   "dateTabled": "2026-12-08T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1969468,
+   "uin": "50686",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether, during a period for which the National Energy System Operator has issued an electricity margin notice, all the electricity from Drax Power Station's biomass units would be available ",
+   "dateTabled": "2026-12-08T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
   }
  ],
  "historyComplete": true

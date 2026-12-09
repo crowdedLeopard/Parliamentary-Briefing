@@ -1,0 +1,131 @@
+{
+ "id": 4963,
+ "fetchedOn": "2026-12-09",
+ "core": {
+  "id": 4963,
+  "nameListAs": "Sahota, L.",
+  "nameDisplayAs": "Lord Sahota",
+  "nameFullTitle": "The Lord Sahota",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Life peer",
+   "membershipFromId": 4,
+   "house": 2,
+   "membershipStartDate": "2022-11-02T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2022-11-02T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4963/Thumbnail"
+ },
+ "bio": {
+  "representations": [],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 2,
+    "name": "Lords",
+    "id": 2,
+    "startDate": "2022-11-02T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Lord Sahota",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 2,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2022-11-02T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 2,
+    "name": "Horticultural Sector Committee",
+    "id": 648,
+    "startDate": "2023-01-31T00:00:00",
+    "endDate": "2023-10-26T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Statutory Instruments (Joint Committee)",
+    "id": 148,
+    "startDate": "2024-09-05T00:00:00",
+    "endDate": "2026-01-27T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Statutory Instruments (Joint Committee)",
+    "id": 148,
+    "startDate": "2023-01-31T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 1002,
+   "name": "Category 2: Shareholdings etc. (a)",
+   "sortOrder": 1042,
+   "interests": [
+    {
+     "id": 41661,
+     "interest": "Kuldip Sahota Production Ltd (film production)",
+     "createdWhen": "2023-02-08T15:01:30",
+     "lastAmendedWhen": "2025-07-10T10:40:57.597",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Lord Sahota's full title is The Lord Sahota. His name is Kuldip Singh Sahota, and he is a current member of the House of Lords.",
+ "history": [
+  {
+   "id": 1962669,
+   "uin": "HL5708",
+   "heading": "Heart Diseases: Asians",
+   "questionText": "To ask His Majesty's Government what plans they have, if any, to raise awareness of Brugada syndrome among South Asian communities.",
+   "dateTabled": "2026-11-23T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  }
+ ],
+ "historyComplete": true
+}

@@ -1,6 +1,6 @@
 {
  "id": 152,
- "fetchedOn": "2026-12-02",
+ "fetchedOn": "2026-12-09",
  "core": {
   "id": 152,
   "nameListAs": "Duncan Smith, Sir Iain",
@@ -216,6 +216,34 @@
    "sortOrder": 0,
    "interests": [
     {
+     "id": 3671,
+     "interest": "Role, work or services: Writing articles for News UK and Ireland\r\nPayer: News UK and Ireland, 1 London Bridge Street, London SE1 9GF",
+     "createdWhen": "2024-08-09T11:31:58.7981202",
+     "lastAmendedWhen": "2024-04-18T15:18:10.81",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": [
+      {
+       "id": 14493,
+       "interest": "Payment: £200 Written article for The Times, published 7th January 2026\r\nReceived on: 23 January 2026. Hours: 4 hrs.\r\n(Registered 4 February 2026)",
+       "createdWhen": "2026-02-24T09:58:57.5333333",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 15296,
+       "interest": "Payment: £800 Article published by The Sun on 29 April 2026, in both online and print editions.\r\nReceived on: 26 May 2026. Hours: 8 hrs.\r\n(Registered 26 May 2026)",
+       "createdWhen": "2026-07-13T13:53:39.0355446",
+       "lastAmendedWhen": "2026-06-03T10:07:17.0566667",
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      }
+     ]
+    },
+    {
      "id": 3680,
      "interest": "Role, work or services: Writing articles\r\nPayer: Daily Telegraph and Sunday Telegraph, 111 Buckingham Palace Rd, London SW1W 0DT",
      "createdWhen": "2024-08-09T11:41:55.3471632",
@@ -223,15 +251,6 @@
      "deletedWhen": null,
      "isCorrection": false,
      "childInterests": [
-      {
-       "id": 13837,
-       "interest": "Payment: £750 Three articles written for The Telegraph Newspaper, published on 9, 20 and 22 October.\r\nReceived on: 11 November 2025. Hours: 12 hrs.\r\n(Registered 12 November 2025)",
-       "createdWhen": "2026-01-26T11:57:13.0673397",
-       "lastAmendedWhen": "2025-11-18T10:10:05.49",
-       "deletedWhen": null,
-       "isCorrection": false,
-       "childInterests": []
-      },
       {
        "id": 14113,
        "interest": "Payment: £250 Written article published on 18 November 2025\r\nReceived on: 9 December 2025. Hours: 4 hrs.\r\n(Registered 10 December 2025)",
@@ -312,31 +331,12 @@
        "deletedWhen": null,
        "isCorrection": false,
        "childInterests": []
-      }
-     ]
-    },
-    {
-     "id": 3671,
-     "interest": "Role, work or services: Writing articles for News UK and Ireland\r\nPayer: News UK and Ireland, 1 London Bridge Street, London SE1 9GF",
-     "createdWhen": "2024-08-09T11:31:58.7981202",
-     "lastAmendedWhen": "2024-04-18T15:18:10.81",
-     "deletedWhen": null,
-     "isCorrection": false,
-     "childInterests": [
-      {
-       "id": 14493,
-       "interest": "Payment: £200 Written article for The Times, published 7th January 2026\r\nReceived on: 23 January 2026. Hours: 4 hrs.\r\n(Registered 4 February 2026)",
-       "createdWhen": "2026-02-24T09:58:57.5333333",
-       "lastAmendedWhen": null,
-       "deletedWhen": null,
-       "isCorrection": false,
-       "childInterests": []
       },
       {
-       "id": 15296,
-       "interest": "Payment: £800 Article published by The Sun on 29 April 2026, in both online and print editions.\r\nReceived on: 26 May 2026. Hours: 8 hrs.\r\n(Registered 26 May 2026)",
-       "createdWhen": "2026-07-13T13:53:39.0355446",
-       "lastAmendedWhen": "2026-06-03T10:07:17.0566667",
+       "id": 17679,
+       "interest": "Payment: £250 Article published on 3rd November 2026\r\nReceived on: 24 November 2026. Hours: 4 hrs.\r\n(Registered 29 November 2026)",
+       "createdWhen": "2026-12-08T10:16:00.09",
+       "lastAmendedWhen": null,
        "deletedWhen": null,
        "isCorrection": false,
        "childInterests": []
@@ -497,6 +497,14 @@
  ],
  "synopsis": "The Rt Hon Sir Iain Duncan Smith is the Conservative MP for <a href='/constituency/3982/overview'>Chingford and Woodford Green</a>, and has been an MP continually since 9 April 1992.",
  "history": [
+  {
+   "id": 1966475,
+   "uin": "48583",
+   "heading": "Gambling: Internet",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment her Department has made of the adequacy of the Gambling Commission's powers to take enforcement action against websites that falsely claim to hold a Gambling Commission l",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
   {
    "id": 1962303,
    "uin": "45096",
@@ -1136,14 +1144,6 @@
    "questionText": "To ask the Secretary of State for Transport, if she will review the £10,000 price threshold applied to electric motorcycles for the Plug-in Motorcycle Grant.",
    "dateTabled": "2025-12-09T00:00:00",
    "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1966475,
-   "uin": "48583",
-   "heading": null,
-   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment her Department has made of the adequacy of the Gambling Commission's powers to take enforcement action against websites that falsely claim to hold a Gambling Commission l",
-   "dateTabled": "2026-12-01T00:00:00",
-   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
   }
  ],
  "historyComplete": true
