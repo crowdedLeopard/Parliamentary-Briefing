@@ -1,0 +1,694 @@
+{
+ "id": 4798,
+ "fetchedOn": "2026-12-10",
+ "core": {
+  "id": 4798,
+  "nameListAs": "Bacon, Gareth",
+  "nameDisplayAs": "Gareth Bacon",
+  "nameFullTitle": "Gareth Bacon MP",
+  "nameAddressAs": "Gareth Bacon",
+  "latestParty": {
+   "id": 4,
+   "name": "Conservative",
+   "abbreviation": "Con",
+   "backgroundColour": "0063ba",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": false,
+   "governmentType": 3,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Orpington",
+   "membershipFromId": 4232,
+   "house": 1,
+   "membershipStartDate": "2019-12-12T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4798/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Orpington",
+    "id": 4232,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Orpington",
+    "id": 3672,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Gareth Bacon",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [
+   {
+    "house": 1,
+    "name": "Parliamentary Under-Secretary (Ministry of Justice)",
+    "id": 540,
+    "startDate": "2023-11-13T00:00:00",
+    "endDate": "2024-07-05T00:00:00",
+    "additionalInfo": "Ministry of Justice",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/ministry-of-justice"
+   }
+  ],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Shadow Minister (Housing and Planning)",
+    "id": 1736,
+    "startDate": "2025-07-22T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Ministry of Housing, Communities and Local Government",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/ministry-of-housing-communities-local-government"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Secretary of State for Transport",
+    "id": 868,
+    "startDate": "2024-11-05T00:00:00",
+    "endDate": "2025-07-22T00:00:00",
+    "additionalInfo": "Department for Transport",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-transport"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Justice)",
+    "id": 968,
+    "startDate": "2024-07-19T00:00:00",
+    "endDate": "2024-11-06T00:00:00",
+    "additionalInfo": "Ministry of Justice",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/ministry-of-justice"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (London)",
+    "id": 1678,
+    "startDate": "2024-07-19T00:00:00",
+    "endDate": "2026-08-31T00:00:00",
+    "additionalInfo": "Department for Business and Trade",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-business-and-trade"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Business and Trade)",
+    "id": 1683,
+    "startDate": "2024-07-19T00:00:00",
+    "endDate": "2024-11-05T00:00:00",
+    "additionalInfo": "Department for Business and Trade",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-business-and-trade"
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Conservative",
+    "id": 4,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Public Accounts Committee",
+    "id": 127,
+    "startDate": "2020-03-02T00:00:00",
+    "endDate": "2022-03-15T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Backbench Business Committee",
+    "id": 202,
+    "startDate": "2020-07-20T00:00:00",
+    "endDate": "2021-11-02T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "National Insurance Contributions Bill",
+    "id": 526,
+    "startDate": "2021-06-16T00:00:00",
+    "endDate": "2021-06-22T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Higher Education (Freedom of Speech) Bill",
+    "id": 538,
+    "startDate": "2021-09-07T00:00:00",
+    "endDate": "2021-09-22T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Glue Traps (Offences) Bill",
+    "id": 573,
+    "startDate": "2022-01-12T00:00:00",
+    "endDate": "2022-01-19T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "British Sign Language Bill",
+    "id": 588,
+    "startDate": "2022-02-09T00:00:00",
+    "endDate": "2022-02-23T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Financial Services and Markets Bill",
+    "id": 613,
+    "startDate": "2022-10-12T00:00:00",
+    "endDate": "2022-11-03T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Retained EU Law (Revocation and Reform Bill)",
+    "id": 621,
+    "startDate": "2022-11-02T00:00:00",
+    "endDate": "2022-11-29T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Offenders (Day of Release from Detention) Bill",
+    "id": 651,
+    "startDate": "2023-02-01T00:00:00",
+    "endDate": "2023-02-08T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Workers (Predictable Terms and Conditions) Bill",
+    "id": 658,
+    "startDate": "2023-03-01T00:00:00",
+    "endDate": "2023-03-08T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Firearms Bill",
+    "id": 661,
+    "startDate": "2023-03-08T00:00:00",
+    "endDate": "2023-03-15T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Veterans Advisory and Pensions Committees Bill",
+    "id": 659,
+    "startDate": "2023-03-08T00:00:00",
+    "endDate": "2023-03-15T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Courts (Remote Hearings) Bill",
+    "id": 730,
+    "startDate": "2024-05-14T00:00:00",
+    "endDate": "2024-05-15T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Social Housing Bill [Lords]",
+    "id": 849,
+    "startDate": "2026-10-22T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Building Safety (Remediation of Unsafe Cladding etc) Bill",
+    "id": 856,
+    "startDate": "2026-11-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 4,
+   "name": "3. Gifts, benefits and hospitality from UK sources",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 17098,
+     "interest": "Name of donor: DEBRA\r\nAddress of donor: The Capitol Building, Oldbury, Bracknell,  Berkshire RG12 8FZ\r\nAmount of donation or nature and value if donation in kind: Tickets to a charity gala for my wife and me, value £940\r\nDate received: 28 September 2026\r\nDate accepted: 28 September 2026\r\nDonor status: other (Charity)\r\n(Registered 30 September 2026)",
+     "createdWhen": "2026-10-13T09:27:22.13",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "4. Visits outside the UK",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 14339,
+     "interest": "Name of donor: Conservative Friends of Israel Ltd\r\nAddress of donor: PO Box 72288, London SW1P 9LB\r\nEstimate of the probable value (or amount of any donation): Air travel, accommodation and hospitality, value £3,200\r\nDestination of visit: Israel (Israel and the Palestinian Authority)\r\nDates of visit: 4 January 2026 to 9 January 2026\r\nPurpose of visit: Fact finding political delegation\r\n(Registered 15 January 2026)",
+     "createdWhen": "2026-01-20T11:05:34.9433333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Gareth Bacon is the Conservative MP for <a href='/constituency/4232/overview'>Orpington</a>, and has been an MP continually since 12 December 2019. \r\nHe currently undertakes the role of Shadow Minister (Housing and Planning).",
+ "history": [
+  {
+   "id": 1964642,
+   "uin": "47181",
+   "heading": "Air India: Accidents",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps is his department taking to support British families affected by Air India Flight AI171 on 12th June 2025 and UK CAA Safety Notice SN-2015/005.",
+   "dateTabled": "2026-11-26T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1950886,
+   "uin": "36283",
+   "heading": "Post Offices: Business Rates",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment he has made of the potential merits of providing Post Office branches with business rates support equivalent to that announced for pubs, social clubs and live music venues.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1950667,
+   "uin": "36138",
+   "heading": "Post Offices: Business Rates",
+   "questionText": "To ask the Chancellor of the Exchequer, whether the Government has considered the contribution that post offices make to footfall and spending in nearby businesses when determining eligibility for targeted business rates relief.",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1950666,
+   "uin": "36137",
+   "heading": "Post Offices: Business Rates",
+   "questionText": "To ask the Chancellor of the Exchequer, what estimate the Government has made of the cost of exempting Post Office branches in England from business rates.",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1945534,
+   "uin": "31701",
+   "heading": "Asylum: MOD Bicester",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, with reference to the Home Office’s planning application for asylum accommodation at Site A, MOD Bicester, if she will clarify which specific statutory procedure under the Town a",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1944726,
+   "uin": "30893",
+   "heading": "Data Centres: Planning Permission",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what recent assessment has been made of the classification of new planning applications for data centres under Class B8 (Storage or Distribution).",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1942121,
+   "uin": "901340",
+   "heading": "Teachers",
+   "questionText": "To ask the Secretary of State for Education, how many full-time equivalent schoolteachers there were in (a) 2025 and (b) 2024.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1916577,
+   "uin": "10235",
+   "heading": "Buildings: Safety",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment his Department has made of the potential impact of proposals to cap ground rents on the ability of professional freeholders to fund or oversee building safety rem",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1916576,
+   "uin": "10234",
+   "heading": "Buildings: Safety",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment his Department has made of the potential impact of the proposals in the draft Commonhold and Leasehold Reform Bill on the delivery and funding of building safety ",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1916575,
+   "uin": "10233",
+   "heading": "Freehold: Insolvency",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether his Department has assessed the potential risks to leaseholders arising from freeholder insolvencies that may result from ground rent reform.",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1916573,
+   "uin": "10231",
+   "heading": "Freehold: Insolvency",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment his Department has made of the potential risk that proposals to cap ground rents could contribute to freeholder insolvencies.",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1916574,
+   "uin": "10232",
+   "heading": "Freehold: Insolvency",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment his Department has made of the risks to leaseholders in circumstances where a freeholder becomes insolvent and building safety remediation costs remain outstandin",
+   "dateTabled": "2026-06-16T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1916454,
+   "uin": "900454",
+   "heading": "Hamas",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the potential implications for her Department's policies of the adequacy of progress made in the disarming of Hamas under the terms of the Com",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1911199,
+   "uin": "6023",
+   "heading": "Gambling: Licensing",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what assessment she has made of the potential impact of not holding a public consultation specifically on the presumption of refusal for new gambling premises licences on local residents.",
+   "dateTabled": "2026-06-02T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1897597,
+   "uin": "125543",
+   "heading": "Rents: Appeals",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the Answer of 26 November 2025 to Question 92754, on Rents: Appeals, whether (a) suitable arrangements for monitoring data relating to rent increase challenges in the",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1901582,
+   "uin": "908773",
+   "heading": "Gaza: Armed Conflict",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what diplomatic steps she is taking to help ensure that Hamas is disarmed in Gaza.",
+   "dateTabled": "2026-04-15T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1896893,
+   "uin": "124877",
+   "heading": "Asylum: Health Services",
+   "questionText": "To ask the Secretary of State for the Home Department, what discussions her Department has had with NHS England on the provision of on-site primary healthcare services within asylum reception facilities.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1896892,
+   "uin": "124876",
+   "heading": "Asylum",
+   "questionText": "To ask the Secretary of State for the Home Department, what recent assessment has been made of the potential merits of co-locating asylum casework, legal services, healthcare provision and integration support within centralised reception hubs.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1896891,
+   "uin": "124875",
+   "heading": "Asylum: Housing",
+   "questionText": "To ask the Secretary of State for the Home Department, if she make an assessment of the feasibility of repurposing disused prisons or other redundant public-sector sites as dedicated asylum reception and processing centres.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1897596,
+   "uin": "125542",
+   "heading": "Rents: Appeals",
+   "questionText": "To ask the Secretary of State for Justice, pursuant to the Answer of 22 January 2026 to Question 106177, on Rents: Appeals, whether any programmes of works detailed in that Answer are estimated not to be completed before the implementation of the Renters'",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1886205,
+   "uin": "116838",
+   "heading": "Private Rented Housing: Rents",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether he has had discussions with his Scottish counterpart on the experience of Rent Services Scotland to inform the development of (a) an alternative body and (b) mechanism to",
+   "dateTabled": "2026-03-02T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1886202,
+   "uin": "116835",
+   "heading": "Rents: Appeals",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what progress his Department has made in undertaking a viability assessment for the use of (a) an alternative body and (b) a mechanism to make initial rent determinations in case",
+   "dateTabled": "2026-03-02T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1886204,
+   "uin": "116837",
+   "heading": "Private Rented Housing",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment his Department has made of the potential impact of the cumulative costs associated with the RRA on the new PRS supply.",
+   "dateTabled": "2026-03-02T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1886203,
+   "uin": "116836",
+   "heading": "Private Rented Housing: Licensing",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment his department has made of the need for the PRS database to allow block-registrations to accommodate large-scale landlords.",
+   "dateTabled": "2026-03-02T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1886206,
+   "uin": "116839",
+   "heading": "Private Rented Housing: Licensing",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what discussions he has had with Local Government organisations on the administration of Selective Licensing schemes and how learnings from those schemes are informing developmen",
+   "dateTabled": "2026-03-02T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1881498,
+   "uin": "113232",
+   "heading": "Immigration: Turkey",
+   "questionText": "To ask the Secretary of State for the Home Department, what recent assessment she has made of the potential merits of preserving the Turkish European Communities Association Agreement pathway from proposed changes to Indefinite Leave to Remain in the Earn",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1881497,
+   "uin": "113231",
+   "heading": "Immigration: Turkey",
+   "questionText": "To ask the Secretary of State for the Home Department, if she will maintain the five-year settlement period for legacy Turkish European Communities Association Agreement holders.",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1877125,
+   "uin": "109843",
+   "heading": "Tax Avoidance",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment she has made of the the value for money of the Loan Charge.",
+   "dateTabled": "2026-01-30T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1877124,
+   "uin": "109842",
+   "heading": "Tax Avoidance",
+   "questionText": "To ask the Chancellor of the Exchequer, if she will make an assessment of the potential merits of offering the same terms to be given to those facing the Loan Charge to those who have previously settled with HMRC.",
+   "dateTabled": "2026-01-30T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1877123,
+   "uin": "109841",
+   "heading": "Tax Avoidance",
+   "questionText": "To ask the Chancellor of the Exchequer, what estimate she has made of the number of people who will settle their disguised remuneration liabilities as a result of the McCann Review into Loan Charge settlement terms.",
+   "dateTabled": "2026-01-30T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1874163,
+   "uin": "107760",
+   "heading": "Prostate Cancer: Screening",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps he is planning to take to ensure that the final Equality Impact Assessment for the prostate cancer screening recommendation does not (a) continue and (b) worsen existing health inequalit",
+   "dateTabled": "2026-01-22T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1871906,
+   "uin": "106177",
+   "heading": "Rents: Appeals",
+   "questionText": "To ask the Secretary of State for Justice, pursuant to the answer of 26 November 2025 to Question 92757, what steps he is taking to ensure sufficient capacity to meet the anticipated additional demand; and whether those improvements will be in place prior",
+   "dateTabled": "2026-01-15T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1871905,
+   "uin": "106176",
+   "heading": "Rents: Appeals",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the answer of 26 November 2025 to Question 92754, what planned improvements he has discussed with the Secretary of State for Justice to ensure readiness; and whether ",
+   "dateTabled": "2026-01-15T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1872575,
+   "uin": "907332",
+   "heading": "Higher Education (Freedom of Speech) Act 2023",
+   "questionText": "To ask the Secretary of State for Education, what recent progress her Department has made on implementing the Higher Education (Freedom of Speech) Act 2023.",
+   "dateTabled": "2026-01-13T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1970467,
+   "uin": "51569",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether she has assessed the costs and administrative workload of per-property registration and fees under the Private Rented Sector Database for Build-to-Rent providers that app",
+   "dateTabled": "2026-12-09T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1970466,
+   "uin": "51568",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether she plans to enable large landlords, including Build-to-Rent providers, to register and update multiple dwellings at once by transferring records directly from their exis",
+   "dateTabled": "2026-12-09T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1970462,
+   "uin": "51564",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether her Department’s review of the interaction between selective licensing and the Private Rented Sector Database will consider allowing local housing authorities to reuse in",
+   "dateTabled": "2026-12-09T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1970461,
+   "uin": "51563",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, with reference to the Minister for Housing and Planning’s remarks in the Fourth Delegated Legislation Committee on 28 October 2026, whether she plans to publish findings from her",
+   "dateTabled": "2026-12-09T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1969204,
+   "uin": "50371",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, if she will make it her policy for personal landlord contact details not to be publicly available on the private rented sector database.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1969203,
+   "uin": "50370",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether her Department is considering making landlords’ home addresses, email addresses or telephone numbers accessible to a) tenants, b) prospective tenants and c) the wider pub",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1969201,
+   "uin": "50368",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether her Department or researchers commissioned by her Department are testing proposals that would make landlords’ home addresses, email addresses or telephone numbers accessi",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1903593,
+   "uin": "130156",
+   "heading": "Gambling: Licensing",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what consideration he gave to holding a public consultation specifically on the presumption of refusal for new gambling premises licences introduced by Amendment 80 to the Englis",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1903497,
+   "uin": "130114",
+   "heading": "Private Rented Housing: Rents",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what discussions he has had with the Secretary of State for Justice on the resourcing of an alternative body to make initial rent determinations in cases of Section 13 rent appea",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1903496,
+   "uin": "130113",
+   "heading": "Private Rented Housing: Licensing",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the answer of 9 March 2026 to Question 116836, what discussions his Department has had with large-scale institutional landlords on property licensing and registration",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1903495,
+   "uin": "130112",
+   "heading": "Private Rented Housing: Licensing",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether his Department plans to update the Impact Assessment on the Renters Rights Act to include the a) impact on institutional supply of new rental housing and b) additional de",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1903494,
+   "uin": "130111",
+   "heading": "Rents: Appeals",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the answer given in response to Question UIN 116835, what progress his Department has made in undertaking a viability assessment for the use of (a) an alternative bod",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  }
+ ],
+ "historyComplete": true
+}

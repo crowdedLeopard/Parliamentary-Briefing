@@ -1,0 +1,287 @@
+{
+ "id": 5473,
+ "fetchedOn": "2026-12-10",
+ "core": {
+  "id": 5473,
+  "nameListAs": "Petterson, L.",
+  "nameDisplayAs": "Lord Petterson",
+  "nameFullTitle": "The Lord Petterson",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 17,
+   "name": "Liberal Democrat",
+   "abbreviation": "LD",
+   "backgroundColour": "fc7d0b",
+   "foregroundColour": "FFFFFF",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": false,
+   "governmentType": null,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Life peer",
+   "membershipFromId": 4,
+   "house": 2,
+   "membershipStartDate": "2026-08-28T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2026-08-28T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5473/Thumbnail"
+ },
+ "bio": {
+  "representations": [],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 2,
+    "name": "Lords",
+    "id": 2,
+    "startDate": "2026-08-28T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Lord Petterson",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 2,
+    "name": "Liberal Democrat",
+    "id": 17,
+    "startDate": "2026-08-28T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": []
+ },
+ "interests": [
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 48252,
+     "interest": "Director, Warwick Energy Limited (energy project developer)",
+     "createdWhen": "2026-10-19T14:58:19",
+     "lastAmendedWhen": "2026-10-19T14:58:34.237",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1002,
+   "name": "Category 2: Shareholdings etc. (a)",
+   "sortOrder": 1042,
+   "interests": [
+    {
+     "id": 48253,
+     "interest": "Warwick Energy Limited, holding company and subsidiaries (energy project developer)",
+     "createdWhen": "2026-10-19T14:58:44",
+     "lastAmendedWhen": "2026-10-19T14:58:49.44",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1002,
+   "name": "Category 2: Shareholdings etc. (a)",
+   "sortOrder": 1042,
+   "interests": [
+    {
+     "id": 48254,
+     "interest": "MAVE (UK) Limited (family investment company)",
+     "createdWhen": "2026-10-19T14:58:58",
+     "lastAmendedWhen": "2026-10-19T14:59:01.23",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 48255,
+     "interest": "Sterling DCS Limited (cost and carbon estimating)",
+     "createdWhen": "2026-10-19T14:59:09",
+     "lastAmendedWhen": "2026-10-19T14:59:13.887",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1004,
+   "name": "Category 2: Shareholdings etc. (c)",
+   "sortOrder": 1044,
+   "interests": [
+    {
+     "id": 48256,
+     "interest": "HSBC Vision 2020, 2021, 2022, 2023, 2024 (discretionary investment funds with slightly different focusses but all involving technology, Asia and healthcare)",
+     "createdWhen": "2026-10-19T14:59:21",
+     "lastAmendedWhen": "2026-10-19T14:59:26.063",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1004,
+   "name": "Category 2: Shareholdings etc. (c)",
+   "sortOrder": 1044,
+   "interests": [
+    {
+     "id": 48257,
+     "interest": "KKR Impact 2022 syndicate fund (invested into KKR Global Impact Fund II)",
+     "createdWhen": "2026-10-19T14:59:35",
+     "lastAmendedWhen": "2026-10-19T14:59:38.393",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "category": "Concerns: Policy Interests",
+   "focus": [
+    "Energy and environment",
+    "Housing and planning"
+   ]
+  }
+ ],
+ "synopsis": "Lord Petterson's full title is The Lord Petterson. His name is Mark Edward Petterson, and he is a current member of the House of Lords.",
+ "history": [
+  {
+   "id": 1957014,
+   "uin": "HL4970",
+   "heading": "Data Centres: Employment",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the potential for large AI training data centres to create employment opportunities in the central belt of Scotland.",
+   "dateTabled": "2026-11-04T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1957016,
+   "uin": "HL4968",
+   "heading": "Data Centres: National Grid",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the relationship between the location of large AI training data centres and electricity grid constraint costs.",
+   "dateTabled": "2026-11-04T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1957015,
+   "uin": "HL4969",
+   "heading": "Data Centres: National Grid",
+   "questionText": "To ask His Majesty's Government what modelling they have undertaken on the impact of locating additional large-scale electricity demand in Scotland on grid constraint costs.",
+   "dateTabled": "2026-11-04T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1956384,
+   "uin": "HL4886",
+   "heading": "Data Centres: Location",
+   "questionText": "To ask His Majesty's Government what steps they are taking to encourage large AI training data centres to locate on brownfield sites north of grid congestion points in southern Scotland.",
+   "dateTabled": "2026-11-03T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1956385,
+   "uin": "HL4885",
+   "heading": "Data Centres: Location",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the reduction in power consumption by locating large data centres in colder parts of the UK, given the electricity required for cooling.",
+   "dateTabled": "2026-11-03T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1970617,
+   "uin": "HL6458",
+   "heading": "",
+   "questionText": "To ask His Majesty's Government what plans they have to establish funding and partnership mechanisms enabling smaller, mission-driven charities to work with public bodies to develop and pilot emerging health research infrastructure, particularly where tec",
+   "dateTabled": "2026-12-09T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1968751,
+   "uin": "HL6323",
+   "heading": "Renewable Energy: Developing Countries",
+   "questionText": "To ask His Majesty's Government what support they are providing for small-scale renewable energy initiatives that deliver access to energy for remote and underserved communities in developing countries.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1968752,
+   "uin": "HL6322",
+   "heading": "Energy: Developing Countries",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the potential value of supporting business-led solutions in developing countries, particularly where aid funding and philanthropic investment can act as catalysts for initiatives that contr",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1968753,
+   "uin": "HL6321",
+   "heading": "Electricity: Prices",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the potential impact on UK economic growth of removing grid and policy costs from electricity bills.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1968754,
+   "uin": "HL6320",
+   "heading": "Electricity: Prices",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the potential impact on the annual cost of servicing UK Government debt of removing grid and policy costs from electricity bills.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1968755,
+   "uin": "HL6319",
+   "heading": "Electricity: Prices",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact on headline UK inflation of removing grid and policy costs from domestic and non-domestic electricity bills.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1967019,
+   "uin": "HL6053",
+   "heading": "Homelessness: Young People",
+   "questionText": "To ask His Majesty's Government what funding has been allocated to early identification and prevention initiatives to tackle youth homelessness, including evidence-based programmes.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1967020,
+   "uin": "HL6052",
+   "heading": "Housing: Planning Permission",
+   "questionText": "To ask His Majesty's Government what engagement they have had with third-sector providers of stepping-stone homes on the development of Planning Practice Guidance to support local authorities in assessing and determining planning applications for such hom",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  }
+ ],
+ "historyComplete": true
+}

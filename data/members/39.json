@@ -1,0 +1,730 @@
+{
+ "id": 39,
+ "fetchedOn": "2026-12-10",
+ "core": {
+  "id": 39,
+  "nameListAs": "Whittingdale, Sir John",
+  "nameDisplayAs": "Sir John Whittingdale",
+  "nameFullTitle": "Rt Hon Sir John Whittingdale MP",
+  "nameAddressAs": "Sir John Whittingdale",
+  "latestParty": {
+   "id": 4,
+   "name": "Conservative",
+   "abbreviation": "Con",
+   "backgroundColour": "0063ba",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": false,
+   "governmentType": 3,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Maldon",
+   "membershipFromId": 4166,
+   "house": 1,
+   "membershipStartDate": "1992-04-09T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/39/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Maldon",
+    "id": 4166,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Maldon",
+    "id": 3595,
+    "startDate": "2010-05-06T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 4 times",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "1997-04-09T00:00:00",
+    "constituencyEnd": "2010-04-12T00:00:00",
+    "house": 1,
+    "name": "Maldon and East Chelmsford",
+    "id": 1878,
+    "startDate": "1997-05-01T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": "Elected 3 times",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "1983-05-14T00:00:00",
+    "constituencyEnd": "1997-04-08T00:00:00",
+    "house": 1,
+    "name": "South Colchester and Maldon",
+    "id": 2631,
+    "startDate": "1992-04-09T00:00:00",
+    "endDate": "1997-05-01T00:00:00",
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "1992-04-09T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Sir John Whittingdale",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [
+   {
+    "house": 1,
+    "name": "Minister of State (Department for Science, Innovation and Technology)",
+    "id": 1277,
+    "startDate": "2023-05-09T00:00:00",
+    "endDate": "2023-12-20T00:00:00",
+    "additionalInfo": "Department for Science, Innovation and Technology",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology"
+   },
+   {
+    "house": 1,
+    "name": "Minister of State (Department for Culture, Media and Sport)",
+    "id": 1094,
+    "startDate": "2023-05-09T00:00:00",
+    "endDate": "2023-12-20T00:00:00",
+    "additionalInfo": "Department for Culture, Media and Sport",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-culture-media-sport"
+   },
+   {
+    "house": 1,
+    "name": "Minister of State (Department for Digital, Culture, Media and Sport)",
+    "id": 1225,
+    "startDate": "2020-02-13T00:00:00",
+    "endDate": "2021-09-16T00:00:00",
+    "additionalInfo": "Department for Digital, Culture, Media and Sport",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-digital-culture-media-and-sport"
+   },
+   {
+    "house": 1,
+    "name": "Secretary of State for Culture, Media and Sport",
+    "id": 689,
+    "startDate": "2015-05-08T00:00:00",
+    "endDate": "2016-07-14T00:00:00",
+    "additionalInfo": "Department for Culture, Media and Sport",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-culture-media-sport"
+   }
+  ],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Shadow Minister (Health and Social Care)",
+    "id": 1413,
+    "startDate": "2024-07-19T00:00:00",
+    "endDate": "2024-11-06T00:00:00",
+    "additionalInfo": "Department of Health and Social Care",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-of-health-and-social-care"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Secretary of State for Culture, Media and Sport",
+    "id": 1186,
+    "startDate": "2004-07-01T00:00:00",
+    "endDate": "2005-05-05T00:00:00",
+    "additionalInfo": "Department for Culture, Media and Sport",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-culture-media-sport"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Secretary of State for Environment, Food and Rural Affairs",
+    "id": 869,
+    "startDate": "2003-11-01T00:00:00",
+    "endDate": "2004-07-01T00:00:00",
+    "additionalInfo": "Department for Environment, Food and Rural Affairs",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Secretary of State for Culture, Media and Sport",
+    "id": 1186,
+    "startDate": "2002-07-23T00:00:00",
+    "endDate": "2003-11-15T00:00:00",
+    "additionalInfo": "Department for Culture, Media and Sport",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-culture-media-sport"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Secretary of State (Trade and Industry)",
+    "id": 1023,
+    "startDate": "2001-09-18T00:00:00",
+    "endDate": "2002-07-23T00:00:00",
+    "additionalInfo": "Department of Trade and Industry",
+    "additionalInfoLink": "http://www.dti.gov.uk"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Spokesperson (Treasury)",
+    "id": 994,
+    "startDate": "1998-06-01T00:00:00",
+    "endDate": "1999-06-01T00:00:00",
+    "additionalInfo": "HM Treasury",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/hm-treasury"
+   },
+   {
+    "house": 1,
+    "name": "Opposition Whip (Commons)",
+    "id": 10,
+    "startDate": "1997-06-01T00:00:00",
+    "endDate": "1998-06-01T00:00:00",
+    "additionalInfo": "Whips Office (Commons)",
+    "additionalInfoLink": null
+   }
+  ],
+  "otherPosts": [
+   {
+    "house": 1,
+    "name": "Vice-Chair, Conservative Party 1922 Committee",
+    "id": 1088,
+    "startDate": "2008-07-01T00:00:00",
+    "endDate": "2015-03-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Conservative",
+    "id": 4,
+    "startDate": "1992-04-09T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Consolidation etc. Bills (Joint Committee)",
+    "id": 18,
+    "startDate": "1992-04-27T00:00:00",
+    "endDate": "1997-03-21T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Health and Social Care Committee",
+    "id": 81,
+    "startDate": "1993-07-05T00:00:00",
+    "endDate": "1997-03-21T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Trade & Industry",
+    "id": 152,
+    "startDate": "2001-07-16T00:00:00",
+    "endDate": "2001-10-29T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liaison Committee (Commons)",
+    "id": 103,
+    "startDate": "2005-07-11T00:00:00",
+    "endDate": "2015-03-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Privacy and Injunctions (Joint Committee)",
+    "id": 249,
+    "startDate": "2011-09-08T00:00:00",
+    "endDate": "2012-03-12T00:00:00",
+    "additionalInfo": "Chair",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Privacy and Injunctions (Joint Committee)",
+    "id": 249,
+    "startDate": "2011-07-14T00:00:00",
+    "endDate": "2012-03-12T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Committee on the Future Relationship with the European Union",
+    "id": 366,
+    "startDate": "2017-09-11T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Committee on the Future Relationship with the European Union",
+    "id": 366,
+    "startDate": "2016-10-31T00:00:00",
+    "endDate": "2017-05-03T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Data Protection and Digital Information (No. 2) Bill",
+    "id": 665,
+    "startDate": "2023-05-09T00:00:00",
+    "endDate": "2023-05-23T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Media Bill",
+    "id": 687,
+    "startDate": "2023-11-29T00:00:00",
+    "endDate": "2023-12-12T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Zoological Society of London (Leases) Bill",
+    "id": 707,
+    "startDate": "2024-02-21T00:00:00",
+    "endDate": "2024-02-28T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Strategic Litigation Against Public Participation Bill",
+    "id": 724,
+    "startDate": "2024-05-01T00:00:00",
+    "endDate": "2024-05-08T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Foreign Affairs Committee",
+    "id": 78,
+    "startDate": "2024-10-21T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 4,
+   "name": "3. Gifts, benefits and hospitality from UK sources",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 14666,
+     "interest": "Name of donor: NBC Universal International\r\nAddress of donor: Central Saint Giles, St Giles High Street, London WC2H 8NU\r\nAmount of donation or nature and value if donation in kind: Two tickets with hospitality to the EE BAFTA Film Awards, value £4,400\r\nDate received: 22 February 2026 to 22 February 2026\r\nDate accepted: 22 February 2026\r\nDonor status: company, registration 04415234\r\n(Registered 3 March 2026)",
+     "createdWhen": "2026-03-10T14:51:06.16",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 14678,
+     "interest": "Name of donor: BPI (British Recorded Music) Ltd\r\nAddress of donor: Unit 4/4a, Tileyard Studios, Tileyard Road, London N7 9AH\r\nAmount of donation or nature and value if donation in kind: Two tickets with hospitality to the BRIT Awards at Manchester Co-Op Live, value £3,430\r\nDate received: 28 February 2026 to 28 February 2026\r\nDate accepted: 28 February 2026\r\nDonor status: company, registration 01132389\r\n(Registered 4 March 2026)",
+     "createdWhen": "2026-03-10T14:51:06.16",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 16094,
+     "interest": "Name of donor: Betting & Gaming Council\r\nAddress of donor: Kings Building, 16 Smith Square, London SW1P 3HQ\r\nAmount of donation or nature and value if donation in kind: Two tickets and hospitality at Ascot Races, value £1,920\r\nDate received: 18 June 2026\r\nDate accepted: 18 June 2026\r\nDonor status: company, registration 12213577\r\n(Registered 2 July 2026)",
+     "createdWhen": "2026-07-14T09:29:28.21",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "4. Visits outside the UK",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 14173,
+     "interest": "Name of donor: Doha Forum\r\nAddress of donor: Ministry of Foreign Affairs, Almirqab Tower, West Bay, Doha Qatar\r\nEstimate of the probable value (or amount of any donation): Flights (£5,555), accommodation and hospitality (£600), value £6,155\r\nDestination of visit: Qatar (Doha)\r\nDates of visit: 5 December 2025 to 8 December 2025\r\nPurpose of visit: To participate in the Doha Forum 2025 on diplomacy and dialogue including meetings with Qatari Ministers, and Ministers and Parliamentarians of other participating countries, in my capacity as a Member of the Foreign Affairs Committee.\r\n(Registered 18 December 2025)",
+     "createdWhen": "2026-01-06T10:53:25.9866667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 15413,
+     "interest": "Name of donor: Great Britain China Centre\r\nAddress of donor: Kings Building, 16 Smith Square, London SW1P 3HQ\r\nEstimate of the probable value (or amount of any donation): Flights, accommodation and hospitality, value £6,421\r\nDestination of visit: China (Yangzhou, Ninjang and Beijing)\r\nDates of visit: 24 May 2026 to 29 May 2026\r\nPurpose of visit: To attend the 14th UK-China Senior Leadership Forum in Yangzhou and to meet members of the National People's Congress and Chinese Government.\r\n(Registered 9 June 2026)",
+     "createdWhen": "2026-06-16T08:57:44.1133333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "6. Land and property portfolio with a value over £100,000 and where indicated, the portfolio provides a rental income of over £10,000 a year",
+   "sortOrder": 2,
+   "interests": [
+    {
+     "id": 2206,
+     "interest": "Type of land/property: Residential property (flat)\r\nNumber of properties: 1\r\nLocation: London\r\nRental income: Yes\r\n(Registered 8 October 2012)",
+     "createdWhen": "2024-04-18T15:16:46.0833333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 3,
+   "interests": [
+    {
+     "id": 14012,
+     "interest": "Member of the Board of the Conservative Party. This is an unpaid position.\r\nDate interest arose: 18 July 2024\r\n(Registered 29 November 2025)",
+     "createdWhen": "2025-12-02T09:18:37.4033333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 14011,
+     "interest": "A Member of the Executive Committee of the British Group of the Inter Parliamentary Union. This is an unpaid position.\r\nDate interest arose: 27 November 2025\r\n(Registered 29 November 2025)",
+     "createdWhen": "2025-12-02T09:18:37.4033333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "name": "10. Family members engaged in lobbying the public sector on behalf of a third party or client",
+   "sortOrder": 4,
+   "interests": [
+    {
+     "id": 1205,
+     "interest": "Name: Alice Whittingdale\r\nRelationship: Daughter\r\nRole: Senior Consultant\r\nName of employer: Hanover Communications\r\n(Registered 7 August 2023)",
+     "createdWhen": "2024-04-18T15:13:56.4566667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "category": "Countries of interest",
+   "focus": [
+    "Armenia, China, Georgia, Israel, Japan, Korea, Malaysia, Russia, Ukraine, USA"
+   ]
+  },
+  {
+   "category": "Political Interests",
+   "focus": [
+    "Broadcasting and media: Film, music, arts"
+   ]
+  }
+ ],
+ "synopsis": "The Rt Hon Sir John Whittingdale is the Conservative MP for <a href='/constituency/4166/overview'>Maldon</a>, and has been an MP continually since 9 April 1992.",
+ "history": [
+  {
+   "id": 1954998,
+   "uin": "39516",
+   "heading": "Fire and Rescue Services: Essex",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, how her Department accounts for population growth, nationally significant infrastructure and changing risks when determining funding for Essex County Fire and Rescue Service; and",
+   "dateTabled": "2026-10-29T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1957509,
+   "uin": "41127",
+   "heading": "Sports: Databases",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment her Department has made of the potential impact of the unauthorised use of sports data on the income of the sports sector.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1957508,
+   "uin": "41126",
+   "heading": "Sports: Betting",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment her Department has made on the impact of unauthorised sports data on betting integrity.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1957744,
+   "uin": "41362",
+   "heading": "Oil: Russia",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what volume and value of oil products refined from Russian crude have been imported into the UK under the diesel and jet fuel exemption since 20 May 2026.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1957511,
+   "uin": "41129",
+   "heading": "Copyright: Databases",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the economic impact of reduced copyright protections offered to databases on rightsholders.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1957510,
+   "uin": "41128",
+   "heading": "Copyright: Sports",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the copyright protections provided to sports data compared to other forms of content protected by copyright.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1957515,
+   "uin": "41133",
+   "heading": "Oak National Academy: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Education, whether Oak National Academy has a policy for the use of AI.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1957514,
+   "uin": "41132",
+   "heading": "Oak National Academy: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Education, whether she took steps to place limits on the use of works provided by rightsholders to Oak National Academy for use during the pandemic.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1957513,
+   "uin": "41131",
+   "heading": "Oak National Academy: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Education, whether Oak National Academy sought permission from rightsholders before training its AI model Aila.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1957512,
+   "uin": "41130",
+   "heading": "Oak National Academy: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Education, what materials the Oak National Academy trained its AI model Aila on.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1957748,
+   "uin": "41366",
+   "heading": "Liquefied Natural Gas: Russia",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, how many UK (a) owned and (b) insured vessels have carried Sakhalin-2 LNG to China since February 2022; and what steps he is taking to ensure no such cargoes are carried under UK s",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1957747,
+   "uin": "41365",
+   "heading": "Liquefied Natural Gas: Russia",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, whether UK-registered companies, including TotalEnergies Gas and Power Limited, will be permitted to (a) purchase, (b) market and (c) make payments for Yamal LNG after 1 January 20",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1957746,
+   "uin": "41364",
+   "heading": "Liquefied Natural Gas: Russia",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, how many cargoes of Yamal and Sakhalin-2 LNG have been (a) insured, (b) financed and (c) shipped by UK firms under the general trade licences accompanying the LNG maritime services",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1957745,
+   "uin": "41363",
+   "heading": "Liquefied Natural Gas: Japan and South Korea",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment was made of the potential merits of UK-provided services before issuing the 1 October 2026 general trade licences for Sakhalin-2 LNG shipments to Japan and South Ko",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1950524,
+   "uin": "35995",
+   "heading": "Neighbourhood Health Centres: Maldon",
+   "questionText": "To ask the Secretary of State for Health and Social Care, with reference to the oral contribution of the Minister for Secondary Care during the debate on Underperforming NHS Trusts: Government Oversight of 14 October 2026, column 184WH, if she will publis",
+   "dateTabled": "2026-10-19T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1949295,
+   "uin": "35082",
+   "heading": "Park Homes: Sales",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what his proposed timetable is for publishing the summary of responses to the call for evidence on park home sales commission.",
+   "dateTabled": "2026-10-14T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1946644,
+   "uin": "32781",
+   "heading": "Russia: Liquefied Natural Gas",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, whether the Government will allow the General Trade Licence for the maritime transportation of Russian liquefied natural gas to expire on 1 January 2027 without extension or replac",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1945851,
+   "uin": "31962",
+   "heading": "Liquefied Natural Gas: Russia",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, whether any UK persons have notified the Office of Trade Sanctions Implementation of activities involving Clean Planet, Clean Ocean or Clean Vision under the General Trade Licence ",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1941645,
+   "uin": "29085",
+   "heading": "Russia: Liquefied Natural Gas",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he plans to prohibit UK firms from providing insurance and other financial services to the Clean Planet, Clean Ocean and Clean Vision before the wider ban on maritime",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1930319,
+   "uin": "19787",
+   "heading": "Press Recognition Panel: Finance",
+   "questionText": "To ask the Secretary of State for Justice, what plans his Department has to provide future funding to the Press Recognition Panel.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1930318,
+   "uin": "19786",
+   "heading": "Press Recognition Panel: Expenditure",
+   "questionText": "To ask the Secretary of State for Justice, if he will list grants made by his Department to the Press Recognition Panel since 2014; and what the purpose was of those grants.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1930310,
+   "uin": "19785",
+   "heading": "Electronic Commerce: Taxation",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment his Department has made of the potential impact of the reporting thresholds for excluded sellers in the Platform Operators (Due Diligence and Reporting Requirements) Regulations 2023 on individuals s",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1916451,
+   "uin": "900447",
+   "heading": "Soft Power",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what diplomatic steps she is taking to promote UK soft power.",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1907373,
+   "uin": "2669",
+   "heading": "Artificial Intelligence: Intellectual Property",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether the provisions enabling AI Sandboxes in the Regulating for Growth Bill will include protections for UK Intellectual Property to ensure that it cannot be suspended to allow experimentation in re",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1890944,
+   "uin": "120598",
+   "heading": "Tennis: Maldon",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what assessment her Department has made of the potential merits of providing funding for covered tennis and padel facilities in Maldon constituency.",
+   "dateTabled": "2026-03-13T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1887000,
+   "uin": "117229",
+   "heading": "Tax Avoidance",
+   "questionText": "To ask the Chancellor of the Exchequer, whether her Department will extend the discount under Loan Charge settlement plan to schemes used before December 2010.",
+   "dateTabled": "2026-03-03T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1873585,
+   "uin": "106931",
+   "heading": "Streaming: Age",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps her Department is taking to encourage greater consistency in age ratings and content warnings across streaming services to help parents ensure age-appropriate viewing for their childre",
+   "dateTabled": "2026-01-20T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1873584,
+   "uin": "106930",
+   "heading": "Streaming: Age",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what assessment she has made of the findings in Ofcom's Review of Audience Protection Measures on On-Demand Programme Services regarding public demand for greater consistency in age ratings used ",
+   "dateTabled": "2026-01-20T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1869695,
+   "uin": "104122",
+   "heading": "Highway Code: Publicity",
+   "questionText": "To ask the Secretary of State for Transport, what plans she has to increase public awareness of changes to the Highway Code made in the last 4 years.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1970409,
+   "uin": "51597",
+   "heading": "",
+   "questionText": "To ask the Minister for the Cabinet Office, what steps her Department plans to take to help ensure that Capita processes outstanding McCloud remedy cases relating to the Civil Service Pension scheme effectively and within the timescales set by her Departm",
+   "dateTabled": "2026-12-09T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1970405,
+   "uin": "51593",
+   "heading": "",
+   "questionText": "To ask the Minister for the Cabinet Office, what is the revised deadline for resolving all outstanding McCloud remedy cases relating to the Civil Service Pension Scheme.",
+   "dateTabled": "2026-12-09T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  }
+ ],
+ "historyComplete": true
+}

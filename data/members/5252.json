@@ -1,6 +1,6 @@
 {
  "id": 5252,
- "fetchedOn": "2026-11-26",
+ "fetchedOn": "2026-12-10",
  "core": {
   "id": 5252,
   "nameListAs": "Gilmour, Rachel",
@@ -102,25 +102,9 @@
  },
  "interests": [
   {
-   "id": 12,
-   "name": "1. Employment and earnings",
-   "sortOrder": 0,
-   "interests": [
-    {
-     "id": 7260,
-     "interest": "Role, work or services: District Councillor\r\nUntil: 14 March 2025.\r\nPayer: Mid Devon District Council (Local Government), Phoenix House, Phoenix Lane, Tiverton, Devon EX16 6PP\r\n(Registered 24 July 2024; updated 13 November 2025)",
-     "createdWhen": "2025-11-18T10:10:16.8066667",
-     "lastAmendedWhen": "2025-02-19T11:25:49.5709616",
-     "deletedWhen": null,
-     "isCorrection": false,
-     "childInterests": []
-    }
-   ]
-  },
-  {
    "id": 4,
    "name": "3. Gifts, benefits and hospitality from UK sources",
-   "sortOrder": 1,
+   "sortOrder": 0,
    "interests": [
     {
      "id": 10896,
@@ -136,7 +120,7 @@
   {
    "id": 5,
    "name": "4. Visits outside the UK",
-   "sortOrder": 2,
+   "sortOrder": 1,
    "interests": [
     {
      "id": 14750,
@@ -170,7 +154,7 @@
   {
    "id": 7,
    "name": "6. Land and property portfolio with a value over £100,000 and where indicated, the portfolio provides a rental income of over £10,000 a year",
-   "sortOrder": 3,
+   "sortOrder": 2,
    "interests": [
     {
      "id": 13420,
@@ -186,7 +170,7 @@
   {
    "id": 9,
    "name": "8. Miscellaneous",
-   "sortOrder": 4,
+   "sortOrder": 3,
    "interests": [
     {
      "id": 16142,
@@ -203,6 +187,30 @@
  "focus": [],
  "synopsis": "Rachel Gilmour is the Liberal Democrat MP for <a href='/constituency/4363/overview'>Tiverton and Minehead</a>, and has been an MP continually since 4 July 2024.",
  "history": [
+  {
+   "id": 1966730,
+   "uin": "48318",
+   "heading": "Pedestrian Areas",
+   "questionText": "To ask the Secretary of State for Transport, what assessment her Department has made of the suitability of pedestrian priority zones for rural and coastal towns.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1969329,
+   "uin": "902491",
+   "heading": "Defence: Procurement",
+   "questionText": "To ask the Chancellor of the Exchequer, what discussions he has had with the Secretary of State for Defence on the potential impact of defence procurement on economic growth.",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1962072,
+   "uin": "44865",
+   "heading": "Royal Mail: Surveillance",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, if he will investigate Royal Mail's use of workplace monitoring technology.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
   {
    "id": 1962052,
    "uin": "44845",
@@ -892,14 +900,6 @@
    "answeringBodyName": "Department for Education"
   },
   {
-   "id": 1861708,
-   "uin": "98093",
-   "heading": "Cancer: Diagnosis",
-   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to improve early cancer diagnosis rates.",
-   "dateTabled": "2025-12-08T00:00:00",
-   "answeringBodyName": "Department of Health and Social Care"
-  },
-  {
    "id": 1862695,
    "uin": "99023",
    "heading": "Family Courts: Appeals",
@@ -916,20 +916,44 @@
    "answeringBodyName": "Department for Environment, Food and Rural Affairs"
   },
   {
-   "id": 1858001,
-   "uin": "95285",
-   "heading": "Animal Experiments",
-   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, if she will commit to introducing Herbie's Law.",
-   "dateTabled": "2025-11-27T00:00:00",
-   "answeringBodyName": "Department for Science, Innovation and Technology"
+   "id": 1970093,
+   "uin": "51383",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Justice, what assessment he has made of the adequacy of current legislation in addressing cases of swatting, whereby individuals deliberately make false emergency reports to provoke an armed police response against an inn",
+   "dateTabled": "2026-12-09T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
   },
   {
-   "id": 1962072,
-   "uin": "44865",
-   "heading": "Royal Mail: Surveillance",
-   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, if he will investigate Royal Mail's use of workplace monitoring technology.",
-   "dateTabled": "2026-11-19T00:00:00",
-   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+   "id": 1969243,
+   "uin": "50310",
+   "heading": "Epilepsy: Medical Treatments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department is taking to support the translation of promising epilepsy research into clinical practice.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1969284,
+   "uin": "50251",
+   "heading": "Dementia: Nurses",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department is taking to increase the provision of Admiral Nurses (a) nationally and (b) in rural areas.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1969281,
+   "uin": "50248",
+   "heading": "Social Services: Registration",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what progress her Department has made on discussions regarding the establishment of a Social Care Register in England.",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1969276,
+   "uin": "50243",
+   "heading": "Taxis: Visual Impairment",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the potential implications for her policies of reports that blind and partially sighted people are being refused carriage by taxi and private hire vehicle drivers because they ar",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Transport"
   }
  ],
  "historyComplete": true
