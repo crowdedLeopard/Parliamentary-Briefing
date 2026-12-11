@@ -1,0 +1,282 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 830,
+ "fixes": [
+  {
+   "where": "headline",
+   "was": "MPs and peers questioned its reliance on US cloud providers",
+   "now": "MPs questioned reliance on US cloud providers",
+   "reason": "The supplied cloud-dependence challenge was made in the Commons; no corresponding intervention by a peer is supplied."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "the Liberal Democrats' digital sovereignty strategy amendment to the Cyber Security and Resilience Bill",
+   "now": "Liberal Democrat proposals for a digital sovereignty strategy during the Cyber Security and Resilience (Network and Information Systems) Bill's passage",
+   "reason": "Brown-Fuller's extract describes proposals and the government's lack of support, but does not identify a particular amendment."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "Jim Shannon (DUP) referred to the new ban on public sector bodies paying ransomware demands.",
+   "now": "Jim Shannon (DUP) asked about resilience support in light of what he described as a new ban on public sector bodies paying ransomware demands.",
+   "reason": "The extract establishes Shannon's description, not independently the ban's legal status or commencement."
+  },
+  {
+   "where": "very_important[0].who; debates[0].who; debates[1].who; other[0].who; other[1].who",
+   "was": "Dan Jarvis (Lab); Ian Murray (Lab); Sir Alan Campbell (Lab); Michael Shanks (Lab)",
+   "now": "Dan Jarvis; Ian Murray; Sir Alan Campbell; Michael Shanks",
+   "reason": "Retained the supported names and offices, but removed party labels not explicitly supplied for these ministers."
+  },
+  {
+   "where": "very_important[0].why",
+   "was": "A ministerial commitment to revisit digital sovereignty policy could shape future public-sector cloud procurement and data-location requirements. The secure-by-design consultations and agentic security unit are also likely to affect obligations on cloud and AI providers.",
+   "now": "The exchange linked dependence on overseas cloud providers to cyber-resilience. Jarvis undertook to examine the digital sovereignty policy more thoroughly, without committing to adopt it or change procurement rules.",
+   "reason": "An undertaking to examine a policy is not a commitment to change policy, procurement rules or supplier obligations."
+  },
+  {
+   "where": "very_important[1].body",
+   "was": "She also said Work Hub costs, including an AI Work Assistant, are not separately identifiable.",
+   "now": "She said the department does not hold a separate figure for Work Hub's development and running costs, and cannot separately identify costs for its individual elements, which include an AI Work Assistant.",
+   "reason": "Preserved both levels of the cost qualification in answer 48851 rather than treating the answer as a cost disclosure."
+  },
+  {
+   "where": "very_important[1].link; very_important[1].linkText",
+   "was": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48855; Written question 48855",
+   "now": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48850; Written question 48850",
+   "reason": "The item now retains only its existing jobs-platform analysis and costs material. The replacement link appears in the evidence and directly supports that material."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "an answer from Baroness Merron described AI use to speed up clinical trials, including an AI-powered Clinical Trial Protocol Checker",
+   "now": "Baroness Merron described work exploring AI's potential to accelerate clinical trials, including the introduction of an AI-powered Clinical Trial Protocol Checker",
+   "reason": "The answer discusses exploration and introduction, not demonstrated acceleration of clinical trials."
+  },
+  {
+   "where": "debates[0].body",
+   "was": "Ben Obese-Jecty asked whether post-quantum cryptography timelines (planning by 2028, migration of key elements by 2031) could be brought forward.",
+   "now": "Ben Obese-Jecty cited planning by 2028 and migration of important elements by 2031, asking whether the timetable could be brought forward.",
+   "reason": "These dates are attributed to the member's intervention, rather than presented as an independently verified government timetable."
+  },
+  {
+   "where": "debates[1].title",
+   "was": "Westminster Hall urges CMA push to make big tech pay for journalism used by AI",
+   "now": "John Cooper urges CMA action over payments for journalism used by AI",
+   "reason": "The specific CMA payment proposal was Cooper's intervention, not an agreed position of Westminster Hall."
+  },
+  {
+   "where": "debates[3].why",
+   "was": "Permanent tariff-free digital trade and baseline data-flow rules underpin cross-border cloud and software services. Ratification is imminent.",
+   "now": "Peers highlighted tariff-free digital trade and parliamentary scrutiny ahead of the 17 December deadline cited by Baroness Gill.",
+   "reason": "The extracts do not establish the treaty's data-flow provisions or confirm that ratification will occur."
+  },
+  {
+   "where": "questions[0].where",
+   "was": "Written questions, DSIT and DESNZ",
+   "now": "Written questions, Department for Business, Innovation, Science and Trade and Department for Energy Security and Net Zero",
+   "reason": "Question 49042 is assigned to the Department for Business, Innovation, Science and Trade in the evidence, not DSIT."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "the Data Centre Covenant sets high environmental standards",
+   "now": "the Data Centre Covenant sets an expectation of high environmental standards",
+   "reason": "The answer describes an expectation, not a binding standard or planning condition."
+  },
+  {
+   "where": "questions[1].body",
+   "was": "there is no general exemption from network charges and levies for private-wire supply to data centres and that this is a matter for Ofgem. Energy-intensive industries receive 90% compensation on network charges.",
+   "now": "network charging is a matter for Ofgem and there is no general exemption for private-wire arrangements. Charges typically do not arise without a connection to the licensed electricity network; where connected, they depend on charging arrangements. Eligible energy-intensive industries can receive compensation for 90% of electricity network charges.",
+   "reason": "Restored the crucial connection caveat and eligibility qualification. The answer does not separately establish the treatment of environmental levies."
+  },
+  {
+   "where": "questions[3].body",
+   "was": "She also asked whether government social media advertising has funded creators of hateful content",
+   "now": "She also asked what steps ensure government social media advertising does not generate revenue for creators of hateful content",
+   "reason": "Question 52061 asks about preventive steps, not whether such funding has occurred."
+  },
+  {
+   "where": "questions[3].body",
+   "was": "as told to the Liaison Committee on 30 November and confirmed at PMQs on 9 December",
+   "now": "Her question referred to the Prime Minister's Liaison Committee appearance on 30 November and PMQs on 9 December.",
+   "reason": "Those references appear in the written question; the underlying appearances are not supplied as separate evidence."
+  },
+  {
+   "where": "questions[4].body",
+   "was": "Baroness Lloyd said the UK works on AI standards through BSI and ISO/IEC JTC 1/SC 42, aligned with ISO/IEC 42001, and supports the AI Standards Hub.",
+   "now": "Baroness Lloyd of Effra said the government supports BSI's work through ISO/IEC JTC 1/SC 42 and the AI Standards Hub. Alignment with ISO/IEC 42001 was raised in the question but not confirmed in her answer.",
+   "reason": "The draft incorrectly transferred a premise of question HL5882 into the minister's answer."
+  },
+  {
+   "where": "questions[4].body",
+   "was": "A third answer said UKRI spending on NHS Secure Data Environments is not held.",
+   "now": "A separate answer said UKRI could not provide expenditure specifically attributable to projects contributing to the NHS Secure Data Environment programme.",
+   "reason": "The missing information is a specific expenditure breakdown, not all information about UKRI health-data spending."
+  },
+  {
+   "where": "questions[4].why",
+   "was": "This is a regulatory move affecting Google's search advertising under the digital markets regime, which is relevant to competitive dynamics in search. It also confirms that ISO/IEC 42001 is the UK's anchor standard for AI management.",
+   "now": "The answers distinguish the CMA's independent decision-making from ministerial engagement and describe support for international AI standards. They do not announce a new conduct requirement.",
+   "reason": "Neither a new regulatory decision, a named search provider nor an official anchor-standard designation is established."
+  },
+  {
+   "where": "questions[5].where",
+   "was": "Written questions, DSIT and Cabinet Office",
+   "now": "Written questions, Department for Digital, Culture, Media and Sport and Cabinet Office",
+   "reason": "Questions 47865 and 48013 are assigned to the Department for Digital, Culture, Media and Sport in the evidence."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "Ian Murray said there is no immediate, widespread AI threat to RSA-2048.",
+   "now": "In response to a question on RSA-2048, Ian Murray said the current assessment is that advances in AI pose no immediate and widespread threat to cryptography.",
+   "reason": "Preserved the answer's temporal qualification and its actual formulation of the assessment."
+  },
+  {
+   "where": "questions[6].body",
+   "was": "Answers confirmed that online benefits and pensions services were offline in November. Helplines kept normal hours, 1,500 extra staff were redeployed and more than 200,000 calls were received.",
+   "now": "Responding to Lord Spellar's question about November's online-service outage, Baroness Sherlock said regular benefit and pension payments were unaffected and helplines were operating their usual hours. An additional 1,500 staff had been redeployed to telephone lines on Monday, when the lines received more than 200,000 calls.",
+   "reason": "Distinguished the question's description from the answer, restored the payment-continuity assurance and retained the timing of the staffing and call figures."
+  },
+  {
+   "where": "questions[9].where",
+   "was": "Written question, DSIT",
+   "now": "Written question, Cabinet Office",
+   "reason": "Question 49052 is assigned to the Cabinet Office."
+  },
+  {
+   "where": "questions[9].title; questions[9].body",
+   "was": "£36bn AI savings estimate for government; over £45bn a year in potential savings, including £36bn from AI",
+   "now": "£36bn AI savings and productivity estimate; over £45bn a year in unrealised public-sector savings and productivity benefits from full digitisation, including £36bn from using AI to simplify and automate delivery",
+   "reason": "The estimate includes productivity benefits, is conditional on digitisation and is not a report of realised cash savings."
+  },
+  {
+   "where": "questions[12].why",
+   "was": "Peers are pushing to extend online safety enforcement to AI-generated content, which could affect obligations on platforms and AI services.",
+   "now": "The questions test the sufficiency of existing online-safety powers and seek evidence for claims about platform misinformation; they do not establish new enforcement powers.",
+   "reason": "Asking what powers exist and whether they are sufficient is not evidence that powers have been extended or that a specific extension is proposed."
+  },
+  {
+   "where": "committees[1].title; committees[1].who",
+   "was": "Ofcom search-services illegal content codes drawn to the special attention of the House; Parliamentary committee scrutinising secondary legislation (21st Report)",
+   "now": "Search-services illegal content amendments drawn to the House's attention; Parliamentary committee (21st Report)",
+   "reason": "The supplied publication metadata identifies the report and instruments, but does not explicitly identify Ofcom or name the committee."
+  },
+  {
+   "where": "other[0].why",
+   "was": "The Bill is in its final stages, and the final settlement of duties on managed service providers and data infrastructure could come before Christmas.",
+   "now": "The business statement schedules further Commons consideration of the Bill before the Christmas recess; it does not confirm when the Bill will complete passage.",
+   "reason": "A scheduled Lords-message stage does not confirm completion, and the supplied extract does not describe the Bill's substantive duties."
+  },
+  {
+   "where": "coverage[2]",
+   "was": "Today's business (Friday 11 December) was checked: the four Lords Chamber bills listed do not touch the tracked topics, so no 'today' section is included.",
+   "now": "The supplied business listings for Friday 11 December contain four Lords Chamber bills; no directly relevant business is identifiable from their titles, so no 'today' section is included.",
+   "reason": "The evidence provides titles and listings, not the bills' full contents or a complete account of all business."
+  },
+  {
+   "where": "coverage[3]",
+   "was": "No new committee inquiries or calls for evidence on the tracked topics appeared among the publications screened.",
+   "now": "The supplied committee-publication list contains no entry labelled as a new inquiry or call for evidence.",
+   "reason": "Limited the absence claim to what the supplied publication metadata establishes."
+  },
+  {
+   "where": "coverage[4]",
+   "was": "Hansard extracts in the source are truncated, so contributions are summarised from the available text only.",
+   "now": "Some Hansard, written-answer and statement extracts are truncated; the briefing uses only the supplied text. Committee evidence consists of publication metadata, not full documents.",
+   "reason": "The limitation also affects written material, and committee metadata cannot substantiate claims about the documents' substantive contents."
+  },
+  {
+   "where": "member_notes",
+   "was": "Interpretations of motives, professional familiarity and likely future behaviour",
+   "now": "Factual offices, committee memberships and recorded question history supported by each member's own profile",
+   "reason": "Hedging an inference does not make it a profile-supported fact. Replaced the interpretive notes without including private-life material."
+  },
+  {
+   "where": "member_notes.1796",
+   "was": "most of his questions this year touching the subject",
+   "now": "324 AI-related written questions out of 432 in the past year",
+   "reason": "The profile measures the past year, not the calendar year. Its AI-specific count is 324; 362 is the broader technology-topic count."
+  },
+  {
+   "where": "member_notes.4638",
+   "was": "sits on the national security strategy joint committee and on the committee for the data centres National Policy Statement",
+   "now": "sits on the Defence Committee, National Security Strategy (Joint Committee) and Liaison Committee (Commons)",
+   "reason": "Dhesi's profile does not list membership of the data centres National Policy Statement committee."
+  }
+ ],
+ "removed": [
+  {
+   "where": "headline; summary; very_important[1] collaboration material; member_notes.5344",
+   "reason": "Removed company-specific material under the publication restriction. The existing jobs-platform analysis and costs material remains within the same item."
+  },
+  {
+   "where": "very_important[0].why, opening superlative",
+   "reason": "The evidence does not establish a ranking as the day's most direct challenge."
+  },
+  {
+   "where": "very_important[1].why, original competition and follow-up claims",
+   "reason": "The answer does not establish that there was no competition or predict further questions or a committee investigation."
+  },
+  {
+   "where": "very_important[2].why",
+   "reason": "Removed a commercial comparison and the unsupported claim that Gemini's approval route applies to other AI products."
+  },
+  {
+   "where": "very_important[3].why",
+   "reason": "Removed a commercial comparison and a prediction about the eventual answer; retained the question's subject and its unanswered status in the supplied evidence."
+  },
+  {
+   "where": "debates[0].why",
+   "reason": "Removed an overstated collective position on faster regulation and an unsupported prediction of new supplier obligations."
+  },
+  {
+   "where": "debates[1].why; debates[1].tags",
+   "reason": "Removed claims of an explicit copyright or text-and-data-mining discussion that do not appear in the extracts. Retained the call for journalism payments."
+  },
+  {
+   "where": "questions[0].why",
+   "reason": "Removed the prediction that Covenant expectations will determine planning conditions."
+  },
+  {
+   "where": "questions[2].why; questions[3].why; questions[8].why",
+   "reason": "Removed engagement advice, an unsupported industry-access opportunity and guarantees about what future answers will reveal."
+  },
+  {
+   "where": "questions[4].tags",
+   "reason": "Removed a named-provider tag because neither relevant question nor answer identifies that provider."
+  },
+  {
+   "where": "questions[5].why; questions[6].why; questions[9].why",
+   "reason": "Removed unsupported forecasts about supplier expectations, supplier responsibility, future resilience requirements and market demand."
+  },
+  {
+   "where": "committees[0].why; committees[2].why; committees[3].why; committees[4].why",
+   "reason": "Removed inferred substantive conclusions, regulatory pressure and future effects not established by publication titles."
+  },
+  {
+   "where": "committees[1].why; committees[1].tags",
+   "reason": "Removed an unsupported named-service example and brand tag, together with predictions about the codes' final content or timing."
+  },
+  {
+   "where": "other[1].why",
+   "reason": "Removed the prediction that energy-sector resilience requirements will extend to digital suppliers."
+  },
+  {
+   "where": "member_notes.3396, company-specific passage",
+   "reason": "Removed company-specific material under the publication restriction."
+  },
+  {
+   "where": "member_notes.4493, future behaviour and environmental motivation",
+   "reason": "The profile supplies question-history categories, not an explanation of motive or a prediction of future interventions."
+  },
+  {
+   "where": "member_notes.4131; member_notes.5089; member_notes.318, intervention-specific interpretations",
+   "reason": "Restricted these notes to their respective profiles rather than importing speech content or inferring motivations."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 54,
+  "issues": []
+ }
+}

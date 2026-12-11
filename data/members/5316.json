@@ -1,0 +1,707 @@
+{
+ "id": 5316,
+ "fetchedOn": "2026-12-11",
+ "core": {
+  "id": 5316,
+  "nameListAs": "Reader, Mike",
+  "nameDisplayAs": "Mike Reader",
+  "nameFullTitle": "Mike Reader MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Northampton South",
+   "membershipFromId": 4222,
+   "house": 1,
+   "membershipStartDate": "2024-07-04T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5316/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Northampton South",
+    "id": 4222,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Mike Reader",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Energy Security and Net Zero Committee",
+    "id": 664,
+    "startDate": "2025-01-13T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Courts (Remote Hearings) Bill",
+    "id": 810,
+    "startDate": "2025-06-26T00:00:00",
+    "endDate": "2025-07-02T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "English Devolution and Community Empowerment Bill",
+    "id": 816,
+    "startDate": "2025-09-15T00:00:00",
+    "endDate": "2025-10-28T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Highways (Financing) Bill",
+    "id": 854,
+    "startDate": "2026-10-22T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "National Policy Statement for Data Centres Committee",
+    "id": 862,
+    "startDate": "2026-11-11T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 3,
+   "name": "2. (a) Support linked to an MP but received by a local party organisation or indirectly via a central party organisation",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 14400,
+     "interest": "Name of donor: Homes for Britain Ltd\r\nAddress of donor: 12 Old Bond Street, London W1S 4PW\r\nAmount of donation or nature and value if donation in kind: £2,155 fundraiser donation\r\nDonor status: company, registration 14724694\r\n(Registered 26 January 2026)",
+     "createdWhen": "2026-02-03T11:19:40.87",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "2. (b) Any other support not included in Category 2(a)",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 17533,
+     "interest": "Name of donor: SME4Labour\r\nAddress of donor: Flat 80 County Hall, North Block, 5 Chicheley Street, London SE1 7PN\r\nAmount of donation or nature and value if donation in kind: £5,000 political fundraising event\r\nDate received: 2 November 2026\r\nDate accepted: 2 November 2026\r\nDonor status: company, registration 10685562\r\n(Registered 10 November 2026)",
+     "createdWhen": "2026-11-24T09:40:22.32",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "3. Gifts, benefits and hospitality from UK sources",
+   "sortOrder": 2,
+   "interests": [
+    {
+     "id": 14174,
+     "interest": "Name of donor: Mace Consult Limited\r\nAddress of donor: 155 Moorgate, London EC2M 6XB\r\nAmount of donation or nature and value if donation in kind: November 2025 costs of legal services arranged and paid for by Mace Consult Limited, instructing Pinsent Masons LLP to act on their behalf in employment tribunal case, value £45.36\r\nDate received: 30 November 2025\r\nDate accepted: 30 November 2025\r\nDonor status: company, registration 07094851\r\n(Registered 18 December 2025)",
+     "createdWhen": "2026-01-06T10:53:25.9866667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 14550,
+     "interest": "Name of donor: Mace Consult Limited\r\nAddress of donor: 155 Moorgate, London EC2M 6XB\r\nAmount of donation or nature and value if donation in kind: January 2026 costs of legal services arranged and paid for by Mace Consult Limited, instructing Pinsent Masons LLP to act on their behalf in employment tribunal case, value £162.48\r\nDate received: 31 January 2026\r\nDate accepted: 31 January 2026\r\nDonor status: company, registration 07094851\r\n(Registered 22 April 2026)\r\nThis is a late entry to which the rectification procedure was applied on \r\n25 November 2026. Paragraph 51 of the Procedural Protocol in respect of \r\nthe Code of Conduct refers.",
+     "createdWhen": "2026-12-08T10:16:00.09",
+     "lastAmendedWhen": "2026-04-29T09:39:53.27",
+     "deletedWhen": null,
+     "isCorrection": true,
+     "childInterests": []
+    },
+    {
+     "id": 15087,
+     "interest": "Name of donor: Mace Consult Limited\r\nAddress of donor: 155 Moorgate, London EC2M 6XB\r\nAmount of donation or nature and value if donation in kind: February 2026 costs of legal services arranged and paid for by Mace Consult Limited, instructing Pinsent Masons LLP to act on their behalf in employment tribunal case, value £149.04\r\nDate received: 28 February 2026\r\nDate accepted: 28 February 2026\r\nDonor status: company, registration 07094851\r\n(Registered 22 April 2026)\r\nThis is a late entry to which the rectification procedure was applied on \r\n25 November 2026. Paragraph 51 of the Procedural Protocol in respect of \r\nthe Code of Conduct refers.",
+     "createdWhen": "2026-12-08T10:16:00.09",
+     "lastAmendedWhen": "2026-04-29T09:39:53.27",
+     "deletedWhen": null,
+     "isCorrection": true,
+     "childInterests": []
+    },
+    {
+     "id": 15559,
+     "interest": "Name of donor: Mace Consult Limited\r\nAddress of donor: 155 Moorgate, London EC2M 6XB\r\nAmount of donation or nature and value if donation in kind: May 2026 costs of legal services arranged and paid for by Mace Consult Limited, instructing Pinsent Masons LLP to act on their behalf in employment tribunal case, value £725.76\r\nDate received: 31 May 2026\r\nDate accepted: 31 May 2026\r\nDonor status: company, registration 07094851\r\n(Registered 22 June 2026)",
+     "createdWhen": "2026-06-30T09:44:15.2233333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 16440,
+     "interest": "Name of donor: Silverstone Circuits Limited\r\nAddress of donor: Silverstone Circuit, Silverstone, Towcester, Northamptonshire NN12 8TN\r\nAmount of donation or nature and value if donation in kind: Attended the British Grand Prix as local MP, chair of the Northamptonshire Growth Board,  and member of the All-Party Parliamentary Group on Motorsports, value £4,300\r\nDate received: 5 July 2026\r\nDate accepted: 5 July 2026\r\nDonor status: company, registration 882843\r\n(Registered 16 July 2026)",
+     "createdWhen": "2026-08-18T14:54:03.5344895",
+     "lastAmendedWhen": "2026-08-18T09:10:59.1233333",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 17025,
+     "interest": "Name of donor: Institute of Directors\r\nAddress of donor: 116 Pall Mall, London SW1Y 5ED\r\nAmount of donation or nature and value if donation in kind: Complimentary attendance at IoD leadership course, value £3,995\r\nDate received: 27 July 2026 to 28 July 2026\r\nDate accepted: 27 July 2026\r\nDonor status: company, registration RC000252\r\n(Registered 28 September 2026)\r\nThis is a late entry to which the rectification procedure was applied on \r\n25 November 2026. Paragraph 51 of the Procedural Protocol in respect of \r\nthe Code of Conduct refers.",
+     "createdWhen": "2026-12-08T10:16:00.09",
+     "lastAmendedWhen": "2026-10-13T09:27:10.3533333",
+     "deletedWhen": null,
+     "isCorrection": true,
+     "childInterests": []
+    },
+    {
+     "id": 17313,
+     "interest": "Name of donor: Mace Consult Limited\r\nAddress of donor: 155 Moorgate, London EC2M 6XB\r\nAmount of donation or nature and value if donation in kind: September 2026 costs of legal services arranged and paid for by Mace Consult Limited, instructing Pinsent Masons LLP to act on their behalf in employment tribunal case, value £1,506.60\r\nDate received: 30 September 2026\r\nDate accepted: 30 September 2026\r\nDonor status: company, registration 07094851\r\n(Registered 22 October 2026)",
+     "createdWhen": "2026-10-27T13:54:44.8466667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 17389,
+     "interest": "Name of donor: Rachel Mallows\r\nAddress of donor: The Mallows Company (Bozeat) Limited, PO Box 8110, Wellingborough NN8 9NZ\r\nAmount of donation or nature and value if donation in kind: Two tickets to the Weetabix Northamptonshire Food & Drink Awards Dinner 2026, (£210 per person), value £420\r\nDate received: 15 October 2026\r\nDate accepted: 15 October 2026\r\nDonor status: company, registration 07103621\r\n(Registered 29 October 2026)",
+     "createdWhen": "2026-11-10T10:49:54.1733333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 17558,
+     "interest": "Name of donor: Mace Consult Limited\r\nAddress of donor: 155 Moorgate, London EC2M 6XB\r\nAmount of donation or nature and value if donation in kind: October 2026 cost of legal services arranged and paid for by Mace Consult Limited, instructed Pinsent Masons LLP to act on their behalf in employment tribunal case, value £581.60\r\nDate received: 30 October 2026\r\nDate accepted: 30 October 2026\r\nDonor status: company, registration 07094851\r\n(Registered 16 November 2026)",
+     "createdWhen": "2026-11-24T09:40:37.24",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "6. Land and property portfolio with a value over £100,000 and where indicated, the portfolio provides a rental income of over £10,000 a year",
+   "sortOrder": 3,
+   "interests": [
+    {
+     "id": 6515,
+     "interest": "Type of land/property: Residential property (House)\r\nNumber of properties: 1\r\nLocation: Rushden\r\nOwnership details: Co-owned with my wife\r\nRental income: Yes\r\n(Registered 17 July 2024)",
+     "createdWhen": "2025-07-17T14:48:41.8394174",
+     "lastAmendedWhen": "2024-08-16T14:55:39.12",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 4,
+   "interests": [
+    {
+     "id": 17026,
+     "interest": "Trustee on the Board of the Industry and  Parliament Trust (IPT).  This is an unpaid role.\r\nDate interest arose: 29 June 2026\r\n(Registered 22 September 2026)\r\nThis is a late entry to which the rectification procedure was applied on \r\n25 November 2026. Paragraph 51 of the Procedural Protocol in respect of \r\nthe Code of Conduct refers.",
+     "createdWhen": "2026-12-08T10:16:00.09",
+     "lastAmendedWhen": "2026-10-13T09:27:10.3533333",
+     "deletedWhen": null,
+     "isCorrection": true,
+     "childInterests": []
+    },
+    {
+     "id": 17024,
+     "interest": "Name of donor: SERA\r\nParliamentary representative to the SERA Executive Committee. This is an unpaid role.\r\nDate interest arose: 20 October 2024\r\n(Registered 22 September 2026)\r\nThis is a late entry to which the rectification procedure was applied on \r\n25 November 2026. Paragraph 51 of the Procedural Protocol in respect of \r\nthe Code of Conduct refers.",
+     "createdWhen": "2026-12-08T10:16:00.09",
+     "lastAmendedWhen": "2026-10-13T09:27:10.3533333",
+     "deletedWhen": null,
+     "isCorrection": true,
+     "childInterests": []
+    },
+    {
+     "id": 17027,
+     "interest": "Co-chair of the Northamptonshire Growth, Innovation & Productivity (NGIP) Board  The Board brings together leaders from business, local government, education and industry to strengthen system leadership and connectivity across Northamptonshire's innovation ecosystem.\r\nDate interest arose: 4 July 2026\r\n(Registered 22 September 2026)\r\nThis is a late entry to which the rectification procedure was applied on \r\n25 November 2026. Paragraph 51 of the Procedural Protocol in respect of \r\nthe Code of Conduct refers.",
+     "createdWhen": "2026-12-08T10:16:00.09",
+     "lastAmendedWhen": "2026-10-13T09:27:10.3533333",
+     "deletedWhen": null,
+     "isCorrection": true,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Mike Reader is the Labour MP for <a href='/constituency/4222/overview'>Northampton South</a>, and has been an MP continually since 4 July 2024.",
+ "history": [
+  {
+   "id": 1955455,
+   "uin": "39884",
+   "heading": "Sugar: Nutrition",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the potential impact of the treatment of natural sugars released during the processing of unsweetened plant-based drinks as free sugars under the 2018 Nut",
+   "dateTabled": "2026-11-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1955454,
+   "uin": "39883",
+   "heading": "Sugar: Nutrition",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the potential impact of the treatment of natural sugars released during the processing of unsweetened plant-based drinks as free sugars under the 2018 Nut",
+   "dateTabled": "2026-11-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1953812,
+   "uin": "38522",
+   "heading": "Housing: Construction",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment has been made of whether the 21-day period between laying and commencement of the Building (Local Authority Charges and Amendments Relating to Charging) England R",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1953811,
+   "uin": "38521",
+   "heading": "Housing: Construction",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the potential impact of the 21-day period between laying and commencement of the Building (Local Authority Charges and Amendments Relating to Char",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1947392,
+   "uin": "33555",
+   "heading": "Bereavement Support Payment",
+   "questionText": "To ask the Secretary of State for Work and Pensions, whether his Department has carried out an equality impact assessment of the contribution condition for Bereavement Support Payment in respect of surviving partners of people with lifelong disabilities f",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1946992,
+   "uin": "33156",
+   "heading": "Bereavement Support Payment: Northern Ireland",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what steps his Department took in response to the judgment of the Court of Appeal in Northern Ireland in O'Donnell v Department for Communities [2020] NICA 36; and whether surviving partners in Northern",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1944790,
+   "uin": "31119",
+   "heading": "Bereavement Support Payment",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what assessment his Department has made of the potential merits of amending the contribution condition in section 31 of the Pensions Act 2014 to provide for cases where the deceased was incapable of pai",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1944388,
+   "uin": "30710",
+   "heading": "Bereavement Support Payment",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what estimate his Department has made of the (a) number of people who would become eligible for Bereavement Support Payment and (b) annual cost to the public purse if the contribution condition in secti",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1947391,
+   "uin": "33554",
+   "heading": "Bereavement Support Payment",
+   "questionText": "To ask the Secretary of State for Work and Pensions, how many claims for Bereavement Support Payment have been refused on the grounds that the contribution condition was not met in each year since 2017.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1946391,
+   "uin": "32729",
+   "heading": "Naturalisation: Fees and Charges",
+   "questionText": "To ask the Secretary of State for the Home Department, how much revenue was raised from naturalisation fees in each of the last three financial years.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1947835,
+   "uin": "33818",
+   "heading": "Food: Waste",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when the Government will set out its conclusions on public food waste reporting for large food businesses, following the 2023 consultation and the ongoing advice of the Circular Econom",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1946390,
+   "uin": "32728",
+   "heading": "Naturalisation: Ceremonies",
+   "questionText": "To ask the Secretary of State for the Home Department, what the cost to her Department is of providing citizenship ceremonies.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1945191,
+   "uin": "31536",
+   "heading": "Naturalisation: Fees and Charges",
+   "questionText": "To ask the Secretary of State for the Home Department, if she will make an assessment of the potential merits of a reduced naturalisation fee for applicants resident in the UK for more than 20 years.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1945190,
+   "uin": "31535",
+   "heading": "Naturalisation: Fees and Charges",
+   "questionText": "To ask the Secretary of State for the Home Department, what the unit cost to her Department is of processing an application for naturalisation; and what the fee charged is.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1946001,
+   "uin": "32316",
+   "heading": "Fireworks: Sales",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department has made an assessment of the potential merits of issuing statutory guidelines under the General Product Safety Regulations 2005 in respect of the retail sup",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1946460,
+   "uin": "32730",
+   "heading": "Subversion: Russia",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps her Department is taking to identify and counter potentially state-backed digital advertising campaigns promoting Russian citizenship and residency to people in the UK.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1935385,
+   "uin": "24963",
+   "heading": "Sickle Cell Diseases: Prescriptions",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what estimate her Department has made of the cost to the public purse of adding sickle cell disease to the list of medical conditions conferring exemption from prescription charges; and what estima",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1935384,
+   "uin": "24962",
+   "heading": "Prescriptions: Fees and Charges",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the equity implications of the list of medical conditions conferring exemption from prescription charges; and whether she has made an assessment of the po",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1914426,
+   "uin": "8389",
+   "heading": "Heating: VAT",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment she has made of the potential merits of extending 0% VAT relief to clean heating technologies such as heat batteries, including on initial costs, the number of households adopting low-carbon heating ",
+   "dateTabled": "2026-06-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1914425,
+   "uin": "8388",
+   "heading": "Heating: VAT",
+   "questionText": "To ask the Chancellor of the Exchequer, whether she has made an assessment of the potential merits of extending 0% VAT relief to clean heating technologies, including heat batteries.",
+   "dateTabled": "2026-06-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1910890,
+   "uin": "5799",
+   "heading": "Government Departments: Catering",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if her department will update the Government Buying Standards for Food and Catering Services to require applicable government agencies to purchase higher welfare products, including ca",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1910888,
+   "uin": "5798",
+   "heading": "Government Departments: Catering",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department will be strengthening the animal welfare provisions of the Government Buying Standards for Food and Catering Services.",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1910885,
+   "uin": "5797",
+   "heading": "Government Departments: Catering",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, when her Department expects to implement the policy of requiring government catering contracts to favour high-quality, high-welfare products.",
+   "dateTabled": "2026-06-01T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1912003,
+   "uin": "6613",
+   "heading": "Timber: Housing",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the quantity of (a) commercial forest timber and (b) waste wood products that will be needed to achieve the government’s target of 1.5million",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1912001,
+   "uin": "6611",
+   "heading": "Timber: Housing",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what estimate he has made of the extent to which imported timber will be used in future housing construction.",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1912000,
+   "uin": "6610",
+   "heading": "Timber: Housing",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what estimate her Department has made of the volume of structural timber required to meet the government’s housing delivery ambitions during this Parliament.",
+   "dateTabled": "2026-06-03T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1903206,
+   "uin": "129921",
+   "heading": "Food: Manufacturing Industries",
+   "questionText": "To ask the Chancellor of the Exchequer, whether she has considered the potential merits of introducing support for food and drink manufacturers.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1903209,
+   "uin": "129924",
+   "heading": "Palace of Westminster: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Education, if she has considered the skills needed for the Restoration and Renewal Programme and the funding of FE courses that contribute to the skills base required for the Programme.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1902090,
+   "uin": "129032",
+   "heading": "National Lottery Community Fund",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what estimate she has made of the potential impact of the time taken to complete the National Lottery licence transition on the change in the amount of funding provided through the National Lotte",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1902092,
+   "uin": "129034",
+   "heading": "National Lottery",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps she is taking to support the transformation of the National Lottery.",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1902091,
+   "uin": "129033",
+   "heading": "Gambling Commission: Public Appointments",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what her planned timetable is for appointing a permanent Chief Executive of the Gambling Commission.",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1903147,
+   "uin": "129791",
+   "heading": "Health Lottery: Ownership",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what discussions she has had with the Gambling Commission on the suitability of the current ownership arrangements of the Health Lottery.",
+   "dateTabled": "2026-04-24T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1903208,
+   "uin": "129923",
+   "heading": "Local Housing Allowance: Older People",
+   "questionText": "To ask the Secretary of State for Work and Pensions, if he has assessed the potential impact of the freeze on Local Housing Allowance on levels of poverty among older private renters.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1903207,
+   "uin": "129922",
+   "heading": "Food: Supply Chains",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the potential impact of the cost of regulation introduced since 2019 on the food and drink supply chain, including in farming, manufacturing,",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1898231,
+   "uin": "126177",
+   "heading": "Financial Services: Regulation",
+   "questionText": "To ask the Chancellor of the Exchequer, what role her Department has in (a) monitoring and (b) supporting the governance and accountability of bodies established following Competition and Markets Authority remedies, where those bodies are funded by regula",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1898230,
+   "uin": "126176",
+   "heading": "Open Banking",
+   "questionText": "To ask the Chancellor of the Exchequer, what steps her Department is taking to ensure that decisions relating to the future regulatory framework for Open Banking and Open Finance reflect high standards of governance, transparency, and employment protectio",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1898229,
+   "uin": "126175",
+   "heading": "Open Banking: Conditions of Employment",
+   "questionText": "To ask the Chancellor of the Exchequer, whether she has had discussions with the CMA9 banks on the potential impact of reported employment practices at Open Banking Limited on public and industry confidence in the Open Banking and Open Finance framework.",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1898228,
+   "uin": "126174",
+   "heading": "Open Banking",
+   "questionText": "To ask the Chancellor of the Exchequer, whether her Department has held discussions with the Competition and Markets Authority on the adequacy of Open Banking Limited's governance and accountability arrangements in the context of its role in open banking ",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1894402,
+   "uin": "123473",
+   "heading": "Neurological Diseases: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether he plans to develop a modern service framework for neurological conditions; and what steps he is taking to attract, train and retain specialist healthcare professionals for Parkinson’s.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1885545,
+   "uin": "116399",
+   "heading": "Endometriosis: Diagnosis and Health Education",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what work the Government is undertaking with regulators and professional bodies to strengthen expectations around endometriosis education and diagnosis.",
+   "dateTabled": "2026-02-26T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1877499,
+   "uin": "110273",
+   "heading": "Planning: Flood Control and Sewers",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what his planned timeframe is for consulting on national planning policy related to decision-making, including policies on flood risk and sustainable drainage systems.",
+   "dateTabled": "2026-02-02T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1872765,
+   "uin": "106826",
+   "heading": "Gaming: Internet",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what assessment her Department has made of the effectiveness of the Online Safety Act 2023 in protecting children from harm on online gaming platforms, including Roblox; and whether she",
+   "dateTabled": "2026-01-19T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1868265,
+   "uin": "103629",
+   "heading": "Conveyancing",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what steps is his Department taking to improve the home conveyancing and residential property transaction process, in the context of the average length of time between a house sa",
+   "dateTabled": "2026-01-06T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1867576,
+   "uin": "102312",
+   "heading": "Renewable Energy: Landfill",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether his Department plans to introduce transitional arrangements for landfill gas electricity generation following the closure of the Renewables Obligation in 2027; and what assessment he ",
+   "dateTabled": "2026-01-02T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1866011,
+   "uin": "101677",
+   "heading": "Neurology: Training",
+   "questionText": "To ask the Secretary of State for Health and Social Care, how many neurologists there are who have specialist training in Parkinson’s; how many geriatricians there are who have specialist training in Parkinson’s; and how many specialist Parkinson’s nurses",
+   "dateTabled": "2025-12-18T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1971061,
+   "uin": "51961",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Education, whether schools will be able to permit pupils to keep basic call-and-text-only phones switched off in their bags under the mobile phones in schools guidance.",
+   "dateTabled": "2026-12-10T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1971060,
+   "uin": "51960",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Education, whether the mobile phones in schools guidance announced on 10 November 2026 will distinguish between smartphones and basic call-and-text-only phones.",
+   "dateTabled": "2026-12-10T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1968850,
+   "uin": "50135",
+   "heading": "Roads: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Transport, what powers (a) her Department and (b) other public bodies have to require a local highway authority to remedy a recurring defect in a highway, including inadequate drainage, where that defect presents a risk t",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1968849,
+   "uin": "50134",
+   "heading": "Roads: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Work and Pensions, whether it remains the policy of the Health and Safety Executive not to take enforcement action under section 3 of the Health and Safety at Work etc. Act 1974 in respect of alleged failures by highway a",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1968848,
+   "uin": "50133",
+   "heading": "Roads: Repairs and Maintenance",
+   "questionText": "To ask the Secretary of State for Work and Pensions, which body is the enforcing authority for section 3(1) of the Health and Safety at Work etc. Act 1974 in respect of risks to the safety of members of the public arising from a local highway authority's ",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  }
+ ],
+ "historyComplete": true
+}
