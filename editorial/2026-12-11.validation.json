@@ -1,0 +1,468 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 1003,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "outage silence and quantum deadlines",
+   "now": "Government cyber resilience and AI rules",
+   "reason": "The revised six-word title reflects the briefing's dominant supported theme without treating an incident described in a question as independently established."
+  },
+  {
+   "where": "headline",
+   "was": "The Government declined to say whether No 10's email",
+   "now": "Ministers retained the 1 January 2031 deadline for highest-priority post-quantum migration; other written answers addressed AI regulation and government device restrictions.",
+   "reason": "Questions 49242 and 49440 support the revised lead. The previous lead did not distinguish a question's incident description from a confirmed event."
+  },
+  {
+   "where": "summary; very_important[1].title; very_important[1].why",
+   "was": "Great Britain will not align with the EU AI Act",
+   "now": "The Government does not currently intend to align Great Britain with the EU AI Act.",
+   "reason": "Answer 48060 states an intention, not an irrevocable exclusion of future alignment."
+  },
+  {
+   "where": "very_important[0].title",
+   "was": "No 10 will not say whether",
+   "now": "No 10 security answer leaves disruption unconfirmed",
+   "reason": "Answer 46527 neither confirms nor denies disruption and does not establish a policy about future answers."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "most of them about a No 10 content creators' reception",
+   "now": "several of them concerning a No 10 content creators' reception",
+   "reason": "The profile supports 17 related questions, but the supplied questions do not support describing a majority as reception questions."
+  },
+  {
+   "where": "very_important[1].why",
+   "was": "a product-focused slice of it applies in Northern Ireland",
+   "now": "The answer describes an agreed, limited application under the Windsor Framework that will mainly cover physical products in Northern Ireland, alongside sector-by-sector regulation in Great Britain and ongoing product-safety reviews.",
+   "reason": "Answer 48060 uses prospective language; it does not establish that all relevant provisions are already operating."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "'including, but not exclusive to, ChatGPT, Deepseek, and others'",
+   "now": "'ChatGPT, Deepseek, and others'",
+   "reason": "The previous quotation changed 'This includes, but is not exclusive to'. The retained quoted words match HL5877 exactly."
+  },
+  {
+   "where": "very_important[2].body; very_important[2].why",
+   "was": "Other departments set their own policies.",
+   "now": "The Cabinet Office does not hold equivalent information for other departments, whose departmental services teams would need to respond.",
+   "reason": "HL5877 refers enquiries to other departments; it does not explicitly establish their policy-setting arrangements or a government-wide approval list."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "In eight new questions about the proposed Devon Data Campus at Alverdiscott",
+   "now": "Eight new questions cover the proposed Devon Data Campus at Alverdiscott and electricity connection prioritisation.",
+   "reason": "Questions 52097 and 52098 concern the wider connection framework and prioritisation timetable rather than expressly naming the campus."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "a new AI Growth Zone application has been made for the site after an unsuccessful bid in May 2025",
+   "now": "a further AI Growth Zone application has been received for land at or near Alverdiscott after an unsuccessful application submitted in May 2025",
+   "reason": "Question 52096 specifies receipt, land at or near Alverdiscott, and the submission date of the unsuccessful application, not the date it failed."
+  },
+  {
+   "where": "very_important[4].where",
+   "was": "Commons written questions 52236 to 52247, Digital, Culture, Media and Sport, newly tabled",
+   "now": "Commons written questions 52236, 52237, 52239, 52240, 52241, 52242, 52243, 52245, 52246 and 52247, Digital, Culture, Media and Sport, newly tabled",
+   "reason": "The evidence contains ten questions, not every UIN in the twelve-number range."
+  },
+  {
+   "where": "very_important[4].body",
+   "was": "spending limits, parental approval and cumulative-spend information for under-18 accounts",
+   "now": "spending limits and parental approval for under-18 accounts, and cumulative-spend information for players and parents",
+   "reason": "Question 52240 specifies under-18 accounts; 52243 separately concerns information for players and parents."
+  },
+  {
+   "where": "debates[0].body",
+   "was": "55 of the roughly 60 cases the Free Speech Union had handled involved social media",
+   "now": "almost 60 professionals had contacted the Free Speech Union since November 2020 about regulators' action or threatened action over lawful speech in their own time, including 55 whose speech was on social media",
+   "reason": "Lord Young described requests for help, not nearly 60 cases handled. He separately said the organisation advised or represented 47 of the 55."
+  },
+  {
+   "where": "questions[0].title",
+   "was": "Post-quantum deadline of 2031 stays despite NSA announcement",
+   "now": "Post-quantum migration deadline remains 1 January 2031",
+   "reason": "Answers 49242 and 49440 specify 1 January 2031. The announcement is described in the question, not independently documented."
+  },
+  {
+   "where": "questions[0].where",
+   "was": "49242 to 49245 and 49440 to 49446 (DCMS)",
+   "now": "49242, 49243, 49244, 49245, 49440, 49443, 49444, 49445 and 49446 (DCMS)",
+   "reason": "Questions 49441 and 49442 are not in the evidence and must not be implied by a continuous range."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "asking departments to produce migration plans by April 2027",
+   "now": "recommending that departments produce migration action plans by April 2027",
+   "reason": "Answers 49244 and 49443 describe a recommendation. The significance text no longer presents it as an unconditional mandatory deadline."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "It will assess progress in summer 2027",
+   "now": "It will assess progress in migration planning in summer 2027",
+   "reason": "Answer 49444 concerns progress in planning, not a specified assessment of completed migration."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "with a 5% budget contingency for pressures",
+   "now": "departments should set a 5% contingency within budgets for unforeseen pressures",
+   "reason": "Answer 49450 states what departments should do, not that a contingency has already been established."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "The MoD will not publish a separate figure for its post-quantum spending",
+   "now": "The MoD does not routinely publish a separate aggregate annual figure for post-quantum migration spending",
+   "reason": "Answer 49448 describes normal publication practice, not a categorical future refusal."
+  },
+  {
+   "where": "questions[1].why",
+   "was": "The departmental answers will show how far agents are already in use across Whitehall.",
+   "now": "The answered question explains the unit's intended remit. The unanswered questions seek minimum deployment standards and departmental permission policies, rather than usage figures.",
+   "reason": "Questions 52120, 52119 and 52115 ask whether use is permitted, not how many agents are deployed."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "the safety concerns behind the pause",
+   "now": "the safety considerations behind the pause",
+   "reason": "Question 48010 asks about safety considerations; the answer does not identify particular safety concerns."
+  },
+  {
+   "where": "questions[3].title; questions[3].body",
+   "was": "staff from the former Department for Science, Innovation and Technology will formally move to the Cabinet Office by 1 April 2027",
+   "now": "the formal transfer of staff from the former Department for Science, Innovation and Technology to the Cabinet Office is expected to be completed by 1 April 2027",
+   "reason": "Answer 47503 gives an expected completion date, not a guaranteed one."
+  },
+  {
+   "where": "questions[3].why",
+   "was": "the Cabinet Office is now the centre of AI policy",
+   "now": "The answers identify the Cabinet Office's AI coordination role for the G20 presidency and the expected timetable for the staff transfer. They also point to published methodology for the £45 billion estimate.",
+   "reason": "Answer 48827 describes coordination alongside other departments that formulate aspects of AI policy, not exclusive leadership of all AI policy."
+  },
+  {
+   "where": "questions[4].body",
+   "was": "The GCA does not publish exclusion assessments",
+   "now": "It is not standard practice for the GCA to publish exclusion reviews and assessments",
+   "reason": "HL5004 describes standard practice rather than an absolute prohibition."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "the Government will keep working with the EU, including in relation to its 'Made in Europe' initiative",
+   "now": "In answer to Mr Wood's question about the 'Made in Europe' initiative, he said a new UK supplier definition would improve understanding of procurement supply chains and that the Government would continue working with close trading partners such as the EU.",
+   "reason": "Answer 43601 makes a general commitment concerning trading partners; it does not make a specific commitment to participation in the initiative."
+  },
+  {
+   "where": "questions[6].title; questions[6].why",
+   "was": "The Sovereign AI procurement route and its favourable IP terms",
+   "now": "The answers describe general R&D procurement IP practice and identify Sovereign Harness as a contract under the Sovereign AI R&D Procurement Scheme. They do not set out that contract's specific IP terms.",
+   "reason": "Answer 49051 describes general procurement practice. Answer 49493 does not disclose the project's IP terms."
+  },
+  {
+   "where": "questions[6].body",
+   "was": "the contracting authority usually takes a non-exclusive, royalty-free licence for public-sector use",
+   "now": "the contracting authority typically secures a non-exclusive, royalty-free licence to use the generated IP for public-sector purposes",
+   "reason": "Answer 49051 expressly identifies generated IP as the subject of the licence."
+  },
+  {
+   "where": "questions[7].body",
+   "was": "engages councils at conferences and workshops",
+   "now": "engages regional bodies and industry stakeholders at conferences and workshops where representatives of various councils may also be present",
+   "reason": "Answer 43029 does not expressly confirm direct engagement with councils at those events."
+  },
+  {
+   "where": "questions[7].title",
+   "was": "Data centre capacity: Equinix leads on sites, Virtus on capacity; Slough contacts",
+   "now": "2024 data centre estimate: Equinix leads on sites, Virtus on capacity",
+   "reason": "Answer 48955 identifies leaders in a 2024 estimate, not a current market ranking."
+  },
+  {
+   "where": "questions[7].who",
+   "was": "Lib Dem science and technology spokesperson",
+   "now": "Liberal Democrat science, innovation and technology spokesperson",
+   "reason": "The profile gives the full spokesperson brief as Science, Innovation and Technology."
+  },
+  {
+   "where": "questions[6].who; other[0].who; member_notes.5089",
+   "was": "Shadow Defence Minister",
+   "now": "Shadow Parliamentary Under Secretary (Defence)",
+   "reason": "This is the formal post recorded in Ben Obese-Jecty's profile."
+  },
+  {
+   "where": "questions[7].why",
+   "was": "the Business Department has no direct relationship with the UK's main data centre cluster council",
+   "now": "The Slough answer reports no individual meetings with its council but describes wider sector engagement.",
+   "reason": "No individual meetings does not establish no relationship. The supplied evidence does not establish Slough's comparative ranking."
+  },
+  {
+   "where": "questions[8].where",
+   "was": "49258 to 49263 (Defence)",
+   "now": "49258, 49260, 49262 and 49263 (Defence)",
+   "reason": "Questions 49259 and 49261 are not in the evidence."
+  },
+  {
+   "where": "questions[9].title",
+   "was": "Outsourced IT and services: DWP cyber incident and Capita pensions",
+   "now": "DWP cyber incident and Capita pensions scrutiny",
+   "reason": "The evidence identifies Capita's contract but does not attribute the DWP incident to an outsourced IT supplier."
+  },
+  {
+   "where": "questions[10].body",
+   "was": "'where evidence shows that changes are necessary... we will act'",
+   "now": "'Where evidence shows that changes are necessary to ensure the safety of the British public, we will act.'",
+   "reason": "The full quotation preserves the safety condition in answer 49537."
+  },
+  {
+   "where": "questions[11].why",
+   "was": "a high-profile public-sector AI deployment",
+   "now": "The evidence describes ongoing testing before operationalisation, not an operational deployment.",
+   "reason": "Questions 47248 and 47249 and their answers concern testing; they do not establish operational deployment or public prominence."
+  },
+  {
+   "where": "questions[11].tags",
+   "was": "facial recognition",
+   "now": "facial age estimation",
+   "reason": "The evidence concerns estimating age, not recognising identity."
+  },
+  {
+   "where": "questions[12].body",
+   "was": "asks whether advanced AI chips from Taiwan and Malaysia are being routed through the UK to Hong Kong and on to mainland China",
+   "now": "asks for an assessment of the potential risk that advanced AI chips from Taiwan and Malaysia are being routed through the UK to Hong Kong and onward to mainland China",
+   "reason": "Question 52147 seeks a risk assessment and does not establish that diversion is occurring."
+  },
+  {
+   "where": "questions[12].body",
+   "was": "before and since July 2025",
+   "now": "between 14 February 2024 and 13 July 2025, and since 14 July 2025",
+   "reason": "These are the exact periods specified in question 52150."
+  },
+  {
+   "where": "questions[13].title; questions[13].body; questions[13].why",
+   "was": "The under-16 regulations will be drafted without a formal industry advisory channel",
+   "now": "The answer confirms there was no advisory group on this matter at the time, while noting regular engagement with technology companies, Ofcom and civil society.",
+   "reason": "Answer 45247 describes the current position; it does not rule out a future group or other formal channels. The regulations remain a premise of the question."
+  },
+  {
+   "where": "other[1].body",
+   "was": "asks whether a single national NHS IT team should coordinate interoperability",
+   "now": "asks whether the Department has considered establishing a single national NHS IT team to coordinate interoperability",
+   "reason": "Question 52078 asks about departmental consideration, not simply whether a team should exist."
+  },
+  {
+   "where": "coverage[2]",
+   "was": "1 written statement screened, none relevant",
+   "now": "1 written statement screened; no written statements are included in the supplied evidence",
+   "reason": "The scan count is supplied, but the statement's contents and relevance assessment are not."
+  },
+  {
+   "where": "coverage[3]; coverage[4]",
+   "was": "no debate on core topics; none on core issues and no new inquiries or calls for evidence",
+   "now": "No dedicated technology-policy debate is included in the supplied excerpts. Eight committee publications are listed; their supplied titles and kinds do not identify a new technology inquiry or call for evidence.",
+   "reason": "Limited excerpts and publication metadata do not establish exhaustive conclusions about all parliamentary proceedings or the full contents of publications."
+  },
+  {
+   "where": "member_notes.4384",
+   "was": "305 of 3,502 questions in the past year on these topics",
+   "now": "Shadow Cabinet Office Minister. The profile records 305 of 3,502 written questions in the past year on the tracked technology topics, particularly online safety, technology companies and data protection, and 17 related questions in this period.",
+   "reason": "The total covers all tracked topics, not just the three leading categories. The note is confined to public role and profile statistics."
+  },
+  {
+   "where": "member_notes.5347",
+   "was": "the 11 questions this period appear to be a coordinated push on post-quantum readiness",
+   "now": "Shadow Defence Minister for security and resilience. The profile records 45 relevant questions out of 271 in the past year, including 36 tagged cyber security and resilience, and 11 related questions in this period.",
+   "reason": "The profile supports the role, counts and topic tags, but not coordination or an exclusively post-quantum objective."
+  },
+  {
+   "where": "member_notes.4785",
+   "was": "which now covers AI; attended in his shadow role",
+   "now": "Shadow Cabinet Office Minister and a member of the Cyber Security and Resilience (Network and Information Systems) Bill committee. The profile records 291 of 384 written questions, or 76%, on the tracked topics, mostly AI. Registered hospitality includes techUK's annual dinner and a London Tech Week pass.",
+   "reason": "The role's expanded remit is not established by the profile, and the register excerpts truncate the descriptions of the capacity in which the events were attended."
+  },
+  {
+   "where": "member_notes.5361",
+   "was": "The 10 loot box questions this period are likely a deliberate follow-up to the DCMS announcement of 4 December.",
+   "now": "The profile records 272 relevant questions out of 3,991 in the past year, mainly AI, online safety and data protection, and ten related questions in this period.",
+   "reason": "The profile gives counts and leading topics, not the announcement, the questions' subject matter or a motive."
+  },
+  {
+   "where": "member_notes.4742",
+   "was": "his questions on subsea cables and critical infrastructure likely reflect that brief",
+   "now": "Shadow Defence Minister. The profile shows sustained interest in cyber resilience and in cloud, data centres and compute.",
+   "reason": "The note is restricted to the role and topic history expressly given in the profile."
+  },
+  {
+   "where": "member_notes.1508",
+   "was": "His questions all concern a proposed data campus in his constituency, so a constituency interest appears to be the main driver.",
+   "now": "The profile records occasional interest: three of 22 written questions in the past year concerned the tracked topics, with all three tagged cloud, data centres and compute. It lists eight related questions in this period and a declared focus including legal and constitutional issues.",
+   "reason": "The profile does not locate the campus in the constituency or identify a motivation. Its topic category also includes compute."
+  },
+  {
+   "where": "member_notes.4638",
+   "was": "His question names Slough, so a constituency angle appears to drive it.",
+   "now": "The profile flags a constituency angle. Cloud, data centres and compute is his leading tracked technology topic, and he sits on the National Security Strategy Joint Committee.",
+   "reason": "The profile flags an angle but does not establish what drove the question."
+  },
+  {
+   "where": "member_notes.5193",
+   "was": "A constituency angle (Buckingham and Bletchley) is likely part of the picture.",
+   "now": "The profile shows sustained interest in AI, government digital procurement and data centres. It also flags a constituency angle involving Buckingham and Bletchley.",
+   "reason": "The revision reports the profile's flag rather than inferring a motivation."
+  },
+  {
+   "where": "member_notes.350",
+   "was": "His identical questions to several departments likely aim to map AI agent use across Whitehall.",
+   "now": "He sits on the Intelligence and Security Committee of Parliament. The profile records 147 of 899 written questions on the tracked topics, mainly online safety, technology companies and AI.",
+   "reason": "The profile does not give the text of the questions or establish their objective."
+  },
+  {
+   "where": "member_notes.415",
+   "was": "his AI agents question appears to be a new or episodic interest",
+   "now": "The profile records occasional interest in the tracked topics: four of 60 written questions in the past year.",
+   "reason": "The profile describes occasional interest, not a newly developed interest or the motive for a specific question."
+  },
+  {
+   "where": "member_notes.4790",
+   "was": "which likely drives her scrutiny of facial age estimation",
+   "now": "The profile shows sustained interest in data protection, AI and government digital issues, with 14 of 117 written questions on the tracked topics.",
+   "reason": "The profile supports the history, not the inferred cause of this scrutiny."
+  },
+  {
+   "where": "member_notes.4527",
+   "was": "her question is likely part of that brief",
+   "now": "Shadow Work and Pensions Secretary. The profile records occasional interest in the tracked topics, with four of 116 written questions in the past year.",
+   "reason": "The note is confined to the public role and profile history."
+  },
+  {
+   "where": "member_notes.1796",
+   "was": "sponsored visits on AI and digital assets",
+   "now": "a sponsored visit for meetings about AI and digital assets",
+   "reason": "The register identifies one such visit, to Washington; the other listed visit was for a blockchain conference."
+  },
+  {
+   "where": "member_notes.4853",
+   "was": "he is likely asking from outside his frontbench brief; appears consistent with following the Capita contract",
+   "now": "Shadow Environment, Food and Rural Affairs Minister. The profile records eight relevant questions out of 134, mainly cloud, data protection and government IT.",
+   "reason": "The profile does not establish the subject or motivation of the current question."
+  },
+  {
+   "where": "member_notes.221",
+   "was": "a local case likely prompted the procurement questions; occasional interest",
+   "now": "The profile flags a constituency angle and records sustained interest in the tracked topics, with six of 129 written questions, mainly AI and digital skills.",
+   "reason": "The profile does not identify a local case and labels the interest sustained, not occasional."
+  },
+  {
+   "where": "member_notes.5286",
+   "was": "her AI labelling question likely reflects that brief and the interests of creative industries",
+   "now": "Liberal Democrat culture, media and sport spokesperson. The profile identifies this frontbench role as a reason for scrutiny of that brief.",
+   "reason": "The profile supports the role and scrutiny signal, but not the additional attribution to creative-industry interests."
+  },
+  {
+   "where": "member_notes.4939",
+   "was": "He has registered roles with technology firms, including subsea monitoring and data analytics.",
+   "now": "Registered roles with technology firms include a chairmanship in subsea monitoring and data analytics.",
+   "reason": "The profile identifies a chairmanship at one firm in these areas; the revision avoids implying that several firms have that specialism."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[0].why; very_important[0].tags",
+   "reason": "Removed preparation advice, speculative future opposition tactics and an unsupported single-supplier dependency inference."
+  },
+  {
+   "where": "very_important[1].why",
+   "reason": "Removed the unsupported comparative superlative and speculation about a future AI Bill."
+  },
+  {
+   "where": "very_important[2].why; very_important[2].tags",
+   "reason": "Removed an unsupported corporate affiliation, rarity claim, market prediction and generalised approval criteria."
+  },
+  {
+   "where": "very_important[3].why",
+   "reason": "Removed unsupported claims about constituency location, local unease and political motives."
+  },
+  {
+   "where": "very_important[4].why; very_important[4].tags",
+   "reason": "Removed business-specific framing and the unsupported description of the four-point plan as voluntary."
+  },
+  {
+   "where": "debates[0].why",
+   "reason": "Removed audience-relative relevance judgements and an exhaustive claim about debates that cannot be established from excerpts."
+  },
+  {
+   "where": "questions[0].body; questions[0].why",
+   "reason": "Removed the unsubstantiated largest-cluster claim, supplier-demand forecasts and a claim that political pressure is increasing."
+  },
+  {
+   "where": "questions[1].why",
+   "reason": "Removed unsupported predictions about effects on particular commercial products."
+  },
+  {
+   "where": "questions[2].why",
+   "reason": "Removed competitive framing, generalised developer information-sharing conclusions and speculation about the scope of future legislation."
+  },
+  {
+   "where": "questions[3].why",
+   "reason": "Removed engagement advice and an inference that the questions establish a wider challenge to productivity claims."
+  },
+  {
+   "where": "questions[4].why",
+   "reason": "Removed an unsupported claim about pressure for greater transparency and its future effects on suppliers."
+  },
+  {
+   "where": "questions[5].why; questions[5].tags",
+   "reason": "Removed claims of growing domestic preference and a sovereignty classification not established by these answers."
+  },
+  {
+   "where": "questions[6].why",
+   "reason": "Removed an unsupported inference about competition with international providers and defence-specific contract opportunities."
+  },
+  {
+   "where": "questions[7].why",
+   "reason": "Removed forecasts about how unpublished capacity figures will shape debate."
+  },
+  {
+   "where": "questions[8].why",
+   "reason": "Removed an unqualified application of the regime to cloud providers and unsupported predictions about a Bill's agenda."
+  },
+  {
+   "where": "questions[9].why",
+   "reason": "Removed an unsupported link between the DWP incident and third-party suppliers, and speculation about a future scrutiny template."
+  },
+  {
+   "where": "questions[10].why",
+   "reason": "Removed unsupported forecasts about the effects of unspecified future legal changes."
+  },
+  {
+   "where": "questions[11].why",
+   "reason": "Removed speculation about this testing model becoming an expectation for other procurements."
+  },
+  {
+   "where": "questions[12].why",
+   "reason": "Removed broader commercial and copyright implications not established by the unanswered questions."
+  },
+  {
+   "where": "questions[13].why",
+   "reason": "Removed engagement advice and conjecture about particular services falling within future regulations."
+  },
+  {
+   "where": "other[1].why",
+   "reason": "Removed audience-relative prioritisation."
+  },
+  {
+   "where": "member_notes.4384; member_notes.5361; member_notes.4527",
+   "reason": "Removed business-specific references not needed to describe the members' public roles or topic histories."
+  },
+  {
+   "where": "member_notes",
+   "reason": "Removed unsupported motivations and current-question interpretations where the profiles provide only roles, historical topic counts and UIN lists. No private-life material is included."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 58,
+  "issues": []
+ }
+}
