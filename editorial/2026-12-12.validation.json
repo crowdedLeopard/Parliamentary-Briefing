@@ -1,0 +1,38 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 26,
+ "fixes": [
+  {
+   "where": "headline",
+   "was": "Neither House sat on Saturday 12 December, and no relevant parliamentary activity was recorded.",
+   "now": "Neither House sat on Saturday 12 December; no parliamentary activity was recorded in the supplied evidence.",
+   "reason": "Scope the absence of recorded activity to the supplied evidence and avoid an undefined relevance judgement."
+  },
+  {
+   "where": "summary, sentences 1-2",
+   "was": "Neither House sat on Saturday 12 December, so there were no debates or oral questions. No written questions, written statements, committee publications or business for today were recorded in the evidence.",
+   "now": "Neither House sat on Saturday 12 December. The evidence contains no Hansard entries, written questions, written statements, committee publications or business for today.",
+   "reason": "Report the sitting status and empty evidence collections without extending them into an unqualified claim about all debates and oral questions."
+  },
+  {
+   "where": "coverage[1]",
+   "was": "Screened: written questions (0 scanned), written statements (0 scanned), Hansard, committee publications and today's business. None was recorded.",
+   "now": "Written questions scanned: 0; written statements scanned: 0. No Hansard entries, committee publications or today's business were recorded in the evidence.",
+   "reason": "Only written questions and written statements have explicit scan counts; empty collections do not establish that the other sources were screened."
+  }
+ ],
+ "removed": [
+  {
+   "where": "summary, sentence 3",
+   "reason": "Unsupported assertion outside the parliamentary evidence."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 0,
+  "issues": []
+ }
+}
