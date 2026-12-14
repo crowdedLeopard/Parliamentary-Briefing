@@ -1,0 +1,232 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 517,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "Microsoft outage and post-quantum deadlines",
+   "now": "Government cyber resilience and AI oversight",
+   "reason": "Names the dominant themes across the briefing rather than presenting an outage mentioned in a question as independently established."
+  },
+  {
+   "where": "headline",
+   "was": "ministers held the 2031 post-quantum migration deadline and ruled out aligning Great Britain with the EU AI Act",
+   "now": "ministers said they were not currently planning to bring forward the 2031 post-quantum migration deadline and did not intend to align with the EU AI Act",
+   "reason": "Preserves the qualifications in answers 49242, 49440 and 48060."
+  },
+  {
+   "where": "summary",
+   "was": "Only the Lords sat in the period, on Friday 11 December, and its business had little bearing on the topics. Most of the material is written answers published that day: Conservative frontbenchers pressed hard",
+   "now": "Only the Lords sat on Friday 11 December; neither House sat over the weekend. Written answers published on 11 December covered post-quantum cryptography, government cyber readiness and AI oversight.",
+   "reason": "The period has no supplied start date. Removes subjective descriptions of parliamentary activity."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "This was one of 14 questions he tabled or had answered in the period. Most of the others were about No 10's use of social media influencers",
+   "now": "His profile lists 14 related questions tabled or answered in the period. Other questions covered social media influencers",
+   "reason": "Fourteen is the profile's related-question count, not his total activity; only six of the listed questions concern influencers."
+  },
+  {
+   "where": "very_important[1].title and why",
+   "was": "No GB alignment with EU AI Act, but NI takes product rules; This is the clearest recent ministerial statement that Great Britain will not follow the EU AI Act.",
+   "now": "Government states no intention of GB alignment with EU AI Act; The answer distinguishes the limited application of the AI Act in Northern Ireland from the sector-by-sector approach in Great Britain.",
+   "reason": "Avoids an unsupported comparative superlative and distinguishes present policy intention from a permanent commitment."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "'including, but not exclusive to, ChatGPT, Deepseek, and others'; Other departments set their own policies.",
+   "now": "The answer names ChatGPT and Deepseek among blocked services. The Cabinet Office does not hold the corresponding information for other departments; their individual services teams would need to respond.",
+   "reason": "The quoted wording was not exact, and the answer does not establish other departments' policies."
+  },
+  {
+   "where": "very_important[3].title, where and linkText",
+   "was": "MP presses for statutory loot box duties on gaming platforms; 52236 to 52247 (ten questions)",
+   "now": "MP asks about stronger loot box protections; 52236, 52237, 52239 to 52243, and 52245 to 52247 (ten questions)",
+   "reason": "There are ten supplied questions, with gaps at 52238 and 52244. Questions about possible requirements do not establish statutory duties."
+  },
+  {
+   "where": "very_important[4].body",
+   "was": "The GCA does not publish its exclusion assessments",
+   "now": "She said it is not standard practice for the GCA to publish exclusion reviews and assessments",
+   "reason": "Preserves the qualification in HL5004 instead of stating an absolute prohibition."
+  },
+  {
+   "where": "debates[0].body",
+   "was": "Lord Moynihan's private member's bill would apply to around 160 bodies on the regulated professions register, which cover 7 to 8 million people. Lord Young of Acton said 55 of the professionals who had asked the Free Speech Union for help were investigated over social media posts.",
+   "now": "Lord Moynihan said his Bill would apply to around 160 bodies on the regulated professions register, covering approximately 7 to 8 million people. Lord Young of Acton said 55 professionals had sought Free Speech Union help after regulators investigated, sanctioned or threatened them over lawful speech on social media.",
+   "reason": "Attributes the estimates to the speaker and preserves the full range of regulatory actions described in the extract."
+  },
+  {
+   "where": "questions[0].title and body",
+   "was": "Post-quantum deadline of 2031 holds despite NSA announcement; the Government will not bring forward the 2031 deadline; Departments are to produce PQC migration plans by April 2027; meet unforeseen pressures from a 5% contingency; the MoD will not publish a separate figure",
+   "now": "Government retains current post-quantum migration timetable; the Government is not currently planning to bring forward the 2031 deadline; forthcoming guidance will recommend plans by April 2027; departments should set a 5% budget contingency for reprioritisation; the MoD does not routinely publish a separate aggregate annual figure",
+   "reason": "Restores the distinctions between current intentions, recommended guidance and budgeting advice, and avoids an absolute claim about future publication."
+  },
+  {
+   "where": "questions[1].title, body and why",
+   "was": "New agentic AI security unit and Cabinet Office AI role confirmed; Staff from the former DSIT will finish transferring to the Cabinet Office by 1 April 2027; Agentic AI security now has a dedicated unit inside the NCSC",
+   "now": "Agentic AI security unit plans and Cabinet Office coordination; Mark Ferguson said the formal staff transfer was expected to be completed by 1 April 2027; The announced unit is intended to combine monitoring, incident response and operational capabilities.",
+   "reason": "The evidence announces a future unit and an expected transfer date, not completed implementation. Separately identifies Ferguson's and Falconer's answers rather than implying all were Narayan's."
+  },
+  {
+   "where": "questions[3].body",
+   "was": "about talks with Xlinks or NESO on changing the Morocco–UK interconnector connection agreements at Alverdiscott (refs PRO-001344 and PRO-001345)",
+   "now": "about discussions with Xlinks or NESO on modifying the Morocco-UK interconnector agreements to accommodate a proposed battery energy storage development, and whether NESO has completed reassessment of agreements PRO-001344 and PRO-001345",
+   "reason": "Restores the battery-storage purpose of 52100 and distinguishes that question from the reassessment requested in 52102."
+  },
+  {
+   "where": "questions[4].body",
+   "was": "Equinix had the most data centre sites; ministers and officials have not met Slough Borough Council individually",
+   "now": "Equinix accounted for the largest number of owned data centre sites; the Secretary of State and his officials had not met Slough Borough Council individually",
+   "reason": "Preserves the ownership qualification and the specific scope of the meeting answer."
+  },
+  {
+   "where": "questions[7].body and why",
+   "was": "'where evidence shows that changes are necessary… we will act'; Ministers are not planning a dedicated AI liability regime for now",
+   "now": "The Government would act where evidence showed changes were necessary to ensure public safety. The answer describes how existing law applies and leaves changes conditional on evidence.",
+   "reason": "Replaces an edited quotation with a faithful paraphrase; the answer does not rule out a dedicated liability regime."
+  },
+  {
+   "where": "questions[8].body",
+   "was": "before and after 14 July 2025",
+   "now": "from 14 February 2024 to 13 July 2025, and since 14 July 2025",
+   "reason": "Restores the exact periods in 52150."
+  },
+  {
+   "where": "questions[10].body and why",
+   "was": "the system holding the data was still unavailable; A live cyber incident at a major department ... as the Cyber Security and Resilience Bill completes its passage",
+   "now": "In the answer published on 11 December, the system holding the requested data remained unavailable. The answers distinguish restored public access to Stat-Xplore from the continued unavailability of another data system.",
+   "reason": "Dates the reported status and avoids implying a currently active attack or a confirmed legislative outcome."
+  },
+  {
+   "where": "questions[11].body and why",
+   "was": "Mike Wood has since asked; a failing outsourced contract",
+   "now": "In a question tabled on 11 December, Mike Wood asked; The questions concern recovery arrangements, service levels and performance reporting under the pensions administration contract.",
+   "reason": "The answer and new question share a date, so their order is not established. Replaces an evaluative label with the supported subject matter."
+  },
+  {
+   "where": "questions[13].where and why",
+   "was": "49258 to 49263 (MoD); The lack of a consolidated picture of CNI cyber compliance",
+   "now": "49258, 49260, 49262 and 49263 (MoD); The Cabinet Office answer does not provide a total for CNI operators meeting the Cyber Assessment Framework.",
+   "reason": "Questions 49259 and 49261 are not supplied. A non-numerical answer does not prove that no consolidated picture exists."
+  },
+  {
+   "where": "questions[14].body and why",
+   "was": "on the forthcoming regulations restricting under-16s' access to social media; Rules raising the minimum age for social media to 16 are coming",
+   "now": "Asked about forthcoming regulations, Ian Murray said no technology-company advisory group had been established and described engagement on raising the minimum age to 16. The answer does not set out a timetable or scope for regulations.",
+   "reason": "Separates the question's premise from what the minister actually confirmed."
+  },
+  {
+   "where": "questions[16].title and body",
+   "was": "Home Office tests AI facial age estimation on 2.5m images; The National Physical Laboratory will independently review the results before safeguards are set.",
+   "now": "Home Office reports facial age-estimation testing; Testing remains ongoing, and the results will be independently reviewed by the National Physical Laboratory. The testing is intended to inform understanding of the technology's capabilities, limitations and appropriate safeguards.",
+   "reason": "Preserves the approximate image count in the body and does not invent a mandatory sequence for setting safeguards."
+  },
+  {
+   "where": "other[0].title and body",
+   "was": "Treaty on lethal autonomous weapons: talks start March 2027; will spend two years drafting an instrument",
+   "now": "Autonomous weapons instrument: 2027 sessions scheduled; will work within a two-year period to elaborate an instrument and submit its report to the 2028 CCW meeting",
+   "reason": "The evidence does not establish that the instrument will be a treaty or that these are the first discussions of the subject."
+  },
+  {
+   "where": "today[2].lead and why",
+   "was": "Government business; the Commons' response will settle its final text",
+   "now": "Commons; The listed business is consideration of a Lords message; no outcome is supplied.",
+   "reason": "The listing establishes the chamber and stage, not a final outcome."
+  },
+  {
+   "where": "coverage",
+   "was": "Its Hansard ... was screened; 1 written statement scanned; none was relevant; a small number of questions may not have been checked for relevance",
+   "now": "Provided Hansard extracts cover the two named debates; one statement was scanned and no statement text is supplied; one classifier batch failed and its size is not given.",
+   "reason": "Avoids claiming complete Hansard coverage, an independently verified relevance decision, or an unsupported size for the failed batch."
+  },
+  {
+   "where": "member_notes.5193",
+   "was": "AI (31 of 52 in the past year)",
+   "now": "52 of 589 written questions in the past year were classified as relevant; 31 concerned AI",
+   "reason": "Fifty-two is the relevant-question total, not the total number of questions."
+  },
+  {
+   "where": "member_notes.5347, member_notes.4787, member_notes.4790, member_notes.5100 and member_notes.5032",
+   "was": "Cyber security dominates his relevant questions (36 of 271); Online safety and social media lead his relevant questions (11 of 21); data protection and privacy (7 of 14); AI (9 of 13); AI (6 of 13)",
+   "now": "Explicitly distinguishes total questions, relevant questions and topic counts for each profile.",
+   "reason": "Removes ambiguity between all questions, relevant questions and overlapping topic classifications."
+  },
+  {
+   "where": "member_notes.4785",
+   "was": "received in his shadow role",
+   "now": "Registered hospitality includes a London Tech Week VIP pass and attendance at the techUK annual dinner.",
+   "reason": "The supplied register descriptions truncate the role wording; the events themselves are supported."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[*].why, questions[*].why, debates[0].why and other[3].why",
+   "reason": "Removed unsupported commercial implications, supplier comparisons and speculative policy effects. Retained source-grounded public-policy significance."
+  },
+  {
+   "where": "very_important[0].why",
+   "reason": "Removed language treating the outage mentioned in the question as an independently verified service failure; the minister did not confirm disruption."
+  },
+  {
+   "where": "very_important[3].tags",
+   "reason": "Removed a platform brand not named in the questions."
+  },
+  {
+   "where": "questions[4].why",
+   "reason": "Removed the unsupported description of Slough as a major data-centre cluster."
+  },
+  {
+   "where": "questions[9].why",
+   "reason": "Removed the claim that ministers presented the Critical Third Parties regime as a main safeguard against concentration risk; the answer lists several resilience measures without that ranking or characterisation."
+  },
+  {
+   "where": "questions[15].why",
+   "reason": "Removed the unsupported generalisation that the creative sector is collectively pushing for representation."
+  },
+  {
+   "where": "committees[0].why and today[1].why",
+   "reason": "Removed predictions about energy, water and local-impact questioning; the supplied session title establishes only an environmental focus."
+  },
+  {
+   "where": "today[0].why",
+   "reason": "Removed speculation about what might arise in topical questions."
+  },
+  {
+   "where": "member_notes.4384, member_notes.5347, member_notes.4785, member_notes.4742, member_notes.5089, member_notes.4939, member_notes.5201 and member_notes.4787",
+   "reason": "Removed inferred motives and predictions about current questions; retained evidenced posts, committee memberships, registered professional interests and question histories."
+  },
+  {
+   "where": "member_notes.5361, member_notes.1508, member_notes.5193 and member_notes.4638",
+   "reason": "Removed inferred child-protection, local-planning or constituency explanations not established by the respective profiles."
+  },
+  {
+   "where": "member_notes.350, member_notes.415 and member_notes.56",
+   "reason": "Removed inferred security lenses, new lines of inquiry and supplier-accountability motives."
+  },
+  {
+   "where": "member_notes.5040, member_notes.5286, member_notes.5127 and member_notes.4790",
+   "reason": "Removed unsupported attributions of economic-security, creative-sector, principled legal or privacy motivations."
+  },
+  {
+   "where": "member_notes.1796",
+   "reason": "Removed a causal claim linking registered professional interests and funded visits to parliamentary interests."
+  },
+  {
+   "where": "member_notes.4527, member_notes.4776 and member_notes.4853",
+   "reason": "Removed current-question explanations that go beyond the members' profile evidence."
+  },
+  {
+   "where": "member_notes.221, member_notes.5121, member_notes.4269 and member_notes.5032",
+   "reason": "Removed unsubstantiated local-case, environmental, taxpayer-data and digital-inclusion motivations."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 67,
+  "issues": []
+ }
+}
