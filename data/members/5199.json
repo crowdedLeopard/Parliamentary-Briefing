@@ -1,0 +1,549 @@
+{
+ "id": 5199,
+ "fetchedOn": "2026-12-15",
+ "core": {
+  "id": 5199,
+  "nameListAs": "Charters, Mr Luke",
+  "nameDisplayAs": "Mr Luke Charters",
+  "nameFullTitle": "Mr Luke Charters MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "York Outer",
+   "membershipFromId": 4420,
+   "house": 1,
+   "membershipStartDate": "2024-07-04T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5199/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "York Outer",
+    "id": 4420,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [
+   {
+    "house": 1,
+    "name": "York Outer",
+    "id": 3877,
+    "startDate": "2017-06-08T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Mr Luke Charters",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Public Accounts Committee",
+    "id": 127,
+    "startDate": "2024-10-28T00:00:00",
+    "endDate": "2025-10-27T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Crown Estate Bill [HL]",
+    "id": 767,
+    "startDate": "2025-01-29T00:00:00",
+    "endDate": "2025-02-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Visitor Levy (England) Bill",
+    "id": 860,
+    "startDate": "2026-11-26T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 12,
+   "name": "1. Employment and earnings",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 15217,
+     "interest": "Role, work or services: Social media\r\nFrom: 26 April 2026.\r\nPayer: X Corp, Market Square, 1355 Market St,  Suite 900,  San Francisco,  California 94103\r\n(Registered 13 May 2026)",
+     "createdWhen": "2026-06-02T15:17:41.1375934",
+     "lastAmendedWhen": "2026-05-19T09:45:27.0833333",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": [
+      {
+       "id": 15218,
+       "interest": "Payment: £555.72 Full amount donated to St. Leonard's Hospice, York (Charity Number: 509294)\r\nReceived on: 13 May 2026. Hours: 4 hrs The number of hours worked is an estimate.\r\nDonated to: a charity\r\n(Registered 13 May 2026)",
+       "createdWhen": "2026-06-11T09:50:01.5596516",
+       "lastAmendedWhen": "2026-05-27T14:17:54.4781582",
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 15343,
+       "interest": "Payment: £29.19 Full amount donated to St. Leonard's Hospice, York (Charity Number: 509294)\r\nReceived on: 28 May 2026. Hours: 1 hr The number of hours worked is an estimate.\r\nDonated to: a charity\r\n(Registered 2 June 2026)",
+       "createdWhen": "2026-06-16T08:57:44.1133333",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      },
+      {
+       "id": 15431,
+       "interest": "Payment: £66.90 donated in full to Bereaved Children Support York (Charity No. 1171422)\r\nReceived on: 10 June 2026. Hours: 1 hr Estimate.\r\nDonated to: a charity\r\n(Registered 10 June 2026)",
+       "createdWhen": "2026-06-16T08:57:44.1133333",
+       "lastAmendedWhen": null,
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Mr Luke Charters is the Labour MP for <a href='/constituency/4420/overview'>York Outer</a>, and has been an MP continually since 4 July 2024.",
+ "history": [
+  {
+   "id": 1969242,
+   "uin": "50309",
+   "heading": "Palace of Westminster: Childcare",
+   "questionText": "To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, whether the Board has plans to ensure that the Restoration and Renewal programme includes improved provision for parenting and infant-care facilit",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Restoration and Renewal Client Board"
+  },
+  {
+   "id": 1962428,
+   "uin": "902231",
+   "heading": "Maternity Pay",
+   "questionText": "To ask the Secretary of State for Work and Pensions, Whether he plans to increase levels of maternity pay through the parental leave and pay review.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1959832,
+   "uin": "43097",
+   "heading": "Electric Bicycles: Safety",
+   "questionText": "To ask the Secretary of State for Transport, whether there are any plans to introduce additional safety measures for riders and pedestrians in relation to the use of electronically assisted bicycles.",
+   "dateTabled": "2026-11-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1959468,
+   "uin": "42788",
+   "heading": "Foster Care",
+   "questionText": "To ask the Secretary of State for Education, whether her Department collects information on the reasons why foster carers cease fostering; and whether she has made an assessment of the potential merits of introducing a standardised exit interview process ",
+   "dateTabled": "2026-11-12T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1953173,
+   "uin": "37961",
+   "heading": "Social Security Benefits: Disability",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what assessment his Department has made of the potential impact on disabled people and families of engaging simultaneously with multiple benefit, employment support, local authority and assessment proce",
+   "dateTabled": "2026-10-26T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1953130,
+   "uin": "37918",
+   "heading": "Agriculture: Water Supply",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential merits of including boreholes in water management grants.",
+   "dateTabled": "2026-10-26T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1949954,
+   "uin": "35543",
+   "heading": "Gift Aid",
+   "questionText": "To ask the Chancellor of the Exchequer, what steps he is taking to modernise the administration of Gift Aid.",
+   "dateTabled": "2026-10-16T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1947911,
+   "uin": "33894",
+   "heading": "Children: Maintenance",
+   "questionText": "To ask the Secretary of State for Work and Pensions, whether he has made an assessment of the potential merits of introducing automatic late-payment interest on arrears of child maintenance owed through the Child Maintenance Service.",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1941636,
+   "uin": "29268",
+   "heading": "Rare Diseases: Drugs",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her department is taking to improve access to Trametinib for people diagnosed with rare cancers.",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1941643,
+   "uin": "29269",
+   "heading": "Taxation: Electronic Government",
+   "questionText": "To ask the Chancellor of the Exchequer, what plans he has to ensure an orderly implementation of Making Tax Digital for people due to join between April 2027 and April 2028.",
+   "dateTabled": "2026-09-11T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1938276,
+   "uin": "27336",
+   "heading": "Children: Wearable Technology",
+   "questionText": "To ask the Secretary of State for Education, what assessment she has made of the safeguarding risks arising from the use of AI-enabled and camera-equipped smart glasses in education, youth and care settings.",
+   "dateTabled": "2026-09-04T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1923172,
+   "uin": "15176",
+   "heading": "NHS Foundation Trusts: Public Appointments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the potential implications of transferring responsibility for appointing NHS Foundation Trust Chairs and Non-Executive Directors from locally elected governors to cen",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1919222,
+   "uin": "12370",
+   "heading": "Psychiatry: Children and Young People",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to help ensure access to Child and Adolescent Psychotherapy training in the North of England.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1923173,
+   "uin": "15177",
+   "heading": "Sign Language: Education",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what support is available to hearing parents of deaf children to learn British Sign Language.",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1922587,
+   "uin": "14717",
+   "heading": "Church Commissioners: Land",
+   "questionText": "To ask the hon. Member for Battersea, representing the Church Commissioners, what consultation the Church Commissioners carried out with tenant farmers and local communities before deciding to market land east of York for sale.",
+   "dateTabled": "2026-06-30T00:00:00",
+   "answeringBodyName": "Church Commissioners"
+  },
+  {
+   "id": 1923176,
+   "uin": "15180",
+   "heading": "Driving: Republic of Ireland",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the compatibility of Irish motor insurance requirements for holders of UK driving licences with the principles of the common travel area.",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1919221,
+   "uin": "12369",
+   "heading": "Bacteria: Medical Treatments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what recent assessment he has made of the adequacy of the development of Bacteriophage Therapy, and when he expects such treatments to be available for use across the NHS.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1919151,
+   "uin": "12300",
+   "heading": "Bacteria: Medical Treatments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what recent assessment he has made of the effectiveness of the development of Bacteriophage Therapy; and whether such treatments will be available for use in the NHS.",
+   "dateTabled": "2026-06-23T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1908261,
+   "uin": "3608",
+   "heading": "Rare Diseases: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to improve outcomes for children born with Congenital Anomalies and rare diseases; and what steps his Department is taking to improve support available to young ",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1908262,
+   "uin": "3609",
+   "heading": "Universal Credit",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what steps his Department is taking to support people migrating to Universal Credit from legacy benefits.",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1908264,
+   "uin": "3611",
+   "heading": "Neurodegenerative Diseases: Children",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to improve outcomes for children with neurodegenerative brain conditions.",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1907440,
+   "uin": "2972",
+   "heading": "Private Education: Safety",
+   "questionText": "To ask the Secretary of State for Education, how her Department ensures effective oversight where safeguarding concerns are raised about independent schools.",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1907443,
+   "uin": "2975",
+   "heading": "Schools: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Education, what assessment she has made of the potential impact of artificial intelligence usage in schools on safeguarding.",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1907442,
+   "uin": "2974",
+   "heading": "Schools: Safety",
+   "questionText": "To ask the Secretary of State for Education, what steps she is taking to ensure (a) safeguarding standards and (b) accountability are applied consistently across all types of schools.",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1907444,
+   "uin": "2976",
+   "heading": "Public Places: Planning",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what steps his Department is taking to ensure that the revised National Planning Policy Framework supports the creation of (a) safe, (b) inclusive and (c) accessible public space",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1908258,
+   "uin": "3605",
+   "heading": "Healthcare Assistants: Training",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the adequacy of current regulatory arrangements for the training of healthcare support workers; and what steps his Department is taking to ensure that all staff recei",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1908260,
+   "uin": "3607",
+   "heading": "Parkinson's Disease: Drugs",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to address shortages of Co-careldopa medication.",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1905160,
+   "uin": "1010",
+   "heading": "Social Security Benefits: Medical Examinations",
+   "questionText": "To ask the Secretary of State for Work and Pensions, whether his Department will consider introducing a supported entry pathway into PIP and Work Capability Assessment roles for newly qualified nurses.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1905076,
+   "uin": "998",
+   "heading": "Prescriptions: Fees and Charges",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether there are plans to review the NHS medical exemption criteria for prescription charges, and assess the merits of adding asthma to the medical exemption list.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1903309,
+   "uin": "129990",
+   "heading": "Civil Servants: Reserve Forces",
+   "questionText": "To ask the Minister for the Cabinet Office, what steps the Government is taking to encourage civil servants to serve as reservists in the Armed Forces.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1903302,
+   "uin": "129986",
+   "heading": "Cochlear Implants",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps he is taking to ensure equitable access to cochlear implant services across England.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1903301,
+   "uin": "129985",
+   "heading": "Cochlear Implants",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps he is taking to ensure that commissioning policies for bilateral cochlear implants for adults take account of individuals who experienced inadequate access to cochlear implantation durin",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1903300,
+   "uin": "129984",
+   "heading": "After School Clubs: Primary Education",
+   "questionText": "To ask the Secretary of State for Education, what steps she is taking to ensure that primary schools offer a broad range of after school clubs.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1903295,
+   "uin": "129980",
+   "heading": "Private Education: Standards",
+   "questionText": "To ask the Secretary of State for Education, how her Department ensures effective oversight where safeguarding concerns are raised about independent schools.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1903297,
+   "uin": "129982",
+   "heading": "Children: Protection",
+   "questionText": "To ask the Secretary of State for Education, what steps she is taking to ensure safeguarding standards and accountability are applied consistently across all types of schools.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1903298,
+   "uin": "129983",
+   "heading": "Student Loans Company: Standards",
+   "questionText": "To ask the Secretary of State for Education, what steps she is taking to ensure that the Student Loans Company is operationally effective.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1903304,
+   "uin": "129988",
+   "heading": "Pedestrian Crossings: Schools",
+   "questionText": "To ask the Secretary of State for Transport, what steps she is taking to ensure that national guidance on traffic flow and speed does not inhibit local authorities from installing zebra crossings outside primary schools.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1903303,
+   "uin": "129987",
+   "heading": "Pedestrian Crossings: Schools",
+   "questionText": "To ask the Secretary of State for Transport, what steps she is taking to encourage more zebra crossings near primary schools.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1903305,
+   "uin": "129989",
+   "heading": "Roads: Safety",
+   "questionText": "To ask the Secretary of State for Transport, what steps she is taking to ensure that road safety measures in the vicinity of primary schools are given a priority status within (a) national transport policy and (b) guidance to local authorities.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1903296,
+   "uin": "129981",
+   "heading": "Schools: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Education, what assessment she has made of the potential impact of artificial intelligence usage in schools on safeguarding.",
+   "dateTabled": "2026-04-27T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1903145,
+   "uin": "129789",
+   "heading": "PE and Sport Premium",
+   "questionText": "To ask the Secretary of State for Education, what steps she is taking to confirm Sports Premium funding for 2026-27.",
+   "dateTabled": "2026-04-24T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1888790,
+   "uin": "119068",
+   "heading": "Propranolol",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment his Department has made of the adequacy of the availability of propranolol in pharmacies; and what steps he is taking to ensure supply.",
+   "dateTabled": "2026-03-09T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1885356,
+   "uin": "116258",
+   "heading": "Graduates: Databases",
+   "questionText": "To ask the Secretary of State for Education, what assessment she has made of the potential merits of improving access to the Longitudinal Education Outcomes dataset.",
+   "dateTabled": "2026-02-26T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1879324,
+   "uin": "111498",
+   "heading": "Maternity Services and Paediatrics",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment his Department has made of the adequacy of support available to low-income families whose children require prolonged inpatient neonatal and paediatric care.",
+   "dateTabled": "2026-02-06T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1872574,
+   "uin": "907331",
+   "heading": "Childcare",
+   "questionText": "To ask the Secretary of State for Education, what steps she is taking with Cabinet colleagues to help improve the affordability of childcare.",
+   "dateTabled": "2026-01-13T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1868774,
+   "uin": "907075",
+   "heading": "Defence: Industry",
+   "questionText": "To ask the Secretary of State for Northern Ireland, what assessment he has made of the potential impact of the Defence Industrial Strategy 2025 on Northern Ireland.",
+   "dateTabled": "2025-12-18T00:00:00",
+   "answeringBodyName": "Northern Ireland Office"
+  },
+  {
+   "id": 1972045,
+   "uin": "52400",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what guidance is provided to hospitals regarding supporting bereaved families seeking medical records; and what steps her Department is taking to ensure Trusts comply with statutory disclosure time",
+   "dateTabled": "2026-12-14T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  }
+ ],
+ "historyComplete": true
+}

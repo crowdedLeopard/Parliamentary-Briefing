@@ -1,0 +1,298 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 1159,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "[Product-led title redacted]",
+   "now": "Cyber security and government AI",
+   "reason": "The dominant supported theme is cyber security, alongside scrutiny of government AI."
+  },
+  {
+   "where": "headline",
+   "was": "MPs considered the last Lords amendment",
+   "now": "MPs considered Lords amendment 107B",
+   "reason": "The excerpts identify the amendment but do not establish that it was the last outstanding amendment or record the final outcome."
+  },
+  {
+   "where": "headline",
+   "was": "the Government attributed an attack on the energy sector to Russia",
+   "now": "a June energy-sector attack attributed almost certainly to Russia's FSB Centre 16",
+   "reason": "Preserved the minister's stated level of confidence."
+  },
+  {
+   "where": "summary; very_important[0].body/why",
+   "was": "The four new answers will build a cross-government picture of agent use",
+   "now": "Four newly tabled questions ask whether departments permit civil servants to use AI agents; answers are not yet supplied.",
+   "reason": "Questions about permission do not establish actual deployment, particular products or what future answers will show."
+  },
+  {
+   "where": "very_important[1].who; debates[0].who",
+   "was": "Ian Murray (Labour); Michael Shanks (Labour)",
+   "now": "Ian Murray; Michael Shanks",
+   "reason": "The supplied evidence identifies their ministerial roles but does not explicitly establish these party labels."
+  },
+  {
+   "where": "very_important[1].body",
+   "was": "It requires the Secretary of State to lay a statement within 12 months",
+   "now": "It would require a statement within 12 months of the Bill being passed.",
+   "reason": "The evidence records a proposed amendment and its commencement trigger, not enacted law."
+  },
+  {
+   "where": "very_important[1].body",
+   "was": "Within 24 months the Government will also consider advanced manufacturing, electoral infrastructure and political parties.",
+   "now": "The minister said those areas would be considered within 24 months to the extent not covered by the 12-month review.",
+   "reason": "Restored the qualification in the minister's statement."
+  },
+  {
+   "where": "very_important[1].why",
+   "was": "A 12-month review will decide which further sectors and activities fall under the regime. The Bill now explicitly covers agentic AI.",
+   "now": "The proposed review would inform a statement on further essential activities. Murray said agentic AI systems had been added to the Bill.",
+   "reason": "A scope review does not itself extend regulation; the available evidence for the AI provision is the minister's description."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "foreign state information operations meant to influence elections",
+   "now": "foreign state information operations intended or likely to influence elections",
+   "reason": "The amendment as described covers both intention and likely effect."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "how such operations exploit hostility on grounds of race or religion",
+   "now": "how such operations exploit hostility towards candidates on grounds of race or religion",
+   "reason": "Restored the stated subject of the hostility."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "Lord Walney indicated he will bring it back on Report.",
+   "now": "Lord Jackson said Walney had indicated that he would bring it back on Report.",
+   "reason": "That indication is reported by Jackson in the supplied excerpt, rather than recorded directly from Walney."
+  },
+  {
+   "where": "very_important[4].body/why",
+   "was": "The Government will reassess its position with Fujitsu after volume 2. Single-bidder outcomes",
+   "now": "The minister described publication of volume 2 as an important moment to assess the Government's position. Only Fujitsu's proposal met the requirements.",
+   "reason": "The evidence does not give a firm reassessment commitment or say that only one bidder participated."
+  },
+  {
+   "where": "debates[1].who",
+   "was": "Baroness Bennett of Manor Castle (Green)",
+   "now": "Baroness Bennett of Manor Castle (Green Party)",
+   "reason": "Used the party designation represented by GP in the supplied Hansard excerpt."
+  },
+  {
+   "where": "questions[0,1,2,3,5,6,8,9,13,14,15].date; other[0].date",
+   "was": "2026-12-08; 2026-11-30; 2026-12-04; 2026-12-07; 2026-12-09",
+   "now": "2026-12-14",
+   "reason": "These items report answers given on 14 December. The earlier dates are tabling dates and remain correctly embedded in the source links."
+  },
+  {
+   "where": "questions[0].title",
+   "was": "Home Office asylum AI tools move from GPT-4o to GPT-5.4",
+   "now": "Asylum Case Summarisation tool moves to GPT-5.4",
+   "reason": "Only the case-summarisation tool changed to GPT-5.4; the policy-search tool still uses GPT-4o."
+  },
+  {
+   "where": "questions[1].body",
+   "was": "developers of nationally significant projects must assess impacts",
+   "now": "the draft statement expects developers of nationally significant projects to assess impacts",
+   "reason": "The answer describes a draft policy expectation, not an established mandatory requirement."
+  },
+  {
+   "where": "questions[1].body/why",
+   "was": "the Government may mandate reporting",
+   "now": "the Government will consider mandating reporting if sufficient information is not forthcoming",
+   "reason": "Restored the condition attached to possible mandatory water-use reporting."
+  },
+  {
+   "where": "questions[2].title/why",
+   "was": "Greens ask; environmental voices are pressing for DEFRA and DESNZ to have a standing role",
+   "now": "Adrian Ramsay asks about representation from the environment and energy departments.",
+   "reason": "The evidence records one member's question about representation, not a wider campaign or a specific demand for permanent membership."
+  },
+  {
+   "where": "questions[3].title/body",
+   "was": "Legacy IT reaches 28% of central government systems",
+   "now": "Legacy IT estimated at 28% in 2024",
+   "reason": "The figure is an estimate for 2024, not a current measurement."
+  },
+  {
+   "where": "questions[4].title/body",
+   "was": "audits AI Opportunities Action Plan delivery; Earlier answers",
+   "now": "asks about AI Opportunities Action Plan delivery; Answers to questions 47500-47502",
+   "reason": "The evidence records parliamentary questions rather than a formal audit; the cited answers were also given on 14 December."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "The £180m Sovereign AI R&D Procurement Scheme is expected to go entirely to UK start-ups and SMEs.",
+   "now": "Asked about a £180m programme, the minister said the scheme is designed for British AI start-ups and all contracts are anticipated to go to SMEs.",
+   "reason": "The amount appears in the question, while the answer supplies the expectation about recipients."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "This includes £146.8m of Advanced Market Commitment contracts ... supporting over 450 jobs.",
+   "now": "The answer also reports £146.8m in announced contracts intended to support the creation of over 450 skilled jobs.",
+   "reason": "The evidence distinguishes announced contracts from money delivered and describes future job creation."
+  },
+  {
+   "where": "questions[6].where",
+   "was": "Written questions HL5990-HL5995",
+   "now": "Written questions HL5990, HL5991, HL5992 and HL5995",
+   "reason": "HL5994 is not supplied; HL5993 concerns a separate quantum procurement programme not discussed in this item."
+  },
+  {
+   "where": "questions[6].body",
+   "was": "The MoD's AI Expert Advisory Group replaced its Ethics Panel in June 2026.",
+   "now": "The MoD announced in June 2026 that the AI Expert Advisory Group would replace the AI Ethics Advisory Panel; the group is now operational.",
+   "reason": "June is the announcement date, not an expressly confirmed date of completed replacement."
+  },
+  {
+   "where": "questions[7].title/body",
+   "was": "MPs urge UK backing; Mr Sobel asks whether the UK will endorse",
+   "now": "MPs ask about international AI safeguards; Sobel asks for assessments of the merits of endorsement.",
+   "reason": "Questions seeking assessments do not establish endorsement or an express demand to endorse."
+  },
+  {
+   "where": "questions[9].body",
+   "was": "the NCSC leads attribution with the NCA",
+   "now": "The NCSC leads technical identification of the threat actor; the NCA is responsible for relevant law-enforcement activity.",
+   "reason": "The answer assigns distinct technical and law-enforcement responsibilities."
+  },
+  {
+   "where": "questions[10].body",
+   "was": "TechFirst, for 400,000 young people",
+   "now": "TechFirst AI training supporting more than 400,000 young people",
+   "reason": "Preserved the quantity and activity stated in the answer."
+  },
+  {
+   "where": "questions[11].body",
+   "was": "Mr Downie chairs the Campaign for Secure Technology in Parliament.",
+   "now": "Downie's profile lists him as parliamentary chair of the Campaign for Secure Technology.",
+   "reason": "Used the registered role's wording rather than implying a different organisation name."
+  },
+  {
+   "where": "questions[15].body",
+   "was": "it would not comment on a new tax on AI profits",
+   "now": "it said tax decisions are made at fiscal events and it does not routinely comment on proposals",
+   "reason": "Preserved the scope and qualification of the Treasury's response."
+  },
+  {
+   "where": "questions[16].where",
+   "was": "Written questions 52832-52847",
+   "now": "Written questions 52832, 52834, 52835, 52836, 52837, 52838, 52839, 52846 and 52847",
+   "reason": "The supplied evidence contains nine of the questions in that numerical range, not all sixteen."
+  },
+  {
+   "where": "questions[19].body",
+   "was": "Anduril's NYX system",
+   "now": "the autonomous aircraft to be developed by Anduril UK under Project NYX",
+   "reason": "NYX is identified as the project, not the name of an existing system."
+  },
+  {
+   "where": "other[0].title/body/why",
+   "was": "DSIT has closed; engagement on digital, online safety and cyber now runs through DCMS and the new business and science department.",
+   "now": "The question refers to DSIT's closure; the answer identifies Ian Murray at DCMS as responsible for the specified domain-registry powers.",
+   "reason": "The answer establishes responsibility for particular statutory functions, not a comprehensive allocation of all digital, AI and cyber policy."
+  },
+  {
+   "where": "coverage[2]",
+   "was": "Screened 1,256 written questions and 15 written statements",
+   "now": "Source metadata reports 1,256 written questions and 15 written statements scanned.",
+   "reason": "Attributed the scan totals to the supplied metadata rather than implying every full source text is reproduced."
+  },
+  {
+   "where": "coverage[3]",
+   "was": "No relevant committee publications on 14 December",
+   "now": "Committee publications include correspondence on electronic monitoring and parliamentary access.",
+   "reason": "Those technology-related publications are present, although no standalone publication item is added."
+  },
+  {
+   "where": "coverage[3]",
+   "was": "written statements on Project NYX and a media-plurality order were judged peripheral",
+   "now": "Statements on Project NYX and broadcasting public-interest considerations are supplied but have no standalone item here.",
+   "reason": "The order concerns the availability and quality of broadcasting and on-demand programmes; the evidence does not record an editorial assessment of its relevance."
+  },
+  {
+   "where": "coverage[4]",
+   "was": "no other source gaps were reported",
+   "now": "No other source gaps are listed in the metadata, but several supplied answer and debate excerpts are truncated.",
+   "reason": "Distinguished reported gaps from visible limitations in the evidence."
+  },
+  {
+   "where": "member_notes.631",
+   "was": "six relevant questions in the past year, three of them on data centres",
+   "now": "Three of six written questions are classified as relevant, all three in the cloud, data centres and compute category.",
+   "reason": "Six is the total question count, not the relevant count; the category is broader than data centres alone."
+  },
+  {
+   "where": "member_notes.5443",
+   "was": "as an adviser to Scrumconnect and AI Policy Labs",
+   "now": "as an adviser to Scrumconnect Limited, with AI Policy Labs listed under shareholdings",
+   "reason": "The profile does not list an advisory role at AI Policy Labs."
+  },
+  {
+   "where": "member_notes.4216; member_notes.4535; member_notes.4591",
+   "was": "data-centre environmental impacts; mostly on cyber security; almost all on AI",
+   "now": "Five relevant questions are in cloud, data centres and compute; all three relevant questions include cyber security; all nine relevant questions include AI.",
+   "reason": "Used the profile's actual category counts without narrowing categories or inferring motivations."
+  }
+ ],
+ "removed": [
+  {
+   "where": "headline; summary; very_important[0]; very_important[2]; today[4]; member_notes.5102/4124/3396/5361",
+   "reason": "Removed product-specific and organisational references under the public-page restriction while retaining the parliamentary substance."
+  },
+  {
+   "where": "very_important[0].why; very_important[1].why; questions[0].why; committees[0].why",
+   "reason": "Removed commercial positioning and supplier-specific implications not established by the evidence."
+  },
+  {
+   "where": "very_important[1].why",
+   "reason": "Removed an inference that a reference to an email established Parliament's agentic-AI policy."
+  },
+  {
+   "where": "very_important[3].why; very_important[4].why; debates[0..2].why; questions[1..19].why; other[0..2].why",
+   "reason": "Removed unsupported forecasts about policy outcomes, market demand, supplier exclusion, regulatory change and future scrutiny; retained evidence-based significance."
+  },
+  {
+   "where": "questions[0].why/tags",
+   "reason": "Removed a model-vendor attribution not explicitly established by the supplied evidence."
+  },
+  {
+   "where": "questions[5].why",
+   "reason": "British companies are identified, but UK ownership requirements and exclusion of large suppliers are not established."
+  },
+  {
+   "where": "questions[9].why",
+   "reason": "Removed an unqualified claim that the DWP attack was AI-enabled. That characterisation appears in a member's speech, not the departmental answer."
+  },
+  {
+   "where": "member_notes",
+   "reason": "Removed inferred motives, ideological descriptions, causal explanations and policy positions not established by each member's profile."
+  },
+  {
+   "where": "member_notes.4658",
+   "reason": "Removed a statement about work with Ukraine because it comes from a debate, not the member's profile."
+  },
+  {
+   "where": "member_notes.5193",
+   "reason": "Removed descriptions of specific Treasury and digital-assets questions that are not described in the profile."
+  },
+  {
+   "where": "member_notes.4602",
+   "reason": "Removed engagement advice and an expanded event description that the truncated register entry does not fully establish."
+  },
+  {
+   "where": "today[2].why; today[3].why",
+   "reason": "Removed assumptions about the substance of private meetings, an unsupported institutional ranking and an instruction to monitor future decisions."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 73,
+  "issues": []
+ }
+}
