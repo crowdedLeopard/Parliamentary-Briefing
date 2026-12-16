@@ -1,0 +1,242 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 984,
+ "fixes": [
+  {
+   "where": "title; headline",
+   "was": "migration amid AI regulation push",
+   "now": "MPs press for binding AI safeguards",
+   "reason": "The dominant theme of the briefing's items is parliamentary scrutiny of AI safeguards, regulation and resilience, rather than a departmental technology transition."
+  },
+  {
+   "where": "summary; other[0].body",
+   "was": "the UK attributed a cyber attack on the energy sector to Russia's FSB",
+   "now": "Written statements recorded an attribution announced on Monday of a June 2026 attack to FSB Centre 16.",
+   "reason": "The statements dated 15 December say the attribution was announced on Monday, not on the day of the statements."
+  },
+  {
+   "where": "very_important[1].where",
+   "was": "Department for Culture, Media and Sport",
+   "now": "Department for Digital, Culture, Media and Sport",
+   "reason": "Restored the department's name as given in the evidence."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "the Bill places duties directly on cloud-hosting services",
+   "now": "the Bill would impose duties on cloud-hosting services",
+   "reason": "These are proposed legislative duties described by the Minister, not duties established as already in force."
+  },
+  {
+   "where": "very_important[3].why",
+   "was": "The government is moving towards firmer obligations on frontier AI developers around transparency, incident reporting and human control",
+   "now": "The Minister left further regulation open rather than announcing a general AI Bill; developer transparency and human control remain subjects of parliamentary scrutiny.",
+   "reason": "The supplied replies express openness to further regulation but do not establish a commitment to general binding obligations on frontier developers."
+  },
+  {
+   "where": "very_important[4].where; questions[2].where",
+   "was": "DSIT/BIST",
+   "now": "BIST",
+   "reason": "The questions in the evidence are addressed to the Department for Business, Innovation, Science and Trade."
+  },
+  {
+   "where": "very_important[4].body",
+   "was": "the maximum period allowed before a grid connection is required",
+   "now": "whether a maximum period would be set before a grid connection is required",
+   "reason": "Question 53093 asks whether a maximum will exist; it does not establish that a maximum has been set."
+  },
+  {
+   "where": "very_important[4].body",
+   "was": "how the presumption of consent applies on grey belt",
+   "now": "whether the presumption of consent applies on grey belt",
+   "reason": "Question 53079 asks whether the presumption applies, rather than assuming that it does."
+  },
+  {
+   "where": "very_important[5].body",
+   "was": "applications for two more AI data centres next door",
+   "now": "an application for two more AI data centres next to QTS",
+   "reason": "Lavery referred to one application for two additional centres."
+  },
+  {
+   "where": "debates[0].body",
+   "was": "Tom Collins proposed a product-safety approach, as the Law Commission is proposing.",
+   "now": "Tom Collins proposed a product-safety approach, citing proposals by the Law Commission.",
+   "reason": "The evidence establishes what Collins said, rather than independently establishing the Commission's proposals."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "how many departments meet minimum cyber standards now compared with December 2025",
+   "now": "how many central government departments met minimum cyber security standards as at 1 December 2026, compared with December 2025",
+   "reason": "Restored the specific assessment date and departmental scope in question 53391."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "how AI work is coordinated across departments",
+   "now": "the effectiveness of arrangements for coordinating AI policy and implementation across departments during 2026",
+   "reason": "Question 53390 seeks an assessment of effectiveness over a specified period."
+  },
+  {
+   "where": "questions[1].body",
+   "was": "what representations are being made",
+   "now": "what plans the government has to make representations",
+   "reason": "Question HL6640 asks about plans; it does not establish that representations are already being made."
+  },
+  {
+   "where": "questions[3].why",
+   "was": "The Sourcing Playbook and resilience tests govern how departments assess dependency on major suppliers",
+   "now": "The procurement answer describes a mandatory comply-or-explain framework for central departments and arm's-length bodies on in-scope procurements above the Act's thresholds.",
+   "reason": "The answer describes resilience requirements and their scope, not a specific test of dependency on individual suppliers."
+  },
+  {
+   "where": "questions[5].title; questions[5].body",
+   "was": "The answer confirmed that the EU-UK Digital Partnership announced on 20 November will have its text published in early 2027.",
+   "now": "The answer said the intention to launch an EU-UK Digital Partnership was announced on 20 November 2026. Its text and arrangements were still being finalised with the European Commission, with the aim of launching and publishing the Partnership in early 2027.",
+   "reason": "Publication in early 2027 is an aim, not a confirmed deadline; the November announcement concerned the intention to launch."
+  },
+  {
+   "where": "questions[6].body",
+   "was": "there had been no FCA discussions about the cyber attack",
+   "now": "no discussions took place with the FCA because of the disruption",
+   "reason": "The original broadened a statement about discussions prompted by service disruption into a statement about all discussions concerning the attack."
+  },
+  {
+   "where": "questions[6].body",
+   "was": "its Chief Security Officer and Chief Data Officer set standards",
+   "now": "the Chief Security Officer sets cyber security standards and the Chief Data Officer sets data management standards",
+   "reason": "Specified the distinct responsibilities given in answer 51595."
+  },
+  {
+   "where": "questions[8].body",
+   "was": "Ian Byrne asked about payments to Fujitsu as a cross-government strategic supplier.",
+   "now": "Ian Byrne asked about the effect of Fujitsu's staff pay award on recruitment and retention, and whether index-linked contractual payment increases enable sufficient staff remuneration.",
+   "reason": "The questions concern workforce pay and contractual increases, not simply payments to the supplier."
+  },
+  {
+   "where": "questions[8].body",
+   "was": "are expected to conclude after the Wyn Williams final report",
+   "now": "the government aims to conclude them as soon as possible after publication of Sir Wyn Williams' final Horizon IT Inquiry report",
+   "reason": "Preserved the answer's qualified statement of intent."
+  },
+  {
+   "where": "questions[8].body",
+   "was": "£1.756bn has been paid to more than 14,100 claimants",
+   "now": "approximately £1.756bn had been paid to more than 14,100 claimants as of 30 October 2026",
+   "reason": "Restored the amount's approximation and the reporting date in answer HL5419."
+  },
+  {
+   "where": "committees[2].who",
+   "was": "Lisa Nandy (Lab), Secretary of State for Digital, Culture, Media and Sport",
+   "now": "Lisa Nandy, Secretary of State for Digital, Culture, Media and Sport",
+   "reason": "The publication metadata supplies the name and office but not the party affiliation."
+  },
+  {
+   "where": "committees[3].body; committees[3].linkText",
+   "was": "the reply of 8 December",
+   "now": "correspondence from the Chief Secretary of 8 December",
+   "reason": "The metadata identifies the sender, recipients, subject and date but does not explicitly describe the letter as a reply."
+  },
+  {
+   "where": "other[0].body",
+   "was": "The same unit attacked Poland in December 2025, and services have been restored.",
+   "now": "The same unit's December 2025 attack against Poland's energy infrastructure was unsuccessful. The statements say affected UK services were rapidly restored and the UK attack never threatened the country's energy supply.",
+   "reason": "Restored the unsuccessful outcome in Poland, clarified which services were restored and retained the important limit on the UK attack's impact."
+  },
+  {
+   "where": "coverage[2]",
+   "was": "Screened 1,292 written questions and 25 written statements",
+   "now": "The evidence reports 1,292 written questions and 25 written statements scanned",
+   "reason": "Attributed the scan counts to the supplied evidence rather than implying all scanned records were provided in full."
+  },
+  {
+   "where": "coverage[3]",
+   "was": "No new committee inquiries or calls for evidence on the tracked topics appeared in the evidence.",
+   "now": "No new committee inquiry announcements or calls for evidence are listed in the supplied evidence.",
+   "reason": "Limited the absence claim to the supplied material."
+  },
+  {
+   "where": "coverage[4]",
+   "was": "Some Hansard contributions are excerpts only",
+   "now": "Several written answers and Hansard contributions are truncated in the supplied evidence.",
+   "reason": "The limitations apply to written answers as well as speeches, despite the empty warning and source-gap lists."
+  },
+  {
+   "where": "member_notes.4785; member_notes.5111; member_notes.4939; member_notes.1796",
+   "was": "recorded questions; recent questions; relevant topics",
+   "now": "written questions in the past year; technology-policy topics",
+   "reason": "Made the statistical period explicit and kept the descriptions within the profile evidence."
+  },
+  {
+   "where": "member_notes.4939",
+   "was": "has held technology directorships",
+   "now": "declares a non-executive directorship at a technology provider",
+   "reason": "The profile explicitly lists one non-executive directorship; the original plural description was not established."
+  },
+  {
+   "where": "member_notes.1796",
+   "was": "a past consultancy with an AI analytics firm",
+   "now": "a consultancy with an AI data company that ceased on 30 January 2026",
+   "reason": "Used the profile's description and explicit end date."
+  },
+  {
+   "where": "member_notes.4742",
+   "was": "cyber (54) and cloud (29)",
+   "now": "cyber security and resilience (54) and cloud, data centres and compute (29)",
+   "reason": "The figure of 29 covers the combined topic category, not cloud alone."
+  },
+  {
+   "where": "member_notes.5447",
+   "was": "business, innovation, science and technology",
+   "now": "business, innovation, science and trade",
+   "reason": "Corrected the spokesperson brief to match the profile."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[*].why; debates[*].why; questions[*].why; committees[*].why; other[*].why; today[*].why",
+   "reason": "Removed commercial advocacy, implied engagement opportunities, audience-directed positioning and unsupported supplier-specific predictions. Replaced them with neutral descriptions supported by the relevant items."
+  },
+  {
+   "where": "very_important[1].why; very_important[5].why; debates[0].why; debates[3].why",
+   "reason": "Removed unsupported claims that scrutiny or pressure is growing, rising or spreading; the evidence does not establish those trends."
+  },
+  {
+   "where": "questions[0].why",
+   "reason": "Removed the implication that question 53392 specifically names an individual developer or requires a public commitment; it asks whether any developer has confirmed adherence."
+  },
+  {
+   "where": "questions[5].why",
+   "reason": "Removed speculation about the unpublished partnership's coverage of data flows, cloud and AI cooperation."
+  },
+  {
+   "where": "questions[6].why",
+   "reason": "Removed an unsupported causal link between the department's AI-agent safeguards and the cyber attack."
+  },
+  {
+   "where": "committees[1].why; committees[2].why; committees[2].tags",
+   "reason": "The correspondence is represented only by publication metadata. Removed unverified implications about payment rules, regulator implementation details and particular products."
+  },
+  {
+   "where": "today[0].why; today[2].why",
+   "reason": "Removed assumptions about the detailed committee agenda and predictions about questions that might be asked."
+  },
+  {
+   "where": "coverage[5]",
+   "reason": "Removed an unsupported generalisation about several excluded items and an unnecessary account of topic-tag filtering."
+  },
+  {
+   "where": "member_notes.4785",
+   "reason": "Removed the unsupported ranking as the Opposition's most persistent questioner and the inference of receptiveness to industry engagement from registered hospitality."
+  },
+  {
+   "where": "member_notes.5111; member_notes.5100; member_notes.4939; member_notes.1796; member_notes.4124; member_notes.4742; member_notes.5447",
+   "reason": "Removed predictions about future scrutiny, inferred motivations and policy preferences not established by each member's profile."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 57,
+  "issues": []
+ }
+}

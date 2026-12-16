@@ -1,6 +1,6 @@
 {
  "id": 5164,
- "fetchedOn": "2026-12-08",
+ "fetchedOn": "2026-12-16",
  "core": {
   "id": 5164,
   "nameListAs": "Aquarone, Steff",
@@ -117,9 +117,9 @@
    "interests": [
     {
      "id": 6168,
-     "interest": "Role, work or services: County Councillor\r\nPayer: Norfolk County Councillor (Elected member), Martinuea Lane, Norwich NR1 2DH\r\n(Registered 4 August 2024)",
-     "createdWhen": "2024-08-16T14:59:34.6333333",
-     "lastAmendedWhen": null,
+     "interest": "Role, work or services: County Councillor\r\nUntil: 10 May 2026.\r\nPayer: Norfolk County Councillor (Elected member), Martinuea Lane, Norwich NR1 2DH\r\n(Registered 4 August 2024; updated 25 November 2026)",
+     "createdWhen": "2026-12-08T10:16:00.09",
+     "lastAmendedWhen": "2024-08-16T14:59:34.6333333",
      "deletedWhen": null,
      "isCorrection": false,
      "childInterests": [
@@ -176,6 +176,15 @@
      "deletedWhen": null,
      "isCorrection": false,
      "childInterests": []
+    },
+    {
+     "id": 17772,
+     "interest": "Name of donor: Michael Tandy\r\nAddress of donor: private\r\nAmount of donation or nature and value if donation in kind: £999.98\r\nDonor status: individual\r\n(Registered 7 December 2026)",
+     "createdWhen": "2026-12-08T10:16:29.98",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
     }
    ]
   },
@@ -219,15 +228,6 @@
    "sortOrder": 3,
    "interests": [
     {
-     "id": 9819,
-     "interest": "Name of company or organisation: Mango Online Learning Development Solutions Limited\r\nHeld jointly with or on behalf of: with my spouse\r\n(Registered 3 August 2024; updated 25 September 2025)",
-     "createdWhen": "2025-10-08T13:15:30.02",
-     "lastAmendedWhen": "2024-08-16T15:02:50.14",
-     "deletedWhen": null,
-     "isCorrection": false,
-     "childInterests": []
-    },
-    {
      "id": 9822,
      "interest": "Name of company or organisation: Getting to Win Ltd.\r\nNature of business: Political campaign support services\r\n(Registered 3 August 2024)",
      "createdWhen": "2024-08-16T15:02:01.3433333",
@@ -250,6 +250,15 @@
      "interest": "Name of company or organisation: London Trading One Ltd.\r\nNature of business: General commercial consultancy and business activities of a non-political nature\r\n(Registered 3 August 2024)",
      "createdWhen": "2024-08-16T15:02:01.3433333",
      "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 9819,
+     "interest": "Name of company or organisation: Mango Online Learning Development Solutions Limited\r\nHeld jointly with or on behalf of: with my spouse\r\n(Registered 3 August 2024; updated 25 September 2025)",
+     "createdWhen": "2025-10-08T13:15:30.02",
+     "lastAmendedWhen": "2024-08-16T15:02:50.14",
      "deletedWhen": null,
      "isCorrection": false,
      "childInterests": []
@@ -294,6 +303,70 @@
  "focus": [],
  "synopsis": "Steff Aquarone is the Liberal Democrat MP for <a href='/constituency/4211/overview'>North Norfolk</a>, and has been an MP continually since 4 July 2024.",
  "history": [
+  {
+   "id": 1971114,
+   "uin": "51914",
+   "heading": "Academies: Closures",
+   "questionText": "To ask the Secretary of State for Education, in what circumstances her Department will reconsider a substantive decision to close an academy prior to the termination of its funding agreement.",
+   "dateTabled": "2026-12-10T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1971113,
+   "uin": "51913",
+   "heading": "Academies: Closures",
+   "questionText": "To ask the Secretary of State for Education, whether she will retrospectively apply revised guidance on the closure of academies by mutual agreement, published on 3 December 2026, to proposed academy closures for which a closure decision has not yet been ",
+   "dateTabled": "2026-12-10T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1971110,
+   "uin": "51910",
+   "heading": "Academies: Closures",
+   "questionText": "To ask the Secretary of State for Education, if she will review decisions to close small and rural academies which have not yet been implemented to assess their consistency with the principles set out in the Strategic School Place Planning Framework publi",
+   "dateTabled": "2026-12-10T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1970935,
+   "uin": "52073",
+   "heading": "Winter Fuel Payment",
+   "questionText": "To ask the Chancellor of the Exchequer, whether his Department has considered the potential merits of taking household income and household heating costs into account when determining liability for the Winter Fuel Payment charge.",
+   "dateTabled": "2026-12-10T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1970934,
+   "uin": "52072",
+   "heading": "Winter Fuel Payment: Eligibility",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment his Department has made of the potential impact of the individual income threshold for the Winter Fuel Payment charge on widowed pensioners whose income exceeds that threshold as a result of receivin",
+   "dateTabled": "2026-12-10T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1968842,
+   "uin": "50127",
+   "heading": "Bank Services: Protection",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment his Department has made of the adequacy of consumer protections for purchases made through open banking payment services, and whether he plans to require businesses and payment providers to make cons",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1969043,
+   "uin": "50520",
+   "heading": "Civil Servants: Workplace Pensions",
+   "questionText": "To ask the Minister for the Cabinet Office, whether the temporary arrangements for automatic interest payments on delayed Civil Service Pension Scheme retirement benefits apply on the same terms to delayed survivor pension payments; and whether the Govern",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1969251,
+   "uin": "50318",
+   "heading": "Civil Servants: Workplace Pensions",
+   "questionText": "To ask the Minister for the Cabinet Office, To ask the Minister for the Cabinet Office, how many outstanding Civil Service Pension Scheme survivor pension claims have been awaiting payment for (a) more than one month, (b) more than three months, (c) more ",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
   {
    "id": 1965890,
    "uin": "48095",
@@ -1167,14 +1240,6 @@
    "answeringBodyName": "Department for Business and Trade"
   },
   {
-   "id": 1863872,
-   "uin": "99954",
-   "heading": "NHS: Staff",
-   "questionText": "To ask the Secretary of State for Health and Social Care, whether the workforce modelling used as the basis for the 10 Year Workforce Plan will be independent; and whether the results of that modelling will be independently assessed and tested.",
-   "dateTabled": "2025-12-15T00:00:00",
-   "answeringBodyName": "Department of Health and Social Care"
-  },
-  {
    "id": 1864961,
    "uin": "100731",
    "heading": "Housing: Floods",
@@ -1183,44 +1248,12 @@
    "answeringBodyName": "Ministry of Housing, Communities and Local Government"
   },
   {
-   "id": 1863867,
-   "uin": "99952",
-   "heading": "Buses: Regulation",
-   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the potential merits of amending The Public Service Vehicles (Accessible Information) Regulations 2023 to apply to vehicles which have 16 or more seats, rather than carry 16 or m",
-   "dateTabled": "2025-12-15T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1969043,
-   "uin": "50520",
-   "heading": "",
-   "questionText": "To ask the Minister for the Cabinet Office, whether the temporary arrangements for automatic interest payments on delayed Civil Service Pension Scheme retirement benefits apply on the same terms to delayed survivor pension payments; and whether the Govern",
-   "dateTabled": "2026-12-07T00:00:00",
-   "answeringBodyName": "Cabinet Office"
-  },
-  {
    "id": 1969148,
    "uin": "50415",
-   "heading": "",
+   "heading": "Schools: Finance",
    "questionText": "To ask the Secretary of State for Education, with reference to the Answers to Questions 46381 and 48095, what assessment she has made of the difference between the reported number of state-funded schools located within Middle layer Super Output Areas qual",
    "dateTabled": "2026-12-07T00:00:00",
    "answeringBodyName": "Department for Education"
-  },
-  {
-   "id": 1969251,
-   "uin": "50318",
-   "heading": "",
-   "questionText": "To ask the Minister for the Cabinet Office, To ask the Minister for the Cabinet Office, how many outstanding Civil Service Pension Scheme survivor pension claims have been awaiting payment for (a) more than one month, (b) more than three months, (c) more ",
-   "dateTabled": "2026-12-07T00:00:00",
-   "answeringBodyName": "Cabinet Office"
-  },
-  {
-   "id": 1968842,
-   "uin": "50127",
-   "heading": "",
-   "questionText": "To ask the Chancellor of the Exchequer, what assessment his Department has made of the adequacy of consumer protections for purchases made through open banking payment services, and whether he plans to require businesses and payment providers to make cons",
-   "dateTabled": "2026-12-07T00:00:00",
-   "answeringBodyName": "Treasury"
   }
  ],
  "historyComplete": true

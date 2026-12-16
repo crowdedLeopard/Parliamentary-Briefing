@@ -1,6 +1,6 @@
 {
  "id": 5163,
- "fetchedOn": "2026-12-03",
+ "fetchedOn": "2026-12-16",
  "core": {
   "id": 5163,
   "nameListAs": "Prinsley, Dr Peter",
@@ -125,15 +125,6 @@
    "sortOrder": 0,
    "interests": [
     {
-     "id": 6315,
-     "interest": "Role, work or services: NHS consultant surgeon\r\nPayer: James Paget University Hospital, Great Yarmouth NR31 6LA\r\n(Registered 24 July 2024)",
-     "createdWhen": "2024-09-11T10:37:39.9607467",
-     "lastAmendedWhen": "2024-08-16T14:56:44.22",
-     "deletedWhen": null,
-     "isCorrection": false,
-     "childInterests": []
-    },
-    {
      "id": 6322,
      "interest": "Role, work or services: private medical practice\r\nPayer: Peter Prinsley private medical practice, Spire Hospital Old Watton Road, Norwich NR4 7TD\r\n(Registered 24 July 2024)",
      "createdWhen": "2024-08-16T14:57:08.53",
@@ -143,10 +134,10 @@
      "childInterests": []
     },
     {
-     "id": 6943,
-     "interest": "Role, work or services: medical reports\r\nFrom: 17 July 2024.\r\nPayer: Premex Services (medical report agent), n/a\r\n(Registered 25 July 2024)",
-     "createdWhen": "2024-08-16T15:04:03.5633333",
-     "lastAmendedWhen": null,
+     "id": 6315,
+     "interest": "Role, work or services: NHS consultant surgeon\r\nPayer: James Paget University Hospital, Great Yarmouth NR31 6LA\r\n(Registered 24 July 2024)",
+     "createdWhen": "2024-09-11T10:37:39.9607467",
+     "lastAmendedWhen": "2024-08-16T14:56:44.22",
      "deletedWhen": null,
      "isCorrection": false,
      "childInterests": []
@@ -165,6 +156,15 @@
      "interest": "Role, work or services: private medical practice\r\nFrom: 16 July 2024.\r\nPayer: Private patient payments, [private]\r\n(Registered 25 July 2024)",
      "createdWhen": "2024-09-11T10:46:02.6952981",
      "lastAmendedWhen": "2024-08-16T14:57:08.53",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 6943,
+     "interest": "Role, work or services: medical reports\r\nFrom: 17 July 2024.\r\nPayer: Premex Services (medical report agent), n/a\r\n(Registered 25 July 2024)",
+     "createdWhen": "2024-08-16T15:04:03.5633333",
+     "lastAmendedWhen": null,
      "deletedWhen": null,
      "isCorrection": false,
      "childInterests": []
@@ -192,12 +192,68 @@
  "synopsis": "Dr Peter Prinsley is the Labour MP for <a href='/constituency/3961/overview'>Bury St Edmunds and Stowmarket</a>, and has been an MP continually since 4 July 2024.",
  "history": [
   {
+   "id": 1969870,
+   "uin": "50792",
+   "heading": "Doctors: Training",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether her Department plans to review the eligibility requirements for Certificates of Readiness to Enter Specialty Training, including the potential merits of requiring applicants to demonstrate ",
+   "dateTabled": "2026-12-08T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1969866,
+   "uin": "50788",
+   "heading": "Doctors: Training",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the potential implications for patient safety and clinical supervision of doctors entering NHS specialty training programmes without previous NHS clinical",
+   "dateTabled": "2026-12-08T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1957725,
+   "uin": "41343",
+   "heading": "Fire and Rescue Services: Water Supply",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment her Department has made of the potential merits of providing all fire and rescue services with access to adaptors that enable them to connect to on-farm water bow",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1966842,
+   "uin": "48227",
+   "heading": "Chronic Obstructive Pulmonary Disease: Screening",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what plans the Department has to introduce a nationally coordinated approach to identifying people at high risk of undiagnosed chronic obstructive pulmonary disease.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1966841,
+   "uin": "48226",
+   "heading": "Chronic Obstructive Pulmonary Disease: Medical Treatments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps the Department is taking to ensure that all patients with suspected chronic obstructive pulmonary disease have timely access to quality-assured spirometry, regardless of where they live.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1966055,
+   "uin": "47887",
+   "heading": "Chronic Obstructive Pulmonary Disease: Medical Treatments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department is taking to improve the early diagnosis of chronic obstructive pulmonary disease, including through ensuring timely access to quality-assured spirometry and the identific",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
    "id": 1956173,
    "uin": "40498",
    "heading": "Post-mortems",
    "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department is taking to support the expansion of post-mortem CT services.",
    "dateTabled": "2026-11-03T00:00:00",
    "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1957583,
+   "uin": "41201",
+   "heading": "Public Sector: Procurement",
+   "questionText": "To ask the Minister for the Cabinet Office, what plans her Department has to implement the Two-Tier Code on public sector outsourcing, planned to be launched in October 2026; and what her Department's revised timetable is for implementation.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Cabinet Office"
   },
   {
    "id": 1958257,
@@ -872,52 +928,20 @@
    "answeringBodyName": "Department for Environment, Food and Rural Affairs"
   },
   {
-   "id": 1860735,
-   "uin": "97477",
-   "heading": "Dogs: Animal Welfare",
-   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether she plans to introduce specific regulations or mandatory safety standards for commercial dog swimming pools, in the context of recent reports of dog injuries associated with un",
-   "dateTabled": "2025-12-04T00:00:00",
-   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
-  },
-  {
-   "id": 1966842,
-   "uin": "48227",
+   "id": 1972627,
+   "uin": "53029",
    "heading": "",
-   "questionText": "To ask the Secretary of State for Health and Social Care, what plans the Department has to introduce a nationally coordinated approach to identifying people at high risk of undiagnosed chronic obstructive pulmonary disease.",
-   "dateTabled": "2026-12-01T00:00:00",
-   "answeringBodyName": "Department of Health and Social Care"
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the effectiveness of the Competition and Markets Authority’s ability to (a) obtain evidence from and (b) enforce financial penalties agai",
+   "dateTabled": "2026-12-15T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
   },
   {
-   "id": 1966841,
-   "uin": "48226",
+   "id": 1972625,
+   "uin": "53027",
    "heading": "",
-   "questionText": "To ask the Secretary of State for Health and Social Care, what steps the Department is taking to ensure that all patients with suspected chronic obstructive pulmonary disease have timely access to quality-assured spirometry, regardless of where they live.",
-   "dateTabled": "2026-12-01T00:00:00",
-   "answeringBodyName": "Department of Health and Social Care"
-  },
-  {
-   "id": 1966055,
-   "uin": "47887",
-   "heading": "Chronic Obstructive Pulmonary Disease: Medical Treatments",
-   "questionText": "To ask the Secretary of State for Health and Social Care, what steps her Department is taking to improve the early diagnosis of chronic obstructive pulmonary disease, including through ensuring timely access to quality-assured spirometry and the identific",
-   "dateTabled": "2026-11-30T00:00:00",
-   "answeringBodyName": "Department of Health and Social Care"
-  },
-  {
-   "id": 1957725,
-   "uin": "41343",
-   "heading": "Fire and Rescue Services: Water Supply",
-   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment her Department has made of the potential merits of providing all fire and rescue services with access to adaptors that enable them to connect to on-farm water bow",
-   "dateTabled": "2026-11-10T00:00:00",
-   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
-  },
-  {
-   "id": 1957583,
-   "uin": "41201",
-   "heading": "Public Sector: Contracts for Services",
-   "questionText": "To ask the Minister for the Cabinet Office, what plans her Department has to implement the Two-Tier Code on public sector outsourcing, planned to be launched in October 2026; and what her Department's revised timetable is for implementation.",
-   "dateTabled": "2026-11-10T00:00:00",
-   "answeringBodyName": "Cabinet Office"
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, whether she plans to discuss with the devolved governments the merits of a common statutory requirement for football clubs and their ticketing providers to verify the identity of account",
+   "dateTabled": "2026-12-15T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
   }
  ],
  "historyComplete": true
