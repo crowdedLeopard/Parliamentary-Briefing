@@ -1,6 +1,6 @@
 {
  "id": 5354,
- "fetchedOn": "2026-12-10",
+ "fetchedOn": "2026-12-17",
  "core": {
   "id": 5354,
   "nameListAs": "Thomas, Cameron",
@@ -8,15 +8,15 @@
   "nameFullTitle": "Cameron Thomas MP",
   "nameAddressAs": null,
   "latestParty": {
-   "id": 8,
-   "name": "Independent",
-   "abbreviation": "Ind",
-   "backgroundColour": "909090",
+   "id": 17,
+   "name": "Liberal Democrat",
+   "abbreviation": "LD",
+   "backgroundColour": "fc7d0b",
    "foregroundColour": "FFFFFF",
-   "isLordsMainParty": false,
+   "isLordsMainParty": true,
    "isLordsSpiritualParty": false,
    "governmentType": null,
-   "isIndependentParty": true
+   "isIndependentParty": false
   },
   "gender": "M",
   "latestHouseMembership": {
@@ -71,10 +71,19 @@
   "partyAffiliations": [
    {
     "house": 1,
+    "name": "Liberal Democrat",
+    "id": 17,
+    "startDate": "2026-12-15T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
     "name": "Independent",
     "id": 8,
     "startDate": "2026-06-18T00:00:00",
-    "endDate": null,
+    "endDate": "2026-12-15T00:00:00",
     "additionalInfo": null,
     "additionalInfoLink": null
    },
@@ -155,8 +164,40 @@
   }
  ],
  "focus": [],
- "synopsis": "Cameron Thomas is the Independent MP for <a href='/constituency/4357/overview'>Tewkesbury</a>, and has been an MP continually since 4 July 2024.",
+ "synopsis": "Cameron Thomas is the Liberal Democrat MP for <a href='/constituency/4357/overview'>Tewkesbury</a>, and has been an MP continually since 4 July 2024.",
  "history": [
+  {
+   "id": 1957663,
+   "uin": "41281",
+   "heading": "Disinformation",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what recent assessment her Department has made of the IPSO’s ability to regulate the trustworthiness of information received by UK audiences during a period of international conflict inv",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1964623,
+   "uin": "47203",
+   "heading": "Agriculture: Crime",
+   "questionText": "To ask the Secretary of State for the Home Department, what plans her Department has to tackle agricultural crime.",
+   "dateTabled": "2026-11-26T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1964621,
+   "uin": "47202",
+   "heading": "Police: Rural Areas",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps she is taking to increase support for rural policing.",
+   "dateTabled": "2026-11-26T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1967837,
+   "uin": "49538",
+   "heading": "Sex Establishments: Licensing",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps her Department is taking to consider amending the licensing regime for SEVs to prevent sexual exploitation in the night-time economy; whether her Department has had discussions with local a",
+   "dateTabled": "2026-12-03T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
   {
    "id": 1957664,
    "uin": "41282",
@@ -2686,22 +2727,6 @@
    "answeringBodyName": "Department for Culture, Media and Sport"
   },
   {
-   "id": 1862839,
-   "uin": "99078",
-   "heading": "Teachers: Health",
-   "questionText": "To ask the Secretary of State for Education, what recent assessment her Department has made of the adequacy of the health and wellbeing of teachers.",
-   "dateTabled": "2025-12-10T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
-   "id": 1862840,
-   "uin": "99079",
-   "heading": "Teachers: Health",
-   "questionText": "To ask the Secretary of State for Education, what steps her Department is taking to support teacher health and wellbeing.",
-   "dateTabled": "2025-12-10T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
    "id": 1872799,
    "uin": "106893",
    "heading": "Firearms: Licensing",
@@ -2942,14 +2967,6 @@
    "answeringBodyName": "Department for Environment, Food and Rural Affairs"
   },
   {
-   "id": 1864241,
-   "uin": "100243",
-   "heading": "Events Industry: Security",
-   "questionText": "To ask the Secretary of State for the Home Department, what steps her Department is taking to help ensure that the Terrorism (Protection of Premises) Act 2025 is enforced proportionally across venues of varying capacity.",
-   "dateTabled": "2025-12-15T00:00:00",
-   "answeringBodyName": "Home Office"
-  },
-  {
    "id": 1865364,
    "uin": "101159",
    "heading": "Electricity: Prices",
@@ -2982,22 +2999,6 @@
    "answeringBodyName": "Ministry of Defence"
   },
   {
-   "id": 1862847,
-   "uin": "99086",
-   "heading": "Special Educational Needs: Pupil Exclusions",
-   "questionText": "To ask the Secretary of State for Education, what assessment her Department has made of trends in the number of students with SEND being excluded from school on the economy in the long-term.",
-   "dateTabled": "2025-12-10T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
-   "id": 1862842,
-   "uin": "99081",
-   "heading": "Special Educational Needs: Finance",
-   "questionText": "To ask the Secretary of State for Education, what consideration her Department has given to using SEND resources to fund increased staffing and provision at mainstream schools; and if she will make an assessment of the potential impact of doing so on the ",
-   "dateTabled": "2025-12-10T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
    "id": 1865359,
    "uin": "101154",
    "heading": "Ukraine: Children",
@@ -3022,212 +3023,12 @@
    "answeringBodyName": "Treasury"
   },
   {
-   "id": 1864787,
-   "uin": "100650",
-   "heading": "Audiology",
-   "questionText": "To ask the Secretary of State for Health and Social Care, what recent assessment his Department has made of the potential merits of issuing guidance to Independent Care Boards on the commissioning of providers for audiology care as an alternative to hospi",
-   "dateTabled": "2025-12-16T00:00:00",
-   "answeringBodyName": "Department of Health and Social Care"
-  },
-  {
-   "id": 1864790,
-   "uin": "100652",
-   "heading": "Social Media: Internet",
-   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps her Department is taking to ensure that online platforms offer children diversity of content.",
-   "dateTabled": "2025-12-16T00:00:00",
-   "answeringBodyName": "Department for Culture, Media and Sport"
-  },
-  {
-   "id": 1864789,
-   "uin": "100651",
-   "heading": "Social Media: Internet",
-   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps her Department is taking to support children’s educational content creators on online platforms.",
-   "dateTabled": "2025-12-16T00:00:00",
-   "answeringBodyName": "Department for Culture, Media and Sport"
-  },
-  {
-   "id": 1864942,
-   "uin": "100723",
-   "heading": "Eating Disorders: Mental Health Services",
-   "questionText": "To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 1 December 2025 to Question 93580 on Eating Disorders: Mental Health Services, when the Government expects to publish the modern service framework for mental health.",
-   "dateTabled": "2025-12-16T00:00:00",
-   "answeringBodyName": "Department of Health and Social Care"
-  },
-  {
-   "id": 1864941,
-   "uin": "100722",
-   "heading": "Eating Disorders: Mental Health Services",
-   "questionText": "To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 1 December 2025 to Question 93580 on Eating Disorders: Mental Health Services, which external stakeholders his Department is engaging with in the development of the modern",
-   "dateTabled": "2025-12-16T00:00:00",
-   "answeringBodyName": "Department of Health and Social Care"
-  },
-  {
-   "id": 1864513,
-   "uin": "100521",
-   "heading": "Events Industry",
-   "questionText": "To ask the Secretary of State for Culture, Media and Sport, whether her Department plans to develop a UK major events strategy.",
-   "dateTabled": "2025-12-16T00:00:00",
-   "answeringBodyName": "Department for Culture, Media and Sport"
-  },
-  {
-   "id": 1864791,
-   "uin": "100653",
-   "heading": "Special Educational Needs",
-   "questionText": "To ask the Secretary of State for Education, whether her Department has made an assessment of the potential impact of the availability of low-quality, online children’s content on levels of SEND diagnosis.",
-   "dateTabled": "2025-12-16T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
-   "id": 1864799,
-   "uin": "100659",
-   "heading": "History: Education",
-   "questionText": "To ask the Secretary of State for Education, what assessment has her Department made of the potential merits of incorporating history-based video games to enhance learning.",
-   "dateTabled": "2025-12-16T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
-   "id": 1864792,
-   "uin": "100654",
-   "heading": "Curriculum",
-   "questionText": "To ask the Secretary of State for Education, what steps is she taking to ensure that the National Curriculum includes immersive experiences.",
-   "dateTabled": "2025-12-16T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
-   "id": 1864247,
-   "uin": "100246",
-   "heading": "Festivals and Special Occasions: Conditions of Employment ",
-   "questionText": "To ask the Secretary of State for Business and Trade, what steps his Department is taking to support UK festival organisers with the implementation of the Employment Rights Bill, in the context of the workforce flexibility requirements of the sector.",
-   "dateTabled": "2025-12-15T00:00:00",
-   "answeringBodyName": "Department for Business and Trade"
-  },
-  {
-   "id": 1864245,
-   "uin": "100245",
-   "heading": "Football League and Premier League",
-   "questionText": "To ask the Secretary of State for Business and Trade, what assessment his Department has made of the potential impact of the Employment Rights Bill on the Premier League and the Football League.",
-   "dateTabled": "2025-12-15T00:00:00",
-   "answeringBodyName": "Department for Business and Trade"
-  },
-  {
-   "id": 1864800,
-   "uin": "100660",
-   "heading": "Internet: Taxation",
-   "questionText": "To ask the Chancellor of the Exchequer, what assessment her Department has made of the potential merits of funding British content creators through the taxation of online platforms.",
-   "dateTabled": "2025-12-16T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
-   "id": 1864239,
-   "uin": "100241",
-   "heading": "Business: Economic Growth",
-   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what assessment her Department has made of the potential impact of business events on economic growth.",
-   "dateTabled": "2025-12-15T00:00:00",
-   "answeringBodyName": "Department for Culture, Media and Sport"
-  },
-  {
-   "id": 1864249,
-   "uin": "100247",
-   "heading": "Culture",
-   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps is she taking to incorporate culture and community in national strategic ambition.",
-   "dateTabled": "2025-12-15T00:00:00",
-   "answeringBodyName": "Department for Culture, Media and Sport"
-  },
-  {
-   "id": 1862841,
-   "uin": "99080",
-   "heading": "Teachers: Mental Health",
-   "questionText": "To ask the Secretary of State for Education, how much funding her Department has provided for programmes that support the mental health of teachers and school staff in the last 12 months.",
-   "dateTabled": "2025-12-10T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
-   "id": 1862846,
-   "uin": "99085",
-   "heading": "Kinship Care: Training",
-   "questionText": "To ask the Secretary of State for Education, what steps her Department is taking to deliver accessible training and support services for kinship carers.",
-   "dateTabled": "2025-12-10T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
-   "id": 1862845,
-   "uin": "99084",
-   "heading": "Kinship Care: Finance",
-   "questionText": "To ask the Secretary of State for Education, when she plans to extend the Kinship Allowance programme to all eligible local authorities.",
-   "dateTabled": "2025-12-10T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
-   "id": 1862844,
-   "uin": "99083",
-   "heading": "Kinship Care",
-   "questionText": "To ask the Secretary of State for Education, what steps her Department is taking to meet to meet the ambition for kinship care set out by the Independent Review of Children’s Social Care.",
-   "dateTabled": "2025-12-10T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
-   "id": 1862843,
-   "uin": "99082",
-   "heading": "Kinship Care: Finance",
-   "questionText": "To ask the Secretary of State for Education, what steps she is taking to financially support kinship carers.",
-   "dateTabled": "2025-12-10T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
-   "id": 1864240,
-   "uin": "100242",
-   "heading": "Trade Fairs",
-   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment her Department has made of the potential role of business events in improving and building international partnerships.",
-   "dateTabled": "2025-12-15T00:00:00",
-   "answeringBodyName": "Foreign, Commonwealth and Development Office"
-  },
-  {
-   "id": 1864243,
-   "uin": "100244",
-   "heading": "Events Industry: Security",
-   "questionText": "To ask the Secretary of State for the Home Department, what steps her Department is taking to help ensure proper support for venues transitioning to the requirements of the Terrorism (Protection of Premises) Act 2025 during the implementation period.",
-   "dateTabled": "2025-12-15T00:00:00",
-   "answeringBodyName": "Home Office"
-  },
-  {
-   "id": 1967837,
-   "uin": "49538",
-   "heading": "Sex Establishments: Licensing",
-   "questionText": "To ask the Secretary of State for the Home Department, what steps her Department is taking to consider amending the licensing regime for SEVs to prevent sexual exploitation in the night-time economy; whether her Department has had discussions with local a",
-   "dateTabled": "2026-12-03T00:00:00",
-   "answeringBodyName": "Home Office"
-  },
-  {
-   "id": 1964623,
-   "uin": "47203",
-   "heading": "Agriculture: Crime",
-   "questionText": "To ask the Secretary of State for the Home Department, what plans her Department has to tackle agricultural crime.",
-   "dateTabled": "2026-11-26T00:00:00",
-   "answeringBodyName": "Home Office"
-  },
-  {
-   "id": 1964621,
-   "uin": "47202",
-   "heading": "Police: Rural Areas",
-   "questionText": "To ask the Secretary of State for the Home Department, what steps she is taking to increase support for rural policing.",
-   "dateTabled": "2026-11-26T00:00:00",
-   "answeringBodyName": "Home Office"
-  },
-  {
    "id": 1959674,
    "uin": "42994",
    "heading": "Gender Based Violence: Crime Prevention",
    "questionText": "To ask the Minister for Women and Equalities, what assessment she has made with Cabinet colleagues of the potential merits of developing a referral scheme akin to Prevent for men and boys being who have been or are at risk of being radicalised into violen",
    "dateTabled": "2026-11-12T00:00:00",
    "answeringBodyName": "Women and Equalities"
-  },
-  {
-   "id": 1957663,
-   "uin": "41281",
-   "heading": "Disinformation",
-   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what recent assessment her Department has made of the IPSO’s ability to regulate the trustworthiness of information received by UK audiences during a period of international conflict inv",
-   "dateTabled": "2026-11-10T00:00:00",
-   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
   }
  ],
  "historyComplete": true

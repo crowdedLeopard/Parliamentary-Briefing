@@ -1,0 +1,326 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 562,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "Data Centre Grilling as Palantir Exit Probed",
+   "now": "Data Centre Rules and Supplier Scrutiny",
+   "reason": "The six-word title names the leading theme without suggesting an oral grilling where the evidence records newly tabled questions."
+  },
+  {
+   "where": "headline",
+   "was": "A Conservative frontbencher tabled about 20 questions testing the data-centre policy statement and Covenant, as a Lib Dem MP pressed for an exit plan from Palantir's NHS data platform and ministers set out plans to bring AI chatbots under the Online Safety Act.",
+   "now": "Blake Stephenson tabled 20 questions on data-centre planning and the Data Centre Covenant, while Martin Wrigley asked about Palantir contract exit arrangements and ministers outlined consultation proposals for currently unregulated AI chatbots.",
+   "reason": "The evidence identifies exactly 20 Stephenson questions and distinguishes proposed duties for currently unregulated chatbots from regulation of all chatbots."
+  },
+  {
+   "where": "very_important[0].title",
+   "was": "Data-centre policy statement and Covenant face a barrage of questions",
+   "now": "Stephenson tables 20 questions on data-centre rules",
+   "reason": "Replaced emotive wording with the evidenced number and subject."
+  },
+  {
+   "where": "very_important[0].where",
+   "was": "Commons written questions to DSIT, DBT, DESNZ and Defra (53768–53795 and others)",
+   "now": "Commons written questions to the Department for Business, Innovation, Science and Trade (53768, 53769, 53772-53775, 53777-53779, 53783-53785, 53787, 53792, 53793, 53795), DESNZ (53781) and Defra (53788, 53789, 53791)",
+   "reason": "The evidence names three recipient departments, not separate DSIT and DBT departments. The original continuous UIN range also encompassed questions from other members."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "About 20 newly tabled questions; whether water companies must confirm supply and can object",
+   "now": "20 newly tabled questions; whether water-company confirmation of sufficient supply will be required before consent and what weight objections will carry",
+   "reason": "The count is exact. Question 53795 asks about the weight of an objection, not whether water companies can object."
+  },
+  {
+   "where": "very_important[0].why",
+   "was": "These questions go to the heart of the planning and conditions regime that will govern new hyperscale capacity in the UK. Answers on enforceability, water conditions and the hardware metric could set obligations for operators building or expanding UK data centres. The member also sits on the committee examining the National Policy Statement for Data Centres.",
+   "now": "The questions seek clarification of proposed planning requirements and the Covenant's enforceability, including water supply, reporting and hardware contributions. Stephenson is a member of the National Policy Statement for Data Centres Committee.",
+   "reason": "The material concerns an initial proposal and unanswered questions, not a settled regime or newly established obligations. Committee membership is supported by his profile."
+  },
+  {
+   "where": "very_important[1].body",
+   "was": "a handover test showing the platform can run without Palantir's assistance or privileged access to the National Data Integration Tenant",
+   "now": "a practical handover test before expiry showing whether NHS staff can operate a replacement platform without Palantir's assistance or privileged access to the National Data Integration Tenant",
+   "reason": "Question 53731 concerns NHS staff operating a replacement platform and asks for the test results to be published. Contract dates and costs are also explicitly attributed to the questions rather than independently confirmed."
+  },
+  {
+   "where": "very_important[1].why",
+   "was": "This is a direct parliamentary test of supplier lock-in and exit rights in a flagship public-sector data contract. Any commitment to verified handover and portability would set a precedent for how government scopes cloud and data-platform contracts, including future NHS re-procurement.",
+   "now": "The questions focus on exit costs, contractual transition support and whether NHS staff could operate a replacement platform independently.",
+   "reason": "The evidence supports scrutiny of exit arrangements but does not establish a procurement precedent."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "a 48-hour takedown requirement for non-consensual intimate images",
+   "now": "a requirement to remove non-consensual intimate images within 48 hours of a report",
+   "reason": "The answer specifies the reporting event that starts the 48-hour period. The revised body also preserves attribution to Ian Murray and the proposed status of the compliance arrangements."
+  },
+  {
+   "where": "very_important[2].why",
+   "was": "Splitting liability between model developers and chatbot providers will directly affect companies that both build models and run consumer-facing assistants. Higher industry-funded Ofcom fees also raise compliance costs for regulated services.",
+   "now": "The consultation concerns which chatbots should face illegal-content duties and who should be responsible for compliance. The spending-cap increase is to be funded through industry fees; the answers do not specify charges for individual providers.",
+   "reason": "Shared responsibility is an option under consultation, not an agreed liability split. The evidence does not establish a fee increase for every regulated provider."
+  },
+  {
+   "where": "very_important[3].title",
+   "was": "Sovereignty and value for money in HMRC's £2.4bn CRM deal",
+   "now": "HMRC CRM sovereignty and contract costs questioned",
+   "reason": "The supplied material contains a question about whether costs are capped at £2.4bn, not confirmation of a fixed contract price."
+  },
+  {
+   "where": "very_important[3].who; very_important[3].where",
+   "was": "Dame Chi Onwurah (Labour); Max Wilkinson (Liberal Democrat, Cheltenham); answered by James Murray (HM Treasury). Commons written questions to HM Treasury (42017; 53821, 53822).",
+   "now": "Dame Chi Onwurah (Labour), answered by James Murray (HM Treasury); Max Wilkinson (Liberal Democrat, Cheltenham). Commons written answer from HM Treasury (42017) and newly tabled questions to HM Treasury (53821, 53822).",
+   "reason": "Only Onwurah's question had been answered; Wilkinson's questions were newly tabled."
+  },
+  {
+   "where": "very_important[3].body",
+   "was": "HMRC's Enterprise CRM procurement",
+   "now": "HMRC's ECRM procurement",
+   "reason": "The evidence uses ECRM but does not supply the draft's expansion."
+  },
+  {
+   "where": "very_important[3].why",
+   "was": "This is the clearest statement yet of how a major department defines 'sovereignty' in a cloud software procurement: UK hosting and support, with data control kept by the department. That definition is likely to be used as a benchmark in other large government software and cloud contracts.",
+   "now": "The answer explains HMRC's approach to hosting, support and data control. The new questions seek details of value for money, contract duration and potential costs.",
+   "reason": "Neither the historical superlative nor the prediction of use as a benchmark is established by the evidence."
+  },
+  {
+   "where": "debates[0].body",
+   "was": "including more transparency over recommender systems and indicators for AI-generated content",
+   "now": "Baroness Bennett said possible measures included greater transparency over recommender systems and indicators for AI-generated or manipulated content",
+   "reason": "Her speech describes possible design measures. The revised account also attributes service-category descriptions to Lord Wallace rather than treating his list as independently verified regulatory classification."
+  },
+  {
+   "where": "debates[0].why",
+   "was": "The government resisted for now, but the issue is likely to return as the Bill progresses.",
+   "now": "The minister opposed a broad new duty, citing the evidence base and possible duplication of existing responsibilities.",
+   "reason": "The evidence supplies the minister's position, not a subsequent procedural outcome or evidence that the proposal will return."
+  },
+  {
+   "where": "debates[1].body",
+   "was": "Lord Alton said the final communiqué did not mention AI guardrails",
+   "now": "Lord Alton asked whether the final communiqué omitted AI guardrails",
+   "reason": "His contribution is a question to the minister, not an independently verified account of the communiqué."
+  },
+  {
+   "where": "debates[1].why",
+   "was": "The UK is positioning itself to lead international work on AI guardrails during 2027. That creates an opportunity to shape the agenda, and also a risk of commitments that diverge from the US position.",
+   "now": "The minister linked AI guardrails to the UK's 2027 G20 agenda, while the written answer identified AI as the presidency's primary focus.",
+   "reason": "Removed speculation about future commitments and international divergence."
+  },
+  {
+   "where": "debates[3].who; debates[3].where; debates[3].body",
+   "was": "Graeme Downie (Labour); Defence Spending (Opposition day); the first Russian state-inspired attack on energy infrastructure to be publicly attributed",
+   "now": "Graeme Downie; Defence Spending; what Downie described as the first attributed Russian state-inspired attack on energy infrastructure",
+   "reason": "The supplied Downie contribution does not explicitly state his party or label the sitting an Opposition day. The claim that the attack was the first of its kind must remain attributed to him."
+  },
+  {
+   "where": "debates[3].why",
+   "was": "Public attribution of state-backed attacks on critical infrastructure adds political weight to the Cyber Security and Resilience Bill and to scrutiny of whether NIS coverage is adequate, including for providers serving critical sectors.",
+   "now": "The debate and related question concern attribution of the attack and whether the affected organisation fell within the 2018 Network and Information Systems Regulations.",
+   "reason": "The cited contributions do not establish an effect on the Bill."
+  },
+  {
+   "where": "questions[0].where; questions[0].body",
+   "was": "Commons written questions (53590, 53594, 53576, 53577). Further questions cover Defence use cases for AI models developed in China.",
+   "now": "Commons written questions to the Cabinet Office (53590, 53594) and the Ministry of Housing, Communities and Local Government (53576, 53577). The latter questions concern defence use cases for Chinese-developed AI models and the senior official responsible for defence-related activities.",
+   "reason": "Question 53577 is about the responsible official, not an AI model use case. The recipient department is significant context."
+  },
+  {
+   "where": "questions[0].why",
+   "was": "Any answer on how the 'Trusted AI' tests apply and on pre-release testing will indicate how the government plans to tell trusted and untrusted AI suppliers apart, which affects model providers selling into government.",
+   "now": "The questions seek details of pre-release evaluations and how the Trusted AI tests would apply to Chinese open-weight models.",
+   "reason": "The evidence does not establish a supplier classification or procurement consequence."
+  },
+  {
+   "where": "questions[1].who; questions[1].where; questions[1].body",
+   "was": "answered by Kanishka Narayan; Commons written answers (50921, 50922, 50923); the government's position on AI regulation announced on 6 December 2026",
+   "now": "answered by Kanishka Narayan (50921, 50922) and Andrew Western (50923), for three specified departments; a question referring to an AI-regulation position announced on 6 December 2026",
+   "reason": "Andrew Western answered 50923. The 6 December announcement is referenced in the question, not independently documented in the answer."
+  },
+  {
+   "where": "questions[1].why",
+   "was": "This confirms that the government is sticking with a light-touch, evidence-led approach to AI regulation for now, with labour-market impacts named as a possible trigger for tougher measures.",
+   "now": "The answers commit to reviewing regulation as evidence develops and distinguish faster hiring declines in AI-exposed occupations from proof that AI caused them.",
+   "reason": "The answers do not describe the framework as light-touch or identify a specific labour-market trigger for regulatory changes."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "Asked about Drax supplying a data centre by private wire, the minister said no such request has been received.",
+   "now": "Asked about Drax supplying a data centre by private wire, Michael Shanks said neither the department nor the Low Carbon Contracts Company had received such a request under the low-carbon dispatchable Contract for Difference.",
+   "reason": "The denial is expressly limited to the specified contractual arrangement."
+  },
+  {
+   "where": "questions[3].title; questions[3].where; questions[3].body; questions[3].why",
+   "was": "Public-sector AI spending and civil service use of AI agents; Lords and Commons written questions; civil servants may use AI agents; Government is formalising assurance rules for agentic AI",
+   "now": "Public-sector AI funding and Treasury use of AI agents; written answers distinguished from newly tabled questions; Treasury civil servants may use AI agents subject to its policy and assurance requirements",
+   "reason": "Question 50665 asks only about Treasury practice, not a civil-service-wide permission. The answer confirms existing requirements, not a new process of formalising them."
+  },
+  {
+   "where": "questions[4].title; questions[4].where; questions[4].body",
+   "was": "Peer keeps pressure on AI scraping bots and cyber reform; Lords written questions (HL4181, HL6513 and others); reform of the Computer Misuse Act and possible VPN restrictions",
+   "now": "AI web crawlers and proposed Cyber Risk Orders; written answers distinguished from newly tabled questions; intended Computer Misuse Act reform and possible necessary, proportionate court-imposed restrictions in individual Cyber Risk Order cases",
+   "reason": "The evidence describes proposed targeted court orders, not general VPN restrictions or enacted reform. The title is made neutral."
+  },
+  {
+   "where": "questions[4].why",
+   "was": "A spring review of creator controls over AI crawlers, together with Computer Misuse Act reform, could change rules for web crawling and AI training, and for security research.",
+   "now": "The answers cover two distinct areas: transparency and creator control over AI crawlers, and proposed court orders aimed at preventing cybercrime.",
+   "reason": "The evidence does not connect the proposed court orders to AI training or establish consequences for security research."
+  },
+  {
+   "where": "questions[5].body; questions[5].why",
+   "was": "creators, rightsholders or trade unions; The taskforce's make-up will influence AI content-labelling standards that model and platform providers may be expected to follow.",
+   "now": "creators, rightsholders and trade union representatives of creative rightsholders; The question seeks details of creative-sector representation on the taskforce.",
+   "reason": "The question specifies the type of trade union representative. It does not establish the taskforce's eventual standards or obligations for providers."
+  },
+  {
+   "where": "questions[6].title; questions[6].body",
+   "was": "NHS patient data and a US-managed secure data environment; repeated a table of secure data environment costs",
+   "now": "NHS data environment managed in the US; listed regional secure data environment project counts and cumulative programme funding, alongside legal and information-governance requirements",
+   "reason": "The question specifies management in the United States, not merely a US-linked manager. The answer records funding rather than verified costs and also contains substantive safeguards that the draft omitted."
+  },
+  {
+   "where": "questions[6].why",
+   "was": "Questions about where NHS data is held and who manages it, alongside the Palantir exit questions, show growing scrutiny of data sovereignty in health; a follow-up is likely.",
+   "now": "The question concerns where NHS patient data would be managed and the safeguards applicable to data partnerships.",
+   "reason": "The supplied snapshot does not establish an increasing trend or a likely follow-up."
+  },
+  {
+   "where": "questions[7].body; questions[7].why",
+   "was": "£55–140bn in gross value added by 2030; a possible partnership route",
+   "now": "£55-140bn in extra UK gross value added in 2030; discounts and free training on digital and AI tools for smaller businesses",
+   "reason": "The OECD estimate cited in the answer is for the year 2030, not cumulative value by then. The answer describes support offered, not an established partnership opportunity."
+  },
+  {
+   "where": "committees[0].body; committees[0].why; committees[0].tags",
+   "was": "replying to the company's letter; Parliament is directly questioning frontier AI developers about safety evaluations of AI-driven R&D. Other major model providers could face similar requests under the same inquiry.",
+   "now": "relating to the company's letter; correspondence about AI research and development at Anthropic within the AI adoption, safety and governance inquiry",
+   "reason": "The publication metadata identifies the letter and inquiry but does not provide its contents, particular evaluation questions, a frontier-model classification or likely requests to other companies. The unsupported frontier label is replaced with AI research."
+  },
+  {
+   "where": "committees[1].why; committees[2].why",
+   "was": "the inquiry's findings may shape infrastructure priorities; Energy resilience planning bears on grid capacity for data centres and on cyber protection of energy infrastructure after the attributed Russian attack.",
+   "now": "The Vodafone publication follows an evidence session in the digital-connectivity inquiry. The DESNZ item records correspondence on the Energy Resilience Strategy, without the letter's contents.",
+   "reason": "The supplied publication records do not substantiate policy outcomes or the inferred contents of the energy letter."
+  },
+  {
+   "where": "other[0].body",
+   "was": "after the CMA found a substantial lessening of competition",
+   "now": "The statement reported that the CMA had identified an actual or potential substantial lessening of competition in four telecommunications market areas, and that the government accepted those findings.",
+   "reason": "Restored the statement's qualification and distinguished acceptance of competition findings from a merger approval or prohibition, which is not visible in the excerpt."
+  },
+  {
+   "where": "other[1].body",
+   "was": "A consultation on Employment Tribunal reform cites 'an explosion in the use of AI to generate claims' as a pressure on the system.",
+   "now": "A written statement launching a consultation on Employment Tribunal reform cites 'an explosion in the use of AI to generate claims' as a pressure on the system.",
+   "reason": "The supplied evidence is the ministerial statement, not the consultation document itself."
+  },
+  {
+   "where": "other[1].why; other[1].tags",
+   "was": "Generative AI misuse in legal processes is now shaping justice-system policy and may prompt calls for safeguards on AI tools.; AI misuse",
+   "now": "The statement identifies AI-generated claims as one factor contributing to more claims and more complex documentation.; AI-generated claims",
+   "reason": "The statement discusses AI use and workload, not proof of misuse or proposals for safeguards on AI tools."
+  },
+  {
+   "where": "other[2].title; other[2].where; other[2].body; other[2].why",
+   "was": "Outsourced public IT services under scrutiny: Capita and TCS; 53625–53672; a long series; shapes how departments assess incumbents and handle migrations",
+   "now": "Outsourced public services under scrutiny: Capita and TCS; six individually identified Lavery questions; scrutiny of milestones, supplier accountability and pensions-administration transition",
+   "reason": "The evidence contains six Lavery questions rather than the whole continuous UIN range, and does not establish a change in departmental procurement practice. The contracts are described as public services rather than all being classified as IT contracts."
+  },
+  {
+   "where": "today[0].why",
+   "was": "Likely to cover the BBC White Paper and online safety, including the chatbot consultation.",
+   "now": "The listing confirms departmental oral questions, including topicals, but does not specify their individual subjects.",
+   "reason": "The calendar entry contains no list of questions supporting the forecast."
+  },
+  {
+   "where": "today[1].why",
+   "was": "AI-generated objections may slow planning, which is relevant to data-centre consenting.",
+   "now": "The question is specifically about AI-generated representations and planning-decision delays.",
+   "reason": "Representations are not necessarily objections, and the calendar does not identify data centres as a subject."
+  },
+  {
+   "where": "today[2].why",
+   "was": "Follows debate on AI licensing of the BBC archive and the role of big tech.",
+   "now": "The debate follows the 16 December BBC Charter Review White Paper exchanges.",
+   "reason": "Preserved the supported chronology without implying that the scheduled debate has specified AI-licensing content."
+  },
+  {
+   "where": "today[3].title; today[3].why",
+   "was": "Debate: deployment of AI agents to increase interactions between the public and public authorities; a growing procurement area",
+   "now": "Debate: deployment of AI agents and potential to increase interactions between the public and public authorities; potential effects on public-authority interactions",
+   "reason": "The listing concerns potential, not an established effect, and provides no evidence of a procurement trend."
+  },
+  {
+   "where": "today[4].why",
+   "was": "Members may raise data-centre, AI or online safety issues before the recess.",
+   "now": "The listing identifies Business Questions but does not specify members' questions.",
+   "reason": "No subject-specific questions are supplied."
+  },
+  {
+   "where": "coverage[3]",
+   "was": "Data warnings: none. Source gaps: none reported.",
+   "now": "Data warnings: none. Source gaps: none reported in the supplied metadata. Several source texts are excerpts, so conclusions are limited to the supplied material.",
+   "reason": "The metadata reports no gaps, but visibly excerpted answers, statements and speeches limit verification of their unseen remainder."
+  },
+  {
+   "where": "member_notes.5193",
+   "was": "his profile shows a constituency angle. He appears to be a steady backbench voice on AI and digital policy.",
+   "now": "His profile records at least one question naming Buckingham and Bletchley.",
+   "reason": "Replaced a vague characterization and inferred standing with the specific profile signal."
+  },
+  {
+   "where": "member_notes.4124; member_notes.4441",
+   "was": "on cloud and data centres",
+   "now": "on cloud, data centres and compute",
+   "reason": "Used the full category to which the profile's question counts refer."
+  },
+  {
+   "where": "member_notes.4785",
+   "was": "sat on the committee for the Cyber Security and Resilience (Network and Information Systems) Bill; declared hospitality from techUK and London Tech Week",
+   "now": "his profile lists the Cyber Security and Resilience (Network and Information Systems) Bill Committee; declared a London Tech Week VIP pass from Informa Connect Holdings Ltd and attendance at the techUK annual dinner",
+   "reason": "The profile does not give dates for the committee service. London Tech Week was the event; Informa Connect Holdings Ltd was the listed donor."
+  }
+ ],
+ "removed": [
+  {
+   "where": "summary; debates[0].title, body and why",
+   "reason": "Removed product-specific naming while retaining the evidenced discussion of platforms, search services and electoral literacy."
+  },
+  {
+   "where": "member_notes.5100 (closing inference)",
+   "reason": "Committee membership and the question series do not establish the member's motivation or that the series was committee work."
+  },
+  {
+   "where": "member_notes.5111 (closing prediction)",
+   "reason": "The question history does not establish what the member will scrutinise in future."
+  },
+  {
+   "where": "member_notes.5055 (closing inference)",
+   "reason": "Aggregate topic counts do not establish that the CRM questions represent a new interest."
+  },
+  {
+   "where": "member_notes.4441 (closing advice)",
+   "reason": "Removed engagement advice; retained the evidenced registered professional role and question counts."
+  },
+  {
+   "where": "member_notes.5351 (closing inference)",
+   "reason": "The profile does not establish that the AI questions fall outside the member's principal brief."
+  },
+  {
+   "where": "member_notes.4384 (final clause)",
+   "reason": "Removed a company-specific reference and an unsupported prediction; retained the verified public role and aggregate question figures."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 51,
+  "issues": []
+ }
+}

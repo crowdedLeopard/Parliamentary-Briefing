@@ -1,0 +1,415 @@
+{
+ "id": 1588,
+ "fetchedOn": "2026-12-17",
+ "core": {
+  "id": 1588,
+  "nameListAs": "Keeley, B.",
+  "nameDisplayAs": "Baroness Keeley",
+  "nameFullTitle": "The Baroness Keeley",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "F",
+  "latestHouseMembership": {
+   "membershipFrom": "Life peer",
+   "membershipFromId": 4,
+   "house": 2,
+   "membershipStartDate": "2024-08-13T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-08-13T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/1588/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Worsley and Eccles South",
+    "id": 3867,
+    "startDate": "2010-05-06T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 4 times",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "1997-04-09T00:00:00",
+    "constituencyEnd": "2010-04-12T00:00:00",
+    "house": 1,
+    "name": "Worsley",
+    "id": 3254,
+    "startDate": "2005-05-05T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 2,
+    "name": "Lords",
+    "id": 2,
+    "startDate": "2024-08-13T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Baroness Keeley",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2005-05-05T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Barbara Keeley",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [
+   {
+    "house": 1,
+    "name": "Parliamentary Secretary and Deputy Leader of the House of Commons",
+    "id": 514,
+    "startDate": "2009-06-09T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": "Office of the Leader of the House of Commons",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/the-office-of-the-leader-of-the-house-of-commons"
+   },
+   {
+    "house": 1,
+    "name": "Assistant Whip (HM Treasury)",
+    "id": 351,
+    "startDate": "2008-10-05T00:00:00",
+    "endDate": "2009-06-09T00:00:00",
+    "additionalInfo": "Whips Office (Commons)",
+    "additionalInfoLink": null
+   }
+  ],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Shadow Minister (Culture, Media and Sport)",
+    "id": 958,
+    "startDate": "2022-03-11T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Department for Culture, Media and Sport",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-culture-media-sport"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Mental Health and Social Care)",
+    "id": 1415,
+    "startDate": "2018-01-09T00:00:00",
+    "endDate": "2020-04-06T00:00:00",
+    "additionalInfo": "Department of Health and Social Care",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-of-health-and-social-care"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Mental Health and Social Care)",
+    "id": 1322,
+    "startDate": "2016-10-07T00:00:00",
+    "endDate": "2018-01-09T00:00:00",
+    "additionalInfo": "Department of Health",
+    "additionalInfoLink": "http://www.dh.gov.uk"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Health)",
+    "id": 965,
+    "startDate": "2015-09-18T00:00:00",
+    "endDate": "2016-06-28T00:00:00",
+    "additionalInfo": "Department of Health",
+    "additionalInfoLink": "http://www.dh.gov.uk"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Treasury)",
+    "id": 972,
+    "startDate": "2015-05-08T00:00:00",
+    "endDate": "2015-09-18T00:00:00",
+    "additionalInfo": "HM Treasury",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/hm-treasury"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Communities and Local Government)",
+    "id": 957,
+    "startDate": "2010-10-08T00:00:00",
+    "endDate": "2011-10-07T00:00:00",
+    "additionalInfo": "Department for Communities and Local Government",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-communities-and-local-government"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Health)",
+    "id": 965,
+    "startDate": "2010-05-12T00:00:00",
+    "endDate": "2010-10-08T00:00:00",
+    "additionalInfo": "Department of Health",
+    "additionalInfoLink": "http://www.dh.gov.uk"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Deputy Leader of the House of Commons",
+    "id": 1,
+    "startDate": "2010-05-12T00:00:00",
+    "endDate": "2010-10-08T00:00:00",
+    "additionalInfo": "Office of the Leader of the House of Commons",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/the-office-of-the-leader-of-the-house-of-commons"
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2005-05-05T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Finance and Services Committee",
+    "id": 77,
+    "startDate": "2006-01-23T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Health and Social Care Committee",
+    "id": 81,
+    "startDate": "2020-05-11T00:00:00",
+    "endDate": "2022-07-04T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Health and Social Care Committee",
+    "id": 81,
+    "startDate": "2011-10-24T00:00:00",
+    "endDate": "2015-03-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Speaker's Advisory Committee on Works of Art",
+    "id": 301,
+    "startDate": "2020-05-20T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Online Safety Bill",
+    "id": 592,
+    "startDate": "2022-05-18T00:00:00",
+    "endDate": "2022-06-28T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Communications and Digital Committee",
+    "id": 170,
+    "startDate": "2025-01-30T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Chair",
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 46851,
+     "interest": "The member has received from the National Theatre in 2025 tickets, hospitality and an invitation to a training event which cumulatively exceed the registration threshold",
+     "createdWhen": "2025-09-01T13:58:07",
+     "lastAmendedWhen": "2025-09-01T13:58:18.537",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 46943,
+     "interest": "The member has received from Donmar Warehouse in 2025 tickets for and hospitality at theatre shows which cumulatively exceed the registration threshold",
+     "createdWhen": "2025-10-02T17:50:33",
+     "lastAmendedWhen": "2025-10-02T17:52:04.917",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 47644,
+     "interest": "Two tickets and hospitality received for the Olivier Awards at the Royal Albert Hall from the Society of London Theatre, 12 April 2026",
+     "createdWhen": "2026-04-13T15:02:59",
+     "lastAmendedWhen": "2026-04-13T15:06:52.837",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 47823,
+     "interest": "Two tickets and hospitality received from the Music Publishers Association for the Ivor Novello Awards, London, 21 May 2026",
+     "createdWhen": "2026-06-01T11:41:05",
+     "lastAmendedWhen": "2026-06-01T11:41:17.967",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 48258,
+     "interest": "Hospitality for two people received from Sky Arts at Sky Arts Awards, The Roundhouse, London, 13 October 2026",
+     "createdWhen": "2026-10-19T15:44:25",
+     "lastAmendedWhen": "2026-10-19T15:44:48.83",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Category 6: Gifts, benefits and hospitality",
+   "sortOrder": 1049,
+   "interests": [
+    {
+     "id": 48259,
+     "interest": "The member has received from The Old Vic in 2026 tickets for and hospitality at theatre shows which cumulatively exceed the registration threshold",
+     "createdWhen": "2026-10-19T15:45:23",
+     "lastAmendedWhen": "2026-10-19T15:45:30.337",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "category": "Concerns: Policy Interests",
+   "focus": [
+    "Carers, Civil society, Health and social care, Social Care and Carers, Support for autistic people and people with Learning Disabilities, Women in sport"
+   ]
+  },
+  {
+   "category": "Countries of interest",
+   "focus": [
+    "European Union, Israel/Middle East, Tibet"
+   ]
+  }
+ ],
+ "synopsis": "Baroness Keeley's full title is The Baroness Keeley. Her name is Barbara Keeley, and she is a current member of the House of Lords.",
+ "history": [
+  {
+   "id": 1949867,
+   "uin": "HL4167",
+   "heading": "Teachers: Qualifications",
+   "questionText": "To ask His Majesty's Government how many state primary school teachers in each region of England had a degree-level qualification in music, drama, dance or art between 2012 and 2026, broken down by degree subject and by academic year.",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1949868,
+   "uin": "HL4166",
+   "heading": "Teachers: Qualifications",
+   "questionText": "To ask His Majesty's Government what proportion of state primary schools had or have at least one teacher on their staff with a degree-level qualification in music, drama, dance or art between 2012 and 2026, broken down by degree subject and by academic y",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1949869,
+   "uin": "HL4165",
+   "heading": "Teachers: Qualifications",
+   "questionText": "To ask His Majesty's Government how many state primary school teachers had a degree-level qualification in music, drama, dance or art between 2012 and 2026, broken down by degree subject and by academic year.",
+   "dateTabled": "2026-10-15T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1921492,
+   "uin": "HL1418",
+   "heading": "Arts: T-levels",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the effectiveness of the T Level-model for creative subjects; and what consideration they have given to making changes to improve the applicability of T Levels for creative subjects and the",
+   "dateTabled": "2026-06-29T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1918404,
+   "uin": "HL1162",
+   "heading": "Arts: T-levels",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the impact on the creative talent pipeline of expanding post-16 creative provision within T-levels; and whether the current T-level model is suitable for the nature of creative subjects.",
+   "dateTabled": "2026-06-22T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1973310,
+   "uin": "HL6701",
+   "heading": "",
+   "questionText": "To ask His Majesty's Government what consideration they gave to appointing (1) creators, (2) rightsholders, and (3) trade union representatives of creative rightsholders, to the AI Labelling Taskforce announced on 8 December.",
+   "dateTabled": "2026-12-16T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  }
+ ],
+ "historyComplete": true
+}
