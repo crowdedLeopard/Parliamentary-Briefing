@@ -87,10 +87,10 @@ def build_feed(api: Api, run_date: date, workers: int = 4) -> dict:
     if err:
         warnings.append(err)
     for q in missed:
-        f = flagged.get(q.get("id"))
-        if f:
+        hit = flagged.get(q.get("id"))
+        if hit:
             layer_counts["semantic"] += 1
-            wq.append({**q, "matched": [f"AI: {f['reason']}"], "topics": {f["topic"]: [f["reason"]]},
+            wq.append({**q, "matched": [f"AI: {hit['reason']}"], "topics": {hit["topic"]: [hit["reason"]]},
                        "matchedBy": ["semantic"]})
     ws = []
     for s in full_statements:
