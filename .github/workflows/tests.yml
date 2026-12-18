@@ -1,0 +1,78 @@
+name: Tests
+
+# Runs the offline test suite whenever the pipeline code or the tests change, so a change that would break
+# the daily briefing is caught before the next morning's build. The daily build's own commits (data,
+# reports, editorial) don't trigger it, and it never blocks the daily build. The tests use fakes, so no
+# model or Parliament API calls are needed.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "pipeline/**"
+      - "tests/**"
+      - "requirements.txt"
+      - ".github/workflows/tests.yml"
+  pull_request:
+    paths:
+      - "pipeline/**"
+      - "tests/**"
+      - "requirements.txt"
+      - ".github/workflows/tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      issues: write          # open or update the "Tests failing on main" issue
+      pull-requests: write   # comment a failure on the pull request
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pytest
+      - name: Run the tests
+        run: |
+          set -o pipefail
+          python -m pytest -q -p no:cacheprovider tests 2>&1 | tee pytest.log
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "### Tests"
+            echo '```'
+            tail -n 40 pytest.log 2>/dev/null || echo "No test output: an earlier step failed."
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Report a failure on main as an issue
+        if: failure() && github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Tests failing on main"
+          body=$(printf 'Commit: %s\nRun: %s\n\n```\n%s\n```' "$GITHUB_SHA" "$RUN_URL" "$(tail -n 40 pytest.log 2>/dev/null)")
+          n=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number')
+          if [ -z "$n" ]; then gh issue create --title "$title" --body "$body"; else gh issue comment "$n" --body "$body"; fi
+      - name: Report a failure on the pull request
+        if: failure() && github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          body=$(printf 'Tests failed: %s\n\n```\n%s\n```' "$RUN_URL" "$(tail -n 40 pytest.log 2>/dev/null)")
+          gh pr comment "$PR" --body "$body"

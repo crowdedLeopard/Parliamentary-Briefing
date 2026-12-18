@@ -19,7 +19,9 @@ problem appears, using the template at the end.
 - **Fix:** loop variable renamed (commit 8246a76); the 17 Dec file corrected by hand (commit 0e3e9ae).
 - **Guards added:** `pipeline/contract.py` checks every feed before it is saved and sets `fromDate` and
   `toDate` from the review window when they are wrong, recording each repair in
-  `data/status/<date>.json` as `feedRepairs`. `tests/test_feed_contract.py` replays the 17 Dec case.
+  `data/status/<date>.json` as `feedRepairs`. `tests/test_feed_contract.py` replays the 17 Dec case, and
+  the whole test suite now runs on GitHub whenever the pipeline code or tests change
+  (`.github/workflows/tests.yml`); a failure on main opens a "Tests failing on main" issue.
 - **Check first next time:** `feedRepairs` in the edition's status file, then the feed's `warnings`.
 
 ## Template
