@@ -1,0 +1,468 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 816,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "Azure asylum tools and the AI law gap",
+   "now": "AI safeguards and public-service resilience",
+   "reason": "Names the dominant theme across the briefing in five words and avoids presenting a legislative gap as an established finding."
+  },
+  {
+   "where": "headline",
+   "was": "A Green MP pressed the Home Office on which OpenAI models and Microsoft Azure deployments run its asylum AI tools, and whether a model retirement is coming, while peers used the Lords AI Statement to push for binding AI law.",
+   "now": "A Green MP asked which models and Azure deployment types the Home Office's asylum AI tools use, and whether retirement notices have been received, while peers pressed for AI legislation.",
+   "reason": "The questions do not establish that the tools use OpenAI models or that a retirement is forthcoming."
+  },
+  {
+   "where": "summary",
+   "was": "The Home Office declined to say which models or Azure deployment types power its asylum case summarisation and policy search tools, citing operational effectiveness. In the Lords, the AI Statement repeat, a debate on AI agents and two AI oral questions brought calls for an AI Bill, for less reliance on US frontier technology and for a wider Cyber Security and Resilience Bill; that Bill has now cleared the Commons, and a Commons general debate on AI and cyber resilience is set for 5 January. On the period's education technology theme, Lord Agnew asked whether DfE has assessed the effect of its school Management Information System framework on competition and innovation.",
+   "now": "The Home Office declined to provide operational details sought about the models, Azure deployment types and replacement plans for its asylum AI tools. Lords exchanges covered AI legislation, overseas technology dependence, AI agents and online safety. Lisa Nandy said the Cyber Security and Resilience Bill had completed its Commons stages and would be implemented early next year; a Commons debate on AI and cyber resilience was announced for 5 January. Lord Agnew asked whether DfE has assessed its proposed school Management Information System framework's effects on competition, innovation and service quality.",
+   "reason": "Distinguishes questions from confirmed technical arrangements, attributes the legislative timetable to the minister, and preserves the proposed status and full assessment scope of the school framework."
+  },
+  {
+   "where": "very_important[0].title",
+   "was": "Home Office asked which OpenAI models and Azure deployments power asylum AI tools",
+   "now": "Home Office withholds asylum AI model details",
+   "reason": "The evidence establishes questions and a refusal to disclose, not which company's models are deployed."
+  },
+  {
+   "where": "very_important[0].why",
+   "was": "Names Microsoft Azure and OpenAI directly and frames model retirement as a supplier-dependency risk for a sensitive public service. The non-answer means follow-up questions, FOI requests or committee interest on the transparency and lifecycle management of Azure-hosted models in government are likely.",
+   "now": "The questions seek model versions, deployment arrangements and replacement plans; the answers provide none of those operational details.",
+   "reason": "Removes unsupported predictions of follow-up activity and an unconfirmed description of the hosting arrangements."
+  },
+  {
+   "where": "very_important[1].title",
+   "was": "Lords AI Statement: Microsoft cited in calls for an AI Bill and less dependence on US tech",
+   "now": "Lords AI Statement: legislation and overseas reliance",
+   "reason": "Separates the discussion of legislation from the distinct arguments about overseas dependence."
+  },
+  {
+   "where": "very_important[1].body",
+   "was": "the Joint Committee on Human Rights and the Business and Trade Committee calling for AI regulation; the Cyber Security and Resilience Bill brings data centres and managed IT providers into scope; there will be sovereign AI hardware clusters in the north-east, Scotland, Wales and Northern Ireland",
+   "now": "the Joint Committee on Human Rights and the Business, Innovation, Science and Trade Select Committee calling for AI regulation; the Bill would bring data centres and managed IT providers into scope; planned investment in sovereign clusters in north-east England, Scotland, Wales and Northern Ireland",
+   "reason": "Corrects the committee's name, distinguishes proposed legal provisions from current duties, and avoids adding a hardware-specific description to the minister's regional-cluster announcement."
+  },
+  {
+   "where": "very_important[1].why",
+   "was": "Microsoft's own call for legal limits is now part of the parliamentary case for an AI Bill. At the same time, ministers and peers from several parties are framing US hyperscalers as a sovereignty risk, and the Cyber Bill will regulate data centres and managed service providers directly.",
+   "now": "The exchanges linked calls for an AI Bill to concerns about overseas dependence and the scope of proposed cyber regulation.",
+   "reason": "Avoids substituting hyperscalers for the broader technologies discussed and presenting proposed regulation as settled law."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "Not yet answered.",
+   "now": "No answer is recorded in the supplied material.",
+   "reason": "Limits the status claim to the available record."
+  },
+  {
+   "where": "very_important[2].why",
+   "was": "This is the period's named theme. A central DfE framework for school MIS will shape which education technology and cloud platforms schools can use, and whether the market stays open. Any assessment the department publishes will be the benchmark for supplier access to schools' data systems.",
+   "now": "Focuses on competition, innovation and service quality in school information systems; no assessment or government response is supplied.",
+   "reason": "The question supplies no framework terms, platform restrictions or supplier-access benchmark."
+  },
+  {
+   "where": "very_important[3].why",
+   "was": "The Bill puts data centres and managed IT providers into regulatory scope, so it will move into its next stage and towards implementation in early 2027. The 5 January debate is an early chance for MPs to set expectations of cloud and AI providers.",
+   "now": "Ministers described expanded cyber rules and an early-2027 implementation timetable. The announced 5 January debate concerns AI and cyber resilience.",
+   "reason": "Does not infer an unspecified next parliamentary stage or a provider-specific agenda."
+  },
+  {
+   "where": "debates[0].title",
+   "was": "Lords debate on AI agents flooding public authorities",
+   "now": "AI agents and pressure on public authorities",
+   "reason": "Distinguishes discussion of risks from a finding that authorities have been overwhelmed."
+  },
+  {
+   "where": "debates[0].body",
+   "was": "Lord Knight, who chairs an AI education firm and an academy trust, said trust complaints now average 15 pages. Viscount Stansgate noted a POSTnote on AI is forthcoming.",
+   "now": "Lord Knight, who chairs an AI education firm and an academy trust, relayed an account from a different multi-academy trust that its complaints averaged 15 pages. Viscount Stansgate noted a forthcoming POSTnote on AI.",
+   "reason": "The anecdote concerned another trust, not a sector-wide average or necessarily the trust he chairs."
+  },
+  {
+   "where": "debates[0].why",
+   "was": "Peers are now treating agentic AI as an operational load on public services. That points to demand for AI triage and case-handling tools in government, and to scrutiny of the agents that platforms provide.",
+   "now": "Peers discussed both easier access to public services and the additional administrative pressure that automated submissions could create.",
+   "reason": "Removes an unsupported market-demand forecast and reflects the benefits as well as risks discussed."
+  },
+  {
+   "where": "debates[1].title",
+   "was": "Planning: ministers tout AI consultation tools as AI objections swamp councils",
+   "now": "Planning AI tools and safeguards questioned",
+   "reason": "Removes loaded wording and an unsupported assertion that councils have been swamped."
+  },
+  {
+   "where": "debates[1].body",
+   "was": "Central government receives about 23 million consultation responses a year; analysing them by hand takes about 75,000 working days and costs about £20m. The PlanAI pilot in greater Cambridge cut analysis time from 18.5 hours to about 16 minutes",
+   "now": "She said central government receives about 23 million individual consultation question responses annually, requiring roughly 75,000 working days and £20m to analyse manually. In the initial PlanAI trial in greater Cambridge, analysis time fell from 18.5 hours to about 16 minutes",
+   "reason": "Preserves the unit being counted, attributes the estimates, and limits the PlanAI result to the initial trial."
+  },
+  {
+   "where": "debates[1].why",
+   "was": "This is evidence that government is building its own AI tools for casework, which matters for build-versus-buy decisions and for where commercial AI platforms fit in public-sector AI procurement.",
+   "now": "The exchanges contrasted potential time savings from AI consultation analysis with safeguards for professional decisions and meaningful public participation.",
+   "reason": "The evidence does not establish a general build-versus-buy procurement policy."
+  },
+  {
+   "where": "debates[2].body",
+   "was": "Baroness Finlay raised Meta's Muse using images of a deceased child, and the minister said she has written to Meta and to the Information Commission. The minister cited £20m more for Ofcom, a social media minimum age of 16 from 26 May 2027, and work on AI toys, including a call for evidence.",
+   "now": "Baroness Finlay raised the use of a deceased child's images to market Meta's Muse. Baroness Lloyd said ministers had written to Meta and the Information Commission. The minister cited £20m more for Ofcom next year, a social media minimum age of 16 from 26 May 2027, and consideration of a call for evidence on AI toys.",
+   "reason": "Clarifies the reported use of the images and authorship of the correspondence, preserves the funding period and does not imply that the toys call for evidence has launched."
+  },
+  {
+   "where": "debates[2].why",
+   "was": "Pressure on generative AI and personal data is building, and it could produce personality-right or likeness rules that cover all model providers. Amazon is named in a related question.",
+   "now": "Peers sought personality rights extending beyond death and questioned enforcement against misuse of AI and personal data. A related written question names Amazon and eBay.",
+   "reason": "Removes an unsupported forecast of rules covering every model provider."
+  },
+  {
+   "where": "debates[3].body",
+   "was": "Replying to the Science and Technology Committee chair, he cited AI chip manufacturing in the north-east as part of a sovereign AI approach and a world-class AI hardware cluster.",
+   "now": "Replying to the Science and Technology Committee chair, he cited AI chip manufacturing capability in north-east England as part of a sovereign AI approach. In another reply, he referred to a world-class AI hardware cluster.",
+   "reason": "The two points occur in separate replies."
+  },
+  {
+   "where": "debates[3].why",
+   "was": "Sovereign AI hardware, anti-big-tech framing and pressure on grid capacity for data centres all bear on UK AI infrastructure investment and on how US cloud providers are positioned.",
+   "now": "The statement and questions covered domestic AI capability, proposed legal duties and concerns about grid capacity for data centres.",
+   "reason": "Removes loaded framing and unsupported claims about commercial positioning."
+  },
+  {
+   "where": "debates[4].body",
+   "was": "raised NESO governance and cyber security, including subcontractors accessing critical systems from India; called for an aggressive programme to drive AI adoption among small firms",
+   "now": "questioned NESO governance, cyber security and subcontractor access to critical systems from India; called for a stronger programme to drive technology adoption among smaller firms",
+   "reason": "Keeps the access allegation framed as a parliamentary question and does not narrow the adoption proposal exclusively to AI."
+  },
+  {
+   "where": "debates[4].why",
+   "was": "Grid access is the binding constraint on new UK data-centre capacity, and SME AI adoption is a growth market. Microsoft is named in passing.",
+   "now": "The discussion linked data-centre development to grid connections and raised cyber security and technology adoption as productivity issues.",
+   "reason": "The evidence does not establish a single binding constraint or a market-growth assessment."
+  },
+  {
+   "where": "debates[5].title",
+   "was": "Business questions: supplier failures at TCS and Scotland's GP IT",
+   "now": "Business questions on pensions administration and GP IT",
+   "reason": "Reports the subjects neutrally rather than adopting allegations as the briefing's own finding."
+  },
+  {
+   "where": "debates[5].body",
+   "was": "Sir Geoffrey Clifton-Brown asked for a review of how Parliament uses private-sector tools to handle AI-generated correspondence.",
+   "now": "Sir Geoffrey Clifton-Brown sought an urgent review of parliamentary working practices and use of the tools available to the private sector to handle AI-generated constituency correspondence.",
+   "reason": "He proposed modernisation; he did not describe an existing parliamentary deployment of private-sector tools."
+  },
+  {
+   "where": "debates[5].why",
+   "was": "MPs are using supplier transitions and single-vendor lock-in as cautionary tales, and these examples are likely to shape public-sector IT procurement debates.",
+   "now": "The exchanges raised concerns about supplier transitions, reliance on one system and tools for handling parliamentary correspondence.",
+   "reason": "Removes an unsupported prediction about future procurement debates."
+  },
+  {
+   "where": "debates[6].title",
+   "was": "BT-TalkTalk: competition concerns overridden in public interest",
+   "now": "Minister defends BT-TalkTalk competition decision",
+   "reason": "Attributes the public-interest justification instead of endorsing it."
+  },
+  {
+   "where": "debates[6].why",
+   "was": "This shows ministers are willing to override CMA competition findings on public interest grounds, which is relevant to how digital competition cases may be handled.",
+   "now": "The minister described public-interest grounds for the decision while acknowledging the CMA's competition concerns.",
+   "reason": "A single exchange does not establish how other competition cases will be handled."
+  },
+  {
+   "where": "debates[7].why",
+   "was": "This adds to a cross-party list of sector-specific AI rules that could apply to ad platforms and generative tools.",
+   "now": "Seeks government action on AI-generated advertising and stronger trading-standards enforcement.",
+   "reason": "Reports the request actually made without forecasting the scope of future rules."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "It said 38 of the 50 AI Opportunities Action Plan commitments are met and 'There is no AI opportunities unit'. DESNZ said the AI Energy Council has met once, in April 2026",
+   "now": "It said that by the AI Opportunities Action Plan's first anniversary, 38 of 50 commitments had been met, with 12 in progress, and that 'There is no AI opportunities unit'. DESNZ said the AI Energy Council met once in 2026, in April",
+   "reason": "Restores the reference date for the delivery figure and avoids suggesting that the council has met only once ever."
+  },
+  {
+   "where": "questions[1].body",
+   "was": "He asked whether there should be a minimum evidence standard for consequential AI decisions bought through procurement. The answer said departments follow the Algorithmic Transparency Recording Standard and existing guidance.",
+   "now": "He asked about plans to pilot a minimum evidentiary standard for consequential AI decisions in selected central government procurements. The answer said departments are expected to follow existing procurement, assurance and governance frameworks, including the Algorithmic Transparency Recording Standard.",
+   "reason": "The question asks about plans for a pilot, and an expectation to follow standards is not evidence of actual compliance."
+  },
+  {
+   "where": "questions[1].link and questions[1].linkText",
+   "was": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/HL6268 — Written question HL6268 and related",
+   "now": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/HL5589 — Written question HL5589 and related",
+   "reason": "Both links appear in the evidence, but HL5589 directly supports the leading procurement claim; HL6268 concerns visas."
+  },
+  {
+   "where": "questions[1].why",
+   "was": "Pressure for evidence standards on AI used in government decisions would affect how AI products are assured and sold to the public sector. The skills questions touch the digital skills pipeline.",
+   "now": "The procurement answer points to existing assurance and transparency frameworks rather than announcing a pilot evidentiary standard. Related questions concern the technical-skills pipeline.",
+   "reason": "Removes a speculative commercial consequence and accurately describes the limited answer."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "She asked whether the EdTech and AI Product Safety Certification Schemes should let parents restrict educational apps outside school hours.",
+   "now": "She asked whether DfE has assessed the merits of provisions within the EdTech and AI Product Safety Certification Schemes enabling parents to restrict educational apps outside school hours.",
+   "reason": "The question asks whether an assessment has been made, not directly whether the schemes should adopt the provision."
+  },
+  {
+   "where": "questions[2].why",
+   "was": "Certification requirements for EdTech and AI products in schools would apply to education platforms and productivity tools used in classrooms.",
+   "now": "The question concerns parental controls in EdTech and AI product safety certification; no answer is recorded.",
+   "reason": "No certification requirements or coverage of classroom productivity tools are supplied."
+  },
+  {
+   "where": "questions[3].body",
+   "was": "its AI Growth Zone application, which was rejected in May 2025",
+   "now": "whether a further AI Growth Zone application had followed an unsuccessful application submitted in May 2025",
+   "reason": "May 2025 is the submission date in the question, not an established rejection date."
+  },
+  {
+   "where": "questions[3].why",
+   "was": "This is a live example of grid access and AI Growth Zone selection shaping where data centres can be built.",
+   "now": "The answers withhold project-specific sponsorship details while saying AI Growth Zone applications remain under consideration against published criteria.",
+   "reason": "The answers do not determine the project's grid access, designation or permission to build."
+  },
+  {
+   "where": "questions[4].why",
+   "was": "This raises concentration risk from shared cloud and AI suppliers in financial services, a recurring theme in critical-third-party regulation.",
+   "now": "Raises banks' reliance on common technology providers alongside AI-enabled cyber threats; the earlier answer describes resilience forums.",
+   "reason": "The material does not identify particular cloud suppliers or establish a recurring regulatory trend."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "The answers cited £194m in the Budget",
+   "now": "The answers cited an additional £194m in the Budget",
+   "reason": "Preserves the funding figure's incremental character."
+  },
+  {
+   "where": "questions[5].why",
+   "was": "Pressure on business cyber resilience supports demand for security services and shapes how the Cyber Bill is implemented.",
+   "now": "Links questions about retail cyber incidents to government funding, Cyber Essentials and the National Cyber Action Plan.",
+   "reason": "Removes unsupported claims about market demand and the influence of these questions on implementation."
+  },
+  {
+   "where": "questions[6].body",
+   "was": "The answer said the Cyber Security and Resilience Bill brings critical suppliers into scope.",
+   "now": "The answer said the Cyber Security and Resilience Bill would enable regulators to bring critical suppliers to essential services, including energy, within cyber regulation.",
+   "reason": "The provision enables regulatory action; it does not automatically cover all suppliers."
+  },
+  {
+   "where": "questions[6].why",
+   "was": "This confirms that critical suppliers, including IT providers, will fall under the new cyber regime.",
+   "now": "Highlights potential regulatory coverage of critical suppliers to essential services, subject to regulators using the proposed power.",
+   "reason": "Avoids asserting universal or automatic coverage."
+  },
+  {
+   "where": "questions[7].body",
+   "was": "mandatory transparency on AI training data",
+   "now": "mandatory transparency about copyright works used to train AI models",
+   "reason": "Preserves the question's copyright-specific scope."
+  },
+  {
+   "where": "questions[7].why",
+   "was": "Training-data transparency and digital-replica rules would directly affect model developers and AI services offered in the UK.",
+   "now": "The questions concern copyright transparency for model training and protection against unauthorised AI-generated replicas.",
+   "reason": "Does not treat proposed or consulted-on measures as established rules."
+  },
+  {
+   "where": "questions[8].body",
+   "was": "The answer said procurement will launch in the new year, as set out in the statement of 16 November.",
+   "now": "The answer referred to a statement of 16 November 2026 and said more detail would be provided when the new procurement process is formally launched in the new year.",
+   "reason": "The available evidence is the written answer referring back to the statement, not the statement itself."
+  },
+  {
+   "where": "questions[8].why",
+   "was": "A new procurement for the NHS's federated data platform is a major health-data and cloud opportunity, and political scrutiny of it is rising.",
+   "now": "The answer confirms a forthcoming procurement process but supplies no detail on how the public interest test will be applied.",
+   "reason": "Removes unsupported claims about commercial scale, cloud architecture and increasing scrutiny."
+  },
+  {
+   "where": "questions[9].body and questions[9].why",
+   "was": "AI in the school curriculum; These touch digital skills in schools and the cyber risks of AI.",
+   "now": "AI and the academic curriculum; Connects AI's impact on work and education with questions on data breaches and safe investment.",
+   "reason": "HL6860 concerns the academic curriculum without restricting the question to schools."
+  },
+  {
+   "where": "questions[10].body",
+   "was": "She asked about the Technical Capability Notice issued in relation to Apple iCloud.",
+   "now": "She asked about the potential effect of issuing a Technical Capability Notice over encrypted iCloud data on Apple users' data privacy.",
+   "reason": "Reports the question without independently confirming that a notice was issued."
+  },
+  {
+   "where": "questions[10].why",
+   "was": "How the UK uses encryption-access powers against cloud providers sets precedents for all US cloud services.",
+   "now": "The question concerns the privacy and security implications of encryption-access powers.",
+   "reason": "The evidence does not establish a precedent applicable to every US cloud service."
+  },
+  {
+   "where": "questions[10].where and questions[11].where",
+   "was": "Commons written question 53871; Commons written questions 53897 and 53898",
+   "now": "Commons written question 53871 (tabled); Commons written questions 53897 and 53898 (tabled)",
+   "reason": "Makes clear that these are newly tabled questions with no recorded answers."
+  },
+  {
+   "where": "questions[11].title and questions[11].body",
+   "was": "GOV.UK One Login for young people; He asked about GOV.UK One Login identity verification for young people.",
+   "now": "One Login and provisional licence identity checks; He asked the Cabinet Office how young people without a passport, driving licence or established credit history can verify their identity through GOV.UK One Login. A separate Transport question concerned first-time provisional licence applicants who cannot verify online and must apply by post.",
+   "reason": "Only 53898 concerns One Login; 53897 is a separate Transport question about provisional driving licences."
+  },
+  {
+   "where": "questions[11].why",
+   "was": "Government digital identity is relevant to age assurance and to the public-sector platforms that integrate with it.",
+   "now": "Both questions concern barriers to online identity verification; neither had a recorded answer.",
+   "reason": "The questions do not address age assurance or platform integration."
+  },
+  {
+   "where": "questions[12].body",
+   "was": "The government said no licences have been granted.",
+   "now": "The answer to 52150 said no export licences for advanced AI chips, or servers containing them, had been granted to Hong Kong between 14 February 2024 and 30 June 2026.",
+   "reason": "Restores the destination, goods and time limits; the answer does not cover every destination or the entire period requested."
+  },
+  {
+   "where": "questions[12].why",
+   "was": "Export controls on AI compute affect the global supply of hardware for AI infrastructure.",
+   "now": "The answers distinguish diversion risks and export-control enforcement from a time-limited licensing total for Hong Kong.",
+   "reason": "Keeps the significance within what the answers establish."
+  },
+  {
+   "where": "committees[0].why",
+   "was": "Financial-sector cyber resilience scrutiny often turns to reliance on cloud providers.",
+   "now": "The publication is correspondence on cyber resilience; its substantive contents are not provided.",
+   "reason": "The publication title supplies no evidence about cloud-provider reliance."
+  },
+  {
+   "where": "committees[1].title",
+   "was": "Minister writes on ICO Code of Practice on EdTech",
+   "now": "Minister writes on EdTech Code of Practice",
+   "reason": "The publication names the Information Commission; the supplied title does not use ICO."
+  },
+  {
+   "where": "committees[1].why",
+   "was": "The period's education technology theme: a statutory code on children's data in EdTech will apply to education products used in schools.",
+   "now": "The publication concerns the regulator's EdTech code; the supplied title does not establish its legal status, scope or requirements.",
+   "reason": "No letter text supports the asserted statutory status or application to particular products."
+  },
+  {
+   "where": "committees[2].why",
+   "was": "The chatbot consultation could extend Online Safety Act duties to generative AI services.",
+   "now": "Records correspondence on chatbot illegal harms and the social-media age threshold; no letter text is supplied.",
+   "reason": "The title alone does not establish the consultation's proposed legal effects."
+  },
+  {
+   "where": "other[0].why",
+   "was": "This signals continued central demand for AI and modernisation of public services ahead of the 2027 Spending Review.",
+   "now": "Places AI-driven public-service reform within the plans for the autumn 2027 Spending Review.",
+   "reason": "Avoids extrapolating a procurement-demand forecast from the spending statement."
+  },
+  {
+   "where": "other[1].why",
+   "was": "A high-profile supplier-transition failure is likely to colour scrutiny of other large public-sector IT and outsourcing changes.",
+   "now": "Documents service delays following a change of administrator and parliamentary questions about delivery milestones.",
+   "reason": "Removes an unsupported prediction about the effect on unrelated outsourcing scrutiny."
+  },
+  {
+   "where": "coverage[1]",
+   "was": "Thursday 17 December: both Houses sat (sittingDays). It was the Lords' last sitting day of 2026.",
+   "now": "Thursday 17 December: both Houses sat. Viscount Stansgate described it as the Lords' last sitting day of 2026.",
+   "reason": "Removes a raw field name and attributes the last-sitting-day statement to the supplied speech."
+  },
+  {
+   "where": "coverage[4]",
+   "was": "No source gaps or data warnings were reported.",
+   "now": "No source gaps or data warnings are flagged in the metadata. Some answers and speeches are truncated, and committee entries provide titles rather than full correspondence.",
+   "reason": "Empty warning arrays do not establish that the underlying extracts are complete."
+  },
+  {
+   "where": "member_notes.5102",
+   "was": "Her profile shows 15 of 109 questions in the past year on these topics, including two touching Microsoft.",
+   "now": "Her profile records 15 of 109 written questions in the past year as technology-related, including two concerning Microsoft and its businesses.",
+   "reason": "The statistics concern technology topics, not the two spokesperson portfolios named immediately before them."
+  },
+  {
+   "where": "member_notes.4689",
+   "was": "The MIS question appears to be a new line for him (none of his five earlier questions was on these topics) and likely reflects an interest in education software markets.",
+   "now": "His profile records no related questions among five written questions in the past year.",
+   "reason": "Keeps the profile's bounded history statistic without inferring motivation or a lifetime absence of interest."
+  },
+  {
+   "where": "member_notes.4785",
+   "was": "Dr Ben Spencer is a Shadow Cabinet Office minister and served on the Cyber Security and Resilience Bill committee. He has declared hospitality from techUK and London Tech Week.",
+   "now": "Dr Ben Spencer is a Shadow Cabinet Office minister. His profile lists the Cyber Security and Resilience (Network and Information Systems) Bill committee. His declarations include attendance at techUK's 2026 annual dinner and a VIP pass to London Tech Week from Informa Connect Holdings Ltd.",
+   "reason": "Does not infer committee service dates and distinguishes the event from the registered donor."
+  },
+  {
+   "where": "member_notes.4124",
+   "was": "Dame Chi Onwurah chairs the Science and Technology Committee and sits on the committee examining the National Policy Statement for Data Centres.",
+   "now": "Dame Chi Onwurah sits on the Science and Technology Committee and the National Policy Statement for Data Centres Committee.",
+   "reason": "Her profile lists committee membership but does not state that she chairs the committee."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[2].tags: digital skills",
+   "reason": "The MIS question concerns competition, innovation and service quality, not skills."
+  },
+  {
+   "where": "very_important[3].who: party labels",
+   "reason": "The supplied entries do not explicitly establish the individual party affiliations of Sir Alan Campbell, Lisa Nandy or Rebecca Paul."
+  },
+  {
+   "where": "debates[0].body: 20% statistic",
+   "reason": "The extract does not identify the metric behind the reported increase; it does not support describing it as growth in the number of exposed services."
+  },
+  {
+   "where": "debates[3].who: Prime Minister party label, Ed Davey honorific and Dame Chi Onwurah",
+   "reason": "The supplied participant entries do not explicitly give the Prime Minister's individual party label or Davey's honorific. The reply to the committee chair does not identify that member by name."
+  },
+  {
+   "where": "debates[6].who: Ian Murray party label",
+   "reason": "His individual party affiliation is not explicitly provided in the supplied entries."
+  },
+  {
+   "where": "questions[8].tags: cloud",
+   "reason": "The written answer does not establish the platform's hosting architecture."
+  },
+  {
+   "where": "questions[10].tags: digital sovereignty",
+   "reason": "The question concerns data privacy and encryption, not a stated sovereignty issue."
+  },
+  {
+   "where": "member_notes.5102: final sentence",
+   "reason": "The profile does not establish the motivation for the asylum AI questions."
+  },
+  {
+   "where": "member_notes.4785: final sentence",
+   "reason": "Removes an inference about the purpose of the questions rather than a profile fact."
+  },
+  {
+   "where": "member_notes.3396: declared AI interests and final sentence",
+   "reason": "The profile's interests list is empty; a declaration in a debate is not profile evidence. The forecast of future campaigning is also unsupported by the profile."
+  },
+  {
+   "where": "member_notes.4124: final sentence",
+   "reason": "The profile does not connect the questions to a particular committee's oversight activity."
+  },
+  {
+   "where": "member_notes.4284: final sentence",
+   "reason": "The profile establishes a Treasury role and registered interests, not the motivation for the banking question."
+  },
+  {
+   "where": "member_notes.5275: final sentence",
+   "reason": "The declared public role does not establish why the questions were asked."
+  },
+  {
+   "where": "member_notes.5166: final sentence",
+   "reason": "Committee membership does not establish a committee interest in this specific identity-verification issue or the member's motivation."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 53,
+  "issues": []
+ }
+}

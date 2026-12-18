@@ -1,0 +1,723 @@
+{
+ "id": 5085,
+ "fetchedOn": "2026-12-18",
+ "core": {
+  "id": 5085,
+  "nameListAs": "Medi, Llinos",
+  "nameDisplayAs": "Llinos Medi",
+  "nameFullTitle": "Llinos Medi MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 22,
+   "name": "Plaid Cymru",
+   "abbreviation": "PC",
+   "backgroundColour": "348837",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": false,
+   "isLordsSpiritualParty": false,
+   "governmentType": null,
+   "isIndependentParty": false
+  },
+  "gender": "F",
+  "latestHouseMembership": {
+   "membershipFrom": "Ynys Môn",
+   "membershipFromId": 4527,
+   "house": 1,
+   "membershipStartDate": "2024-07-04T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5085/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Ynys Môn",
+    "id": 4527,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Llinos Medi",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Plaid Cymru",
+    "id": 22,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Welsh Affairs Committee",
+    "id": 162,
+    "startDate": "2024-10-28T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Crown Estate Bill [HL]",
+    "id": 767,
+    "startDate": "2025-01-29T00:00:00",
+    "endDate": "2025-02-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 12,
+   "name": "1. Employment and earnings",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 7046,
+     "interest": "Role, work or services: Council Leader, Ynys Mon\r\nUntil: 18 July 2024.\r\nPayer: Cyngor Ynys Mon, Council Office, Llangefni, Ynys Mon, LL77 7TW\r\n(Registered 12 November 2025)",
+     "createdWhen": "2026-09-04T09:36:11.9283578",
+     "lastAmendedWhen": "2025-11-18T10:10:05.49",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": [
+      {
+       "id": 14108,
+       "interest": "Payment: £1,530.67 \r\nReceived on: 25 July 2024. Hours: 50 hrs Hours are approximate - closure of role as Leader of Council and Councillor casework.\r\n(Registered 9 December 2025)",
+       "createdWhen": "2026-02-09T16:27:30.4569148",
+       "lastAmendedWhen": "2025-12-16T10:58:04.8366667",
+       "deletedWhen": null,
+       "isCorrection": false,
+       "childInterests": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 7055,
+     "interest": "School Governor, Llanfechell Primary School. This is an unpaid role.\r\nDate interest ended: 31 August 2024\r\n(Registered 23 July 2024; updated 4 December 2025)",
+     "createdWhen": "2025-12-18T15:27:24.8304041",
+     "lastAmendedWhen": "2025-12-16T10:57:41.7166667",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 7054,
+     "interest": "Chair of Governors, Bodedern Secondary School. This is an unpaid role.\r\nDate interest ended: 31 August 2024\r\n(Registered 23 July 2024; updated 4 December 2025)",
+     "createdWhen": "2026-02-09T16:28:14.5893224",
+     "lastAmendedWhen": "2025-12-16T10:57:41.7166667",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 7053,
+     "interest": "Community Councillor, Llannerchymedd Community Council. This is an unpaid role.\r\n(Registered 23 July 2024)",
+     "createdWhen": "2025-07-29T11:17:19.0032038",
+     "lastAmendedWhen": "2024-08-16T14:56:44.22",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 7051,
+     "interest": "County Councillor Ynys Mon Council. This is an unpaid role.\r\n(Registered 23 July 2024)",
+     "createdWhen": "2025-07-29T11:17:48.4146912",
+     "lastAmendedWhen": "2024-08-16T14:56:36.1",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Llinos Medi is the Plaid Cymru MP for <a href='/constituency/4527/overview'>Ynys Môn</a>, and has been an MP continually since 4 July 2024.",
+ "history": [
+  {
+   "id": 1970547,
+   "uin": "51449",
+   "heading": "Iron and Steel: Wales",
+   "questionText": "To ask the Secretary of State for Wales, whether he has convened the National Wealth Fund and the private sector to secure investment in Welsh steel projects.",
+   "dateTabled": "2026-12-09T00:00:00",
+   "answeringBodyName": "Wales Office"
+  },
+  {
+   "id": 1970448,
+   "uin": "51550",
+   "heading": "Electricity: Standing Charges",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, if she will set out a timetable for the Government's intention to review electricity standing charges.",
+   "dateTabled": "2026-12-09T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1965761,
+   "uin": "47619",
+   "heading": "Energy: Prices",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, when information on the scope of Cost Control Framework will be published, and whether she can confirm this will extend to non-domestic energy consumers.",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1965763,
+   "uin": "47621",
+   "heading": "Hospitality Industry: Energy",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the potential impact of high energy costs on the growth and viability of businesses in the hospitality and food and drink sectors.",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1965760,
+   "uin": "47618",
+   "heading": "Energy: Hospitality Industry",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether her Department has assessed the potential merits of introducing targeted financial support, similar to the Energy Bill Relief Scheme introduced in 2022, for businesses in sectors such",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1963167,
+   "uin": "45439",
+   "heading": "Criminal Injuries Compensation: Standards",
+   "questionText": "To ask the Secretary of State for Justice, what assessment has he made of the adequacy of the (a) timescale to process and (b) manner of response to (i) claims and (ii) complaints to the Criminal Injuries Compensation Authority.",
+   "dateTabled": "2026-11-23T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1955452,
+   "uin": "39881",
+   "heading": "Strangulation: Criminal Investigation",
+   "questionText": "To ask the Secretary of State for the Home Department, how many (a) allegations of non-fatal strangulation have been made that were not proceeded against and (b) cases for that offence were dropped due to evidence deficiencies since 29 April 2021.",
+   "dateTabled": "2026-11-02T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1955493,
+   "uin": "39922",
+   "heading": "Nuclear Power: Employment",
+   "questionText": "To ask the Secretary of State for Wales, with reference to the Nuclear Industry Association’s 2026 Welsh Jobs Map, what assessment he has made of the expected growth in civil nuclear employment in Wales over the next decade.",
+   "dateTabled": "2026-11-02T00:00:00",
+   "answeringBodyName": "Wales Office"
+  },
+  {
+   "id": 1955494,
+   "uin": "39923",
+   "heading": "Nuclear Power: Employment",
+   "questionText": "To ask the Secretary of State for Wales, what assessment has he made of the opportunities that Project Gwyndod is expected to create for Welsh civil nuclear companies.",
+   "dateTabled": "2026-11-02T00:00:00",
+   "answeringBodyName": "Wales Office"
+  },
+  {
+   "id": 1955495,
+   "uin": "39924",
+   "heading": "Nuclear Power: Employment",
+   "questionText": "To ask the Secretary of State for Wales, what assessment has he made of the opportunities that Project Gwyndod is expected to create for young people in Wales.",
+   "dateTabled": "2026-11-02T00:00:00",
+   "answeringBodyName": "Wales Office"
+  },
+  {
+   "id": 1955496,
+   "uin": "39925",
+   "heading": "Nuclear Power: Skilled Workers",
+   "questionText": "To ask the Secretary of State for Wales, what discussions he has had with the Welsh Government on developing the skills pipeline needed to support Project Gwyndod.",
+   "dateTabled": "2026-11-02T00:00:00",
+   "answeringBodyName": "Wales Office"
+  },
+  {
+   "id": 1953823,
+   "uin": "38533",
+   "heading": "Local Government: Borrowing",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether the £1.5 billion borrowing facility available to English Mayors from 2028 will be available annually or over the course of a multi-year spending period.",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1953813,
+   "uin": "38523",
+   "heading": "Local Government: Borrowing",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether the £1.5billion borrowing facility for Mayors available from 2028 represents the total funding available across all eligible mayoral authorities or the amount available t",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1953807,
+   "uin": "38517",
+   "heading": "Public Expenditure: Wales",
+   "questionText": "To ask the Chancellor of the Exchequer, what Barnett consequential funding the Welsh Government will receive as a consequence of the Good Growth Funding for 2027-28 financial year.",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1953780,
+   "uin": "38490",
+   "heading": "Public Expenditure: Wales",
+   "questionText": "To ask the Chancellor of the Exchequer, what Barnett consequential funding the Welsh Government will receive from the £874million announced to address rough sleeping in England.",
+   "dateTabled": "2026-10-27T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1951764,
+   "uin": "37028",
+   "heading": "Food: Labelling",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what recent assessment he has made of the potential impact of the UK Internal Market Act on the practicable application of devolved food labelling powers.",
+   "dateTabled": "2026-10-21T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1951227,
+   "uin": "36624",
+   "heading": "Apprentices: Wales",
+   "questionText": "To ask the Chancellor of the Exchequer, whether he has made an assessment of the potential merits of introducing dedicated apprenticeship funding for (a) Gwyndod Power Station and (b) other nationally significant infrastructure projects in Wales.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1949182,
+   "uin": "34969",
+   "heading": "Warm Homes Agency: Wales",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether she plans for Wales to be included within the remit of the Warm Homes Agency.",
+   "dateTabled": "2026-10-14T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1949181,
+   "uin": "34968",
+   "heading": "Energy: Debts",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what recent estimate she has made of the total value of energy debt in each UK nation.",
+   "dateTabled": "2026-10-14T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1949180,
+   "uin": "34967",
+   "heading": "Energy: Debts",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what recent assessment she has made of the potential merits of requiring Ofgem to produce disaggregated energy debt data for each UK nation.",
+   "dateTabled": "2026-10-14T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1949132,
+   "uin": "34919",
+   "heading": "Apprenticeship Levy: Wales",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment he has made of the adequacy of the operation of the Apprenticeship Levy and impact on the number of young people not in employment, education or training in Wales.",
+   "dateTabled": "2026-10-14T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1949127,
+   "uin": "34914",
+   "heading": "Apprenticeship Levy: Wales",
+   "questionText": "To ask the Chancellor of the Exchequer, whether money paid by Welsh businesses via the Apprenticeship Levy is transferred in full to the Welsh Government.",
+   "dateTabled": "2026-10-14T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1944901,
+   "uin": "30964",
+   "heading": "Veterans: Radiation Exposure",
+   "questionText": "To ask the Secretary of State for Defence, what assessment he has made of the potential merits of a financial compensation scheme for (a) nuclear test veterans present during the nuclear testing programme from 1952 to 1967 and (b) their families.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1946511,
+   "uin": "32575",
+   "heading": "Consumer Energy Solutions: Insolvency",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment she has made of the adequacy of redress for households that received installations under the ECO4 scheme and were affected by the collapse of Consumer Energy Solutions in Janu",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1943505,
+   "uin": "30117",
+   "heading": "Crown Estate: Wales",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment he has made of the potential merits of profits from the Crown Estate in Wales being paid directly into the Welsh Consolidated Fund.",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1943506,
+   "uin": "30118",
+   "heading": "Energy: Wales",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what consideration her Department gives to (a) the age of housing stock, (b) the proportion of off-grid properties and (c) average standing charges in Wales when designing energy support for ",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1943502,
+   "uin": "30114",
+   "heading": "Energy: Price Caps",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment her Department has made of the potential impact of the increase in the energy price cap from October 2026 on poverty in Wales.",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1943497,
+   "uin": "30109",
+   "heading": "Public Sector: Employers' Contributions",
+   "questionText": "To ask the Chancellor of the Exchequer, what estimate his Department has made of the difference between additional employer National Insurance costs and funding provided to meet those costs for public sector bodies in Wales.",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1937029,
+   "uin": "26221",
+   "heading": "Local Growth Fund: Wales",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the impact of the capital/revenue split in the Local Growth Fund on local authorities in Wales.",
+   "dateTabled": "2026-09-01T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1927113,
+   "uin": "18227",
+   "heading": "Holiday Accommodation: Council Tax",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment she has made of the impact of delays by the Valuation Office Agency in undertaking tax band valuations for holiday let accommodation in Wales on the amount of Council Tax charged on these properties.",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1927112,
+   "uin": "18226",
+   "heading": "Holiday Accommodation: Council Tax",
+   "questionText": "To ask the Chancellor of the Exchequer, what steps her Department is taking to address delays by the Valuation Office Agency in undertaking tax band valuations for holiday let accommodation in Wales.",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1927168,
+   "uin": "18228",
+   "heading": "Energy: Billing",
+   "questionText": "To ask the Chancellor of the Exchequer, what recent assessment has her department made of the potential merits of moving policy costs from domestic energy bills into general taxation.",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1904836,
+   "uin": "758",
+   "heading": "Universities: Mental Health",
+   "questionText": "To ask the Secretary of State for Education, what the evidential basis is for her Department’s concerns regarding unintended consequences of introducing a statutory duty of care in higher education.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1904835,
+   "uin": "757",
+   "heading": "Universities: Mental Health",
+   "questionText": "To ask the Secretary of State for Education, whether her Department has conducted an impact assessment of introducing a statutory duty of care in higher education.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1904834,
+   "uin": "756",
+   "heading": "Universities: Mental Health",
+   "questionText": "To ask the Secretary of State for Education, what comparative analysis of sectors subject to statutory duties of care has been undertaken to support her Department’s assessment of the likely impact of such a duty in higher education.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1904833,
+   "uin": "755",
+   "heading": "Universities: Mental Health",
+   "questionText": "To ask the Secretary of State for Education, with reference to the oral contribution of the Minister for Children and Families during the debate on Universities: Statutory Duty of Care of 13 January 2026, Official Report, column 302WH, what the evidential",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1902884,
+   "uin": "129573",
+   "heading": "Local Government: Supported Housing",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, how many non-metropolitan county councils in England are supported housing providers.",
+   "dateTabled": "2026-04-23T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1895134,
+   "uin": "124036",
+   "heading": "Pride in Place Programme: Wales",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether the Welsh Government will receive consequential funding as a result of the decision to expand Phase 2 of the Pride in Place programme to an additional 40 places, based on",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1894470,
+   "uin": "123514",
+   "heading": "Warm Homes Plan: Wales",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what elements of the Warm Homes Plan will be delivered in Wales by (a) Local authorities and (b) Welsh Government.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1894014,
+   "uin": "122868",
+   "heading": "Mileage Allowances",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment she has made of the potential merits of updating the Approved Mileage Allowance Payments rate.",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1891524,
+   "uin": "121167",
+   "heading": "Energy Performance Certificates: Wales",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, with reference to pages 37 and 38 of 'Improving the energy performance of privately rented homes: impact assessment', for what reason there is no specific data for Wales.",
+   "dateTabled": "2026-03-16T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1891531,
+   "uin": "121172",
+   "heading": "Energy Performance Certificates: Wales",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, how many privately rented properties in Wales are eligible for the property-value adjustment exemption set out in the consultation response entitled Improving the energy performance of privat",
+   "dateTabled": "2026-03-16T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1890406,
+   "uin": "120099",
+   "heading": "Iron and Steel: Wales",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment he has made of the potential impact of removing the developing nation exemptions for steel producing countries on the steel industry in Wales.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1890405,
+   "uin": "120098",
+   "heading": "Iron and Steel: Quotas",
+   "questionText": "To ask the Secretary of State for Business and Trade, what assessment he has made of the potential merits of introducing domestic quotas for steel which reflect changes in UK (a) demand and (b) import shares.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1890404,
+   "uin": "120097",
+   "heading": "Iron and Steel: Wales",
+   "questionText": "To ask the Secretary of State for Business and Trade, what recent discussions he has had with the Welsh Government on support for the steel industry in Wales.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1890407,
+   "uin": "120100",
+   "heading": "Business: Wales",
+   "questionText": "To ask the Secretary of State for Business and Trade, what steps he is taking to help reduce industrial energy costs for businesses in Wales.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1887421,
+   "uin": "117952",
+   "heading": "Energy: Standing Charges",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment he has made of the potential impact of the cost of energy standing charges on households in North Wales.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1883011,
+   "uin": "114276",
+   "heading": "Driving Tests: Motorcycles",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the potential impact of the absence of a permanent motorcycle examiner based in north Wales on (a) test provision ,b) test availability and (c) learners and training providers.",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1884057,
+   "uin": "115112",
+   "heading": "Holyhead Port: Biometrics",
+   "questionText": "To ask the Secretary of State for the Home Department, what was the cost of the six-day live facial recognition trial at Holyhead port in November 2025.",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1882947,
+   "uin": "114212",
+   "heading": "Victims: Codes of Practice",
+   "questionText": "To ask the Secretary of State for Justice, what is his Department’s timescale for the distribution of updated materials on the Victims Code to police forces; and what assessment has he made of adherence to that timescale.",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1882273,
+   "uin": "113918",
+   "heading": "Energy: Private Rented Housing",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment his Department has made of the potential impact of lowering the landlord cost cap and introducing low property value exemptions for minimum energy efficiency standards on priv",
+   "dateTabled": "2026-02-20T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1880223,
+   "uin": "112297",
+   "heading": "Community Energy: Wales",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether the Local Power Plan funding for projects in Wales will be delivered through the Internal Market Act.",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1880155,
+   "uin": "112264",
+   "heading": "Public Expenditure: Wales",
+   "questionText": "To ask the Chancellor of the Exchequer, with reference to Written Statement UIN HCWS1315, what Barnett consequentials will be provided to the Welsh Government as a result of the grants awarded to local authorities in England to address SEND deficits.",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1880239,
+   "uin": "112312",
+   "heading": "Parking: Codes of Practice",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the Answer of 19 February 2025 to Question 30336 on Parking: Regulation, what steps he is taking to (a) consult and (b) assess the potential impact of the measures co",
+   "dateTabled": "2026-02-10T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1879103,
+   "uin": "111259",
+   "heading": "Renewable Energy: Employment",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what estimate he has made of the number of jobs that will be created by the (a) Awel Y Mor and (b) The Erebus Project will be based in Wales.",
+   "dateTabled": "2026-02-05T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1879108,
+   "uin": "111261",
+   "heading": "Carbon Emissions: Housing",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what steps his Department has taken to help support the decarbonisation of off-grid homes including the uptake of Hydrotreated Vegetable Oil in homes where heat-pump technology is not viable.",
+   "dateTabled": "2026-02-05T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1879104,
+   "uin": "111260",
+   "heading": "Heating: Wales",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what estimate he has made of the number of off-grid homes in Wales that are not suitable for heat pump technology.",
+   "dateTabled": "2026-02-05T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1876385,
+   "uin": "109303",
+   "heading": "Beer and Cider: Excise Duties",
+   "questionText": "To ask the Chancellor of the Exchequer, what recent assessment she has made of the potential merits of increasing draught duty relief.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1876387,
+   "uin": "109305",
+   "heading": "Beer: Wales",
+   "questionText": "To ask the Secretary of State for Business and Trade, what steps he is taking to support small independent breweries from increased operating costs in Wales.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1876386,
+   "uin": "109304",
+   "heading": "Beer: Wales",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether he has had discussions with the Welsh Government on the potential merits of introducing a Guest Beer agreement in Wales.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1872002,
+   "uin": "106288",
+   "heading": "Wind Power: Wales",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, with reference to table F of his Department's publication entitled Contracts for Difference Allocation Round 7: results, published on 14 January 2026, what is the total megawatt deployment ca",
+   "dateTabled": "2026-01-15T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1871602,
+   "uin": "106029",
+   "heading": "Warm Homes Plan: Wales",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what discussions his Department has had with the Welsh Government on the Warm Homes Plan.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1871688,
+   "uin": "106062",
+   "heading": "Warm Homes Plan: Wales",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what proportion of the £13.2?billion allocated to the Warm Homes Plan in the June Spending Review has been assigned to Wales; and what share of the £1.5?billion announced in the 2025 Autumn B",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1871446,
+   "uin": "105944",
+   "heading": "Public Expenditure: Wales",
+   "questionText": "To ask the Chancellor of the Exchequer, what Barnett consequential funding the Welsh Government will receive from the Warm Homes Plan.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1871599,
+   "uin": "106027",
+   "heading": "Energy Company Obligation: Wales",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, how many homes in Wales have received measures under (a) Energy Company Obligation (b) Energy Company Obligation 1 (c) Energy Company Obligation 2 (d) Energy Company Obligation 3 and (e) Ener",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1871597,
+   "uin": "106025",
+   "heading": "Energy Company Obligation: Wales",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, how much money has been spent in Wales on (a) Energy Company Obligation (b) Energy Company Obligation 1 (c) Energy Company Obligation 2 (d) Energy Company Obligation 3 and (e) Energy Company ",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1868555,
+   "uin": "103514",
+   "heading": "Copyright: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps her Department is taking to engage with independent creators on copyright and artificial intelligence issues.",
+   "dateTabled": "2026-01-06T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1973849,
+   "uin": "53987",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, if he will publish a Data Protection Impact Assessment for postal workers to understand how their data is collected and used by PDA systems.",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  }
+ ],
+ "historyComplete": true
+}

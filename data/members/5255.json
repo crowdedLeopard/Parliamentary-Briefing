@@ -1,6 +1,6 @@
 {
  "id": 5255,
- "fetchedOn": "2026-12-01",
+ "fetchedOn": "2026-12-18",
  "core": {
   "id": 5255,
   "nameListAs": "Robertson, Joe",
@@ -253,29 +253,13 @@
    ]
   },
   {
-   "id": 4,
-   "name": "3. Gifts, benefits and hospitality from UK sources",
+   "id": 9,
+   "name": "8. Miscellaneous",
    "sortOrder": 2,
    "interests": [
     {
-     "id": 13743,
-     "interest": "Name of donor: Classic FM\r\nAddress of donor: 30 Leicester Square London WC2H 7LA\r\nAmount of donation or nature and value if donation in kind: Two Classic FM Live Concert tickets and hospitality at the Royal Albert Hall, representing the shadow Culture, Media and Sport team, value £307.70\r\nDate received: 20 October 2025\r\nDate accepted: 20 October 2025\r\nDonor status: company, registration 02622707\r\n(Registered 4 November 2025)",
-     "createdWhen": "2025-11-18T10:09:54.13",
-     "lastAmendedWhen": null,
-     "deletedWhen": null,
-     "isCorrection": false,
-     "childInterests": []
-    }
-   ]
-  },
-  {
-   "id": 9,
-   "name": "8. Miscellaneous",
-   "sortOrder": 3,
-   "interests": [
-    {
-     "id": 17394,
-     "interest": "Member of the Sandown Town of Culture Board. This is an unpaid role.\r\nDate interest arose: 18 September 2026\r\n(Registered 29 October 2026)",
+     "id": 17393,
+     "interest": "Member of Ryde Neighbourhood Board. Ex-officio unpaid role.\r\nDate interest arose: 4 July 2024\r\n(Registered 29 October 2026)",
      "createdWhen": "2026-11-10T10:49:54.1733333",
      "lastAmendedWhen": null,
      "deletedWhen": null,
@@ -283,8 +267,8 @@
      "childInterests": []
     },
     {
-     "id": 17393,
-     "interest": "Member of Ryde Neighbourhood Board. Ex-officio unpaid role.\r\nDate interest arose: 4 July 2024\r\n(Registered 29 October 2026)",
+     "id": 17394,
+     "interest": "Member of the Sandown Town of Culture Board. This is an unpaid role.\r\nDate interest arose: 18 September 2026\r\n(Registered 29 October 2026)",
      "createdWhen": "2026-11-10T10:49:54.1733333",
      "lastAmendedWhen": null,
      "deletedWhen": null,
@@ -297,6 +281,46 @@
  "focus": [],
  "synopsis": "Joe Robertson is the Conservative MP for <a href='/constituency/4118/overview'>Isle of Wight East</a>, and has been an MP continually since 4 July 2024. \r\nHe currently undertakes the roles of Shadow Parliamentary Under Secretary (Work and Pensions), and Opposition Whip (Commons).",
  "history": [
+  {
+   "id": 1968409,
+   "uin": "49820",
+   "heading": "Buildings: Fire Prevention",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether the Department plans to extend grant funding for the remediation of internal fire safety defects beyond eligible collectively owned and enfranchised buildings.",
+   "dateTabled": "2026-12-04T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1968411,
+   "uin": "49822",
+   "heading": "Flats: Fire Prevention",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what support is available to Responsible Persons and building management companies who cannot afford internal fire safety works in buildings converted into flats, and whether tha",
+   "dateTabled": "2026-12-04T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1969948,
+   "uin": "902465",
+   "heading": "Visitor Levy: Wales",
+   "questionText": "To ask the Secretary of State for Wales, whether he has had discussions with the Welsh Government on the potential impact of the proposed visitor levy on the Welsh economy.",
+   "dateTabled": "2026-12-01T00:00:00",
+   "answeringBodyName": "Wales Office"
+  },
+  {
+   "id": 1962314,
+   "uin": "45107",
+   "heading": "Undocumented Migrants: English Channel",
+   "questionText": "To ask the Secretary of State for the Home Department, whether she is taking steps to clarify or reform the application of the SAR and SOLAS conventions to small boat crossings in the English Channel.",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1965659,
+   "uin": "47731",
+   "heading": "Energy: Meters",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, for what reason non-domestic customers with a smart meter are not provided with a display or other means of viewing real-time consumption data.",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
   {
    "id": 1964370,
    "uin": "46463",
@@ -892,7 +916,7 @@
   {
    "id": 1927415,
    "uin": "18374",
-   "heading": "Aviation: Biofuels",
+   "heading": "Aviation: Alternative Fuels",
    "questionText": "To ask the Secretary of State for Transport, what estimate has been made of the level of buy-out under the sustainable aviation fuel Mandate that would prompt a review of the trajectory of the advanced fuel and power-to-liquid sub-mandates.",
    "dateTabled": "2026-07-13T00:00:00",
    "answeringBodyName": "Department for Transport"
@@ -3330,14 +3354,6 @@
    "answeringBodyName": "Department for Transport"
   },
   {
-   "id": 1864955,
-   "uin": "100727",
-   "heading": "Department for Environment, Food and Rural Affairs: Motor Vehicles",
-   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what estimate her Department has made of the total capital and operational cost of transitioning its vehicle fleet to 100% Zero Tailpipe Emissions by 31 December 2027; and what assessm",
-   "dateTabled": "2025-12-16T00:00:00",
-   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
-  },
-  {
    "id": 1874337,
    "uin": "107886",
    "heading": "Young Futures Hubs: Location",
@@ -3690,70 +3706,6 @@
    "answeringBodyName": "Treasury"
   },
   {
-   "id": 1865505,
-   "uin": "101216",
-   "heading": "UK Emissions Trading Scheme: Shipping",
-   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what discussions he has had with the Secretary of State for Transport on co-ordination of the UK emissions trading scheme maritime expansion with the delivery of grid infrastructure needed fo",
-   "dateTabled": "2025-12-17T00:00:00",
-   "answeringBodyName": "Department for Energy Security and Net Zero"
-  },
-  {
-   "id": 1865500,
-   "uin": "101213",
-   "heading": "Ferries: Electric Vehicles",
-   "questionText": "To ask the Secretary of State for Transport, what recent discussions she has had with the Secretary of State for Energy Security and Net Zero and Ofgem on improving grid capacity at ports to enable ferry electrification.",
-   "dateTabled": "2025-12-17T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1865499,
-   "uin": "101212",
-   "heading": "Ferries: Carbon Emissions",
-   "questionText": "To ask the Secretary of State for Transport, what steps her Department is taking to ensure that regional domestic ferry operators are supported to meet the goals of the Maritime Decarbonisation Strategy.",
-   "dateTabled": "2025-12-17T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1864958,
-   "uin": "100729",
-   "heading": "Immigration Controls",
-   "questionText": "To ask the Secretary of State for the Home Department, how many Border Force queue samples exceeded published service standards in each month since July 2024, broken down by EU/EEA and non-EU/EEA passengers.",
-   "dateTabled": "2025-12-16T00:00:00",
-   "answeringBodyName": "Home Office"
-  },
-  {
-   "id": 1865526,
-   "uin": "101229",
-   "heading": "Unpaid Taxes",
-   "questionText": "To ask the Chancellor of the Exchequer, what measures HMRC has in place to prevent deliberate non-payment of tax by those who are liable but expect not to be pursued.",
-   "dateTabled": "2025-12-17T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
-   "id": 1865519,
-   "uin": "101224",
-   "heading": "Unpaid Taxes",
-   "questionText": "To ask the Chancellor of the Exchequer, what proportion of unpaid tax liabilities is written off each year; and according to what criteria HMRC determines when a tax debt will no longer be pursued.",
-   "dateTabled": "2025-12-17T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
-   "id": 1865515,
-   "uin": "101222",
-   "heading": "Unpaid Taxes",
-   "questionText": "To ask the Chancellor of the Exchequer, how much tax revenue is currently outstanding from taxpayers known to be liable but not under active enforcement action by HMRC.",
-   "dateTabled": "2025-12-17T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
-   "id": 1865512,
-   "uin": "101219",
-   "heading": "Unpaid Taxes",
-   "questionText": "To ask the Chancellor of the Exchequer, what assessment HMRC has made of the number of individuals and companies that are liable for tax but are not currently being actively pursued for payment.",
-   "dateTabled": "2025-12-17T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
    "id": 1866013,
    "uin": "101588",
    "heading": "Hospices: Finance",
@@ -3762,204 +3714,20 @@
    "answeringBodyName": "Department of Health and Social Care"
   },
   {
-   "id": 1864956,
-   "uin": "100728",
-   "heading": "Driving Licences: Standards",
-   "questionText": "To ask the Secretary of State for Transport, what the average processing time was for driving licence applications in December 2025.",
-   "dateTabled": "2025-12-16T00:00:00",
-   "answeringBodyName": "Department for Transport"
+   "id": 1973599,
+   "uin": "54237",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, whether her Department has assessed the distributional impact of the proposed universal household BBC levy; and how many households that do not currently hold a TV licence will become li",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
   },
   {
-   "id": 1860603,
-   "uin": "97414",
-   "heading": "Hospitality Industry: Business Rates",
-   "questionText": "To ask the Chancellor of the Exchequer, what assessment she has made of the potential impact of higher rateable values and reduced business rates relief on the number of hospitality closures and empty units on high streets over the next three years.",
-   "dateTabled": "2025-12-04T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
-   "id": 1859831,
-   "uin": "96919",
-   "heading": "NHS: Negligence",
-   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the potential implications for his policies of trends in the level of legal costs associated with lower value clinical negligence claims.",
-   "dateTabled": "2025-12-03T00:00:00",
+   "id": 1973926,
+   "uin": "53964",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what arrangements are in place to ensure that women who are housebound and unable to attend a GP surgery can access NHS cervical screening, including whether (a) home visits by a trained clinician ",
+   "dateTabled": "2026-12-17T00:00:00",
    "answeringBodyName": "Department of Health and Social Care"
-  },
-  {
-   "id": 1859830,
-   "uin": "96918",
-   "heading": "NHS: Negligence",
-   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment his Department has made of the potential merits of implementing the recommendations in the National Audit Office’s report entitled Costs of clinical negligence, published on 17 Octo",
-   "dateTabled": "2025-12-03T00:00:00",
-   "answeringBodyName": "Department of Health and Social Care"
-  },
-  {
-   "id": 1859828,
-   "uin": "96916",
-   "heading": "NHS: Negligence",
-   "questionText": "To ask the Secretary of State for Health and Social Care, if he will publish the findings of David Lock KC’s review into clinical negligence costs.",
-   "dateTabled": "2025-12-03T00:00:00",
-   "answeringBodyName": "Department of Health and Social Care"
-  },
-  {
-   "id": 1860451,
-   "uin": "97333",
-   "heading": "Motor Vehicles: Testing",
-   "questionText": "To ask the Secretary of State for Transport, what the average waiting time was for MOT appointments in (a) November 2025 and (b) each month since July 2024.",
-   "dateTabled": "2025-12-04T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1860448,
-   "uin": "97330",
-   "heading": "Airports: Disability",
-   "questionText": "To ask the Secretary of State for Transport, whether she has asked the Civil Aviation Authority to undertake a review of assisted-travel provision and associated cost increases at UK airports.",
-   "dateTabled": "2025-12-04T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1859811,
-   "uin": "96900",
-   "heading": "Roads: Repairs and Maintenance",
-   "questionText": "To ask the Secretary of State for Transport, what the average time taken by local authorities to repair a reported pothole was in (a) November 2025 and (b) each month since July 2024.",
-   "dateTabled": "2025-12-03T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1859807,
-   "uin": "96896",
-   "heading": "Roads: Repairs and Maintenance",
-   "questionText": "To ask the Secretary of State for Transport, what estimate she has made of the number of potholes filled by local authorities in England in (a) November 2025 and (b) each month since July 2024.",
-   "dateTabled": "2025-12-03T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1860106,
-   "uin": "97059",
-   "heading": "Aviation: Alternative Fuels",
-   "questionText": "To ask the Chancellor of the Exchequer, what estimate she has made of the revenues generated from the ending of free allowances under the UK Emissions Trading Scheme for aviation; and whether she plans to allocate those revenues to support the production ",
-   "dateTabled": "2025-12-03T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
-   "id": 1860108,
-   "uin": "97061",
-   "heading": "Airports: Business Rates",
-   "questionText": "To ask the Chancellor of the Exchequer, what recent representations she has received from airport operators regarding the potential impact of business rates changes announced in the Budget on the competitiveness of UK airports.",
-   "dateTabled": "2025-12-03T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
-   "id": 1860359,
-   "uin": "97312",
-   "heading": "Spirits: Excise Duties",
-   "questionText": "To ask the Chancellor of the Exchequer, what assessment she has made of the potential impact of increases in spirit duty on trends in levels of pub closures.",
-   "dateTabled": "2025-12-04T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
-   "id": 1860454,
-   "uin": "97336",
-   "heading": "Great British Railways",
-   "questionText": "To ask the Secretary of State for Transport, whether Great British Railways has published (a) service performance standards, (b) routes for consolidation, and (c) a transition timetable in November 2025.",
-   "dateTabled": "2025-12-04T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1860107,
-   "uin": "97060",
-   "heading": "Aviation: Taxation",
-   "questionText": "To ask the Chancellor of the Exchequer, what assessment she has made of the potential impact of increased aviation taxes on levels of inbound tourism to the UK.",
-   "dateTabled": "2025-12-03T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
-   "id": 1860105,
-   "uin": "97058",
-   "heading": "Air Passenger Duty",
-   "questionText": "To ask the Chancellor of the Exchequer, what assessment she has made of the potential impact on families of increases in Air Passenger Duty for Premium Economy passengers announced in the Budget.",
-   "dateTabled": "2025-12-03T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
-   "id": 1860601,
-   "uin": "97412",
-   "heading": "Hospitality Industry and Leisure: Business Rates",
-   "questionText": "To ask the Chancellor of the Exchequer, what estimate her department has made of how many a) pubs b) hotels c) restaurants d) indoor leisure and e) night clubs are expected to see their business rates bill i) go up ii) stay the same or iii) decrease from ",
-   "dateTabled": "2025-12-04T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
-   "id": 1860600,
-   "uin": "97411",
-   "heading": "Retail Trade: Business Rates",
-   "questionText": "To ask the Chancellor of the Exchequer, what assessment her Department has made of the potential impact of the removal of business rates relief and the business rates revaluation on high street businesses.",
-   "dateTabled": "2025-12-04T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
-   "id": 1860602,
-   "uin": "97413",
-   "heading": "Retail Trade: Business Rates",
-   "questionText": "To ask the Chancellor of the Exchequer, what assessment her Department has made of the potential impact of rateable value increases and changes to business rates relief announced at Budget 2025 on a) vacancy rates on high streets, b) employment levels, c)",
-   "dateTabled": "2025-12-04T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
-   "id": 1860449,
-   "uin": "97331",
-   "heading": "Immigration Controls: Airports",
-   "questionText": "To ask the Secretary of State for the Home Department, what the average queue time at passport control was at UK airports in (a) November 2025 and (b) each month since July 2024.",
-   "dateTabled": "2025-12-04T00:00:00",
-   "answeringBodyName": "Home Office"
-  },
-  {
-   "id": 1860450,
-   "uin": "97332",
-   "heading": "Driving Licences: Applications",
-   "questionText": "To ask the Secretary of State for Transport, what the average processing time was for driving licence applications in (a) November 2025 and (b) each month since July 2024.",
-   "dateTabled": "2025-12-04T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1860452,
-   "uin": "97334",
-   "heading": "Electric Vehicles: Charging Points",
-   "questionText": "To ask the Secretary of State for Transport, what proportion of public electric vehicle charge points were out of service in (a) November 2025 and (b) each month since July 2024.",
-   "dateTabled": "2025-12-04T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1859809,
-   "uin": "96898",
-   "heading": "Railways: Passengers",
-   "questionText": "To ask the Secretary of State for Transport, how many rail passenger journeys were made in Great Britain in (a) November 2025 and (b) each month since July 2024.",
-   "dateTabled": "2025-12-03T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1859810,
-   "uin": "96899",
-   "heading": "Bus Services",
-   "questionText": "To ask the Secretary of State for Transport, how many local bus routes ceased operating in (a) November 2025 and (b) each month since July 2024.",
-   "dateTabled": "2025-12-03T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1965659,
-   "uin": "47731",
-   "heading": null,
-   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, for what reason non-domestic customers with a smart meter are not provided with a display or other means of viewing real-time consumption data.",
-   "dateTabled": "2026-11-30T00:00:00",
-   "answeringBodyName": "Department for Energy Security and Net Zero"
-  },
-  {
-   "id": 1962314,
-   "uin": "45107",
-   "heading": "Undocumented Migrants: English Channel",
-   "questionText": "To ask the Secretary of State for the Home Department, whether she is taking steps to clarify or reform the application of the SAR and SOLAS conventions to small boat crossings in the English Channel.",
-   "dateTabled": "2026-11-19T00:00:00",
-   "answeringBodyName": "Home Office"
   },
   {
    "id": 1956750,

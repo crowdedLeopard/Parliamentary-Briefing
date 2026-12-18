@@ -1,0 +1,960 @@
+{
+ "id": 4765,
+ "fetchedOn": "2026-12-18",
+ "core": {
+  "id": 4765,
+  "nameListAs": "Chamberlain, Wendy",
+  "nameDisplayAs": "Wendy Chamberlain",
+  "nameFullTitle": "Wendy Chamberlain MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 17,
+   "name": "Liberal Democrat",
+   "abbreviation": "LD",
+   "backgroundColour": "fc7d0b",
+   "foregroundColour": "FFFFFF",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": false,
+   "governmentType": null,
+   "isIndependentParty": false
+  },
+  "gender": "F",
+  "latestHouseMembership": {
+   "membershipFrom": "North East Fife",
+   "membershipFromId": 4489,
+   "house": 1,
+   "membershipStartDate": "2019-12-12T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4765/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "North East Fife",
+    "id": 4489,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "2005-04-12T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "North East Fife",
+    "id": 2135,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [
+   {
+    "house": 1,
+    "name": "Stirling",
+    "id": 2784,
+    "startDate": "2017-06-08T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Wendy Chamberlain",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Liberal Democrat Spokesperson (Work and Pensions)",
+    "id": 1254,
+    "startDate": "2020-09-07T00:00:00",
+    "endDate": "2024-09-18T00:00:00",
+    "additionalInfo": "Opposition Department",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liberal Democrat Chief Whip",
+    "id": 1247,
+    "startDate": "2020-09-07T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Opposition Department",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liberal Democrat Spokesperson (Scotland)",
+    "id": 1425,
+    "startDate": "2020-01-06T00:00:00",
+    "endDate": "2022-07-10T00:00:00",
+    "additionalInfo": "Opposition Department",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liberal Democrat Spokesperson (Wales)",
+    "id": 1355,
+    "startDate": "2020-01-06T00:00:00",
+    "endDate": "2022-07-10T00:00:00",
+    "additionalInfo": "Opposition Department",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liberal Democrat Spokesperson (Northern Ireland)",
+    "id": 1261,
+    "startDate": "2020-01-06T00:00:00",
+    "endDate": "2020-09-07T00:00:00",
+    "additionalInfo": "Opposition Department",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liberal Democrat Spokesperson (International Development)",
+    "id": 1257,
+    "startDate": "2020-01-06T00:00:00",
+    "endDate": "2020-09-07T00:00:00",
+    "additionalInfo": "Opposition Department",
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Liberal Democrat Spokesperson (Cabinet Office)",
+    "id": 1504,
+    "startDate": "2020-01-06T00:00:00",
+    "endDate": "2020-09-07T00:00:00",
+    "additionalInfo": "Opposition Department",
+    "additionalInfoLink": null
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Liberal Democrat",
+    "id": 17,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Scottish Affairs Committee",
+    "id": 136,
+    "startDate": "2020-05-04T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Public Order Bill",
+    "id": 594,
+    "startDate": "2022-05-25T00:00:00",
+    "endDate": "2022-06-21T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Speaker's Conference (2022)",
+    "id": 609,
+    "startDate": "2022-10-19T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Carer’s Leave Bill",
+    "id": 623,
+    "startDate": "2022-11-02T00:00:00",
+    "endDate": "2022-11-09T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Child Support Collection (Domestic Abuse) Bill",
+    "id": 633,
+    "startDate": "2022-12-07T00:00:00",
+    "endDate": "2022-12-14T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Hunting Trophies (Import Prohibition) Bill",
+    "id": 640,
+    "startDate": "2023-01-18T00:00:00",
+    "endDate": "2023-01-25T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Firearms Bill",
+    "id": 661,
+    "startDate": "2023-03-08T00:00:00",
+    "endDate": "2023-03-15T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Building Societies Act 1986 (Amendment) Bill",
+    "id": 703,
+    "startDate": "2024-01-31T00:00:00",
+    "endDate": "2024-02-07T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Committee of Selection",
+    "id": 381,
+    "startDate": "2024-07-30T00:00:00",
+    "endDate": "2024-10-14T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Modernisation Committee",
+    "id": 736,
+    "startDate": "2024-09-09T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Absent Voting (Elections in Scotland and Wales) Bill",
+    "id": 800,
+    "startDate": "2025-06-09T00:00:00",
+    "endDate": "2025-06-11T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 3,
+   "name": "2. (a) Support linked to an MP but received by a local party organisation or indirectly via a central party organisation",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 13749,
+     "interest": "Name of donor: Patrick H Foster\r\nAddress of donor: private\r\nAmount of donation or nature and value if donation in kind: £12,000 paid in monthly instalments from 22 December 2025 to 22 November 2026\r\nDonor status: individual\r\n(Registered 5 November 2025; updated 13 January 2026)",
+     "createdWhen": "2026-01-20T11:05:23.71",
+     "lastAmendedWhen": "2025-11-18T10:09:54.13",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 14288,
+     "interest": "Name of donor: Claire Enders\r\nAddress of donor: private\r\nAmount of donation or nature and value if donation in kind: £15,000\r\nDonor status: individual\r\n(Registered 7 January 2026)",
+     "createdWhen": "2026-01-20T11:05:23.71",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "3. Gifts, benefits and hospitality from UK sources",
+   "sortOrder": 1,
+   "interests": [
+    {
+     "id": 15112,
+     "interest": "Name of donor: London Marathon Events Ltd\r\nAddress of donor: 190 Great Dover Street, London, England, SE1 4YB\r\nAmount of donation or nature and value if donation in kind: Access to hospitality areas at the start and finish lines of the London Marathon. (Start line: £200, finish line: £150), value £350\r\nDate received: 26 April 2026\r\nDate accepted: 26 April 2026\r\nDonor status: company, registration 01528489\r\n(Registered 27 April 2026)",
+     "createdWhen": "2026-04-29T09:40:04.8433333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "8. Miscellaneous",
+   "sortOrder": 2,
+   "interests": [
+    {
+     "id": 1347,
+     "interest": "From my election to parliament, unremunerated trustee of the Links Trust, St Andrews, which manages the golf courses owned by the public around the town. As a trustee I receive a card entitling me to 25% discount in the golf course shops or restaurants.\r\nDate interest arose: 13 December 2019\r\n(Registered 17 January 2020)",
+     "createdWhen": "2024-10-23T10:06:18.3057672",
+     "lastAmendedWhen": "2024-04-18T15:20:25.03",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 11034,
+     "interest": "Unpaid Director of The Fife Carers Centre (registered company number: SC282309)\r\nDate interest arose: 17 October 2024\r\n(Registered 18 October 2024)",
+     "createdWhen": "2024-10-31T15:15:20.4933333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 11410,
+     "interest": "Honorary Vice President of Carers UK (unremunerated)\r\nDate interest arose: 25 November 2024\r\n(Registered 2 December 2024)",
+     "createdWhen": "2025-12-17T12:15:13.739315",
+     "lastAmendedWhen": "2024-12-11T12:58:00.47",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 11739,
+     "interest": "Trustee of the History of Parliament Trust (unremunerated)\r\nDate interest arose: 28 January 2025\r\n(Registered 31 January 2025)",
+     "createdWhen": "2025-02-04T13:36:45.63",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [],
+ "synopsis": "Wendy Chamberlain is the Liberal Democrat MP for <a href='/constituency/4489/overview'>North East Fife</a>, and has been an MP continually since 12 December 2019. \r\nShe currently undertakes the role of Liberal Democrat Chief Whip.",
+ "history": [
+  {
+   "id": 1967394,
+   "uin": "48950",
+   "heading": "Teachers: Training",
+   "questionText": "To ask the Secretary of State for Education, what steps are being taken to improve training for teachers to recognise PANS and PANDAS symptoms in children.",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1962939,
+   "uin": "45611",
+   "heading": "Development Aid",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps he is taking to ensure that UK Official Development Assistance spending is at 0.3 per cent of Gross National Income in 2027.",
+   "dateTabled": "2026-11-23T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1956207,
+   "uin": "40532",
+   "heading": "Financial Conduct Authority: Accountability",
+   "questionText": "To ask the Chancellor of the Exchequer, what accountability mechanisms will be in place for the Financial Conduct Authority to report publicly on in what way it has considered financial inclusion in its activities, following the change of scope to the hav",
+   "dateTabled": "2026-11-03T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1956206,
+   "uin": "40531",
+   "heading": "Financial Services: Regulation",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment he has made of the potential impact of the Consumer Duty on people (a) with and (b) without access to mainstream financial products.",
+   "dateTabled": "2026-11-03T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1955598,
+   "uin": "40027",
+   "heading": "Housing: Refugees",
+   "questionText": "To ask the Secretary of State for the Home Department, what considerations she has made in relation to housing for refugees entering under the new refugee pathways.",
+   "dateTabled": "2026-11-02T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1952870,
+   "uin": "901706",
+   "heading": "Visas: Overseas Students",
+   "questionText": "To ask the Secretary of State for the Home Department, what criteria are used for approving student visas.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1948425,
+   "uin": "34320",
+   "heading": "ME/CFS: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, when the national template service specification for mild, moderate and severe ME/CFS will be published and what steps will be taken to support its implementation by integrated care boards.",
+   "dateTabled": "2026-10-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1948424,
+   "uin": "34319",
+   "heading": "ME/CFS: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, , what steps her Department is taking to support NHS hospitals to provide safe and appropriate care for people with severe and very severe myalgic encephalomyelitis while the development of special",
+   "dateTabled": "2026-10-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1948423,
+   "uin": "34318",
+   "heading": "ME/CFS: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, when a decision will be made on whether to commission a specialised service for people with very severe myalgic encephalomyelitis as laid out in the ME/CFS Delivery Plan.",
+   "dateTabled": "2026-10-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1946787,
+   "uin": "32907",
+   "heading": "Visas: Overseas Students",
+   "questionText": "To ask the Secretary of State for the Home Department, what time scales are in place for student visa application processing.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1932434,
+   "uin": "21794",
+   "heading": "Brain: Tumours",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what consideration she has given to the potential impact of the use of Depo-Provera on trends in the level of meningioma.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1932432,
+   "uin": "21792",
+   "heading": "Post Offices: Business Rates",
+   "questionText": "To ask the Chancellor for the Exchequer, whether the Government has considered extending the proposed 20% business rates reduction for pubs, social clubs and live music venues to post offices.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1932433,
+   "uin": "21793",
+   "heading": "Post Offices: Business Rates",
+   "questionText": "To ask the Chancellor of the Exchequer, if the Government will extend the principle underpinning its new business rates relief for pubs, social clubs and live music venues to post offices, in recognition of the services they provide and their contribution",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1924818,
+   "uin": "16542",
+   "heading": "Gaza: Overseas Students",
+   "questionText": "To ask the Secretary of State for Education, further to written statement UIN HCWS144, what support will be available for the dependents of eligible students from Gaza travelling to UK universities.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1924416,
+   "uin": "16078",
+   "heading": "Gaza: Overseas Students",
+   "questionText": "To ask the Secretary of State for Education, with reference to written statement HCWS144, whether evacuation costs will be charged to universities.",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1924414,
+   "uin": "16077",
+   "heading": "Gaza: Overseas Students",
+   "questionText": "To ask the Secretary of State for Education, with reference to written statement HCWS144, what ongoing communications plans are in place within her Department for liaising with universities and other local services to prepare for the arrival of students f",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1924412,
+   "uin": "16076",
+   "heading": "Gaza: Overseas Students",
+   "questionText": "To ask the Secretary of State for Education, further to written statement UIN HCWS144, if she will make a statement on the available support for students from Gaza, including whether support will operate in the same form as 2025, with the same format and ",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1924410,
+   "uin": "16075",
+   "heading": "Gaza: Overseas Students",
+   "questionText": "To ask the Secretary of State for Education, further to written statement UIN HCWS144, what steps she taking to ensure that students from Gaza due to study in Scotland, are able to enter the UK prior to the earlier academic year start dates in Scotland.",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1928056,
+   "uin": "900952",
+   "heading": "Energy Supply: Scotland",
+   "questionText": "To ask the Secretary of State for Scotland, what recent discussions he has had with Cabinet colleagues on Scotland’s contribution to UK energy security.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Scotland Office"
+  },
+  {
+   "id": 1924820,
+   "uin": "16543",
+   "heading": "Immigration Controls: Gaza",
+   "questionText": "To ask the Secretary of State for the Home Department, further to written statement UIN HCWS144, what plans her Department has to help support the dependents of eligible students from Gaza travelling to UK universities.",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1924824,
+   "uin": "16544",
+   "heading": "Immigration Controls: Gaza",
+   "questionText": "To ask the Secretary of State for the Home Department, whether steps will be taken to support students from Gaza currently studying at UK universities to remain temporarily in the UK following graduation further to the eighteen months allowed under the UK",
+   "dateTabled": "2026-07-07T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1924368,
+   "uin": "16074",
+   "heading": "Bank Services: Access",
+   "questionText": "To ask the Chancellor of the Exchequer, what steps she is taking to ensure people with limited or no digital access are (a) aware of and (b) able to respond to the Access to Banking Services Review.",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1909618,
+   "uin": "4540",
+   "heading": "Pedestrian Crossings: Design",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the answer of 18 May 2026 to Question 470 on Pedestrian Crossings: Design, what assessment she has made of the potential merits of adopting the Welsh Government's amendments to section 14 of the Tra",
+   "dateTabled": "2026-05-29T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1909626,
+   "uin": "4548",
+   "heading": "State Retirement Pensions: Women",
+   "questionText": "To ask the Secretary of State for Work and Pensions, whether his Department has undertaken comparative analysis of previous Government compensation schemes when assessing options for financial redress for women affected by changes to the State Pension age",
+   "dateTabled": "2026-05-29T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1909625,
+   "uin": "4547",
+   "heading": "State Retirement Pensions: Women",
+   "questionText": "To ask the Secretary of State for Work and Pensions, whether his Department has undertaken modelling of the estimated cost of potential compensation schemes for women affected by changes to the State Pension age.",
+   "dateTabled": "2026-05-29T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1907239,
+   "uin": "2817",
+   "heading": "Gaza: Humanitarian Aid",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps she is taking to secure the release of British Nationals detained by Israel as a result of their participation in the Global Sumud Flotilla.",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1907240,
+   "uin": "2818",
+   "heading": "Gaza: Humanitarian Aid",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps she is taking to ensure the delivery of aid to Gaza.",
+   "dateTabled": "2026-05-19T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1904585,
+   "uin": "417",
+   "heading": "UK Carbon Border Adjustment Mechanism",
+   "questionText": "To ask the Chancellor of the Exchequer, what steps her Department is taking to align the UK Carbon Border Adjustment Mechanism with (a) the EU and (b) other international partners to (i) minimise trade frictions and (ii) administrative burdens for UK busi",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1904584,
+   "uin": "416",
+   "heading": "UK Carbon Border Adjustment Mechanism",
+   "questionText": "To ask the Chancellor of the Exchequer, what recent assessment her Department has made of the risk of carbon leakage under the UK Carbon Border Adjustment Mechanism, particularly in relation to imports from countries with high carbon intensity production.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1904583,
+   "uin": "415",
+   "heading": "UK Carbon Border Adjustment Mechanism",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment she has made of the potential impact of the differences between the UK and EU Carbon Border Adjustment Mechanisms on the competitiveness of UK industries.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1904582,
+   "uin": "414",
+   "heading": "UK Carbon Border Adjustment Mechanism",
+   "questionText": "To ask the Chancellor of the Exchequer, what her planned timetable is for publishing the (a) scope, (b) methodology, (c) sectoral coverage and (d) other details of the UK Carbon Border Adjustment Mechanism.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1908412,
+   "uin": "900085",
+   "heading": "Business: Operating Costs",
+   "questionText": "To ask the Secretary of State for Business and Trade, what steps he is taking to support businesses with operating costs.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1907775,
+   "uin": "900063",
+   "heading": "Breast Cancer: Research",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what discussions she has had with the Secretary of State for Health and Social Care on research funding for the Lobular Breast Cancer Moonshot Project.",
+   "dateTabled": "2026-05-14T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1904638,
+   "uin": "470",
+   "heading": "Pedestrian Crossings: Design",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Better Connected Strategy, published on 2 April 2026, what assessment she has made of the potential merits of consistency in zebra crossing design across the UK.",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1904637,
+   "uin": "469",
+   "heading": "Pedestrian Crossings",
+   "questionText": "To ask the Secretary of State for Transport, with reference to the Better Connected Strategy published on 2 April 2026, whether she has had discussions with (a) Transport Scotland and (b) the Welsh Government on zebra crossings at the junction between roa",
+   "dateTabled": "2026-05-13T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1889270,
+   "uin": "119468",
+   "heading": "Fertilisers: Costs",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential impact of the war in the Middle East on the cost of fertiliser for farmers.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1902347,
+   "uin": "129257",
+   "heading": "Warm Homes Plan",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, pursuant to the Answer of 31 March 2026 to Question 122806 on the Warm Homes Plan, what value of funding has been reallocated between projects under the Warm Homes: Local Grant and the Warm H",
+   "dateTabled": "2026-04-22T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1903169,
+   "uin": "908860",
+   "heading": "Access to Work Programme",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what steps he is taking to reduce the time taken to process Access to Work claims.",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1891284,
+   "uin": "120936",
+   "heading": "Asylum: Chevening Scholarships Programme",
+   "questionText": "To ask the Secretary of State for the Home Department, how many Chevening Scholars who have claimed asylum in each year between 2021 and 2025 broken down by home country.",
+   "dateTabled": "2026-03-16T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1899283,
+   "uin": "908654",
+   "heading": "Breast Cancer: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps his Department is taking to improve outcomes for invasive lobular breast cancer patients.",
+   "dateTabled": "2026-03-26T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1894544,
+   "uin": "123355",
+   "heading": "Sepsis: Animal Experiments",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what assessment her Department has made of the use of animal testing in sepsis research.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1893827,
+   "uin": "122807",
+   "heading": "Taliban: Minority Groups and Women",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of reports that recent criminal regulations introduced by the Taliban impose harsher punishments on women and minority groups; and what represent",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1893826,
+   "uin": "122806",
+   "heading": "Warm Homes Plan",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what estimate his Department has made of the level of underspend, or projected underspend, in the first year of the Warm Homes Local Grant and Warm Homes Social Fund; how many local authoriti",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1893669,
+   "uin": "122781",
+   "heading": "Diesel: Prices",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the answer of 19 March to question 120937, if she will respond to the original question as it relates to the fishing industry.",
+   "dateTabled": "2026-03-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1891305,
+   "uin": "120938",
+   "heading": "Diesel: Prices",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what recent assessment she has made of the potential impact of diesel price levels on the sustainability of the fishing industry.",
+   "dateTabled": "2026-03-16T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1891301,
+   "uin": "120937",
+   "heading": "Diesel: Prices",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what steps he is taking to provide support to the fishing industry with changing diesel prices.",
+   "dateTabled": "2026-03-16T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1888740,
+   "uin": "118869",
+   "heading": "Fuel Oil",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment he has made of the potential impact of the Middle East conflict on the cost of heating oil for domestic users.",
+   "dateTabled": "2026-03-09T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1881374,
+   "uin": "113191",
+   "heading": "Work Capability Assessment: Appeals",
+   "questionText": "To ask the Secretary of State for Work and Pensions, how many cases were awaiting Work Capability Assessment reassessments as of 31 January 2026 in (a) England, (b) Scotland and (c) Wales.",
+   "dateTabled": "2026-02-12T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1879453,
+   "uin": "111439",
+   "heading": "Work Capability Assessment",
+   "questionText": "To ask the Secretary of State for Work and Pensions, the current (a) mean average and (b) longest waiting time for a Work Capability Assessment reassessment.",
+   "dateTabled": "2026-02-06T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1879452,
+   "uin": "111438",
+   "heading": "Work Capability Assessment",
+   "questionText": "To ask the Secretary of State for Work and Pensions, how many cases were awaiting Work Capability Assessment reassessments as of 31 January 2026 in each constituency.",
+   "dateTabled": "2026-02-06T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1868916,
+   "uin": "103874",
+   "heading": "Afghanistan: Human Rights",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, pursuant to the answer of 6 January 2026 to Question UIN 101823, whether her Department (a) acknowledges; and (b) accepts the findings of the People's Tribunal of Women of Af",
+   "dateTabled": "2026-01-07T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1866697,
+   "uin": "101824",
+   "heading": "Leukaemia: Diagnosis",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether his Department will commit to publishing regular data on leukaemia diagnosis delays and outcomes.",
+   "dateTabled": "2026-01-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1866686,
+   "uin": "101822",
+   "heading": "Afghanistan: UN High Commissioner for Refugees",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, if her Department has any plans to provide financial support to the operations of UNHCR in Afghanistan.",
+   "dateTabled": "2026-01-02T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1866687,
+   "uin": "101823",
+   "heading": "Afghanistan: Human Rights",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps she is taking to implement the recommendations of the People's Tribunal of Women of Afghanistan's judgement of 11 December 2025.",
+   "dateTabled": "2026-01-02T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1973844,
+   "uin": "53982",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, whether her Department has assessed potential gaps in the regulatory framework governing online advertising for collective legal claims, including where advertisers or litigation organis",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1973843,
+   "uin": "53981",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Justice, whether his Department will require advertisements recruiting UK consumers to group claims to state who is eligible, who is paying and what may be deducted from any compensation.",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1973842,
+   "uin": "53980",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Justice, whether his Department's work with HM Treasury and the Financial Conduct Authority on litigation funding will consider the use of paid social media creators to recruit claimants.",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1973841,
+   "uin": "53979",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Justice, if he will bring forward proposals to ensure that persons who recruit consumers to collective actions are subject to enforceable conduct requirements.",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1973840,
+   "uin": "53978",
+   "heading": "",
+   "questionText": "To ask the Chancellor of the Exchequer, whether he plans to include paid recruitment of consumers in Great Britain to overseas class actions within the Financial Conduct Authority's regulatory perimeter.",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1973896,
+   "uin": "53934",
+   "heading": "",
+   "questionText": "To ask the Minister for the Cabinet Office, further to the Answer of 3 March 2026 to Question 113276, what funding, excluding the existing allocation for the Women, Peace and Security Helpdesk, has been allocated under the Integrated Security Fund to Wome",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1973895,
+   "uin": "53933",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether the refreshed UK National Action Plan on Women, Peace and Security will be accompanied by a costed implementation plan covering the period to 2030.",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1973894,
+   "uin": "53932",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether his Department plans to share an embargoed draft of the refreshed UK National Action Plan on Women, Peace and Security with civil society organizations for comment pr",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1973893,
+   "uin": "53931",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, how much funding for Women, Peace and Security has been provided to local women's rights organisations and women-led peacebuilding organisations in fragile and conflict-affec",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1973892,
+   "uin": "53930",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what budget has been allocated to the Women and Equalities Community of Expertise for each financial year from 2026/27 to 2028/29.",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1973891,
+   "uin": "53929",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what the monetary value of allocations to standalone Women, Peace and Security programmes is for each financial year from 2025/26 to 2028/29, broken down by (a) centrally man",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1973890,
+   "uin": "53928",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps his Department is taking to allow women's rights organisations and women peacebuilders to inform the work of the Women and Equalities Community of Expertise.",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1973889,
+   "uin": "53927",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what role the Women and Equalities Community of Expertise will have in supporting the delivery of the UK's commitments on Women, Peace and Security.",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1973888,
+   "uin": "53926",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, how many specialist gender adviser posts were in place prior to the FCDO2030 restructuring and how many are planned under the new structure, broken down by (a) UK-based and (",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1973886,
+   "uin": "53924",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, how many full-time equivalent posts dedicated to Women, Peace and Security were in place prior to the FCDO2030 restructuring; and how many are planned under the departmental ",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1973885,
+   "uin": "53923",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what mechanisms will be established under FCDO2030 to ensure that women, peace and security specialists inform the development and delivery of the Department's women and girl",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1973884,
+   "uin": "53922",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps his Department is taking to respond to the global rollback on the rights of women and girls as part of its work on Women, Peace and Security, Violence Against Wome",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1973883,
+   "uin": "53921",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment he has made of the potential impact of the objectives and commitments of the UK National Action Plan on Women, Peace and Security on the implementation and mo",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1973882,
+   "uin": "53920",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what arrangements are in place for coordination between the Ministers responsible for (a) Women, Peace and Security and (b) Violence Against Women and Girls.",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1973881,
+   "uin": "53919",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, which directorate will have responsibility for Women, Peace and Security under the FCDO2030 departmental structure.",
+   "dateTabled": "2026-12-17T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1972493,
+   "uin": "53154",
+   "heading": "",
+   "questionText": "To ask the Secretary of State for Defence, what communication was given to Afghan families living in military accommodation about their housing arrangements being valid for 3 years.",
+   "dateTabled": "2026-12-15T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  }
+ ],
+ "historyComplete": true
+}

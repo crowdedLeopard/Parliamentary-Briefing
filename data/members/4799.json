@@ -1,0 +1,912 @@
+{
+ "id": 4799,
+ "fetchedOn": "2026-12-18",
+ "core": {
+  "id": 4799,
+  "nameListAs": "Nichols, Charlotte",
+  "nameDisplayAs": "Charlotte Nichols",
+  "nameFullTitle": "Charlotte Nichols MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "F",
+  "latestHouseMembership": {
+   "membershipFrom": "Warrington North",
+   "membershipFromId": 4379,
+   "house": 1,
+   "membershipStartDate": "2019-12-12T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4799/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Warrington North",
+    "id": 4379,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Warrington North",
+    "id": 3829,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Charlotte Nichols",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Shadow Minister (Equalities Office)",
+    "id": 964,
+    "startDate": "2021-05-14T00:00:00",
+    "endDate": "2021-09-14T00:00:00",
+    "additionalInfo": "Government Equalities Office",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/government-equalities-office"
+   }
+  ],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2019-12-12T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "European Statutory Instruments Committee",
+    "id": 393,
+    "startDate": "2020-02-10T00:00:00",
+    "endDate": "2021-11-02T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "European Scrutiny Committee",
+    "id": 69,
+    "startDate": "2020-03-02T00:00:00",
+    "endDate": "2021-11-02T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Business, Innovation, Science and Trade Committee",
+    "id": 365,
+    "startDate": "2020-05-11T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Higher Education (Freedom of Speech) Bill",
+    "id": 538,
+    "startDate": "2021-09-07T00:00:00",
+    "endDate": "2021-09-22T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Product Security and Telecommunications Infrastructure Bill",
+    "id": 590,
+    "startDate": "2022-03-02T00:00:00",
+    "endDate": "2022-03-08T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Business and Trade Sub-Committee on National Security and Investment",
+    "id": 631,
+    "startDate": "2022-06-28T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Social Housing (Regulation) Bill [HL]",
+    "id": 628,
+    "startDate": "2022-11-23T00:00:00",
+    "endDate": "2022-11-29T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Online Safety (Re-committed Clauses and Schedules) Bill",
+    "id": 634,
+    "startDate": "2022-12-07T00:00:00",
+    "endDate": "2022-12-15T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Workers (Predictable Terms and Conditions) Bill",
+    "id": 658,
+    "startDate": "2023-03-01T00:00:00",
+    "endDate": "2023-03-08T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Energy Bill [HL]",
+    "id": 669,
+    "startDate": "2023-05-22T00:00:00",
+    "endDate": "2023-06-29T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Licensing Hours Extensions Bill",
+    "id": 704,
+    "startDate": "2024-02-07T00:00:00",
+    "endDate": "2024-05-30T00:01:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Zoological Society of London (Leases) Bill",
+    "id": 707,
+    "startDate": "2024-02-21T00:00:00",
+    "endDate": "2024-02-28T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Speaker's Committee for the Independent Parliamentary Standards Authority",
+    "id": 143,
+    "startDate": "2024-11-20T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Bank Resolution (Recapitalisation) Bill [HL]",
+    "id": 774,
+    "startDate": "2025-02-05T00:00:00",
+    "endDate": "2025-02-11T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Controlled Drugs (Procedure for Specification) Bill",
+    "id": 807,
+    "startDate": "2025-06-25T00:00:00",
+    "endDate": "2025-06-25T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Visitor Levy (England) Bill",
+    "id": 860,
+    "startDate": "2026-11-26T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [],
+ "focus": [],
+ "synopsis": "Charlotte Nichols is the Labour MP for <a href='/constituency/4379/overview'>Warrington North</a>, and has been an MP continually since 12 December 2019.",
+ "history": [
+  {
+   "id": 1972368,
+   "uin": "53266",
+   "heading": "Immigration",
+   "questionText": "To ask the Secretary of State for the Home Department, if she will make it her policy to introduce a twelve month transitional clause allowing people who are already within 12 months of completing 10 years’ continuous lawful residence to apply under the e",
+   "dateTabled": "2026-12-15T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1966132,
+   "uin": "47871",
+   "heading": "Drugs: Misuse",
+   "questionText": "To ask the Secretary of State for the Home Department, whether her Department has reviewed the potential impact of harm reduction policies on the number of drug-related offences in the criminal justice system.",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1966131,
+   "uin": "47870",
+   "heading": "Drugs: Misuse",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether her Department has assessed the potential impact of peer-led harm reduction initiatives on levels of engagement with drug treatment services among at-risk populations.",
+   "dateTabled": "2026-11-30T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1959001,
+   "uin": "42479",
+   "heading": "Premium Bonds",
+   "questionText": "To ask the Chancellor of the Exchequer, what his Department estimates is the total value of a) premium bonds and b) premium bond winnings held by deceased individuals.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1958899,
+   "uin": "42377",
+   "heading": "BBC: Local Broadcasting",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, whether regional news programmes will face scale backs in the context of an announcement made to cut £500 million from the BBC budget by 2028.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1958946,
+   "uin": "42424",
+   "heading": "BBC: Broadcasting Programmes",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, whether she has had discussions with the BBC on the criteria it uses to decide what news and factual television shows to commission.",
+   "dateTabled": "2026-11-11T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1951193,
+   "uin": "36590",
+   "heading": "Criminal Proceedings: Sexual Offences",
+   "questionText": "To ask the Attorney General, how many cases involving allegations of rape and serious sexual offences were administratively finalised by the Crown Prosecution Service in each of the last five years because requested evidence had not been supplied by the i",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Attorney General's Office"
+  },
+  {
+   "id": 1951188,
+   "uin": "36585",
+   "heading": "Criminal Proceedings: Sexual Offences",
+   "questionText": "To ask the Attorney General, what procedures are in place for reopening cases involving allegations of rape and serious sexual offences that have been administratively closed by the Crown Prosecution Service following a failure by the investigating police",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Attorney General's Office"
+  },
+  {
+   "id": 1951184,
+   "uin": "36581",
+   "heading": "Sexual Offences: Evidence",
+   "questionText": "To ask the Attorney General, what guidance the Crown Prosecution Service follows when administratively closing cases involving allegations of rape or serious sexual offences where further evidence has been requested from the investigating police force but",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Attorney General's Office"
+  },
+  {
+   "id": 1951186,
+   "uin": "36583",
+   "heading": "Sexual Offences: Evidence",
+   "questionText": "To ask the Attorney General, what assessment he has made of the potential impact of communication failures between police forces and the Crown Prosecution Service on delays in rape and serious sexual offence investigations; and what steps are being taken ",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Attorney General's Office"
+  },
+  {
+   "id": 1951185,
+   "uin": "36582",
+   "heading": "Sexual Offences: Victims",
+   "questionText": "To ask the Attorney General, whether the Crown Prosecution Service is required to ensure that victims of rape and serious sexual offences are informed when cases referred by the police are administratively finalised without a charging decision.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Attorney General's Office"
+  },
+  {
+   "id": 1951195,
+   "uin": "36592",
+   "heading": "Criminal Proceedings: Sexual Offences",
+   "questionText": "To ask the Attorney General, what arrangements exist for identifying responsibility where failures in communication between the police and Crown Prosecution Service result in substantial delays or the administrative closure of cases involving allegations ",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Attorney General's Office"
+  },
+  {
+   "id": 1952748,
+   "uin": "37676",
+   "heading": "Swimming Pools",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, how many swimming pools are local authorities required to operate in their area.",
+   "dateTabled": "2026-10-23T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1951824,
+   "uin": "37088",
+   "heading": "Sexual Offences: Criminal Investigation",
+   "questionText": "To ask the Secretary of State for Justice, what steps his Department is taking to ensure that victims of rape and serious sexual offences receive accurate and timely information about the progress of criminal investigations, as set out in the Victims’ Cod",
+   "dateTabled": "2026-10-21T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1951539,
+   "uin": "36803",
+   "heading": "Export Controls: Nuclear Power",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what the process is for obtaining export control licences for nuclear-related goods, technology and services.",
+   "dateTabled": "2026-10-21T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1951540,
+   "uin": "36804",
+   "heading": "Export Controls: Nuclear Power",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what changes have been made to the export control licensing regime for nuclear-related exports following the Nuclear Regulatory Review and the Government’s response, Building our N",
+   "dateTabled": "2026-10-21T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1951541,
+   "uin": "36805",
+   "heading": "Export Controls: Nuclear Power",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential impact of current and planned changes to the export control licensing process on approval times, transparency and predictability for nu",
+   "dateTabled": "2026-10-21T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1951179,
+   "uin": "36576",
+   "heading": "Sexual Offences: Criminal Investigation",
+   "questionText": "To ask the Secretary of State for the Home Department, what guidance is issued to police forces on maintaining accurate audit trails of (a) evidence submissions to the Crown Prosecution Service, (b) supervisory decisions, (c) case progression and (d) comm",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1951178,
+   "uin": "36575",
+   "heading": "Sexual Offences: Victims",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps she is taking to help ensure that victims of rape and serious sexual offences can obtain personal data held by police forces relating to the handling of their investigations within statutor",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1951171,
+   "uin": "36568",
+   "heading": "Sexual Offences: Criminal Investigation",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the adequacy of police procedures for investigating allegations involving both rape and other serious sexual offences; and what steps are being taken to ensure that suc",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1951168,
+   "uin": "36565",
+   "heading": "Sexual Offences: Criminal Investigation",
+   "questionText": "To ask the Secretary of State for the Home Department, what mechanisms are in place to identify and investigate cases in which police failures to progress investigations have contributed to substantial delays in decisions on whether to prosecute allegatio",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1951166,
+   "uin": "36563",
+   "heading": "Sexual Offences: Victims",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the adequacy of safeguarding arrangements for victims of rape and serious sexual offences where suspects are released under investigation without bail conditions.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1951164,
+   "uin": "36561",
+   "heading": "Sexual Offences: Victims",
+   "questionText": "To ask the Secretary of State for the Home Department, what guidance is issued to police forces on notifying victims of rape and serious sexual offences when a suspect’s pre-charge bail conditions (a) expire, (b) are varied and (c) are removed; and what m",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1951163,
+   "uin": "36560",
+   "heading": "Sexual Offences: Victims",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps her Department is taking to ensure that victims of rape and serious sexual offences receive timely and accurate updates on the progress of police investigations, including where cases are a",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1951160,
+   "uin": "36557",
+   "heading": "Sexual Offences: Criminal Investigation",
+   "questionText": "To ask the Secretary of State for the Home Department, whether she has made an assessment of the adequacy of the Metropolitan Police Service’s procedures for investigating allegations of rape and serious sexual offences where investigations remain ongoing",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1944628,
+   "uin": "30894",
+   "heading": "Epilepsy: Drugs",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what recent assessment her Department has made of the potential impact of levels of epilepsy medication availability on patient safety.",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1951091,
+   "uin": "36488",
+   "heading": "Interpreters: Sign Language",
+   "questionText": "To ask the Secretary of State for Justice, what assessment his department has made of the level of need for non police personnel vetted British Sign Language interpreters, and whether he has plans to increase this capacity.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1951090,
+   "uin": "36487",
+   "heading": "Interpreters: Sign Language",
+   "questionText": "To ask the Secretary of State for Justice, how many British Sign Language interpreters have been approved by non police personnel vetting.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1951200,
+   "uin": "36597",
+   "heading": "Sexual Offences: Victim Support Schemes",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the adequacy of independent complaints and oversight mechanisms for victims of rape and serious sexual offences whose investigations have been subject to substantial de",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1951199,
+   "uin": "36596",
+   "heading": "Sexual Offences: Victim Support Schemes",
+   "questionText": "To ask the Secretary of State for the Home Department, what avenues of redress are available to victims of rape and serious sexual offences who experience prolonged investigative delays, failures in communication between criminal justice agencies or failu",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1951172,
+   "uin": "36569",
+   "heading": "Metropolitan Police: Subject Access Requests",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the Metropolitan Police Service’s compliance with statutory deadlines for responding to Subject Access Requests under data protection legislation.",
+   "dateTabled": "2026-10-20T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1943239,
+   "uin": "30062",
+   "heading": "Nuclear Power: Job Creation",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, with reference to the Nuclear Industry Association’s 2026 Jobs Map, which shows growth in civil nuclear employment, what assessment she has made of the potential impact of implementing the re",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1943238,
+   "uin": "30061",
+   "heading": "Nuclear Power: Job Creation",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, with reference to the Nuclear Industry Association’s 2026 Jobs Map, which shows an increase in civil nuclear employment, what role the Government’s investment in the sector has played in supp",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1943237,
+   "uin": "30060",
+   "heading": "Nuclear Power: Job Creation",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, with reference to the Nuclear Industry Association’s 2026 Jobs Map, what assessment she has made of civil nuclear job figures if a third gigawatt-scale nuclear project was to be developed in ",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1939206,
+   "uin": "28055",
+   "heading": "European Company for the Financing of Railroad Rolling Stock",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what discussions he has had with the Secretary of State for Transport about the UK government signing the Eurofima treaty.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1940308,
+   "uin": "28820",
+   "heading": "Cameras: Wearable Technology",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, pursuant to the Answer of 10 September to Question 26653 on Cameras: Wearable Technology, if he will make it his policy to restrict sale of high tech smart glasses only to those wi",
+   "dateTabled": "2026-09-10T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1939205,
+   "uin": "28054",
+   "heading": "Rolling Stock: Procurement",
+   "questionText": "To ask the Secretary of State for Transport, what discussions have been had with the Chancellor of the Exchequer ahead of the rolling stock procurement and infrastructure strategy on the use of alternative financing models to secure publicly owned trains.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1939479,
+   "uin": "28057",
+   "heading": "Visas: Video Games",
+   "questionText": "To ask the Secretary of State for the Home Department, what information her Department holds on the job roles successful applicants have qualified under when applying for a global talent visa in order to work in the video games industry.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1939478,
+   "uin": "28056",
+   "heading": "Visas: Video Games",
+   "questionText": "To ask the Secretary of State for the Home Department, how many people were granted a global talent visa in order to work in the video games industry in each year since 2020.",
+   "dateTabled": "2026-09-08T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1937443,
+   "uin": "26653",
+   "heading": "Cameras: Wearable Technology",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, if he will make it his policy to restrict sale of high tech smart glasses to those with a documented accessibility need.",
+   "dateTabled": "2026-09-02T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1927109,
+   "uin": "18156",
+   "heading": "NHS: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 13 July to Question 3410, if he will make it his Department's policy to estimate the health costs caused by AI displacement in the workforce and associated stresses.",
+   "dateTabled": "2026-07-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1919711,
+   "uin": "12806",
+   "heading": "Schools: Uniforms",
+   "questionText": "To ask the Secretary of State for Education, what recent assessment her Department has made of the potential impact of school uniform requirements on pupil wellbeing during periods of extreme heat; and if she will update guidance to schools on relaxing un",
+   "dateTabled": "2026-06-24T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1923494,
+   "uin": "15451",
+   "heading": "Community Diagnostic Centres",
+   "questionText": "To ask the Secretary of State for Health and Social Care, with reference to the 10 Year Health Plan, what steps his Department is taking to encourage Integrated Care Boards to engage directly with independent providers of mobile diagnostic imaging service",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1908167,
+   "uin": "3410",
+   "heading": "Health Services: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what estimate his Department has made of the health costs caused by AI displacement in the workforce and associated stresses.",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1923095,
+   "uin": "14974",
+   "heading": "Nuclear Power: Investment",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what steps he is taking to ensure that investment in the civil nuclear sector supports the long-term resilience of the UK's wider nuclear skills base.",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1923094,
+   "uin": "14973",
+   "heading": "Nuclear Power: Skilled Workers",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what discussions he has had with the Secretary of State for Defence on ensuring a skilled workforce for the (a) civil and (b) defence nuclear sectors.",
+   "dateTabled": "2026-07-01T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1921687,
+   "uin": "13928",
+   "heading": "Nuclear Power: Economic Growth and Job Creation",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment he has made of the potential merits of large-scale nuclear in creating jobs and on economic growth.",
+   "dateTabled": "2026-06-29T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1921686,
+   "uin": "13927",
+   "heading": "Nuclear Power: Supply Chains",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, in what way a fleet-deployment approach to gigawatt-scale nuclear development will support the civil nuclear supply chain and help ensure its long-term readiness and competitiveness.",
+   "dateTabled": "2026-06-29T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1919716,
+   "uin": "12807",
+   "heading": "Schools: Temperature",
+   "questionText": "To ask the Secretary of State for Education, what assessment she has made of the adequacy of current school building standards in protecting pupils and staff from extreme heat, and what steps her Department is taking to improve school infrastructure to en",
+   "dateTabled": "2026-06-24T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1914662,
+   "uin": "8640",
+   "heading": "Processed Food: Labelling",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if he will make it his policy to mandate clear label markings on packaged food products to indicate excess a) salt, b) fat, c) sugar, d) trans and saturated fats and e) calories.",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1914661,
+   "uin": "8639",
+   "heading": "Processed Food: Labelling",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if he will make it her policy to mandate clear labelling of ultra-processed food.",
+   "dateTabled": "2026-06-10T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1908166,
+   "uin": "3409",
+   "heading": "Construction: Training and Work Experience",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what steps the Department is taking to help improve employer-led training and workplace experience within further and higher education, particularly in construction; and what assessment he has made of h",
+   "dateTabled": "2026-05-20T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1902297,
+   "uin": "129236",
+   "heading": "BBC: Music",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what discussions she has had with the BBC on the potential impact on the its ability to host live music events, like the BBC Radio 6 Music Festival, around the UK following the Corporation’s anno",
+   "dateTabled": "2026-04-22T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1901756,
+   "uin": "128815",
+   "heading": "NHS: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what estimate his Department has made of the increased health costs caused by AI displacement in the workforce and associated stresses; and if he will make a statement.",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1902298,
+   "uin": "129237",
+   "heading": "BBC: Local Broadcasting",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, how her Department plans to help ensure that the BBC can continue to a) invest in regional storytelling; and b) support growth in regional creative economies under a new Charter.",
+   "dateTabled": "2026-04-22T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1902055,
+   "uin": "128851",
+   "heading": "Drugs: Research",
+   "questionText": "To ask the Secretary of State for the Home Department, with reference to the Government response to the Advisory Council on the Misuse of Drugs' report, Barriers to Research Part 2: Schedule 1 Controlled Drugs, published on 16 July 2025, whether the Barri",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1902054,
+   "uin": "128850",
+   "heading": "Drugs: Research",
+   "questionText": "To ask the Secretary of State for the Home Department, with reference to the Government response to the Advisory Council on the Misuse of Drugs' report, Barriers to Research Part 2: Schedule 1 Controlled Drugs, published on 16 July 2025, what progress her",
+   "dateTabled": "2026-04-21T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1899709,
+   "uin": "127272",
+   "heading": "Nuclear Power Stations: Energy Supply",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment his Department has made of the potential level of contribution that new large-scale nuclear power stations could make to enhancing the UK's energy security.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1899707,
+   "uin": "127270",
+   "heading": "Nuclear Power Stations",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what plans his Department has to support additional large-scale nuclear power stations beyond Hinkley Point C and Sizewell C.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1899708,
+   "uin": "127271",
+   "heading": "Nuclear Power Stations: Closures",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment he has made of the potential impact of the scheduled closure of Torness, Hartlepool and Heysham nuclear power stations on baseload electricity supply.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1899710,
+   "uin": "127273",
+   "heading": "Nuclear Power Stations: Construction",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment his Department has made of the suitability of sites across the United Kingdom for new large-scale nuclear power station development.",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1897519,
+   "uin": "125465",
+   "heading": "Environment Agency: Local Government",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will take steps with the Secretary of State for Housing, Communities and Local Government to allow the Environment Agency's online reporting tool to also send notification of re",
+   "dateTabled": "2026-04-10T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1894522,
+   "uin": "123344",
+   "heading": "Data Protection: Productivity",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, pursuant to the answer of 20 March 2026 to question 120026, if she will make it her policy to make a definitive empirical study specifying UK-wide GDPR impact on productivity.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1894521,
+   "uin": "123343",
+   "heading": "Juries",
+   "questionText": "To ask the Secretary of State for Justice, pursuant to his answer of 18 March to question 120027, whether he will publish the results of his department's engagement with the judiciary about their personal safety and security associated with the Courts and",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1876075,
+   "uin": "109248",
+   "heading": "Children: Speech and Language Disorders",
+   "questionText": "To ask the Secretary of State for Education, what assessment he has made of the adequacy of the (a) availability and (b) consistency of guidance offered to parents of children with communication difficulties.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1890810,
+   "uin": "120517",
+   "heading": "National Highways: Pay",
+   "questionText": "To ask the Secretary of State for Transport, whether the third Road Investment strategy (RIS3) can include specific funding to enable National Highways to pay its employees the £1,500 Pay Remit Guidance payment (which has been withheld by National Highway",
+   "dateTabled": "2026-03-12T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1890808,
+   "uin": "120515",
+   "heading": "Government Departments: Pay",
+   "questionText": "To ask the Minister for the Cabinet Office, whether any Department covered by the Pay Remit Guidance had its 2022/23 budget increased or altered to enable the £1,500 Pay Remit Guidance payment to be made.",
+   "dateTabled": "2026-03-12T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1890105,
+   "uin": "120026",
+   "heading": "Data Protection: Productivity",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what impact her Department estimates GDPR regulations have had on productivity since they were adopted.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1890989,
+   "uin": "120643",
+   "heading": "Odour Pollution",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if her Department will issue guidance to (a) the Environment Agency and (b) local authority officers setting out their respective powers to (i) identify an odour and (ii) take enforcem",
+   "dateTabled": "2026-03-13T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1890108,
+   "uin": "120028",
+   "heading": "Juries",
+   "questionText": "To ask the Secretary of State for Justice, whether judges have been consulted about possible increased personal risks of replacing some jury trials with named judge trials as proposed in the Courts and Tribunals Bill.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1890107,
+   "uin": "120027",
+   "heading": "Juries",
+   "questionText": "To ask the Secretary of State for Justice, what assessment his Department has made of the level of risk to named judges who replace juries in trials.",
+   "dateTabled": "2026-03-11T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1884064,
+   "uin": "115114",
+   "heading": "Bereavement Support Payment",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what the annual cost has been for the Bereavement Support Payment over the last five years, including regional breakdown, and the percentage of those eligible who claim this.",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1879356,
+   "uin": "111443",
+   "heading": "Toothpaste: Women",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps he is taking to help ensure that women can access toothpaste that is appropriate for their saliva's ph level.",
+   "dateTabled": "2026-02-06T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1876767,
+   "uin": "109609",
+   "heading": "Recruitment: Artificial Intelligence",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what steps she is taking to ensure that job applicants with protected characteristics are not discriminated against when AI is used to assess applications.",
+   "dateTabled": "2026-01-29T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1879200,
+   "uin": "111212",
+   "heading": "Grouse Moors: Subsidies",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, if she will make it her policy to reverse the 2014 increase in subsidy for grouse moorlands.",
+   "dateTabled": "2026-02-05T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1876766,
+   "uin": "109608",
+   "heading": "Cars",
+   "questionText": "To ask the Secretary of State for Transport, if she will make it her policy that the inclusion of an AED and bleed kit should be mandatory for a) new cars and b) company car leases.",
+   "dateTabled": "2026-01-29T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1870953,
+   "uin": "105361",
+   "heading": "Cervical Cancer: Screening",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment his Department has made of the potential impact of self-sampling on reaching under-screened populations for cervical cancer; and what estimate he has made of the uptake of (a) in-cl",
+   "dateTabled": "2026-01-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1870952,
+   "uin": "105360",
+   "heading": "Cervical Cancer: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if he will publish a delivery plan that includes (a) who is responsible for each of the actions in the Cervical cancer elimination by 2040 – plan for England, (b) when they will be delivered and (c",
+   "dateTabled": "2026-01-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1871057,
+   "uin": "105389",
+   "heading": "Census: Armed Forces",
+   "questionText": "To ask the Minister for the Cabinet Office, what assessment he has made of the potential merits of the 2031 Census recording previous service in the UK armed forces.",
+   "dateTabled": "2026-01-13T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1869631,
+   "uin": "104348",
+   "heading": "Landlords: Income Tax",
+   "questionText": "To ask the Chancellor of the Exchequer, what measures she is taking to help ensure all landlords declare their rental income accurately.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1869630,
+   "uin": "104347",
+   "heading": "Parking: Private Sector",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, when he will respond to the Private parking code of practice consultation.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1971841,
+   "uin": "52594",
+   "heading": "Immigration: Hong Kong",
+   "questionText": "To ask the Secretary of State for the Home Department, whether she plans to grant transitional protections to current BN(O) visa holders in implementing the B2 proposal.",
+   "dateTabled": "2026-12-14T00:00:00",
+   "answeringBodyName": "Home Office"
+  }
+ ],
+ "historyComplete": true
+}
