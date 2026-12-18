@@ -28,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from agents import write_and_validate  # noqa: E402
 from api import Api  # noqa: E402
 from checks import run_checks  # noqa: E402
+from contract import check_feed  # noqa: E402
 from feed import build_feed, window  # noqa: E402
 from members import build_profiles  # noqa: E402
 from render import render  # noqa: E402
@@ -84,6 +85,10 @@ def build(a, run_date: date, from_date: str, to_date: str, paths: dict, status: 
         api = Api()
         try:
             feed = build_feed(api, run_date)
+            # The daily load reads this file unattended: check its shape first (pipeline/contract.py).
+            feed, repairs = check_feed(feed, from_date, to_date)
+            if repairs:
+                status["feedRepairs"] = repairs
             jsave(paths["feed"], feed)
             logging.info("feed: %d screened, %d questions and %d statements matched", feed["questionsScanned"],
                          len(feed["writtenQuestions"]), len(feed["writtenStatements"]))
