@@ -1,0 +1,296 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 504,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "No sitting; Whitehall's Copilot agents revealed",
+   "now": "Whitehall outlines AI agent use safeguards",
+   "reason": "The six-word title names the dominant theme without implying a new disclosure or uniform product deployment."
+  },
+  {
+   "where": "headline",
+   "was": "with the FCDO and MOD naming Microsoft 365 Copilot",
+   "now": "with the FCDO naming Microsoft 365 Copilot and the MOD naming Copilot",
+   "reason": "Answer 51170 names the full product; answer 51729 says only Copilot."
+  },
+  {
+   "where": "summary",
+   "was": "this briefing covers only written answers and committee publications",
+   "now": "this briefing reports written answers, with committee-publication metadata screened separately",
+   "reason": "No committee items are included, and the evidence supplies publication metadata rather than publication contents."
+  },
+  {
+   "where": "very_important[0].title",
+   "was": "Departments confirm civil servants use AI agents, several through Copilot",
+   "now": "Departments describe AI agent permissions and safeguards",
+   "reason": "The answers establish permissions and safeguards, not consistent evidence of actual use across all departments; only two name a product."
+  },
+  {
+   "where": "very_important[0].why",
+   "was": "the approved route to AI agents in at least two departments, including Defence",
+   "now": "The answers describe different safeguards for permitted AI-agent use, including approved tools, human review and training. They do not establish an exclusive supplier or a common deployment model. Sir John sits on the Intelligence and Security Committee of Parliament.",
+   "reason": "The FCDO says including, while the MOD describes most capabilities as trials or beta. Neither establishes exclusivity."
+  },
+  {
+   "where": "very_important[1].why",
+   "was": "voluntary best practices rather than legislation",
+   "now": "The reply sets out the Government's human-control principle and the AI Security Institute's three frontier-development best practices, without providing a report-specific assessment.",
+   "reason": "Answer HL6394 does not describe the practices as voluntary or present them as an alternative to legislation."
+  },
+  {
+   "where": "very_important[2].title",
+   "was": "Government backs Ofgem's data centre grid queue deposit",
+   "now": "Government supports action on speculative data-centre projects",
+   "reason": "The minister explicitly supports measures against speculation but leaves the proposed fee's design and decision to Ofgem."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "the Business Secretary",
+   "now": "the Secretary of State for Business, Innovation, Science and Trade",
+   "reason": "Uses the department and office specified in question 51613."
+  },
+  {
+   "where": "very_important[2].why",
+   "was": "It will affect the cost and timing of new UK capacity and of AI Growth Zones.",
+   "now": "The proposal concerns access to scarce grid capacity, but its design remains for Ofgem to decide and the answer does not quantify its effects. Dame Chi sits on the Commons Science and Technology Committee and the National Policy Statement for Data Centres Committee.",
+   "reason": "The answer gives no quantified or certain outcome for costs, timing or AI Growth Zones; committee memberships are supported by the profile."
+  },
+  {
+   "where": "questions[0].why",
+   "was": "Formal NCSC guidance on agentic AI is coming. It is likely to shape security requirements for agent platforms used in government, including Copilot-based agents.",
+   "now": "The answer describes work towards more formal guidance, rather than announcing minimum security standards or a publication date.",
+   "reason": "Answer 52297 describes development work, not a publication commitment or platform-specific requirements."
+  },
+  {
+   "where": "questions[1].why",
+   "was": "Departments are restricting staff to approved AI services and blocking others. This makes the approved suppliers, and the approval process, more significant in public-sector AI procurement.",
+   "now": "The answers distinguish between an explicit corporate-device access block at the FCDO and a statement of non-use at the MoJ.",
+   "reason": "The MoJ answer establishes non-use, not an access ban or a procurement policy."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "co-located with supported large-scale biomass generation",
+   "now": "co-located with existing, supported large-scale biomass generation",
+   "reason": "Restores the qualification in answer 51386."
+  },
+  {
+   "where": "questions[2].why",
+   "was": "Greens are using the Data Centre Covenant to challenge the energy sources behind data-centre growth, which shows how environmental opposition is being framed.",
+   "now": "The answer distinguishes existing biomass sustainability criteria from an assessment against the Covenant: no specific compatibility assessment has been made.",
+   "reason": "A single question does not establish a party-wide strategy or the member's motivation."
+  },
+  {
+   "where": "questions[3].why",
+   "was": "This confirms that sector regulators expect the Bill to reach third-party IT and service suppliers in critical supply chains.",
+   "now": "The answer says aviation supply-chain dependencies are being considered in work on the Bill; it does not confirm which third-party suppliers would fall within its scope.",
+   "reason": "Considering how dependencies can be addressed is not confirmation of the Bill's coverage."
+  },
+  {
+   "where": "questions[4].why",
+   "was": "The Government's position on lawful access to encrypted services is unchanged. This bears on cloud and communications providers' security commitments to UK customers.",
+   "now": "The answer reiterates support for strong encryption alongside targeted lawful access, while withholding information about the use and number of notices.",
+   "reason": "The evidence supports the stated policy and non-disclosure, not a broader comparison of policy changes or providers' commitments."
+  },
+  {
+   "where": "questions[5].where; questions[7].where; other[0].where",
+   "was": "DBT",
+   "now": "Department for Business, Innovation, Science and Trade",
+   "reason": "All three groups of answers are attributed to that department in the evidence."
+  },
+  {
+   "where": "questions[5].why",
+   "was": "Reforms to whistleblowing law could cover staff at AI and tech firms, linking to arguments that AI safety should come first.",
+   "now": "The consultation asks whether whistleblowing protections adequately address emerging technological risks and closes on 8 January 2027.",
+   "reason": "The answer supports the consultation's scope and deadline, not the additional advocacy framing."
+  },
+  {
+   "where": "questions[6].why",
+   "was": "This is continued scrutiny of the security of government digital services and of third-party data processors in the NHS supply chain. It is relevant to cloud and IT suppliers that handle public data.",
+   "now": "The answers address assurance for government login services and safeguards for organisations processing NHS patient data.",
+   "reason": "Keeps the explanation within the matters addressed by the two answers."
+  },
+  {
+   "where": "questions[7].why",
+   "was": "the answers show weak data on uptake",
+   "now": "The answers identify a gap in local uptake data and set out planned monitoring of partner offers, training and support.",
+   "reason": "Specifies the evidenced geographic-data limitation rather than making an unqualified judgement about monitoring."
+  },
+  {
+   "where": "questions[8].why",
+   "was": "The scope of online safety rules is widening to services of all sizes and to specific functions.",
+   "now": "The answer distinguishes the proposed under-16 restrictions from existing Online Safety Act duties and says further protections will target harmful functions such as livestreaming and communication with strangers.",
+   "reason": "The all-sizes statement concerns proposed restrictions, not a finding that existing law previously excluded smaller services."
+  },
+  {
+   "where": "other[0].why",
+   "was": "mirrors the wider debate on digital and cloud sovereignty and dependence on US technology",
+   "now": "The answers distinguish support for European satellite initiatives from UK participation in IRIS², which ministers say is not being sought.",
+   "reason": "The evidence concerns satellite policy and does not establish the asserted wider-policy analogy."
+  },
+  {
+   "where": "other[1].why",
+   "was": "This is an opening for input on digital skills and AI literacy while the curriculum consultation runs.",
+   "now": "The Commons answer encourages engagement with the public curriculum consultation on proposed digital, financial and media literacy content.",
+   "reason": "Replaces engagement-oriented commentary with the invitation and subject matter recorded in answer 51392."
+  },
+  {
+   "where": "other[1].body",
+   "was": "It proposes embedding digital, financial and media literacy across the curriculum, alongside computing content on digital and AI-generated information, and strengthened digital literacy in computing from key stages 1 to 4.",
+   "now": "The proposals embed digital, financial and media literacy across the curriculum, alongside computing content on digital and AI-generated information. Georgia Gould also said the department had strengthened digital literacy content in computing from key stages 1 to 4.",
+   "reason": "Distinguishes proposed curriculum changes from the strengthening of content that the Commons answer describes as already undertaken."
+  },
+  {
+   "where": "other[2].body",
+   "was": "new contracts under the Procurement Act 2023 are published on Find a Tender above £5 million",
+   "now": "for new contracts established under the Procurement Act 2023, the threshold for publication of the contract itself is £5 million, with publication on Find a Tender",
+   "reason": "Preserves the stated threshold and distinguishes publication of the contract itself from broader procurement-notice requirements."
+  },
+  {
+   "where": "other[2].why",
+   "was": "scrutinising transparency in public-sector IT and service contracts",
+   "now": "Mike Wood, a shadow Cabinet Office minister, asked about changes to the FCDO's contract-publication thresholds since July 2024.",
+   "reason": "The question is not limited to IT or service contracts."
+  },
+  {
+   "where": "coverage[1]",
+   "was": "Screened 451 written questions answered on 18 December. There were no written statements and no Hansard debates.",
+   "now": "The evidence reports 451 written questions screened for 18 December, no written statements and no Hansard debates.",
+   "reason": "Attributes the screening total to the evidence rather than implying all 451 answer texts were supplied and individually reviewed."
+  },
+  {
+   "where": "coverage[2]",
+   "was": "Screened 7 committee publications dated 18 December. These covered the National Planning Policy Framework, the EU Entry/Exit System and ETA, the BBC Charter, HS2 and Euston, a statutory instrument report and Treasury Committee formal minutes. None was on core topics.",
+   "now": "Reviewed metadata for 7 committee publications dated 18 December: the National Planning Policy Framework; the EU Entry/Exit System and Electronic Travel Authorisation; two BBC Charter publications; HS2 and Euston; a statutory instrument report; and Treasury Committee formal minutes. Full publication texts are not supplied.",
+   "reason": "The metadata includes electronic border management, so a blanket dismissal as unrelated is not justified; metadata alone cannot support a substantive review."
+  },
+  {
+   "where": "coverage[4]",
+   "was": "No data warnings or source gaps were reported.",
+   "now": "The dataWarnings and sourceGaps fields are empty. Some supplied written answers end mid-sentence, and committee publications are represented by metadata only.",
+   "reason": "Empty warning fields do not establish that the supplied source material is complete."
+  },
+  {
+   "where": "member_notes.350",
+   "was": "which likely explains his interest in how departments govern AI agents. His identical questions to several departments appear to be a deliberate survey of AI agent use across Whitehall.",
+   "now": "Sits on the Intelligence and Security Committee of Parliament. In the past year, 167 of 912 written questions touched these topics, mainly online safety and social media (70), artificial intelligence (65), and other technology and AI companies (61).",
+   "reason": "Retains profile-supported committee membership and history without inferring motivation or a survey strategy."
+  },
+  {
+   "where": "member_notes.4882",
+   "was": "plus AI-related directorships. This likely shapes his close interest in frontier AI risk and industry safety frameworks.",
+   "now": "Six of his nine written questions in the past year touched these topics, with cyber security and resilience the largest category. Registered interests include advisory roles in enterprise AI and cloud computing, and a non-executive chair role in a business developing AI for private security.",
+   "reason": "The profile lists one relevant non-executive chair role, not multiple AI directorships, and does not establish motivation."
+  },
+  {
+   "where": "member_notes.4124",
+   "was": "More than a third of her recent written questions concern AI, cloud, data centres and compute. Her self-declared focus on technology and manufacturing likely drives her interest in sovereign compute and data-centre grid policy.",
+   "now": "Sits on the Commons Science and Technology Committee, the National Security Strategy Joint Committee and the National Policy Statement for Data Centres Committee. In the past year, 57 of 160 written questions (36%) touched the briefing's topics overall, led by AI (26), cloud, data centres and compute (16), and cyber security and resilience (10). Her declared policy focus includes technology and manufacturing.",
+   "reason": "The 36% figure covers all relevant topics, not just AI and compute; removes an unsupported causal inference."
+  },
+  {
+   "where": "member_notes.415",
+   "was": "His declared interests include small businesses and foreign affairs. His question on AI agent security appears to be a new line of inquiry rather than a sustained campaign.",
+   "now": "Four of 67 written questions in the past year touched these topics. His declared policy focus includes small businesses and foreign affairs.",
+   "reason": "These are policy-focus entries, not registered interests; the profile does not establish a new campaign or its absence."
+  },
+  {
+   "where": "member_notes.4785",
+   "was": "his questions are likely part of opposition scrutiny of government use of technology",
+   "now": "He is a shadow Cabinet Office minister and serves on the bill committee for the Cyber Security and Resilience (Network and Information Systems) Bill. In the past year, 249 of 395 written questions concerned AI; 300 of 395 touched the briefing's topics overall.",
+   "reason": "Retains the supported role, committee and question history without attributing motives to either."
+  },
+  {
+   "where": "member_notes.5320",
+   "was": "A small but steady share of his questions concern cloud, data centres and compute. His interest in data centres appears to stem from their environmental impact.",
+   "now": "He is a Green spokesperson on environment, food and rural affairs and sits on the Environmental Audit Committee. Five of 198 written questions in the past year touched these topics, including three on cloud, data centres and compute.",
+   "reason": "The profile supports counts and public roles, not a time trend or the reason for his interest."
+  },
+  {
+   "where": "member_notes.4805",
+   "was": "her questions are likely part of opposition scrutiny of security issues",
+   "now": "She holds shadow ministerial roles for the Home Office and FCDO. Ten of 266 written questions in the past year touched these topics; cyber security and resilience, and cloud, data centres and compute, were the joint-largest categories, with four questions each.",
+   "reason": "Removes inferred motives and a claimed personal focus on state-linked actors, which the profile does not establish."
+  },
+  {
+   "where": "member_notes.4638",
+   "was": "Several of his questions this period name Slough, which suggests a strong constituency focus.",
+   "now": "He sits on the Defence Committee and the National Security Strategy Joint Committee. In the past year, 33 of 643 written questions touched these topics, led by cloud, data centres and compute (10), and data protection and privacy (8). His profile records at least one question in the period naming Slough.",
+   "reason": "The profile establishes at least one constituency reference, not several or the strength of his motivation; also removes an inferred reason for following cyber resilience."
+  },
+  {
+   "where": "member_notes.5374",
+   "was": "This likely explains his questions on encryption and investigatory powers.",
+   "now": "He sits on the Lords Justice and Home Affairs Committee. His declared policy focus includes AI, digital human rights, privacy, data adequacy and data protection.",
+   "reason": "Committee membership and policy interests do not establish why a particular question was asked."
+  },
+  {
+   "where": "member_notes.3396",
+   "was": "makes him a consistent and well-informed scrutineer of the tech sector",
+   "now": "He is the Liberal Democrat Lords spokesperson on AI and Digital. In the past year, 83 of 116 written questions (72%) touched these topics. His declared policy focus includes digital technology, AI and intellectual property.",
+   "reason": "A question count and declared focus do not establish expertise; retains neutral, evidenced profile facts."
+  },
+  {
+   "where": "member_notes.5361",
+   "was": "His questions in this period follow up government press releases in detail. This appears to be a systematic approach to holding schemes to account, with a local Essex angle.",
+   "now": "In the past year, 263 of 3,999 written questions (7%) touched these topics, led by AI (85), online safety and social media (68), and data protection and privacy (63). His profile records 11 related questions in the period.",
+   "reason": "The profile supports the counts but not the description of press-release follow-up, a local angle or an accountability strategy."
+  },
+  {
+   "where": "member_notes.5210",
+   "was": "a focused line of inquiry into space policy and European cooperation rather than broader tech interests",
+   "now": "Two of 248 written questions in the past year touched these topics. His profile records four related questions in the period.",
+   "reason": "The profile does not establish the asserted distinction between space-policy interests and broader technology interests."
+  },
+  {
+   "where": "member_notes.5193",
+   "was": "His question on under-16 social media restrictions likely reflects a broader interest in technology regulation.",
+   "now": "In the past year, 55 of 575 written questions (10%) touched these topics, mainly AI (32), government digital, IT and procurement (12), and cloud, data centres and compute (11).",
+   "reason": "Retains the supported history without inferring the motivation for the current question."
+  },
+  {
+   "where": "member_notes.4036",
+   "was": "Her questions on screen time and misinformation appear driven by concern for children's wellbeing online.",
+   "now": "In the past year, 11 of 39 written questions (28%) touched these topics, especially digital skills and education technology (5), online safety and social media (4), and cyber security and resilience (4).",
+   "reason": "The profile supports the topic history but does not establish personal motivation."
+  },
+  {
+   "where": "member_notes.5175",
+   "was": "It likely arises from the curriculum consultation rather than a wider technology focus.",
+   "now": "His profile records no earlier written questions on these topics in the past year (0 of 45).",
+   "reason": "An absence in the recorded history does not establish why an interest arose or exclude a wider interest."
+  },
+  {
+   "where": "member_notes.4384",
+   "was": "his questions are likely part of opposition scrutiny of government operations and transparency",
+   "now": "He is a shadow Cabinet Office minister. In the past year, 311 of 3,571 written questions (9%) touched these topics, including 58 on government digital, IT and procurement.",
+   "reason": "Retains supported public-role and history facts without inferring motivation."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[0].why",
+   "reason": "Removed commercial advocacy and speculation about supplier dependence, critics and future questions."
+  },
+  {
+   "where": "very_important[0].tags[4]",
+   "reason": "The cited answers do not discuss supplier dependency."
+  },
+  {
+   "where": "questions[4].tags[3]",
+   "reason": "The cited answers do not specifically discuss cloud services."
+  },
+  {
+   "where": "questions[5].tags[0]",
+   "reason": "The answer concerns whistleblowing and emerging technological risks without specifically addressing AI safety."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 31,
+  "issues": []
+ }
+}

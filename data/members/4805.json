@@ -1,6 +1,6 @@
 {
  "id": 4805,
- "fetchedOn": "2026-12-12",
+ "fetchedOn": "2026-12-19",
  "core": {
   "id": 4805,
   "nameListAs": "Kearns, Alicia",
@@ -232,7 +232,7 @@
     "name": "International Development Committee",
     "id": 98,
     "startDate": "2026-06-29T00:00:00",
-    "endDate": null,
+    "endDate": "2026-12-14T00:00:00",
     "additionalInfo": null,
     "additionalInfoLink": null
    },
@@ -356,6 +356,62 @@
  "focus": [],
  "synopsis": "Alicia Kearns is the Conservative MP for <a href='/constituency/4273/overview'>Rutland and Stamford</a>, and has been an MP continually since 12 December 2019. \r\nShe currently undertakes the roles of Shadow Minister (Home Office), Shadow Minister (Foreign, Commonwealth and Development Office), and Opposition Senior Whip (Commons).",
  "history": [
+  {
+   "id": 1971377,
+   "uin": "52190",
+   "heading": "Department for Education: China",
+   "questionText": "To ask the Secretary of State for Education, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
+   "dateTabled": "2026-12-11T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1971374,
+   "uin": "52187",
+   "heading": "Ministry of Justice: China",
+   "questionText": "To ask the Secretary of State for Justice, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
+   "dateTabled": "2026-12-11T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1972433,
+   "uin": "53202",
+   "heading": "Aviation: Cybersecurity",
+   "questionText": "To ask the Secretary of State for Transport, what steps her Department is taking with the Civil Aviation Authority to ensure airlines meet cyber security standards that protect passenger data from state-linked actors.",
+   "dateTabled": "2026-12-15T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1971375,
+   "uin": "52188",
+   "heading": "Ministry of Defence: China",
+   "questionText": "To ask the Secretary of State for Defence, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
+   "dateTabled": "2026-12-11T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1971372,
+   "uin": "52185",
+   "heading": "Treasury: China",
+   "questionText": "To ask the Chancellor of the Exchequer, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
+   "dateTabled": "2026-12-11T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1971382,
+   "uin": "52195",
+   "heading": "Home Office: China",
+   "questionText": "To ask the Secretary of State for the Home Department, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
+   "dateTabled": "2026-12-11T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1969005,
+   "uin": "50540",
+   "heading": "Hamas: Sexual Offences",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he will invite survivors of the sexual violence perpetrated by Hamas during the attacks of 7 October 2023 and the subsequent hostage-taking to participate in the glob",
+   "dateTabled": "2026-12-07T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
   {
    "id": 1967823,
    "uin": "49624",
@@ -711,7 +767,7 @@
   {
    "id": 1952293,
    "uin": "37429",
-   "heading": "National Security Adviser: Beijing",
+   "heading": "National Security Adviser: China",
    "questionText": "To ask the Minister for the Cabinet Office, if the Government will publish a read out of the National Security Advisors meetings in Beijing in July and November 2025 and March 2026.",
    "dateTabled": "2026-10-22T00:00:00",
    "answeringBodyName": "Cabinet Office"
@@ -2301,25 +2357,49 @@
    "answeringBodyName": "Ministry of Defence"
   },
   {
-   "id": 1864625,
-   "uin": "100409",
-   "heading": "Jimmy Lai",
-   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, which (a) Minister and (b) official demarched the Chinese Ambassador following the verdict on Jimmy Lai.",
-   "dateTabled": "2025-12-16T00:00:00",
-   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+   "id": 1972432,
+   "uin": "53201",
+   "heading": "Oppression",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps she is taking with the National Cyber Security Centre and the travel sector to protect people in the UK from transnational repression facilitated by the theft of passenger and booking data.",
+   "dateTabled": "2026-12-15T00:00:00",
+   "answeringBodyName": "Home Office"
   },
   {
-   "id": 1971382,
-   "uin": "52195",
-   "heading": "",
-   "questionText": "To ask the Secretary of State for the Home Department, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
-   "dateTabled": "2026-12-11T00:00:00",
+   "id": 1972431,
+   "uin": "53200",
+   "heading": "Oppression: Iran",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the potential impact of threats to target travel and hospitality datasets by Iranian state-linked actors for the purpose of identifying and monitoring opponents of the ",
+   "dateTabled": "2026-12-15T00:00:00",
    "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1972430,
+   "uin": "53199",
+   "heading": "Travel Agents: Cybersecurity",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, if she will bring forward regulations under the Cyber Security and Resilience (Network and Information Systems) Bill to bring travel and booking firms that hold passenger data within the",
+   "dateTabled": "2026-12-15T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1972429,
+   "uin": "53198",
+   "heading": "Travel: Cybersecurity",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, whether airlines, hotels, online travel agents and other travel and booking firms that hold large volumes of passenger data fall within the scope of the Cyber Security and Resilience (Ne",
+   "dateTabled": "2026-12-15T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1972426,
+   "uin": "53195",
+   "heading": "Pre-school Education: Allergies",
+   "questionText": "To ask the Secretary of State for Education, what plans the Department has to extend the allergy safeguards now required in schools in England to non-school early years settings, including nurseries and childminders.",
+   "dateTabled": "2026-12-15T00:00:00",
+   "answeringBodyName": "Department for Education"
   },
   {
    "id": 1971381,
    "uin": "52194",
-   "heading": "",
+   "heading": "Ministry of Housing, Communities and Local Government: China",
    "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
    "dateTabled": "2026-12-11T00:00:00",
    "answeringBodyName": "Ministry of Housing, Communities and Local Government"
@@ -2327,7 +2407,7 @@
   {
    "id": 1971380,
    "uin": "52193",
-   "heading": "",
+   "heading": "Department for Digital, Culture, Media and Sport: China",
    "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
    "dateTabled": "2026-12-11T00:00:00",
    "answeringBodyName": "Department for Digital, Culture, Media and Sport"
@@ -2335,7 +2415,7 @@
   {
    "id": 1971379,
    "uin": "52192",
-   "heading": "",
+   "heading": "Department for Energy Security and Net Zero: Visits Abroad",
    "questionText": "To ask the Secretary of State for Energy Security and Net Zero, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
    "dateTabled": "2026-12-11T00:00:00",
    "answeringBodyName": "Department for Energy Security and Net Zero"
@@ -2343,74 +2423,34 @@
   {
    "id": 1971378,
    "uin": "52191",
-   "heading": "",
+   "heading": "Department for Business, Innovation, Science and Trade: China",
    "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
    "dateTabled": "2026-12-11T00:00:00",
    "answeringBodyName": "Department for Business, Innovation, Science and Trade "
   },
   {
-   "id": 1971377,
-   "uin": "52190",
-   "heading": "",
-   "questionText": "To ask the Secretary of State for Education, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
-   "dateTabled": "2026-12-11T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
    "id": 1971376,
    "uin": "52189",
-   "heading": "",
+   "heading": "Department of Health and Social Care: China",
    "questionText": "To ask the Secretary of State for Health and Social Care, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
    "dateTabled": "2026-12-11T00:00:00",
    "answeringBodyName": "Department of Health and Social Care"
   },
   {
-   "id": 1971375,
-   "uin": "52188",
-   "heading": "",
-   "questionText": "To ask the Secretary of State for Defence, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
-   "dateTabled": "2026-12-11T00:00:00",
-   "answeringBodyName": "Ministry of Defence"
-  },
-  {
-   "id": 1971374,
-   "uin": "52187",
-   "heading": "",
-   "questionText": "To ask the Secretary of State for Justice, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
-   "dateTabled": "2026-12-11T00:00:00",
-   "answeringBodyName": "Ministry of Justice"
-  },
-  {
    "id": 1971373,
    "uin": "52186",
-   "heading": "",
+   "heading": "Foreign, Commonwealth and Development Office: China",
    "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
    "dateTabled": "2026-12-11T00:00:00",
    "answeringBodyName": "Foreign, Commonwealth and Development Office"
   },
   {
-   "id": 1971372,
-   "uin": "52185",
-   "heading": "",
-   "questionText": "To ask the Chancellor of the Exchequer, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
-   "dateTabled": "2026-12-11T00:00:00",
-   "answeringBodyName": "Treasury"
-  },
-  {
    "id": 1971370,
    "uin": "52183",
-   "heading": "",
+   "heading": "Cabinet Office: China",
    "questionText": "To ask the Minister for the Cabinet Office, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024.",
    "dateTabled": "2026-12-11T00:00:00",
    "answeringBodyName": "Cabinet Office"
-  },
-  {
-   "id": 1969005,
-   "uin": "50540",
-   "heading": "Hamas: Sexual Offences",
-   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he will invite survivors of the sexual violence perpetrated by Hamas during the attacks of 7 October 2023 and the subsequent hostage-taking to participate in the glob",
-   "dateTabled": "2026-12-07T00:00:00",
-   "answeringBodyName": "Foreign, Commonwealth and Development Office"
   },
   {
    "id": 1966114,

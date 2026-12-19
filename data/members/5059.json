@@ -1,6 +1,6 @@
 {
  "id": 5059,
- "fetchedOn": "2026-11-24",
+ "fetchedOn": "2026-12-19",
  "core": {
   "id": 5059,
   "nameListAs": "Josan, Gurinder Singh",
@@ -107,8 +107,8 @@
    "sortOrder": 0,
    "interests": [
     {
-     "id": 9948,
-     "interest": "Type of land/property: Residential property\r\nNumber of properties: 5\r\nLocation: Sandwell and Birmingham\r\nOwnership details: All properties are co-owned with family members\r\nRental income: Yes\r\nRental income details: Rental income is paid to all co-owners of the respective property\r\n(Registered 3 August 2024)",
+     "id": 9953,
+     "interest": "Type of land/property: Commercial property\r\nNumber of properties: 3\r\nLocation: Sandwell\r\nOwnership details: All properties are co-owned with family members\r\nRental income: Yes\r\nRental income details: Rental income is paid to all co-owners of the respective property\r\n(Registered 3 August 2024)",
      "createdWhen": "2024-08-16T15:02:25.74",
      "lastAmendedWhen": null,
      "deletedWhen": null,
@@ -116,8 +116,8 @@
      "childInterests": []
     },
     {
-     "id": 9953,
-     "interest": "Type of land/property: Commercial property\r\nNumber of properties: 3\r\nLocation: Sandwell\r\nOwnership details: All properties are co-owned with family members\r\nRental income: Yes\r\nRental income details: Rental income is paid to all co-owners of the respective property\r\n(Registered 3 August 2024)",
+     "id": 9948,
+     "interest": "Type of land/property: Residential property\r\nNumber of properties: 5\r\nLocation: Sandwell and Birmingham\r\nOwnership details: All properties are co-owned with family members\r\nRental income: Yes\r\nRental income details: Rental income is paid to all co-owners of the respective property\r\n(Registered 3 August 2024)",
      "createdWhen": "2024-08-16T15:02:25.74",
      "lastAmendedWhen": null,
      "deletedWhen": null,
@@ -150,19 +150,19 @@
      "childInterests": []
     },
     {
-     "id": 9936,
-     "interest": "Director of Josan Estates Ltd. This is an unpaid role.\r\n(Registered 3 August 2024)",
-     "createdWhen": "2024-08-16T15:04:27.9433333",
-     "lastAmendedWhen": null,
+     "id": 9932,
+     "interest": "Chair of Trustees at HOPE Unlimited Charitable Trust (formerly known as HOPE not hate Charitable Trust). This is an unpaid role.\r\n(Registered 3 August 2024; updated 18 August 2026)",
+     "createdWhen": "2026-09-08T08:55:16.8066667",
+     "lastAmendedWhen": "2024-08-16T15:04:27.9433333",
      "deletedWhen": null,
      "isCorrection": false,
      "childInterests": []
     },
     {
-     "id": 9932,
-     "interest": "Chair of Trustees at HOPE Unlimited Charitable Trust (formerly known as HOPE not hate Charitable Trust). This is an unpaid role.\r\n(Registered 3 August 2024; updated 18 August 2026)",
-     "createdWhen": "2026-09-08T08:55:16.8066667",
-     "lastAmendedWhen": "2024-08-16T15:04:27.9433333",
+     "id": 9936,
+     "interest": "Director of Josan Estates Ltd. This is an unpaid role.\r\n(Registered 3 August 2024)",
+     "createdWhen": "2024-08-16T15:04:27.9433333",
+     "lastAmendedWhen": null,
      "deletedWhen": null,
      "isCorrection": false,
      "childInterests": []
@@ -200,6 +200,38 @@
  "focus": [],
  "synopsis": "Gurinder Singh Josan is the Labour MP for <a href='/constituency/4293/overview'>Smethwick</a>, and has been an MP continually since 4 July 2024.",
  "history": [
+  {
+   "id": 1970306,
+   "uin": "51094",
+   "heading": "Self-employed: Self-assessment",
+   "questionText": "To ask the Chancellor of the Exchequer, what transitional arrangements will be in place to prevent people paying for two years within one year in 2029 in the context of the change to in-year income tax payments for self-employed people in 2029.",
+   "dateTabled": "2026-12-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1970305,
+   "uin": "51093",
+   "heading": "Self-employed: Self-assessment",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment he has made of the potential impact of requiring more frequent in-year tax payments from self-employed taxpayers from April 2029 on the late payment of their invoices.",
+   "dateTabled": "2026-12-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1970304,
+   "uin": "51092",
+   "heading": "Self-employed: Self-assessment",
+   "questionText": "To ask the Chancellor of the Exchequer, what mechanism will be available to self-employed Income Tax Self Assessment taxpayers to reduce in-year payments on account where income falls below the forecast on which those payments are based; and how quickly s",
+   "dateTabled": "2026-12-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1970303,
+   "uin": "51091",
+   "heading": "Self-employed: Self-assessment",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment he has made of the potential impact of more frequent in-year payments on self-employed people who have no Pay As You Earn income.",
+   "dateTabled": "2026-12-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
   {
    "id": 1959784,
    "uin": "43049",
@@ -407,22 +439,6 @@
    "questionText": "To ask the Secretary of State for Energy Security and Net Zero, what assessment he has made of the potential merits of using wasted and stranded renewable energy to mine bitcoin as an alternative DSR capability.",
    "dateTabled": "2026-02-05T00:00:00",
    "answeringBodyName": "Department for Energy Security and Net Zero"
-  },
-  {
-   "id": 1863152,
-   "uin": "99272",
-   "heading": "Hunting",
-   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she plans to take to prevent UK companies from sell and profit from hunts, in addition to banning trophy hunters.",
-   "dateTabled": "2025-12-11T00:00:00",
-   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
-  },
-  {
-   "id": 1860391,
-   "uin": "97319",
-   "heading": "Hunting: Animal Products",
-   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department is taking to tackle UK companies profiting from the trophy hunting of endangered animals.",
-   "dateTabled": "2025-12-04T00:00:00",
-   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
   }
  ],
  "historyComplete": true
