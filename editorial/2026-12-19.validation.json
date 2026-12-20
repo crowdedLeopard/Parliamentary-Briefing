@@ -1,0 +1,38 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 24,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "Neither House sat: a quiet Saturday",
+   "now": "Neither House Sat on Saturday",
+   "reason": "The evidence supports the absence of sittings, not a broader characterisation of the day as quiet."
+  },
+  {
+   "where": "summary",
+   "was": "Neither the Commons nor the Lords sat on Saturday 19 December. No written questions, written statements, debates or committee publications were found for the period. No relevant business is listed for today.",
+   "now": "Neither the Commons nor the Lords sat on Saturday 19 December. The supplied evidence contains no written questions, written statements, debates, committee publications or business for today.",
+   "reason": "Distinguishes empty supplied lists from findings of a completed search; no written questions or statements were scanned."
+  },
+  {
+   "where": "coverage[1]",
+   "was": "Screened: written questions (0 scanned), written statements (0 scanned), Hansard, committee publications and today's business. Nothing relevant found.",
+   "now": "Supplied evidence: written questions (0 scanned), written statements (0 scanned), Hansard (0 entries), committee publications (0 entries) and today's business (0 entries).",
+   "reason": "The evidence gives scan counts and empty lists but does not establish that all these sources were screened or assessed for relevance."
+  }
+ ],
+ "removed": [
+  {
+   "where": "headline: activity clause",
+   "reason": "Removed an unsupported activity claim and a reference inappropriate for publication."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 0,
+  "issues": []
+ }
+}
