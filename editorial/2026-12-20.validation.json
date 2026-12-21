@@ -1,0 +1,234 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 623,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "No sittings; Copilot and Whitehall AI agents",
+   "now": "Whitehall AI agents and security safeguards",
+   "reason": "Leads with the briefing's dominant theme in six words."
+  },
+  {
+   "where": "headline",
+   "was": "the Foreign Office and Ministry of Defence delivering civil servants' AI agents",
+   "now": "The FCDO permits agents through approved systems; most MoD capabilities remain in trial or beta.",
+   "reason": "The FCDO names one approved system, not a principal delivery route. The MoD names Copilot without specifying the same product edition."
+  },
+  {
+   "where": "summary; very_important[2].title",
+   "was": "ministers backed Ofgem's proposed Data Centre Commitment Fee",
+   "now": "a minister supported measures to manage speculative data-centre projects, while Ofgem's proposed fee awaits a decision",
+   "reason": "Answer 51613 expressly supports measures against speculation, not an unconditional decision to introduce this particular fee."
+  },
+  {
+   "where": "very_important[0].why",
+   "was": "Copilot is the main way at least two major departments deliver agentic AI",
+   "now": "The FCDO names Copilot among approved systems; the MoD says most capabilities remain in trial or beta and are delivered through Copilot.",
+   "reason": "Only the MoD uses majority wording; the FCDO says including."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "between DESNZ and DSIT ministers",
+   "now": "between the Energy Security and Net Zero Secretary and the Business, Innovation, Science and Trade Secretary",
+   "reason": "Question 51613 names the latter department, not DSIT."
+  },
+  {
+   "where": "questions[5].where; questions[6].where; questions[8].where; other[1].where",
+   "was": "DBT",
+   "now": "Department for Business, Innovation, Science and Trade",
+   "reason": "Uses the department recorded in the supplied evidence."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "continued asking departments",
+   "now": "asked the FCDO and MoJ",
+   "reason": "The evidence supplies these two questions, not a chronology establishing that this activity continued an earlier series."
+  },
+  {
+   "where": "questions[3].title; questions[3].body",
+   "was": "Cyber Security and Resilience Bill to address supply-chain dependencies",
+   "now": "Aviation cyber: supply-chain regulation under consideration",
+   "reason": "Answer 53202 describes consideration of how dependencies could be addressed; it does not settle the Bill's reach."
+  },
+  {
+   "where": "questions[6].title; questions[6].body",
+   "was": "uptake by area not tracked; the department does not hold location data",
+   "now": "local uptake unknown; the department does not hold location data for campaign-page views",
+   "reason": "Answer 52474 limits the location-data statement to page views and says uptake in Essex, Thurrock and Basildon is unknown. Answer 52477 also describes planned engagement with partners to monitor uptake."
+  },
+  {
+   "where": "questions[6].body",
+   "was": "7,000 learning sessions",
+   "now": "7,000 completed learning sessions",
+   "reason": "Preserves the qualification attached to the performance metric in answer 52477."
+  },
+  {
+   "where": "questions[8].title",
+   "was": "Sovereign capability: government backs a 'hybrid' approach to reduce reliance on the US",
+   "now": "Satellite capability: government sets out hybrid approach",
+   "reason": "Reducing dependence on the US was the questioner's framing; the answer describes avoiding reliance on any single element."
+  },
+  {
+   "where": "questions[8].body",
+   "was": "the UK combines sovereign, commercial and allied capabilities",
+   "now": "the UK has adopted a hybrid approach that will combine sovereign, commercial and allied capabilities",
+   "reason": "Preserves the future-tense qualification in answer 52832."
+  },
+  {
+   "where": "questions[9].title",
+   "was": "Under-16 social media restrictions to cover services of all sizes",
+   "now": "Proposed under-16 social media restrictions cover all sizes",
+   "reason": "Makes clear that the restrictions remain proposed."
+  },
+  {
+   "where": "questions[10].body",
+   "was": "including school-set homework",
+   "now": "including school-set homework where it intersects with family life",
+   "reason": "Restores the scope qualification in answer HL6194."
+  },
+  {
+   "where": "other[0].title; other[0].body",
+   "was": "Curriculum consultation to embed digital literacy and AI-generated content",
+   "now": "Curriculum proposals include digital literacy and AI-generated information",
+   "reason": "The proposed curriculum changes, rather than the consultation itself, would embed the content."
+  },
+  {
+   "where": "other[1].title",
+   "was": "Ticket resale: CMA's digital markets powers to reach overseas platforms",
+   "now": "Ticket resale: consumer-enforcement powers cover overseas platforms",
+   "reason": "The answers concern enforcement of consumer requirements under the DMCCA, not a designation or intervention under its digital markets regime."
+  },
+  {
+   "where": "other[2].body",
+   "was": "new contracts are published on Find a Tender above £5 million",
+   "now": "the threshold for publishing new contracts established under the Procurement Act 2023 on Find a Tender is £5 million",
+   "reason": "Reports the threshold as stated without changing it into a strictly greater-than condition."
+  },
+  {
+   "where": "other[2].body",
+   "was": "the covered-procurement threshold, currently £135,018",
+   "now": "the covered-procurement threshold, currently £135,018 for goods and services",
+   "reason": "Restores the category qualification in answer 51397."
+  },
+  {
+   "where": "other[2].body",
+   "was": "its spending with Serco, Capita and G4S over three years is not held centrally",
+   "now": "the requested spending information for each of the past three years is not held centrally and is available only at disproportionate cost",
+   "reason": "Preserves both the requested reporting period and the qualification in answer 40455."
+  },
+  {
+   "where": "coverage[1]",
+   "was": "Screened 454 written questions (answered 18 and 20 December)",
+   "now": "The evidence records 454 written questions screened",
+   "reason": "The total is screening metadata; the supplied answer dates should not be attributed to every screened question."
+  },
+  {
+   "where": "member_notes.350; member_notes.5361",
+   "was": "He tabled 8 related questions in this period; He tabled 11 related questions this period",
+   "now": "The profiles record eight and eleven related questions respectively tabled or answered in the period.",
+   "reason": "The profiles explicitly include questions receiving answers; their tabling dates precede the reporting period."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[0].why",
+   "reason": "Removed corporate positioning, predictions about follow-up targets and an inferred security motive."
+  },
+  {
+   "where": "very_important[1].why",
+   "reason": "Removed promotional interpretation and speculation that registered professional interests explain the peer's motives."
+  },
+  {
+   "where": "very_important[2].why",
+   "reason": "Removed unsupported claims about corporate capacity plans and a prediction that the fee is likely to be introduced."
+  },
+  {
+   "where": "questions[0].why",
+   "reason": "Removed engagement advice and unsupported predictions about procurement and product configuration."
+  },
+  {
+   "where": "questions[1].why",
+   "reason": "Removed the unsubstantiated chronology and adversarial description of environmental scrutiny as a line of attack."
+  },
+  {
+   "where": "questions[2].why",
+   "reason": "Removed an unsupported competitive advantage for established suppliers and an inferred party-wide motive."
+  },
+  {
+   "where": "questions[2].tags; questions[5].tags",
+   "reason": "Removed procurement and AI-safety labels respectively because the corresponding answers do not specifically address them."
+  },
+  {
+   "where": "questions[3].why",
+   "reason": "Removed an assertion that the Bill's scope and obligations for third-party providers have been confirmed."
+  },
+  {
+   "where": "questions[4].why",
+   "reason": "Removed unsupported risk characterisation and claims of continuing scrutiny beyond the supplied questions."
+  },
+  {
+   "where": "questions[5].why",
+   "reason": "Removed predictions about new employer duties and loaded claims about arguments against technology companies."
+  },
+  {
+   "where": "questions[6].why",
+   "reason": "Removed evaluative wording about an admission, predictions of further questions and advice on demonstrating impact."
+  },
+  {
+   "where": "questions[7].why",
+   "reason": "Removed speculation about suppliers being drawn into scrutiny."
+  },
+  {
+   "where": "questions[8].why; questions[8].tags",
+   "reason": "Removed an unsupported analogy to cloud policy and a purported quotation that does not appear in the evidence; kept the item focused on satellite communications."
+  },
+  {
+   "where": "questions[9].why",
+   "reason": "Removed unsupported extensions to gaming and professional networking services and audience-directed advice."
+  },
+  {
+   "where": "questions[10].why",
+   "reason": "Removed predictions about education-technology use and opportunities for literacy work."
+  },
+  {
+   "where": "committees[0].title; committees[0].who",
+   "reason": "Omitted the chamber label because the publication record identifies the committee but does not explicitly identify its chamber."
+  },
+  {
+   "where": "committees[0].body; coverage[2]",
+   "reason": "Removed the claim that no new inquiries or calls for evidence were published: the evidence supplies a publication list, not a comprehensive inquiry or call-for-evidence register."
+  },
+  {
+   "where": "committees[0].why",
+   "reason": "Removed audience-facing relevance ranking."
+  },
+  {
+   "where": "other[1].why",
+   "reason": "Removed the unsupported suggestion of repeated reliance on these powers."
+  },
+  {
+   "where": "other[2].why",
+   "reason": "Removed an unsupported generalisation that transparency questions often precede supplier-dependency questions."
+  },
+  {
+   "where": "member_notes.350; member_notes.4124; member_notes.4805; member_notes.4785; member_notes.5374; member_notes.4638; member_notes.5361; member_notes.3396; member_notes.4036; member_notes.5320; member_notes.5163",
+   "reason": "Removed inferred motives, causal explanations and descriptions of coordinated audits or policy campaigns not established by the individual profiles."
+  },
+  {
+   "where": "member_notes.4882",
+   "reason": "Removed speculation about commercial motivation and engagement advice; retained only recorded parliamentary activity and registered professional roles."
+  },
+  {
+   "where": "member_notes.5210",
+   "reason": "Removed the conclusion that the sovereignty question is a one-off; a low count across the recorded topics does not establish that."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 37,
+  "issues": []
+ }
+}

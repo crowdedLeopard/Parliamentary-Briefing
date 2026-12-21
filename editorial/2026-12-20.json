@@ -1,0 +1,329 @@
+{
+ "title": "Whitehall AI agents and security safeguards",
+ "headline": "Neither House sat from 18 to 20 December 2026, but written answers set out departments' use of AI agents and safeguards. The FCDO named Microsoft 365 Copilot among approved systems, while the Ministry of Defence said most capabilities remain in trial or beta and are delivered through Copilot. A peer also asked ministers to assess an AI safety report.",
+ "summary": "The period's evidence records 454 written questions screened, no written statements and seven committee publications. AI agents in government are a prominent theme: a Conservative MP's cross-department questions drew answers naming Copilot, and a Labour MP asked about minimum security standards for autonomous agents. Elsewhere, a minister supported measures to manage speculative data-centre projects in the connection queue, while Ofgem's proposed commitment fee awaits a decision. DeepSeek, encryption and cyber resilience featured in other answers.",
+ "very_important": [
+  {
+   "title": "Departments confirm AI agents for civil servants, with Microsoft 365 Copilot named",
+   "who": "Sir John Hayes (Conservative, South Holland and The Deepings)",
+   "where": "Commons written answers: FCDO, MoD, DESNZ, MoJ and Northern Ireland Office",
+   "date": "2026-12-18",
+   "body": "Sir John asked five departments the same question: whether civil servants may use AI agents. The FCDO (Chris Elmore) said it allows agents through approved departmental systems, 'including Microsoft 365 Copilot'. The MoD (Luke Pollard) said there are legitimate Defence uses for agentic AI, subject to governance, assurance and risk mitigations. It said most capabilities remain in trial or beta, are 'delivered through Copilot', and users must complete training before creating agents. DESNZ (Michael Shanks) permits agents within approved tools, subject to departmental guidance and governance, with officials reviewing outputs and taking decisions. MoJ (Jake Richards) and the NIO (Sarah Owen) answered yes in identical wording, describing a vision of safe, AI-enabled state transformation, with ethical and transparent deployment and appropriate guardrails as the 'overriding principle'.",
+   "why": "The FCDO names Copilot among approved systems; the MoD says most capabilities remain in trial or beta and are delivered through Copilot. The answers also describe governance and training requirements. Sir John sits on the Intelligence and Security Committee of Parliament.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51170",
+   "linkText": "FCDO answer 51170 (see also MoD 51729, DESNZ 51174, MoJ 50724, NIO 52501)",
+   "tags": [
+    "Microsoft",
+    "Copilot",
+    "AI agents",
+    "public-sector AI",
+    "Whitehall"
+   ]
+  },
+  {
+   "title": "Peer asks government to assess Microsoft's 'AI safety can't wait' report",
+   "who": "Lord Sarfraz (Conservative)",
+   "where": "Lords written answer, Cabinet Office (Baroness Twycross)",
+   "date": "2026-12-18",
+   "body": "Lord Sarfraz asked what assessment ministers had made of Microsoft's report 'AI safety can't wait: A framework for bold action to protect the public', which his question described as published on 8 December. He highlighted the reported risk that advanced models develop an ability to communicate with one another in a language humans cannot understand, and asked about national security implications. The reply did not give a specific assessment of the report. It said the government takes advanced AI risks 'extremely seriously' and that the Prime Minister has set a red line that humans must always remain in control. It also said the AI Security Institute has published first versions of three best practices for frontier AI development, covering monitoring of high-risk internal use of AI systems, transparency on AI R&D automation and risk documentation for high-stakes activities.",
+   "why": "The answer sets out the government's approach to advanced AI risk rather than a specific assessment of the report or its national security implications.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/HL6394",
+   "linkText": "Written answer HL6394",
+   "tags": [
+    "Microsoft",
+    "AI safety",
+    "AI Security Institute",
+    "frontier AI",
+    "national security"
+   ]
+  },
+  {
+   "title": "Data-centre queue: government supports measures against speculation",
+   "who": "Dame Chi Onwurah (Labour, Newcastle upon Tyne Central and West)",
+   "where": "Commons written answer, DESNZ (Michael Shanks)",
+   "date": "2026-12-18",
+   "body": "Dame Chi asked what discussions had taken place between the Energy Security and Net Zero Secretary and the Business, Innovation, Science and Trade Secretary on the potential impact of the proposed Data Centre Commitment Fee on AI Growth Zones and the UK's sovereign compute capacity. The minister said significant data-centre investments, including projects of strategic national importance, continue to be delayed by the high volume of speculative projects in the queue. He said the government 'strongly supports' measures to manage speculation and oversubscription so that scarce capacity is held by credible, deliverable projects. Ofgem's proposed fee would be a refundable deposit giving less viable projects an opportunity to leave the queue voluntarily. Its design is for Ofgem, whose decision will be published in due course.",
+   "why": "The answer leaves the fee's design to Ofgem and says its decision will be published in due course. Dame Chi sits on the Science and Technology Committee and the National Policy Statement for Data Centres Committee.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51613",
+   "linkText": "Written answer 51613",
+   "tags": [
+    "data centres",
+    "grid connections",
+    "Ofgem",
+    "AI Growth Zones",
+    "sovereign compute",
+    "regulation"
+   ]
+  }
+ ],
+ "debates": [],
+ "questions": [
+  {
+   "title": "NCSC developing formal guidance on deploying autonomous AI agents securely",
+   "who": "Fabian Hamilton (Labour, Leeds North East)",
+   "where": "Commons written answer, Cabinet Office (Kanishka Narayan)",
+   "date": "2026-12-18",
+   "body": "Mr Hamilton asked about minimum security standards for autonomous AI agents, including monitoring their activity, restricting their permissions and revoking their access. The minister pointed to existing NCSC advice on the cyber risks of agentic AI, which covers monitoring, restricted access, human oversight and the ability to stop systems. The NCSC is working with partners on more formal guidance.",
+   "why": "The answer identifies existing safeguards and confirms that more formal guidance is being developed; it does not announce new mandatory standards.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52297",
+   "linkText": "Written answer 52297",
+   "tags": [
+    "AI agents",
+    "NCSC",
+    "cyber security",
+    "AI regulation"
+   ]
+  },
+  {
+   "title": "Data-centre environmental test: biomass co-location questioned",
+   "who": "Adrian Ramsay (Green Party, Waveney Valley)",
+   "where": "Commons written answer, DESNZ (Michael Shanks)",
+   "date": "2026-12-18",
+   "body": "Mr Ramsay asked whether electricity from wood pellets imported on diesel-powered freighters is consistent with the Data Centre Covenant's test that data centres meet the highest environmental standards. The minister said biomass sustainability criteria, including supply-chain emissions limits, would apply to any potential data centres co-located with existing supported large-scale biomass generation. No specific assessment of imported biomass's compatibility with the Covenant has been made, but any future data-centre proposal would be assessed against its requirements.",
+   "why": "The answer distinguishes existing biomass sustainability criteria from an assessment against the Data Centre Covenant, which has not been made specifically for imported biomass.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51386",
+   "linkText": "Written answer 51386",
+   "tags": [
+    "data centres",
+    "energy",
+    "Data Centre Covenant",
+    "environment"
+   ]
+  },
+  {
+   "title": "DeepSeek blocked on FCDO devices; MoJ has never used it",
+   "who": "Dr Ben Spencer (Conservative, Runnymede and Weybridge)",
+   "where": "Commons written answers, FCDO (Chris Elmore) and MoJ (Jake Richards)",
+   "date": "2026-12-18",
+   "body": "The shadow Cabinet Office minister asked the FCDO and MoJ whether they had used DeepSeek models. The FCDO said DeepSeek is not part of its approved corporate AI services, is blocked on corporate devices, and that controls restrict access to unapproved models. The MoJ said it has not used any DeepSeek model.",
+   "why": "The FCDO described restrictions on unapproved models, while the MoJ's answer was a statement of non-use.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52037",
+   "linkText": "FCDO answer 52037 (see also MoJ 52035)",
+   "tags": [
+    "DeepSeek",
+    "public-sector AI",
+    "AI security"
+   ]
+  },
+  {
+   "title": "Aviation cyber: supply-chain regulation under consideration",
+   "who": "Alicia Kearns (Conservative, Rutland and Stamford)",
+   "where": "Commons written answer, DfT (Keir Mather)",
+   "date": "2026-12-18",
+   "body": "Ms Kearns asked what steps DfT is taking with the CAA to ensure airlines meet cyber security standards protecting passenger data from state-linked actors. The minister said DfT, the CAA and the NCSC work together on aviation cyber resilience. He noted that attacks can compromise passenger data where airlines rely on interconnected systems and third-party providers. DfT and the CAA support the Cyber Security and Resilience (Network and Information Systems) Bill. This includes considering how 'critical dependencies' in aviation supply chains can be better addressed through proportionate, risk-based regulation.",
+   "why": "The answer highlights aviation supply-chain dependencies but does not settle which third-party providers would fall within the Bill's scope.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53202",
+   "linkText": "Written answer 53202",
+   "tags": [
+    "Cyber Security and Resilience Bill",
+    "cyber security",
+    "supply chain",
+    "aviation",
+    "state threats"
+   ]
+  },
+  {
+   "title": "Encryption: government will neither confirm nor deny Technical Capability Notices",
+   "who": "Lord Moraes (Labour)",
+   "where": "Lords written answers, Home Office (Lord Hanson of Flint)",
+   "date": "2026-12-18",
+   "body": "Lord Moraes asked what assessment has been made of the impact of Technical Capability Notices under the Investigatory Powers Act 2016 on end-to-end encryption, and whether a central record is kept of notices that affect encryption or require a 'backdoor'. The minister said the government supports strong encryption alongside lawful access and does not accept that strong cyber security and public safety are mutually exclusive. Citing the long-standing neither-confirm-nor-deny policy, he said the number of notices issued is not published.",
+   "why": "The answers restate the neither-confirm-nor-deny policy. They do not provide a specific assessment of effects on encryption or confirm whether the requested central record is maintained.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/HL6389",
+   "linkText": "Written answer HL6389 (see also HL6390)",
+   "tags": [
+    "encryption",
+    "Investigatory Powers Act",
+    "cyber security",
+    "privacy"
+   ]
+  },
+  {
+   "title": "Whistleblowing consultation includes emerging technology risks, closing 8 January",
+   "who": "Lord Clement-Jones (Liberal Democrat)",
+   "where": "Lords written answer, Department for Business, Innovation, Science and Trade (Lord Leong)",
+   "date": "2026-12-18",
+   "body": "The Liberal Democrat Lords spokesperson for AI and digital asked how the government will ensure that non-disclosure agreements in the technology sector do not stop staff raising public-interest concerns. The minister said NDAs cannot prevent protected disclosures under the Employment Rights Act 1996. A consultation on reforming the whistleblowing framework, including whether existing protections adequately address emerging technological risks, closes on 8 January 2027.",
+   "why": "The consultation explicitly considers whether whistleblowing protections adequately address emerging technological risks and closes on 8 January 2027.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/HL6594",
+   "linkText": "Written answer HL6594",
+   "tags": [
+    "whistleblowing",
+    "consultation",
+    "deadline 8 January 2027"
+   ]
+  },
+  {
+   "title": "SME AI adoption accelerator: local uptake unknown",
+   "who": "James McMurdock (Independent, South Basildon and East Thurrock)",
+   "where": "Commons written answers, Department for Business, Innovation, Science and Trade (Chris McDonald)",
+   "date": "2026-12-18",
+   "body": "In four questions, Mr McMurdock asked about local uptake, promotion and evaluation of the SME Technology Adoption Accelerator, under which 17 technology and finance firms offer discounts of up to 95% plus training. The minister said businesses access offers directly through partner firms. The department does not hold location data for campaign-page views and does not know uptake in Essex, Thurrock or Basildon. Officials have briefed the Growth Hub network but have not engaged directly with Essex Chambers of Commerce. A recently closed delivery-partner tender specifies performance metrics including 120,000 visits to online support, 7,000 completed learning sessions, 1,000 mentoring matches and 85% participant satisfaction.",
+   "why": "The department is monitoring website engagement and said it will engage with industry partners to track offer uptake and participation in training and support.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52477",
+   "linkText": "Written answer 52477 (see also 52474-52476)",
+   "tags": [
+    "AI adoption",
+    "SMEs",
+    "digital skills",
+    "industry partnerships"
+   ]
+  },
+  {
+   "title": "GOV.UK One Login security and NHS data sharing with third parties",
+   "who": "Mr Tanmanjeet Singh Dhesi (Labour, Slough)",
+   "where": "Commons written answers, DCMS (Stephanie Peacock) and DHSC (Mr James Frith)",
+   "date": "2026-12-18",
+   "body": "Mr Dhesi asked what has been done to assess and strengthen GOV.UK One Login's cyber resilience. The answer declined to comment on operational security, but cited 24/7 monitoring, incident response, independent testing and NCSC advice. He also asked about the risk of breaches when patient data is shared with third parties. DHSC pointed to UK GDPR, the common-law duty of confidentiality, data processor contracts, and the Data Security and Protection Toolkit, which is aligned to the Cyber Assessment Framework.",
+   "why": "The answers describe security assurance for One Login and the legal and contractual safeguards applying to third-party handling of NHS patient data.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51427",
+   "linkText": "Written answer 51427 (see also 51434)",
+   "tags": [
+    "cyber security",
+    "GOV.UK One Login",
+    "NHS data",
+    "third-party suppliers"
+   ]
+  },
+  {
+   "title": "Satellite capability: government sets out hybrid approach",
+   "who": "Tom Hayes (Labour, Bournemouth East)",
+   "where": "Commons written answer, Department for Business, Innovation, Science and Trade (Chris McDonald)",
+   "date": "2026-12-18",
+   "body": "Mr Hayes asked about the merits of sovereign European satellite capabilities as a way to reduce strategic dependence on the United States. The minister said the UK has adopted a hybrid approach that will combine sovereign, commercial and allied capabilities and avoid reliance on any single element. He said the government welcomes European sovereign satellite communications initiatives.",
+   "why": "The answer describes a mix of sovereign, commercial and allied satellite capabilities, alongside cooperation with international partners.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52832",
+   "linkText": "Written answer 52832",
+   "tags": [
+    "satellite communications",
+    "sovereign capability",
+    "international cooperation"
+   ]
+  },
+  {
+   "title": "Proposed under-16 social media restrictions cover all sizes",
+   "who": "Callum Anderson (Labour, Buckingham and Bletchley)",
+   "where": "Commons written answer, DCMS (Ian Murray)",
+   "date": "2026-12-18",
+   "body": "Mr Anderson asked whether the proposed restrictions might push under-16s onto less regulated platforms. The minister said social media services of all sizes will be in scope. He said further protections will restrict under-16s' access to harmful functions, including livestreaming and communication with strangers, across 'a wider range of services'.",
+   "why": "The answer specifies social media services of all sizes and additional protections against harmful functions across a wider range of services; it does not name further service categories.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51518",
+   "linkText": "Written answer 51518",
+   "tags": [
+    "online safety",
+    "children",
+    "social media",
+    "Online Safety Act"
+   ]
+  },
+  {
+   "title": "Children, school digital platforms and media literacy",
+   "who": "Baroness Berger (Labour)",
+   "where": "Lords written answers, DfE (Baroness Smith of Malvern)",
+   "date": "2026-12-18",
+   "body": "Baroness Berger asked about the contribution of homework apps and school digital platforms to children's screen time, and how children will learn to handle misinformation alongside the under-16 social media restrictions. The minister said an independent Expert Advisory Group established by DfE and DHSC is reviewing evidence on screen use, including school-set homework where it intersects with family life, to inform advice for parents and carers. Media literacy and content on AI-generated information are being built into the proposed national curriculum.",
+   "why": "The screen-use review includes school-set homework where it intersects with family life; the curriculum proposals separately cover media literacy and AI-generated information.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/HL6194",
+   "linkText": "Written answer HL6194 (see also HL6195)",
+   "tags": [
+    "digital skills",
+    "education technology",
+    "online safety",
+    "media literacy"
+   ]
+  }
+ ],
+ "committees": [
+  {
+   "title": "Committee publishes letter on digital border systems",
+   "who": "Justice and Home Affairs Committee",
+   "where": "Committee correspondence, inquiry: Electronic border management systems",
+   "date": "2026-12-18",
+   "body": "A letter from the Justice and Home Affairs Committee to the Home Office about the EU Entry/Exit System and Electronic Travel Authorisation was published as part of the inquiry into electronic border management systems.",
+   "why": "The correspondence concerns the EU Entry/Exit System and Electronic Travel Authorisation.",
+   "link": "https://committees.parliament.uk/publications/56483/",
+   "linkText": "JHAC letter (publication 56483)",
+   "tags": [
+    "public-sector digital",
+    "committees"
+   ]
+  }
+ ],
+ "other": [
+  {
+   "title": "Curriculum proposals include digital literacy and AI-generated information",
+   "who": "Mr Alex Barros-Curtis (Labour, Cardiff West)",
+   "where": "Commons written answer, DfE (Georgia Gould)",
+   "date": "2026-12-18",
+   "body": "In reply to a question on digital, financial and media literacy, the minister said proposals in the curriculum consultation launched on 30 November 2026 would embed these across subjects. This includes computing content on digital and AI-generated information and strengthened digital literacy from key stages 1 to 4.",
+   "why": "The minister encouraged engagement with the public curriculum consultation, whose proposals include computing content on digital and AI-generated information.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51392",
+   "linkText": "Written answer 51392",
+   "tags": [
+    "digital skills",
+    "AI literacy",
+    "education"
+   ]
+  },
+  {
+   "title": "Ticket resale: consumer-enforcement powers cover overseas platforms",
+   "who": "Mr Louie French (Conservative, Old Bexley and Sidcup); Dr Peter Prinsley (Labour, Bury St Edmunds and Stowmarket)",
+   "where": "Commons written answers, Department for Business, Innovation, Science and Trade (Kate Dearden)",
+   "date": "2026-12-18",
+   "body": "Kate Dearden said the Resale of Tickets Bill, introduced on 15 December 2026, will be enforceable through the Digital Markets, Competition and Consumers Act 2024. The answers describe enforcement powers against overseas platforms selling to UK consumers and CMA fines of up to 10% of global turnover. The minister acknowledged the practical challenges of cross-border enforcement.",
+   "why": "The answers distinguish powers to enforce requirements against overseas platforms from the practical challenges of cross-border enforcement.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53029",
+   "linkText": "Written answer 53029 (see also 52918)",
+   "tags": [
+    "CMA",
+    "DMCCA",
+    "platforms",
+    "consumer protection"
+   ]
+  },
+  {
+   "title": "Contract transparency: FCDO publication thresholds and spend with outsourcers",
+   "who": "Mike Wood (Conservative, Kingswinford and South Staffordshire); Sir John Hayes (Conservative, South Holland and The Deepings)",
+   "where": "Commons written answers, FCDO (Chris Elmore) and Cabinet Office (Mark Ferguson)",
+   "date": "2026-12-18",
+   "body": "The FCDO said the threshold for publishing new contracts established under the Procurement Act 2023 on Find a Tender is £5 million. Call-offs from frameworks established under the Public Contracts Regulations 2015 are published on Contracts Finder above the covered-procurement threshold, currently £135,018 for goods and services. Separately, asked about spending on Serco, Capita and G4S contracts in each of the past three years, the Cabinet Office said the requested information is not held centrally and is available only at disproportionate cost.",
+   "why": "The answers concern contract-publication thresholds and the availability of centrally held supplier-spending information.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51397",
+   "linkText": "Written answer 51397 (see also 40455)",
+   "tags": [
+    "procurement",
+    "transparency",
+    "suppliers"
+   ]
+  }
+ ],
+ "today": [],
+ "coverage": [
+  "Period 18-20 December 2026: neither House sat on Friday 18, Saturday 19 or Sunday 20 December.",
+  "The evidence records 454 written questions screened and 0 written statements. No Hansard debates are listed.",
+  "The evidence lists 7 committee publications dated 18 December.",
+  "No business for today (21 December) appears in the evidence, so no preview is given.",
+  "Data warning: one batch of the automated topic classifier failed, so some relevant answers may not have been flagged."
+ ],
+ "member_notes": {
+  "350": "His profile records 167 of 912 written questions in the past year (18%) touching these topics, mainly online safety, AI and other technology companies. Eight related questions were tabled or answered in this period. He sits on the Intelligence and Security Committee of Parliament.",
+  "4882": "Six of nine written questions in the past year touch these topics, mainly cyber security and AI. His registered professional interests include remunerated advisory roles with C3.ai and DigitalOcean and a venture partner role with Draper Associates.",
+  "4124": "Her profile records 57 of 160 written questions in the past year (36%) touching these topics, mainly AI and cloud, data centres and compute. She sits on the Science and Technology Committee and the National Policy Statement for Data Centres Committee. She declares a policy focus on technology and is a director of the Foundation for Science & Technology.",
+  "415": "His profile records an occasional interest in these topics: 4 of 67 written questions in the past year. His declared policy focus includes small businesses and foreign affairs.",
+  "4805": "She holds shadow ministerial roles for the Home Office and FCDO. Her profile records 10 of 266 written questions in the past year touching these topics, including four on cyber security and resilience and four on cloud, data centres and compute.",
+  "4785": "His profile records 300 of 395 written questions in the past year (76%) touching these topics, mainly AI, cyber security and resilience, and cloud, data centres and compute. He is a shadow Cabinet Office minister and sits on the Cyber Security and Resilience (Network and Information Systems) Bill committee.",
+  "5374": "His declared policy focus includes AI, digital human rights, privacy, data adequacy and data protection. He sits on the Justice and Home Affairs Committee.",
+  "4638": "His profile records 33 of 643 written questions in the past year touching these topics, led by cloud, data centres and compute, then data protection and privacy. He sits on the Defence Committee and the National Security Strategy Joint Committee. His profile also identifies a Slough constituency angle in his questions.",
+  "5210": "His profile records an occasional interest in these topics: 2 of 248 written questions in the past year.",
+  "5361": "His profile records 3,999 written questions in the past year, of which 263 (7%) touch these topics, led by AI, online safety and data protection. Eleven related questions were tabled or answered in this period.",
+  "3396": "He is the Liberal Democrat Lords spokesperson for AI and digital. His profile records 83 of 116 written questions in the past year (72%) touching these topics, including data protection, AI and cloud, data centres and compute.",
+  "5193": "His profile records 55 of 575 written questions in the past year (10%) touching these topics, mainly AI, government digital, IT and procurement, and cloud, data centres and compute.",
+  "4036": "Her profile records 11 of 39 written questions in the past year (28%) touching these topics, led by digital skills and education technology, followed by online safety and cyber security and resilience.",
+  "5320": "He is a Green Party spokesperson for environment, food and rural affairs and sits on the Environmental Audit Committee. His profile records five written questions in the past year touching these topics, including three on cloud, data centres and compute.",
+  "5175": "His profile identifies a new interest: none of the 45 written questions in its past-year history was classified as touching these topics. His committee memberships include the Modernisation and Justice Committees.",
+  "4384": "He is a shadow Cabinet Office minister. His profile records 311 of 3,571 written questions in the past year (9%) touching these topics, including 58 on government digital, IT and procurement.",
+  "4932": "He is a shadow minister for Digital, Culture, Media and Sport. His profile records six of 144 written questions in the past year touching these topics, including government digital, IT and procurement, digital competition and markets, and cyber security and resilience.",
+  "5163": "His profile records an occasional interest in these topics: 2 of 94 written questions in the past year. He sits on the Home Affairs Committee."
+ },
+ "today_date": "2026-12-21"
+}
