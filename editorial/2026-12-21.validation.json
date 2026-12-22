@@ -1,0 +1,322 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 258,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "Neither House sat; grid and AI answers",
+   "now": "Grid priorities await 2027 framework",
+   "reason": "Names the leading grid-connections story in five words rather than leading with the absence of a sitting."
+  },
+  {
+   "where": "headline",
+   "was": "Neither House sat on Monday 21 December, but written answers confirmed that the framework deciding which projects, including data centres, get faster grid connections will not be published until 2027.",
+   "now": "Neither House sat on Monday 21 December; written answers said the Connections Accelerator Service framework will be published in 2027, while a separate answer addressed support for strategic data centres.",
+   "reason": "52097 dates the CAS framework. 52101 separately describes support for strategic data centres without settling eligibility for prioritised transmission connections."
+  },
+  {
+   "where": "summary",
+   "was": "Energy ministers pointed data centres to the Data Centre Covenant tests for faster power access, while the MoD said its use of SpaceX Starshield on standard terms is offset by a diverse mix of providers. AI ran through most of the remaining answers: a planned 'Manchester Compact' on AI safety for the UK's G20 presidency, confirmation that civil servants may use AI agents, and AI copyright findings due in Spring 2027.",
+   "now": "Michael Shanks pointed to the Data Centre Covenant tests for enhanced government support, while the MoD said it manages risks associated with Starshield's standard terms through operational planning and diverse satellite communications capabilities. AI answers covered an aim to agree a 'Manchester Compact' on AI safety during the UK's G20 presidency, permission to use AI agents in three departments, and AI copyright review findings due in Spring 2027.",
+   "reason": "Only one energy minister is identified. The answers describe risk management, not proof that risk is offset; an aim to agree a compact, not an agreed outcome; and permissions in three named departments."
+  },
+  {
+   "where": "very_important[0].title",
+   "was": "Grid fast-track for data centres: framework not due until 2027",
+   "now": "Connections Accelerator Service framework due in 2027",
+   "reason": "The dated commitment concerns the CAS framework; data-centre eligibility is not resolved."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "In four linked questions",
+   "now": "In four questions",
+   "reason": "The evidence contains four questions from the same member but does not identify a formal linkage."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "Mr Sobel asked whether the UK would endorse the Paris Call for AI Safety and Security and 'A Call for Control of Frontier AI Models', which Finland and Norway launched on 21 September 2026.",
+   "now": "In two questions, Mr Sobel asked about the potential merits of the UK endorsing the Paris Call for AI Safety and Security and 'A Call for Control of Frontier AI Models', described in his question as launched by Finland and Norway on 21 September 2026.",
+   "reason": "52779 and 52780 request assessments of the merits of endorsement rather than directly asking for an endorsement commitment. The launch date comes from the question."
+  },
+  {
+   "where": "questions[1].body",
+   "was": "On cryptography, Baroness Lloyd of Effra said there is no immediate and widespread threat from AI.",
+   "now": "On cryptography, Baroness Lloyd of Effra said the current assessment is that there is no immediate and widespread threat to cryptography from advances in AI.",
+   "reason": "HL6345 limits this assessment to cryptography; it is not a general assessment of AI threats."
+  },
+  {
+   "where": "questions[1].why",
+   "was": "The answers confirm that no decision on text and data mining or AI copyright is due before Spring 2027.",
+   "now": "The copyright answer gives Spring 2027 as the publication window for findings on transparency and creator control.",
+   "reason": "HL6344 gives a timetable for review findings, not a timetable or earliest date for copyright or text-and-data-mining decisions."
+  },
+  {
+   "where": "questions[1].body",
+   "was": "The NCSC advises completing the highest-priority post-quantum migration by 1 January 2031 and full migration by 2035.",
+   "now": "The NCSC advises completing the highest-priority post-quantum migration activities by 1 January 2031 and full migration by 2035.",
+   "reason": "Matches the distinction in HL6345 between priority migration activities and full migration."
+  },
+  {
+   "where": "questions[3].title",
+   "was": "DfE sets data-use and switching rules for school MIS suppliers",
+   "now": "DfE explains proposed school MIS data-use provisions",
+   "reason": "33998 concerns proposed provisions. 44534 describes switching difficulties and planned support, not new switching rules."
+  },
+  {
+   "where": "questions[3].body",
+   "was": "Answering Ms Smith, minister Georgia Gould said that under the department's data ownership provisions for school Management Information Systems, suppliers need a school's specific written authorisation to use school data beyond what the contracted service requires, for example for benchmarking.",
+   "now": "Answering Ms Smith about proposed data-use and ownership provisions for school Management Information Systems, minister Georgia Gould said a school would need to expressly authorise, in writing and for the specific purpose, benchmarking that uses school data beyond what is necessary to deliver the contracted services.",
+   "reason": "Preserves the proposed status and conditional wording, and accurately describes the authorisation discussed in 33998."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "MHCLG spent £26.6 million on local government cyber resilience between 2023/24 and 2025/26, and £29 million since 2020.",
+   "now": "MHCLG spent £26.6 million on local government cyber resilience between 2023/24 and 2025/26 and said it had provided £29 million in cyber grant funding and technical support since 2020.",
+   "reason": "Distinguishes the spending figure in 50204 from the funding and technical-support figure in 49869."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "A new round of up to £7 million for up to 50 organisations is planned, alongside £50,000 asset-management grants per authority.",
+   "now": "It has announced a new round of up to £7 million for up to 50 local government organisations and launched an asset-management support offer providing £50,000 per authority alongside technical support.",
+   "reason": "50204 distinguishes the announced CAF funding round from the already launched asset-management support offer."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "Around 2,300 cadets a year currently train through CyberFirst, and an extra £1.4 million a year aims to double participation by 2030.",
+   "now": "Around 2,300 cadets a year currently receive cyber training through Cadet CyberFirst, and an extra £1.4 million a year is committed to doubling participation in cyber activities by 2030.",
+   "reason": "53323 distinguishes the current training figure from the broader cyber-activities participation target."
+  },
+  {
+   "where": "questions[6].title",
+   "was": "MoD pensions platform delayed; HR system moving to cloud",
+   "now": "MoD pensions platform in testing; HR cloud move",
+   "reason": "52178 confirms delivery and testing with no confirmed go-live date, but does not establish a missed deadline."
+  },
+  {
+   "where": "questions[6].body",
+   "was": "will consolidate two legacy systems",
+   "now": "is intended to consolidate two legacy systems",
+   "reason": "52178 describes the project's aim rather than a completed or guaranteed outcome."
+  },
+  {
+   "where": "questions[6].body",
+   "was": "The wider programme includes moving the Military HR system (JPA) to the cloud, under a fixed-price contract of about £69.756 million.",
+   "now": "The wider transformation programme, including moving the Military HR system (JPA) to the cloud, is funded through a fixed-price contract valued at approximately £69.756 million.",
+   "reason": "The stated value funds the entire transformation programme, not just the HR cloud move."
+  },
+  {
+   "where": "questions[6].body",
+   "was": "An Outline Business Case will appraise options for future pension administration and its supporting technology, including whether contractors should be financially liable for overpayments caused by their errors.",
+   "now": "An Outline Business Case will appraise options for future pension administration and its supporting technology. The MoD will consider provisions on accountability, financial responsibility and administrative errors, including pension overpayments. Proposals remain subject to approvals, and no final contractual decisions have been made.",
+   "reason": "52179 describes consideration of provisions subject to approvals, not a settled contractual liability policy."
+  },
+  {
+   "where": "questions[7].body",
+   "was": "minister Luke Pollard gave no cost estimate and made no commitment.",
+   "now": "minister Luke Pollard gave no cost estimate and made no commitment to free assessments.",
+   "reason": "Limits the absence of a commitment to the specific proposal in 52542."
+  },
+  {
+   "where": "questions[8].body",
+   "was": "information covered by the local government transparency code will largely remain available, including through publication under the Procurement Act 2023.",
+   "now": "most information covered by the Local Government Transparency Code will remain available through other routes, including publication under the Procurement Act 2023. No final decision on the Code has been made.",
+   "reason": "52890 explicitly says the Code remains under consultation and no final decision has been made."
+  },
+  {
+   "where": "questions[9].title",
+   "was": "Call for a national NHS team on record interoperability",
+   "now": "Questions on national NHS interoperability coordination",
+   "reason": "52078 asks whether a national team has been considered; it does not explicitly call for its creation."
+  },
+  {
+   "where": "questions[9].body",
+   "was": "Mr Reynolds asked whether a single national NHS IT team should coordinate interoperability between trusts' electronic patient record systems.",
+   "now": "Mr Reynolds asked whether the department had considered establishing a single national NHS IT team to coordinate interoperability between trusts' electronic patient record systems, and assessed the benefits of national coordination.",
+   "reason": "Restores the actual question rather than attributing a policy position to the member."
+  },
+  {
+   "where": "questions[9].body",
+   "was": "patient portals",
+   "now": "patient engagement portals",
+   "reason": "Matches the integration described in the identical answers to 52077 and 52078."
+  },
+  {
+   "where": "other[1].where",
+   "was": "Commons written questions, BIST, DCMS and Treasury",
+   "now": "Commons written questions, BIST and Treasury",
+   "reason": "The reported statements are from BIST and Treasury. The separate DCMS answer on the National Lottery Community Fund is not described in this item."
+  },
+  {
+   "where": "other[1].body",
+   "was": "Ministers said there are no plans to assess regulatory oversight of the CIFAS National Fraud Database, which falls under UK GDPR and is overseen by the ICO.",
+   "now": "BIST said it has no plans for a specific assessment of regulatory oversight of the CIFAS National Fraud Database. Recording, sharing and retaining personal data on the database is subject to UK GDPR and the Data Protection Act 2018, with the ICO overseeing compliance with data protection legislation.",
+   "reason": "52285 limits the no-plans statement to that department and describes the ICO's data-protection remit, not general oversight of the database."
+  },
+  {
+   "where": "coverage[2]",
+   "was": "Screened five committee publications dated 21 December. Only one, the Chair's letter to NESO on grid connections, was relevant.",
+   "now": "Five committee publications dated 21 December are listed. This briefing includes the Chair's letter to NESO on grid connections.",
+   "reason": "The evidence supplies five publication listings, not their full contents or an objective finding that the other four are irrelevant."
+  },
+  {
+   "where": "member_notes.5210",
+   "was": "Technology questions appear to be a new interest: only 2 of his 247 written questions in the past year touched these topics, yet he tabled 5 related questions in this period.",
+   "now": "His profile records an occasional interest: 2 of his 247 written questions in the past year touched the tracked technology topics. It lists five related questions for this period.",
+   "reason": "The profile says occasional, not new. It says tabled or received answers; all five listed questions were tabled on 14 December and answered during the covered period."
+  },
+  {
+   "where": "member_notes.5304",
+   "was": "His interest in AI appears sustained: 12 of his 84 written questions in the past year touched artificial intelligence, even though he speaks for the Liberal Democrats on mental health.",
+   "now": "He is Liberal Democrat spokesperson for mental health. Twelve of his 84 written questions in the past year touched artificial intelligence.",
+   "reason": "Retains the supported role and count without implying an unexplained conflict between the brief and the subject."
+  },
+  {
+   "where": "member_notes.5280",
+   "was": "His interest in data centres appears occasional (2 questions in the past year).",
+   "now": "His profile records two questions in the cloud, data centres and compute category in the past year, and eight questions on the tracked technology topics overall.",
+   "reason": "The count of two covers a broader category, not specifically data centres. The profile describes his overall technology interest as sustained."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[0].why",
+   "reason": "Removed the unsupported claim that prioritisation criteria will largely decide data-centre power timelines, and the suggestion to track future drafting. Replaced with the documented support tests and unanswered planning-consent question."
+  },
+  {
+   "where": "very_important[1].why",
+   "reason": "Removed unsupported claims about increasing application of sovereignty arguments to cloud suppliers and predictions that the satellite answer will become a template for cloud-dependency answers."
+  },
+  {
+   "where": "questions[0].why",
+   "reason": "Removed predictions about effects on named AI developers and hosting platforms; the evidence states a diplomatic aim, not its commercial consequences."
+  },
+  {
+   "where": "questions[1].why",
+   "reason": "Removed the prediction that financial-sector forums will shape expectations of AI and cloud providers."
+  },
+  {
+   "where": "questions[1].tags",
+   "reason": "Removed the text-and-data-mining tag because the supplied answers do not address it."
+  },
+  {
+   "where": "questions[2].why",
+   "reason": "Removed the government-wide permission claim, the inferred demand signal and unsubstantiated supplier requirements. The evidence covers three departments and deployment principles."
+  },
+  {
+   "where": "questions[3].why",
+   "reason": "Removed claims that switching rules are being written into procurement and that these provisions could become a wider public-sector contracting template."
+  },
+  {
+   "where": "questions[4].why",
+   "reason": "Removed an unsupported claim about a sovereign-compute debate. Retained the evidenced compute reduction and wider UKRI investment."
+  },
+  {
+   "where": "questions[5].why",
+   "reason": "Replaced inferred effects on security spending and a future skills pipeline with the funding, training and digital-adoption commitments actually described."
+  },
+  {
+   "where": "questions[6].why",
+   "reason": "Removed the assertion of a forthcoming re-procurement. The evidence confirms a review of future delivery arrangements and options, with no final contractual decisions."
+  },
+  {
+   "where": "questions[7].why",
+   "reason": "Removed the unsupported assertion that mandatory certification is spreading through government supply chains. These replies describe one defence scheme and do not establish that wider trend or universal mandatory status."
+  },
+  {
+   "where": "questions[8].why",
+   "reason": "Removed an inferred general expectation and claim of increasing pressure on platforms. Retained THRIVE's stated work with technology companies."
+  },
+  {
+   "where": "questions[9].why",
+   "reason": "Removed speculative effects on health IT and cloud procurement and language implying a campaigning position."
+  },
+  {
+   "where": "committees[0].why",
+   "reason": "Removed an unsupported general claim about queues determining delivery timelines and avoided characterising a letter whose contents are not supplied."
+  },
+  {
+   "where": "committees[0].tags",
+   "reason": "Removed the data-centres tag because the publication listing identifies grid connections but does not establish that the letter discusses data centres."
+  },
+  {
+   "where": "other[0].why",
+   "reason": "Removed the unsupported causal connection between RAM cost pressures and data-centre demand; the answer only confirms that correspondence was answered."
+  },
+  {
+   "where": "other[1].why",
+   "reason": "Replaced the broad reference to a wider scams agenda with the specific distinction between data-protection oversight and challenging fraud markers."
+  },
+  {
+   "where": "other[2].why",
+   "reason": "Removed unsupported claims about historical novelty and widespread public use of generative AI."
+  },
+  {
+   "where": "member_notes.1508",
+   "reason": "Removed the inference that his declared legal and constitutional focus explains the Planning Act question; the profile establishes the focus but not the motivation."
+  },
+  {
+   "where": "member_notes.5210",
+   "reason": "Removed the attributed sovereign-capability motive, which is not established by his profile."
+  },
+  {
+   "where": "member_notes.4658",
+   "reason": "Removed the inference that committee memberships shape his AI questions. Retained memberships and the profile's question counts."
+  },
+  {
+   "where": "member_notes.1796",
+   "reason": "Removed the suggestion that registered professional interests sustain his AI focus; the profile documents interests but does not establish causation."
+  },
+  {
+   "where": "member_notes.350",
+   "reason": "Removed the inference that Intelligence and Security Committee membership explains his interest in government AI use."
+  },
+  {
+   "where": "member_notes.5301",
+   "reason": "Removed the question-specific attribution of a motive to scrutinise software market reforms. Retained the documented education role and question counts."
+  },
+  {
+   "where": "member_notes.5303",
+   "reason": "Removed the question-specific inference about school MIS suppliers being part of his frontbench brief. Retained the documented role and counts."
+  },
+  {
+   "where": "member_notes.4742",
+   "reason": "Removed inferred defence-and-resilience motives. Retained the shadow role, cyber-topic count and number of related questions listed for the period."
+  },
+  {
+   "where": "member_notes.5329",
+   "reason": "Removed the inference that Work and Pensions Committee membership explains his focus on pension administration."
+  },
+  {
+   "where": "member_notes.5265",
+   "reason": "Removed a question-specific motive about defence supply-chain scrutiny not established by the profile."
+  },
+  {
+   "where": "member_notes.5068",
+   "reason": "Removed the inference that Women and Equalities Committee membership drives a particular focus on online harms to women and girls."
+  },
+  {
+   "where": "member_notes.5343",
+   "reason": "Removed the inferred reason for following digital infrastructure. Retained the documented role, committee membership and largest related topic."
+  },
+  {
+   "where": "member_notes.4776",
+   "reason": "Removed the inference that historical AI questions were tied to use in schools; the profile does not establish their subject matter at that level."
+  },
+  {
+   "where": "member_notes.5280",
+   "reason": "Removed the inference that the correspondence reflects a local or constituent concern. His profile does not establish the correspondence's origin or motivation."
+  },
+  {
+   "where": "member_notes.227",
+   "reason": "Removed the inference that a declared focus on social exclusion drives his fraud-marker questions."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 31,
+  "issues": []
+ }
+}
