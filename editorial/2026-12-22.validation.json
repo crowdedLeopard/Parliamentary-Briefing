@@ -1,0 +1,250 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 865,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "Neither House sits; lock-in and data centres",
+   "now": "Supplier dependence and data-centre scrutiny",
+   "reason": "Lead with the briefing's dominant substantive themes rather than the absence of sittings; the replacement has five words."
+  },
+  {
+   "where": "summary",
+   "was": "The day's business consisted of 410 screened written answers and two committee publications.",
+   "now": "Neither House sat. The evidence reports 410 written questions screened and lists two committee publications.",
+   "reason": "questionsScanned is a screening count, not proof that the supplied material constitutes all parliamentary business."
+  },
+  {
+   "where": "very_important[0].title",
+   "was": "Government concedes supplier concentration risk and points to new National Cloud Infrastructure Programme",
+   "now": "Government outlines supplier-diversity programme and continuity responsibilities",
+   "reason": "Replace the loaded verb 'concedes' with neutral reporting of the answer."
+  },
+  {
+   "where": "very_important[0].why",
+   "was": "Provider-specific commercial positioning and a claim that NCIP is the official vehicle for supplier diversity and competition.",
+   "now": "The answer links supplier-concentration concerns to NCIP's exploration of supplier diversity, competition and resilience, while leaving departments responsible for continuity and contingency arrangements.",
+   "reason": "The answer describes an exploratory programme, not an exclusive procurement vehicle or a competitive positioning strategy."
+  },
+  {
+   "where": "very_important[1].why",
+   "was": "An 'on-record admission', predictions about named suppliers and Treasury scrutiny, and provider-specific licensing commentary.",
+   "now": "The answer confirms that former spend controls identified potentially restrictive contract terms and explains the current division of approval responsibilities between departments and HM Treasury.",
+   "reason": "Retain the evidenced finding and approval arrangements without loaded wording, speculative outcomes or provider-specific commentary."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "In six questions, Stephenson challenged the evidence base ... Behind-the-meter generation would be available only to 'exceptionally strategic' data centres ... the connection queue at 75.8GW across 373 data centre projects.",
+   "now": "Across six questions, Stephenson asked about the evidence base and behind-the-meter power. Such generation may be available temporarily for exceptionally strategic centres only where other measures cannot secure capacity. The 75.8GW and 373 projects refer to Great Britain's electricity connections queue.",
+   "reason": "Three questions concerned evidence and three concerned energy. Preserve the conditional nature, alternative-capacity restriction and geographical scope of the minister's statements."
+  },
+  {
+   "where": "very_important[2].why",
+   "was": "The draft policy statement will set the planning and energy framework; opposition attacks could help objectors slow or weaken it.",
+   "now": "The answers leave the publication timetable and maximum duration of the temporary power framework unspecified, with the draft policy statement consultation closing on 8 January 2027.",
+   "reason": "The evidence concerns a draft under consultation and does not establish future effects or opponents' intentions."
+  },
+  {
+   "where": "questions[0].why",
+   "was": "A growing line of attack and provider-specific infrastructure implications.",
+   "now": "The answer provides no estimate of additional water demand and identifies ongoing modelling of sector growth and cooling technologies.",
+   "reason": "No trend in criticism or provider-specific infrastructure plans is established by the evidence."
+  },
+  {
+   "where": "questions[1].body",
+   "was": "McMurdock asked nine questions ... A single answer said ...",
+   "now": "McMurdock asked ten questions ... The answers used identical wording ...",
+   "reason": "The evidence contains ten loot-box questions: 52236, 52237, 52239, 52240, 52241, 52242, 52243, 52245, 52246 and 52247. Identical text does not establish a single formally grouped answer."
+  },
+  {
+   "where": "questions[1].linkText",
+   "was": "Written question 52240 (see also 52236-52247)",
+   "now": "Written question 52240 (see also 52236, 52237, 52239, 52241, 52242, 52243, 52245, 52246, 52247)",
+   "reason": "The continuous range implies questions 52238 and 52244, neither of which appears in the evidence."
+  },
+  {
+   "where": "questions[1].why; questions[2].why",
+   "was": "Named-product implications and predictions about statutory intervention or the continued acceptability of parental controls.",
+   "now": "Report publishers' and platforms' stated responsibilities, the conditional regulatory review, and the minister's parental-choice position without naming particular products.",
+   "reason": "The answers do not identify particular products or establish the predicted outcomes."
+  },
+  {
+   "where": "questions[3].body",
+   "was": "NCSC guidance and timelines require migration to quantum-resistant cryptography.",
+   "now": "NCSC guidance sets out transition timelines for quantum-resistant cryptography.",
+   "reason": "The answer describes guidance and expectations, not a separately established mandatory requirement."
+  },
+  {
+   "where": "questions[3].why",
+   "was": "A market and compliance signal for cloud and IT providers.",
+   "now": "The answers set out expected migration timelines and proposed oversight of critical suppliers under the Cyber Security and Resilience Bill.",
+   "reason": "Distinguish stated expectations and proposed legislation from established compliance obligations or commercial effects."
+  },
+  {
+   "where": "questions[4].why",
+   "was": "Heightened government attention ... the backdrop to the Cyber Security and Resilience Bill.",
+   "now": "The answer describes threat briefings, technical guidance and joint exercises to strengthen energy operators' preparedness.",
+   "reason": "The answer establishes these measures, not a comparative trend in attention or a legislative outcome."
+  },
+  {
+   "where": "questions[5].why",
+   "was": "Low SME coverage relative to the business population is likely to feed arguments for stronger baseline cyber requirements.",
+   "now": "The figures count certificates issued, not the proportion of SMEs certified, so they do not establish overall SME coverage.",
+   "reason": "The evidence supplies neither the required business-population denominator nor a count of distinct certified SMEs."
+  },
+  {
+   "where": "questions[6].why",
+   "was": "This confirms that government policy allows agentic AI in departmental work.",
+   "now": "The confirmation applies to DCMS and the Scotland Office; both answers stress ethical, transparent deployment and appropriate guardrails.",
+   "reason": "Two departmental answers do not establish permission throughout government."
+  },
+  {
+   "where": "questions[7].title",
+   "was": "DWP generative AI rules: no disclosure duty, breach data not held",
+   "now": "DWP AI answers leave disclosure rules unclear",
+   "reason": "Not specifying a disclosure requirement does not establish that none exists. Disproportionate retrieval cost does not mean records are not held."
+  },
+  {
+   "where": "questions[7].body",
+   "was": "How many breaches of its AI policies have been recorded since January 2025.",
+   "now": "How many recorded breaches involved unverified generative AI use since January 2025, and how many resulted in formal disciplinary or quality-assurance action.",
+   "reason": "Question 53377 concerns unverified use and subsequent action, not all AI-policy breaches."
+  },
+  {
+   "where": "questions[7].why",
+   "was": "Predictions about disclosure rules and particular classes of productivity deployments.",
+   "now": "The answers describe accountability and output checks but do not resolve whether AI-assisted drafting must be disclosed or provide the requested breach figures.",
+   "reason": "State the evidenced limits of the answers rather than forecasting policy changes."
+  },
+  {
+   "where": "questions[8].why",
+   "was": "The charter and template will set expectations for AI procurement in a sizeable public-sector market.",
+   "now": "The proposed charter would be voluntary, with councils able to adapt the supporting policy template to local circumstances.",
+   "reason": "The evidence does not quantify the market or establish procurement requirements."
+  },
+  {
+   "where": "questions[9].why",
+   "was": "Part of a wider opposition line on provenance, security and trusted suppliers.",
+   "now": "The answer establishes DCMS's position on these models; it does not address their use in other departments.",
+   "reason": "A single answer does not establish a wider political strategy or government-wide practice."
+  },
+  {
+   "where": "questions[10].why",
+   "was": "Wider concern about single large suppliers, with the same logic applying to cloud and software dependence.",
+   "now": "The answer distinguishes safeguards during transition from contractual intervention rights once services are live.",
+   "reason": "The answer concerns Synergy and does not establish broader cloud or software findings."
+  },
+  {
+   "where": "questions[11].why",
+   "was": "Another example of service disruption during a supplier transition.",
+   "now": "The answer records additional staffing and departmental oversight of operational pressures during the administration transition.",
+   "reason": "Operational pressures are stated; service disruption and a wider pattern are not established."
+  },
+  {
+   "where": "questions[12].body; questions[12].why",
+   "was": "Inviting children to gamble; pressure to widen duties that would increase platform obligations.",
+   "now": "Inviting or permitting children to gamble; the answer makes no commitment to extend priority offences or paid-for advertising duties.",
+   "reason": "Restore the full conduct described in the question and distinguish a question about expansion from an announced expansion."
+  },
+  {
+   "where": "questions[13].why",
+   "was": "A new state capability relevant to platform and AI-safety debates.",
+   "now": "The answer links the response to disinformation with platform crisis-response measures and an announced centre targeting foreign state-directed information attacks.",
+   "reason": "An announcement does not establish that the centre is operational, and the answer makes no AI-safety finding."
+  },
+  {
+   "where": "questions[14].why",
+   "was": "A claim that the regulations are proceeding, with named services brought into scope.",
+   "now": "The answer sets out monitoring and baseline data sources; it does not specify which services the regulations would cover or their commencement date.",
+   "reason": "The answer gives evaluation plans, not a definitive service-scope or commencement determination."
+  },
+  {
+   "where": "questions[15].why",
+   "was": "A channel for industry offers and partnerships on AI upskilling.",
+   "now": "The answer confirms that AI and digital units have launched but gives no timetable for the requested roadmap.",
+   "reason": "The evidence does not establish particular partnership arrangements."
+  },
+  {
+   "where": "committees[0].why",
+   "was": "The letter may feed into future expectations on platforms.",
+   "now": "The listing establishes the letter's subject and recipients, but not any recommendations or proposed changes to platform duties.",
+   "reason": "Only publication metadata is supplied; the letter's contents are absent."
+  },
+  {
+   "where": "other[0].body",
+   "was": "The 9 November Downing Street content creator reception and summit.",
+   "now": "The 9 November content creator reception and, separately, a Downing Street content creator summit for which the question gives no date.",
+   "reason": "Question 50834 dates the reception. Question 52652 does not date the summit or establish that the two descriptions identify the same event."
+  },
+  {
+   "where": "other[0].why",
+   "was": "Scrutiny sets a precedent for industry sponsorship of government events.",
+   "now": "The answers supply no commercial valuation and do not list the summit goods and services requested.",
+   "reason": "The evidence establishes unanswered details, not a broader precedent."
+  },
+  {
+   "where": "other[1].why",
+   "was": "A commitment relevant to compute and infrastructure siting.",
+   "now": "The answer records an allocation of up to £100 million for Glasgow's flagship AI cluster; it does not identify a compute site.",
+   "reason": "Cluster funding does not establish a compute-infrastructure siting decision."
+  },
+  {
+   "where": "other[2].why",
+   "was": "Competitor and comparative-positioning commentary.",
+   "now": "The answer cites a West Midlands collaboration involving businesses, charities, the combined authority and government departments to support stable, long-term employment.",
+   "reason": "Keep the evidenced public-policy activity and remove unsupported commercial comparisons."
+  },
+  {
+   "where": "other[3].why",
+   "was": "An extrapolation from defence export controls to cloud and AI sovereignty debates.",
+   "now": "The answers distinguish the Project NYX demonstrator from Thunder and report its assessed ITAR licensing status.",
+   "reason": "The answers establish the demonstrator's identity and licensing assessment, not implications for unrelated technologies."
+  },
+  {
+   "where": "coverage[1]",
+   "was": "Screened 410 written questions answered on 22 December; no written ministerial statements and no Hansard debates were recorded.",
+   "now": "The evidence reports 410 written questions screened for 22 December; its written-statements and Hansard collections are empty.",
+   "reason": "Attribute the screening count and absence of records to the supplied evidence rather than implying an independently complete record."
+  },
+  {
+   "where": "coverage[2]",
+   "was": "The energy-consumers report was not relevant to the topics.",
+   "now": "The energy-consumers report is listed but not summarised here.",
+   "reason": "Only the report's metadata is supplied, so avoid a categorical assessment of its contents."
+  },
+  {
+   "where": "coverage[4]",
+   "was": "No data warnings or source gaps reported.",
+   "now": "No data warnings or source gaps were reported in the supplied metadata.",
+   "reason": "Empty warning fields do not independently establish that every source is complete."
+  },
+  {
+   "where": "member_notes",
+   "was": "Supported profile facts mixed with inferred motivations, item-specific interpretations and claims of systematic scrutiny.",
+   "now": "Notes are confined to each member's profile evidence: roles, committees, declared professional interests and question-history figures.",
+   "reason": "Profiles do not establish personal motivations, detailed interpretations of individual questions or systematic audit strategies. Question-history category names and denominators are retained accurately."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[0].why; very_important[1].why; questions[0].why; questions[1].why; questions[2].why; questions[7].why; questions[14].why; other[2].why",
+   "reason": "Removed provider-specific positioning, named-product implications and audience-directed commercial framing not needed for a neutral public briefing."
+  },
+  {
+   "where": "questions[1].tags; questions[2].tags; other[2].tags",
+   "reason": "Removed product-specific and competitor-framing tags unsupported by the respective answers."
+  },
+  {
+   "where": "member_notes",
+   "reason": "Removed unsupported causal explanations and item-specific claims that go beyond the respective profiles, including the inaccurate nine-question description."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 47,
+  "issues": []
+ }
+}

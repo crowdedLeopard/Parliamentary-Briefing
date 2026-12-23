@@ -1,0 +1,1446 @@
+{
+ "id": 177,
+ "fetchedOn": "2026-12-23",
+ "core": {
+  "id": 177,
+  "nameListAs": "Thomas, Gareth",
+  "nameDisplayAs": "Gareth Thomas",
+  "nameFullTitle": "Gareth Thomas MP",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 15,
+   "name": "Labour (Co-op)",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Harrow West",
+   "membershipFromId": 4086,
+   "house": 1,
+   "membershipStartDate": "1997-05-01T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2024-07-04T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/177/Thumbnail"
+ },
+ "bio": {
+  "representations": [
+   {
+    "constituencyStart": "2024-05-31T00:00:00",
+    "constituencyEnd": null,
+    "house": 1,
+    "name": "Harrow West",
+    "id": 4086,
+    "startDate": "2024-07-04T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Elected 1 time",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "2010-04-13T00:00:00",
+    "constituencyEnd": "2024-05-30T00:00:00",
+    "house": 1,
+    "name": "Harrow West",
+    "id": 3518,
+    "startDate": "2010-05-06T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Elected 4 times",
+    "additionalInfoLink": null
+   },
+   {
+    "constituencyStart": "1997-04-09T00:00:00",
+    "constituencyEnd": "2010-04-12T00:00:00",
+    "house": 1,
+    "name": "Harrow West",
+    "id": 1394,
+    "startDate": "1997-05-01T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": "Elected 3 times",
+    "additionalInfoLink": null
+   }
+  ],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 1,
+    "name": "Commons",
+    "id": 1,
+    "startDate": "1997-05-01T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Gareth Thomas",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [
+   {
+    "house": 1,
+    "name": "Parliamentary Under-Secretary of State (Department for Business and Trade)",
+    "id": 1281,
+    "startDate": "2024-07-09T00:00:00",
+    "endDate": "2025-09-07T00:00:00",
+    "additionalInfo": "Department for Business and Trade",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-business-and-trade"
+   },
+   {
+    "house": 1,
+    "name": "Minister of State (Department for Business, Enterprise and Regulatory Reform) (Trade, Investment and Consumer Affairs) (also Department for International Development)",
+    "id": 319,
+    "startDate": "2008-10-05T00:00:00",
+    "endDate": "2009-06-05T00:00:00",
+    "additionalInfo": "Department for Business, Enterprise and Regulatory Reform",
+    "additionalInfoLink": "http://www.berr.gov.uk/"
+   },
+   {
+    "house": 1,
+    "name": "Minister of State (Department for International Development)",
+    "id": 496,
+    "startDate": "2008-10-05T00:00:00",
+    "endDate": "2010-05-06T00:00:00",
+    "additionalInfo": "Department for International Development",
+    "additionalInfoLink": "http://www.dfid.gov.uk"
+   },
+   {
+    "house": 1,
+    "name": "Parliamentary Under-Secretary(Department for International Development) (Trade Policy) (also Business, Enterprise and Regulatory Reform)",
+    "id": 531,
+    "startDate": "2007-07-02T00:00:00",
+    "endDate": "2008-10-05T00:00:00",
+    "additionalInfo": "Department for International Development",
+    "additionalInfoLink": "http://www.dfid.gov.uk"
+   },
+   {
+    "house": 1,
+    "name": "Parliamentary Under-Secretary (Department for Business, Enterprise and Regulatory Reform) (Trade and Consumer Affairs) (also Department for International Development)",
+    "id": 644,
+    "startDate": "2007-07-02T00:00:00",
+    "endDate": "2008-10-05T00:00:00",
+    "additionalInfo": "Department for Business, Enterprise and Regulatory Reform",
+    "additionalInfoLink": "http://www.berr.gov.uk/"
+   },
+   {
+    "house": 1,
+    "name": "Parliamentary Under-Secretary (Department for International Development)",
+    "id": 474,
+    "startDate": "2003-06-13T00:00:00",
+    "endDate": "2007-06-28T00:00:00",
+    "additionalInfo": "Department for International Development",
+    "additionalInfoLink": "http://www.dfid.gov.uk"
+   }
+  ],
+  "oppositionPosts": [
+   {
+    "house": 1,
+    "name": "Shadow Minister (International Trade)",
+    "id": 1345,
+    "startDate": "2020-04-10T00:00:00",
+    "endDate": "2024-05-30T00:00:00",
+    "additionalInfo": "Department for Business and Trade",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-business-and-trade"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Communities and Local Government)",
+    "id": 957,
+    "startDate": "2016-10-09T00:00:00",
+    "endDate": "2017-06-15T00:00:00",
+    "additionalInfo": "Department for Communities and Local Government",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-communities-and-local-government"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Foreign and Commonwealth Affairs)",
+    "id": 878,
+    "startDate": "2013-10-07T00:00:00",
+    "endDate": "2015-03-30T00:00:00",
+    "additionalInfo": "Foreign and Commonwealth Office",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/foreign-commonwealth-office"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Cabinet Office)",
+    "id": 956,
+    "startDate": "2011-10-07T00:00:00",
+    "endDate": "2013-10-07T00:00:00",
+    "additionalInfo": "Cabinet Office",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/cabinet-office"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (Business, Innovation and Skills)",
+    "id": 15,
+    "startDate": "2010-10-08T00:00:00",
+    "endDate": "2011-10-07T00:00:00",
+    "additionalInfo": "Department for Business, Innovation and Skills",
+    "additionalInfoLink": "https://www.gov.uk/government/organisations/department-for-business-innovation-skills"
+   },
+   {
+    "house": 1,
+    "name": "Shadow Minister (International Development)",
+    "id": 967,
+    "startDate": "2010-05-12T00:00:00",
+    "endDate": "2010-10-08T00:00:00",
+    "additionalInfo": "Department for International Development",
+    "additionalInfoLink": "http://www.dfid.gov.uk"
+   }
+  ],
+  "otherPosts": [
+   {
+    "house": 1,
+    "name": "Party Chair, Co-operative Party",
+    "id": 806,
+    "startDate": "2000-07-01T00:00:00",
+    "endDate": "2019-06-08T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "partyAffiliations": [
+   {
+    "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "1997-05-01T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 1,
+    "name": "Environmental Audit Committee",
+    "id": 62,
+    "startDate": "1997-11-12T00:00:00",
+    "endDate": "1999-11-25T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "International Trade Committee",
+    "id": 367,
+    "startDate": "2020-03-02T00:00:00",
+    "endDate": "2020-06-08T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "International Trade Committee",
+    "id": 367,
+    "startDate": "2019-05-08T00:00:00",
+    "endDate": "2019-11-06T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Compensation (London Capital & Finance plc and Fraud Compensation Fund) Bill",
+    "id": 524,
+    "startDate": "2021-06-08T00:00:00",
+    "endDate": "2021-06-15T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Trade (Australia and New Zealand) Bill",
+    "id": 611,
+    "startDate": "2022-09-07T00:00:00",
+    "endDate": "2022-10-18T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Co-operatives, Mutuals and Friendly Societies Bill",
+    "id": 630,
+    "startDate": "2022-11-23T00:00:00",
+    "endDate": "2022-11-30T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
+    "name": "Trade (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Bill [HL]",
+    "id": 705,
+    "startDate": "2024-02-07T00:00:00",
+    "endDate": "2024-02-20T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 7,
+   "name": "6. Land and property portfolio with a value over £100,000 and where indicated, the portfolio provides a rental income of over £10,000 a year",
+   "sortOrder": 0,
+   "interests": [
+    {
+     "id": 2198,
+     "interest": "Type of land/property: Residential property (house)\r\nNumber of properties: 1\r\nLocation: Harrow\r\nRental income: Yes\r\n(Registered 27 June 2014)",
+     "createdWhen": "2024-04-18T15:15:28.4566667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "category": "Countries of interest",
+   "focus": [
+    "Europe, India, Norway, Pakistan, Sri Lanka"
+   ]
+  },
+  {
+   "category": "Political Interests",
+   "focus": [
+    "Energy, mutuals, health, environment"
+   ]
+  }
+ ],
+ "synopsis": "Gareth Thomas is the Labour (Co-op) MP for <a href='/constituency/4086/overview'>Harrow West</a>, and has been an MP continually since 1 May 1997.",
+ "history": [
+  {
+   "id": 1949296,
+   "uin": "35083",
+   "heading": "Yorkshire County Cricket Club",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, whether she has held discussions with the FCA on plans by Yorkshire Cricket Club to demutualise and if she will make a statement.",
+   "dateTabled": "2026-10-14T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1949293,
+   "uin": "35080",
+   "heading": "Yorkshire County Cricket Club",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, whether she had discussions with Yorkshire Cricket Club about their plans to demutualise and if she will make a statement.",
+   "dateTabled": "2026-10-14T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1963001,
+   "uin": "45573",
+   "heading": "Department for Environment, Food and Rural Affairs: Credit Unions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions she has had with credit unions about offering a payroll savings scheme for her Department's employees.",
+   "dateTabled": "2026-11-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1961898,
+   "uin": "44825",
+   "heading": "Harrow and Wealdstone Station: Parking",
+   "questionText": "To ask the Secretary of State for Transport, whether she has had any discussions with Network Rail regarding plans to reopen the car park at Harrow and Wealdstone station.",
+   "dateTabled": "2026-11-18T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1967114,
+   "uin": "49170",
+   "heading": "Credit Unions: Reform",
+   "questionText": "To ask the Chancellor of the Exchequer, when he plans to make an order under section 1B(3)(a) of the Credit Unions Act 1979 raising the potential membership limit for locality-based credit unions from 3 million to 10 million; and what assessment he has ma",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1962144,
+   "uin": "44937",
+   "heading": "Stamp Duty Land Tax: Second Homes",
+   "questionText": "To ask the Chancellor of the Exchequer, if he will consider introducing an exemption from the Stamp Duty Land Tax higher rate on additional dwellings for individuals purchasing a second home where their primary residence is affected by cladding remediatio",
+   "dateTabled": "2026-11-19T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1957517,
+   "uin": "41135",
+   "heading": "Great British Railways: Payroll Deduction Scheme",
+   "questionText": "To ask the Secretary of State for Transport, whether she will consider the potential merits of requiring Great British Railways to offer employees a payroll deduction service to enable them to save with a credit union.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1957516,
+   "uin": "41134",
+   "heading": "Gaza: Humanitarian Aid",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what recent steps he has taken to increase the level of aid and humanitarian assistance into Gaza.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1948081,
+   "uin": "34063",
+   "heading": "Israeli Settlements: Land and Property",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what the expected timetable is for bringing into force the announced prohibition on the advertising and promotion in the UK of land and property in illegal Israeli settlement",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1947023,
+   "uin": "33191",
+   "heading": "Police Scotland: Correspondence",
+   "questionText": "To ask the Secretary of State for Scotland, whether he has had discussions with the Scottish Government regarding the standard response time for Police Scotland to provide a response to an MP’s correspondence and when the hon Member for Harrow West might ",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Scotland Office"
+  },
+  {
+   "id": 1948698,
+   "uin": "34593",
+   "heading": "Legal Services Ombudsman: Standards",
+   "questionText": "To ask the Secretary of State for Justice, what recent discussions he has had with the Office for Legal Complaints and the Legal Services Board with regards to the performance of the Legal Services Ombudsman in terms of i) the initial review of a case ii)",
+   "dateTabled": "2026-10-13T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1945839,
+   "uin": "31965",
+   "heading": "Driving Tests",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the effectiveness of the changes introduced in May 2026 to prevent third parties and automated bots from booking and reselling practical driving test appointments; and how many c",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1946389,
+   "uin": "32361",
+   "heading": "Physical Education and Sports",
+   "questionText": "To ask the Secretary of State for Education, what assessment her Department has made of the potential impact of levels of school funding on the provision of (a) physical education, (b) extracurricular sporting activities and (c) sporting facilities in sec",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1948057,
+   "uin": "34039",
+   "heading": "Community Development Finance Institutions",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, if he would consider extending the remit of the Community Finance Taskforce to include CDFIs providing affordable personal lending.",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1947665,
+   "uin": "33648",
+   "heading": "Community Development Finance Institutions",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of expanding the remit of the Community Finance Taskforce to support Community Development Finance Institutions providing personal lending.",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1945045,
+   "uin": "31157",
+   "heading": "Comprehensive and Progressive Agreement for Trans-Pacific Partnership",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department will publish a biennial environmental impact report of the UK’s accession to the Comprehensive and Progressive Agreement for Trans-Pacific Partnership in 202",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
+  {
+   "id": 1945187,
+   "uin": "31158",
+   "heading": "Financial Services: Disadvantaged",
+   "questionText": "To ask the Chancellor of the Exchequer, what discussions he has had with banks on participation in the small sum lending pilot set out in the Financial Inclusion Strategy; and what assessment he has made of the potential impact of small sum lending on red",
+   "dateTabled": "2026-10-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1947667,
+   "uin": "33650",
+   "heading": "No-interest Loans Scheme",
+   "questionText": "To ask the Chancellor of the Exchequer, what assessment he has made of the potential benefits of introducing a national no-interest loans scheme to support households facing financial shocks.",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1947666,
+   "uin": "33649",
+   "heading": "Credit Unions: Local Government",
+   "questionText": "To ask the Chancellor of the Exchequer, what steps he is taking to support collaboration between credit unions and local authorities to improve household financial resilience.",
+   "dateTabled": "2026-10-12T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1942381,
+   "uin": "29344",
+   "heading": "Aviation: Greenhouse Gas Emissions",
+   "questionText": "To ask the Secretary of State for Transport, what assessment her Department has made of greenhouse gas emissions per passenger kilometre from private business jets compared with (a) commercial aviation and (b) rail transport; and how emissions from a typi",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1942382,
+   "uin": "29345",
+   "heading": "RAF Northolt",
+   "questionText": "To ask the Secretary of State for Transport, what Sustainable Aviation Fuel (SAF) capability is currently available at RAF Northolt; whether SAF is available to business aviation operators using the airfield; how its availability compares with Farnborough",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1942379,
+   "uin": "29342",
+   "heading": "Farnborough Airport",
+   "questionText": "To ask the Secretary of State for Transport, what assessment her Department has made of the effectiveness of the Farnborough Airport Community Environmental Fund; what data her Department holds on how much funding it has generated in each of the last five",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1942380,
+   "uin": "29343",
+   "heading": "Airports: Business",
+   "questionText": "To ask the Secretary of State for Transport, what estimate her Department has made of annual business aviation movements at (a) RAF Northolt, (b) Farnborough Airport, (c) London Luton Airport, (d) London Stansted Airport, (e) Biggin Hill Airport and (f) L",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1943269,
+   "uin": "29890",
+   "heading": "RAF Northolt",
+   "questionText": "To ask the Secretary of State for Defence, what assessment he has made of the potential impact of civil aviation movements at RAF Northolt on residents of the London Borough of Harrow in respect of (a) aircraft noise and (b) air pollution; what monitoring",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1942378,
+   "uin": "29341",
+   "heading": "Aviation: Air Pollution",
+   "questionText": "To ask the Secretary of State for Defence, what assessment her Department has made of the public health impacts of aircraft noise and aviation-related air pollution on communities beneath flight paths serving RAF Northolt, including in the London Borough ",
+   "dateTabled": "2026-09-14T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1943268,
+   "uin": "29886",
+   "heading": "RAF Northolt",
+   "questionText": "To ask the Secretary of State for Defence, pursuant to the Answer of 7 September 2026 to Question 19790 on RAF Northolt, what the annual cap is on civil aviation movements at RAF Northolt; when that cap was last amended; and how many civil aviation moveme",
+   "dateTabled": "2026-09-15T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1938639,
+   "uin": "27389",
+   "heading": "Solicitors: Fraud",
+   "questionText": "To ask the Secretary of State for Justice, what assessment his Department has made of the adequacy of the interface between the police and approved legal regulators in cases where each declines to investigate an allegation of document fraud by reference t",
+   "dateTabled": "2026-09-07T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1938638,
+   "uin": "27388",
+   "heading": "Solicitors: Fraud",
+   "questionText": "To ask the Secretary of State for Justice, what guidance his Department provides on reporting alleged document fraud by regulated solicitors, including when both the police and the regulator decline to act; and what steps his Department is taking to ensur",
+   "dateTabled": "2026-09-07T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1938504,
+   "uin": "27387",
+   "heading": "Sri Lanka: Human Rights",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he has discussed with international partners the establishment of an independent international investigative mechanism to support accountability for crimes associated",
+   "dateTabled": "2026-09-07T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1938503,
+   "uin": "27386",
+   "heading": "Sri Lanka: Human Rights",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what representations he has made to the Government of Sri Lanka on the involvement of international forensic experts in the excavation, preservation and identification of hum",
+   "dateTabled": "2026-09-07T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1930322,
+   "uin": "19790",
+   "heading": "RAF Northolt",
+   "questionText": "To ask the Secretary of State for Defence, how many non-military flights landed at RAF Northolt in each of the last three calendar years; and how many passengers were carried on those flights in each year.",
+   "dateTabled": "2026-08-28T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1928623,
+   "uin": "19330",
+   "heading": "Health Services and Social Services: Disability Aids",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether his Department has made an assessment of the potential merits of increased collaboration between health and social care agencies to administer care and support plans, including the provisio",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1928621,
+   "uin": "19329",
+   "heading": "Wheelchairs: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the potential merits of appointing a senior lead for wheelchair services in (a) his Department and (b) integrated care boards.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1928614,
+   "uin": "19328",
+   "heading": "Wheelchairs: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the potential impact of longer, block contracts for providing Wheelchair Services for NHS patients on waiting times for delivering equipment.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1928612,
+   "uin": "19327",
+   "heading": "Wheelchairs: Health Services",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether he plans to increase the NHS’s annual budget for Wheelchair Services.",
+   "dateTabled": "2026-07-16T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1924475,
+   "uin": "15906",
+   "heading": "Discord: Children",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what assessment she has made of Discord when considering the proposed social media restrictions for young people; and whether she has considered including Discord within the scope of th",
+   "dateTabled": "2026-07-06T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1923459,
+   "uin": "15263",
+   "heading": "Crown Court: Standards",
+   "questionText": "To ask the Secretary of State for Justice, what assessment he has made of the potential merits of reclassification of certain offences to summary only on reducing the backlog in the Crown Courts.",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1923457,
+   "uin": "15262",
+   "heading": "Criminal Proceedings: Finance",
+   "questionText": "To ask the Secretary of State for Justice, What recent progress he has made on the implementation of £34 million for criminal advocates.",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1923454,
+   "uin": "15261",
+   "heading": "Courts: Standards",
+   "questionText": "To ask the Secretary of State for Justice, what steps his Department is taking to ensure court proceedings are not delayed by the late arrival of prisoners.",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1923453,
+   "uin": "15260",
+   "heading": "Co-operative and Community Benefit Societies Act 2014",
+   "questionText": "To ask the Chancellor of the Exchequer, what discussions her Department have had on the scope, conduct or progress of its review of the Co-operative and Community Benefit Societies Act with the Law Commission.",
+   "dateTabled": "2026-07-02T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1919663,
+   "uin": "12618",
+   "heading": "Discretionary Trusts: Property",
+   "questionText": "To ask the Chancellor of the Exchequer, what estimate she has made of the number of properties placed in Family Protection Trusts.",
+   "dateTabled": "2026-06-24T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1880053,
+   "uin": "111627",
+   "heading": "Prime Minister: Credit Unions",
+   "questionText": "To ask the Minister for the Cabinet Office, whether the Government will require No 10 to offer payroll deductions to all its employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1880039,
+   "uin": "111613",
+   "heading": "Cabinet Office: Credit Unions",
+   "questionText": "To ask the Minister for the Cabinet Office, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1874272,
+   "uin": "107666",
+   "heading": "Teachers: Credit Unions",
+   "questionText": "To ask the Secretary of State for Education, if she will make an assessment of the potential merits of encouraging education employers to promote membership of a credit union to teachers and non-teaching staff.",
+   "dateTabled": "2026-01-22T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1894888,
+   "uin": "123577",
+   "heading": "NHS: Complaints",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the adequacy of the availability of information to (a) patients and (b) family members of deceased patients about making a formal complaint in the event of (i) injury",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1871542,
+   "uin": "105621",
+   "heading": "Northwick Park Hospital: Accident and Emergency Departments",
+   "questionText": "To ask the Secretary of State for Health and Social Care, how many people attended Northwick Park Hospital A&E Department in each of the last 6 months.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1894514,
+   "uin": "123115",
+   "heading": "Health Professions: Regulation",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if he will consider standardising the disciplinary sanctions available to healthcare regulators at the closure of cases.",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1894976,
+   "uin": "123578",
+   "heading": "Health and Care Professions Council: Standards",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what steps he is taking to ensure that the Health and Care Professions Council meets the Professional Standards Authority Standard 15 on the time taken to conclude cases.",
+   "dateTabled": "2026-03-25T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1894520,
+   "uin": "123119",
+   "heading": "Health Professions: Regulation",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if he will make an assessment of the potential merits of implementing the recommendation for the creation of a single assurance body proposed by the Professional Standards Authority in its report R",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1894518,
+   "uin": "123118",
+   "heading": "Health Professions: Regulation",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the provision for i) patients ii) family members of deceased patients to contribute to Fitness to Practice proceedings overseen by i) General Medical Council ii) Heal",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1894516,
+   "uin": "123117",
+   "heading": "Health Professions: Regulation",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what recent discussions he has had with the Professional Standards Authority regarding the extent to which Duty of Candour principles are embedded in the conduct of i) General Medical Council ii) H",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1894515,
+   "uin": "123116",
+   "heading": "Health Professions: Regulation",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what recent discussions he has had with the Professional Standards Authority regarding the effectiveness of the i) General Medical Council ii) Health and Care Professions Council to protect patient",
+   "dateTabled": "2026-03-24T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1871267,
+   "uin": "105620",
+   "heading": "Languages: GCSE",
+   "questionText": "To ask the Secretary of State for Education, if she will hold discussions with exam boards on offering GCSEs in Tamil.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1888234,
+   "uin": "118148",
+   "heading": "Further Education: Finance",
+   "questionText": "To ask the Secretary of State for Education, what was the funding per student in English further education colleges in 2010, 2024 and 2025-26.",
+   "dateTabled": "2026-03-05T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1888233,
+   "uin": "118147",
+   "heading": "Teachers: Secondment",
+   "questionText": "To ask the Secretary of State for Education, what programmes are available to encourage businesses to provide industrial secondments to university lecturers.",
+   "dateTabled": "2026-03-05T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1888232,
+   "uin": "118146",
+   "heading": "Students: Work Experience",
+   "questionText": "To ask the Secretary of State for Education, what assistance is being provided to businesses to help them offer work placements to undergraduates.",
+   "dateTabled": "2026-03-05T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1892444,
+   "uin": "121699",
+   "heading": "Visas: Women",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the potential impact of the visa brake on nationals of Afghanistan, Cameroon, Myanmar and Sudan on women at risk of gender-based and sexual violence.",
+   "dateTabled": "2026-03-18T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1892443,
+   "uin": "121691",
+   "heading": "Refugees: Families",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the potential impact of the suspension of refugee family reunion and the introduction of income-threshold requirements for family reunification on women and children.",
+   "dateTabled": "2026-03-18T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1892442,
+   "uin": "121690",
+   "heading": "Asylum: Reform",
+   "questionText": "To ask the Secretary of State for the Home Department, when her Department plans to publish equality impact assessments for new asylum reforms.",
+   "dateTabled": "2026-03-18T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1892441,
+   "uin": "121689",
+   "heading": "Asylum: Human Trafficking",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the potential impact of compliance with legal requirements in proposed asylum reforms on victims of trafficking.",
+   "dateTabled": "2026-03-18T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1889698,
+   "uin": "119201",
+   "heading": "Cats: Animal Welfare",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department is taking to ensure that cats are appropriately considered within the Government’s animal welfare agenda.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1889696,
+   "uin": "119200",
+   "heading": "Pets: Fireworks",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, for what reason does the Animal Welfare Strategy for England not include measures to reduce the impact of fireworks on pets.",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1889260,
+   "uin": "119199",
+   "heading": "British Business Bank",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether he has considered allowing the British Business Bank to a) accept deposits and b) run a pilot scheme allowing it to lend directly to i) businesses and ii) community housing groups in areas wher",
+   "dateTabled": "2026-03-10T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1888230,
+   "uin": "118145",
+   "heading": "Immigration: Hong Kong",
+   "questionText": "To ask the Secretary of State for the Home Department, whether her Department has made an assessment of the potential impact of applying the proposed immigration reforms to BNO visa holders who are already registered to vote on the electorate.",
+   "dateTabled": "2026-03-05T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1887570,
+   "uin": "117659",
+   "heading": "Business: Training",
+   "questionText": "To ask the Secretary of State for Business and Trade, what information his Department holds on the proportion of UK businesses with dedicated budgets for training.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1887569,
+   "uin": "117658",
+   "heading": "Small Businesses: Skilled Workers",
+   "questionText": "To ask the Secretary of State for Business and Trade, what grant funding is available to help support the development of commercial and business skills in small and medium-sized enterprise.",
+   "dateTabled": "2026-03-04T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1886442,
+   "uin": "116691",
+   "heading": "Private Rented Housing: Ombudsman",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what consideration he has given to giving the Private Rented Sector Ombudsman oversight of property management companies.",
+   "dateTabled": "2026-03-02T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1884392,
+   "uin": "115331",
+   "heading": "Department for Culture, Media and Sport: Credit Unions",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, pursuant to the Answer of 17 February 2026 to Question 111615, for what reason does her Department not have the facility to offer payroll deductions for employees who wish to join a credit union.",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1880061,
+   "uin": "111635",
+   "heading": "Office for Equality and Opportunity: Credit Unions",
+   "questionText": "To ask the Minister for Women and Equalities, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Women and Equalities"
+  },
+  {
+   "id": 1880046,
+   "uin": "111620",
+   "heading": "Foreign, Commonwealth and DEvelopment Office: Credit Unions",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1884411,
+   "uin": "115333",
+   "heading": "Development Aid",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what plans she has for future independent oversight of UK Official Development Assistance spending.",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1884401,
+   "uin": "115332",
+   "heading": "Attorney General's Office: Staff",
+   "questionText": "To ask the Solicitor General, pursuant to the Answer of 12 February 2026 to Question 111611, how many employees are employed by her Department and its agencies.",
+   "dateTabled": "2026-02-24T00:00:00",
+   "answeringBodyName": "Attorney General"
+  },
+  {
+   "id": 1880045,
+   "uin": "111619",
+   "heading": "Department for Environment, Food and Rural Affairs: Credit Unions",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1880050,
+   "uin": "111624",
+   "heading": "Ministry of Housing, Communities and Local Government: Credit Unions",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1880043,
+   "uin": "111617",
+   "heading": "Department for Education: Credit Unions",
+   "questionText": "To ask the Secretary of State for Education, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1880062,
+   "uin": "111636",
+   "heading": "Department for Work and Pensions: Credit Unions",
+   "questionText": "To ask the Secretary of State for Work and Pensions, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1880047,
+   "uin": "111621",
+   "heading": "Department of Health and Social Care: Credit Unions",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1880040,
+   "uin": "111614",
+   "heading": "Church Commissioners: Credit Unions",
+   "questionText": "To ask the hon. Member for Battersea, representing the Church Commissioners, whether the Church will offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Church Commissioners"
+  },
+  {
+   "id": 1880056,
+   "uin": "111630",
+   "heading": "Department for Science, Innovation and Technology: Credit Unions",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1880041,
+   "uin": "111615",
+   "heading": "Department for Culture, Media and Sport: Credit Unions",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1880048,
+   "uin": "111622",
+   "heading": "Home Office: Credit Unions",
+   "questionText": "To ask the Secretary of State for the Home Department, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1880044,
+   "uin": "111618",
+   "heading": "Department for Energy Security and Net Zero: Credit Unions",
+   "questionText": "To ask the Secretary of State for Energy Security and Net Zero, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Energy Security and Net Zero"
+  },
+  {
+   "id": 1880059,
+   "uin": "111633",
+   "heading": "Treasury: Credit Unions",
+   "questionText": "To ask the Chancellor of the Exchequer, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1880051,
+   "uin": "111625",
+   "heading": "Ministry of Justice: Credit Unions",
+   "questionText": "To ask the Secretary of State for Justice, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1880042,
+   "uin": "111616",
+   "heading": "Ministry of Defence: Credit Unions",
+   "questionText": "To ask the Secretary of State for Defence, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Ministry of Defence"
+  },
+  {
+   "id": 1880057,
+   "uin": "111631",
+   "heading": "Scotland Office: Credit Unions",
+   "questionText": "To ask the Secretary of State for Scotland, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Scotland Office"
+  },
+  {
+   "id": 1880052,
+   "uin": "111626",
+   "heading": "Northern Ireland Office: Credit Unions",
+   "questionText": "To ask the Secretary of State for Northern Ireland, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Northern Ireland Office"
+  },
+  {
+   "id": 1880038,
+   "uin": "111612",
+   "heading": "Department for Business and Trade: Credit Unions",
+   "questionText": "To ask the Secretary of State for Business and Trade, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Business and Trade"
+  },
+  {
+   "id": 1880058,
+   "uin": "111632",
+   "heading": "Department for Transport: Credit Unions",
+   "questionText": "To ask the Secretary of State for Transport, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1880060,
+   "uin": "111634",
+   "heading": "Wales Office: Credit Unions",
+   "questionText": "To ask the Secretary of State for Wales, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Wales Office"
+  },
+  {
+   "id": 1880055,
+   "uin": "111629",
+   "heading": "Restoration and Renewal Client Board",
+   "questionText": "To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, whether the Client Board will offer payroll deductions to all its staff to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Restoration and Renewal Client Board"
+  },
+  {
+   "id": 1880049,
+   "uin": "111623",
+   "heading": "House of Commons Commission",
+   "questionText": "To ask the hon. Member for Blaenau Gwent and Rhymney, representing the House of Commons Commission, whether the Commission will offer payroll deductions to all House staff to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "House of Commons Commission"
+  },
+  {
+   "id": 1880037,
+   "uin": "111611",
+   "heading": "Attorney General's Office: Credit Unions",
+   "questionText": "To ask the Solicitor General, whether they will require their department and agencies to offer payroll deductions to all employees to enable them to join a credit union.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Attorney General"
+  },
+  {
+   "id": 1879993,
+   "uin": "111610",
+   "heading": "Uganda: Political Parties",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the potential implications for her policies of allegations of harassment by the Government of Uganda against leaders of the opposition and the",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1879992,
+   "uin": "111609",
+   "heading": "Uganda: Human Rights",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the potential implications for her policies of reports of human rights abuses in Uganda.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1880054,
+   "uin": "111628",
+   "heading": "National Audit Office: Credit Unions",
+   "questionText": "To ask the Chairman of the Public Accounts Commission, whether the Commission has had discussions with the National Audit Office regarding employee payroll deductions to credit unions.",
+   "dateTabled": "2026-02-09T00:00:00",
+   "answeringBodyName": "Public Accounts Commission"
+  },
+  {
+   "id": 1876621,
+   "uin": "109508",
+   "heading": "Revenue and Customs: Credit Unions",
+   "questionText": "To ask the Chancellor of the Exchequer, if she will ask the Chief Executive of HMRC to meet with the Permanent Secretary of the Department for Work and Pensions and the Permanent Secretary of the Ministry of Defence to discuss the potential merits of payr",
+   "dateTabled": "2026-01-29T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1876619,
+   "uin": "109507",
+   "heading": "Revenue and Customs: Credit Unions",
+   "questionText": "To ask the Chancellor of the Exchequer, if she will make it her policy for HMRC to offer payroll deduction to its employees to enable them to join a credit union.",
+   "dateTabled": "2026-01-29T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1875774,
+   "uin": "108579",
+   "heading": "Sports: Older People",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what discussions she will have with broadcasters on commissioning programmes that encourage those aged over 60 to participate in sporting activity.",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1876617,
+   "uin": "109506",
+   "heading": "Flats: Fire Prevention",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what recent discussions he has had with UK Finance on mortgage lenders' assessments of EWS1 forms issued by Tri Fire.",
+   "dateTabled": "2026-01-29T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1876616,
+   "uin": "109505",
+   "heading": "Flats: Fire Prevention",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment he has made of the adequacy of assistance available to people with EWS1 forms deemed to be invalid and unacceptable by mortgage lenders.",
+   "dateTabled": "2026-01-29T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1876580,
+   "uin": "109504",
+   "heading": "Neighbourhood Health Centres: Greater London",
+   "questionText": "To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 28 January 2026 to Question 107667, what information his Department holds on which ICB senior staff and Board members will be involved in the commissioning of neighbourhoo",
+   "dateTabled": "2026-01-29T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1875767,
+   "uin": "108576",
+   "heading": "Educational Institutions: Credit Unions",
+   "questionText": "To ask the Secretary of State for Education, whether she will make an estimate of how many education employers offer their employees the opportunity to join a credit union via payroll deduction.",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1875768,
+   "uin": "108577",
+   "heading": "NHS: Credit Unions",
+   "questionText": "To ask the Secretary of State for Health and Social Care, whether he will estimate how many NHS employers offer their employees the opportunity to join a credit union by offering a payroll deduction service.",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1875766,
+   "uin": "108575",
+   "heading": "Somaliland",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether she will recognise Somaliland as an independent nation.",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1874012,
+   "uin": "107342",
+   "heading": "Romanian Language: GCSE",
+   "questionText": "To ask the Secretary of State for Education, if she will hold discussions with exam boards on introducing a GCSE in Romanian.",
+   "dateTabled": "2026-01-21T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1874011,
+   "uin": "107341",
+   "heading": "Somali Language: GCSE",
+   "questionText": "To ask the Secretary of State for Education, if she will hold discussions with exam boards on introducing a GCSE in Somali.",
+   "dateTabled": "2026-01-21T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1876378,
+   "uin": "109051",
+   "heading": "Private Sector: Economic Growth",
+   "questionText": "To ask the Chancellor of the Exchequer, whether she will hold discussions with the Secretaries of State for Housing, Communities and Local Government, and Business and Trade on the conclusions of the Independent Commission on Neighbourhoods on how to achi",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1875769,
+   "uin": "108578",
+   "heading": "Local Government: Credit Unions",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether he will estimate how many local Council offer their employees the opportunity to join a credit union by offering a payroll deduction service.",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1876377,
+   "uin": "109050",
+   "heading": "Neighbourhood Health Centres: Greater London",
+   "questionText": "To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 28 January 2026 to Question 107667 on Neighbourhood Health Centres and Urgent Treatment Centres: Greater London, which (a) health authorities and (b) related public bodies",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1876376,
+   "uin": "109049",
+   "heading": "Neighbourhood Health Centres: Greater London",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what estimate he has made of the number of neighbourhood health centres that will be in North West London ICB by (a) 2030 and (b) 2035.",
+   "dateTabled": "2026-01-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1874871,
+   "uin": "108156",
+   "heading": "Credit Unions: Help to Save Scheme",
+   "questionText": "To ask the Chancellor of the Exchequer, what recent discussions she has had with National Savings and Investments on the provision of Help to Save services by credit unions.",
+   "dateTabled": "2026-01-26T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1874266,
+   "uin": "107664",
+   "heading": "Taxation: Greater London",
+   "questionText": "To ask the Chancellor of the Exchequer, whether she plans to devolve powers to the Mayor of London to adjust taxation rates in London.",
+   "dateTabled": "2026-01-22T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1874268,
+   "uin": "107665",
+   "heading": "Housing: Cooperatives",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, whether he plans to take steps to help increase access to finance to establish housing cooperatives. .",
+   "dateTabled": "2026-01-22T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1874277,
+   "uin": "107667",
+   "heading": "Neighbourhood Health Centres and Urgent Treatment Centres: Greater London",
+   "questionText": "To ask the Secretary of State for Health and Social Care, if he will publish the criteria being used to determine where new a) neighbourhood care centres and b) urgent treatment centres are being located in London.",
+   "dateTabled": "2026-01-22T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1873934,
+   "uin": "107340",
+   "heading": "Report Fraud",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment her Department has made of the effectiveness of Report Fraud in responding to cases raised by hon. Members; and if she will have discussions with Report Fraud on its performance in rel",
+   "dateTabled": "2026-01-21T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1873312,
+   "uin": "106933",
+   "heading": "Heathrow Community Trust",
+   "questionText": "To ask the Secretary of State for Transport, whether she has discussed with representatives of Heathrow Airport extending the number of boroughs that benefit from Heathrow Community Trust.",
+   "dateTabled": "2026-01-20T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1873313,
+   "uin": "106934",
+   "heading": "Bank Services: Post Offices",
+   "questionText": "To ask the Chancellor of the Exchequer, what discussions her Department has had with (a) Monzo, (b) Metro Bank, (c) Revolut and (d) Marks and Spencer bank about their use of the cash handling services provided by the Post Office.",
+   "dateTabled": "2026-01-20T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1873311,
+   "uin": "106932",
+   "heading": "Money Lenders",
+   "questionText": "To ask the Chancellor of the Exchequer, what further steps will she take to help tackle illegal money lenders.",
+   "dateTabled": "2026-01-20T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1871898,
+   "uin": "106087",
+   "heading": "British Nationals Abroad: Homicide",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, how many British citizens were murdered in overseas countries in each of the last five years by country .",
+   "dateTabled": "2026-01-15T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1871899,
+   "uin": "106088",
+   "heading": "Independent Review of Disclosure and Fraud Offences",
+   "questionText": "To ask the Secretary of State for the Home Department, when she expects to (a) receive and (b) publish Part Two of the Independent Review of Disclosure and Fraud Offences.",
+   "dateTabled": "2026-01-15T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1871900,
+   "uin": "106090",
+   "heading": "Driving Licences: Theft",
+   "questionText": "To ask the Secretary of State for Justice, what assessment he has made of the adequacy of measures to support the victims of theft of a driving licence.",
+   "dateTabled": "2026-01-15T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1871901,
+   "uin": "106091",
+   "heading": "Money Lenders: Prosecutions",
+   "questionText": "To ask the Chancellor of the Exchequer, how many prosecutions have there been for illegal lending in each of the last five years.",
+   "dateTabled": "2026-01-15T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1871904,
+   "uin": "106092",
+   "heading": "Banks: Licensing",
+   "questionText": "To ask the Chancellor of the Exchequer, how many businesses have applications pending for banking licences.",
+   "dateTabled": "2026-01-15T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1871548,
+   "uin": "105622",
+   "heading": "Development Aid",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what estimate she has made of what the percentage of gross national income spent on overseas aid will be at the end of the current spending review period.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1871266,
+   "uin": "105619",
+   "heading": "Social Media: Antisemitism and Islamophobia",
+   "questionText": "To ask the Secretary of State for Science, Innovation and Technology, what recent discussions she has had with Ofcom on tackling the spread of antisemitism and Islamophobia on social media.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Department for Science, Innovation and Technology"
+  },
+  {
+   "id": 1871550,
+   "uin": "105623",
+   "heading": "London Allowance",
+   "questionText": "To ask the Minister for the Cabinet Office, when the Outer London Allowance was last reviewed for (a) teachers, (b) police officers and (c) civil servants.",
+   "dateTabled": "2026-01-14T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1869690,
+   "uin": "104127",
+   "heading": "Credit",
+   "questionText": "To ask the Minister for the Cabinet Office, what information his Department holds on changes in the number of pawn shops in England and Wales since 2010.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1870390,
+   "uin": "104617",
+   "heading": "Community Development Finance Institutions",
+   "questionText": "To ask the Chancellor of the Exchequer, if she will visit a community development finance institution within the next six months.",
+   "dateTabled": "2026-01-12T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1870388,
+   "uin": "104615",
+   "heading": "Israeli Settlements: Import Controls",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps she is taking to stop goods produced in illegal settlements in the West Bank from entering the UK.",
+   "dateTabled": "2026-01-12T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1870387,
+   "uin": "104614",
+   "heading": "Gaza: Médecins Sans Frontières and UNRWA",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether she will hold discussions with her Israeli counterpart on allowing (a) Medicines Sans Frontiers and (b) UNWRA to continue to provide aid in Gaza.",
+   "dateTabled": "2026-01-12T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1870389,
+   "uin": "104616",
+   "heading": "Aviation: Heathrow Airport and RAF Northolt",
+   "questionText": "To ask the Secretary of State for Transport, how many non-military flights landed at (a) Heathrow (b) RAF Northolt in each of the last three years for which figures are available.",
+   "dateTabled": "2026-01-12T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1869684,
+   "uin": "104124",
+   "heading": "Community Development Finance Institutions and Credit Unions",
+   "questionText": "To ask the Chancellor of the Exchequer, if she will ask the Financial Conduct Authority to assess whether the mission critical neighbourhoods, as identified by the Independent Commission on Neighbourhoods, have an effective credit union or a community dev",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1869689,
+   "uin": "104126",
+   "heading": "Independent Commission on Neighbourhoods",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, if he will convene a meeting of ministers from relevant Departments to discuss the final report of the Independent Commission for neighbourhoods.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1869692,
+   "uin": "104135",
+   "heading": "Heathrow Airport: Construction",
+   "questionText": "To ask the Secretary of State for Transport, what assessment she has made of the potential impact of a third runway on communities close to Heathrow.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1869688,
+   "uin": "104125",
+   "heading": "Sports: Older People",
+   "questionText": "To ask the Secretary of State for Culture, Media and Sport, what steps she is taking to encourage the take-up of sport by people aged over 70.",
+   "dateTabled": "2026-01-08T00:00:00",
+   "answeringBodyName": "Department for Culture, Media and Sport"
+  },
+  {
+   "id": 1866761,
+   "uin": "101723",
+   "heading": "Development Aid",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the potential impact of reductions to ODA on access to prevention tools such as long-acting PrEP; and what steps she is taking to (a) ensure e",
+   "dateTabled": "2026-01-02T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1903553,
+   "uin": "130039",
+   "heading": "Stryker: Standards",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what assessment he has made of the performance of surgical operations using Stryker Corporation facilities.",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1903552,
+   "uin": "130037",
+   "heading": "Orthopaedics: Surgery",
+   "questionText": "To ask the Secretary of State for Health and Social Care, what information his Department holds on the number of a) complaints and b) further corrective procedures following the use of the MAKO robotic system, Stryker Triathalon PS implants, medical equip",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1903550,
+   "uin": "130036",
+   "heading": "Orthopaedics: Surgery",
+   "questionText": "To ask the Secretary of State for Health and Social Care, how many orthapaedic surgical operations have been undertaken on NHS patients in England and Wales using a) equipment and b) equipment and facilities belonging to Stryker Corporation.",
+   "dateTabled": "2026-04-28T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  }
+ ],
+ "historyComplete": true
+}

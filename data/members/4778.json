@@ -1,6 +1,6 @@
 {
  "id": 4778,
- "fetchedOn": "2026-12-16",
+ "fetchedOn": "2026-12-23",
  "core": {
   "id": 4778,
   "nameListAs": "Smith, Greg",
@@ -316,6 +316,15 @@
      "deletedWhen": null,
      "isCorrection": false,
      "childInterests": []
+    },
+    {
+     "id": 17911,
+     "interest": "Name of donor: M & M Supplies (UK) Plc\r\nAddress of donor: First Avenue, Denbigh West Ind Estate, Bletchley MK1 1 DX\r\nAmount of donation or nature and value if donation in kind: £2,000\r\nDonor status: company, registration 04199316\r\n(Registered 21 December 2026)",
+     "createdWhen": "2026-12-22T10:06:58.8466667",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
     }
    ]
   },
@@ -427,6 +436,15 @@
      "deletedWhen": null,
      "isCorrection": false,
      "childInterests": []
+    },
+    {
+     "id": 17721,
+     "interest": "Patron of SEND Matters Coalition. This is an unpaid role.\r\nDate interest arose: 11 November 2026\r\n(Registered 9 December 2026)",
+     "createdWhen": "2026-12-22T10:06:34.82",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
     }
    ]
   }
@@ -434,6 +452,38 @@
  "focus": [],
  "synopsis": "Greg Smith is the Conservative MP for <a href='/constituency/4175/overview'>Mid Buckinghamshire</a>, and has been an MP continually since 12 December 2019. \r\nHe currently undertakes the role of Shadow Minister (Transport).",
  "history": [
+  {
+   "id": 1957585,
+   "uin": "41203",
+   "heading": "Motorways: Cameras",
+   "questionText": "To ask the Secretary of State for Transport, whether the technical anomaly affecting 154 HADECS cameras has affected their ability to detect non-compliance with Red X lane closures.",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1965466,
+   "uin": "47327",
+   "heading": "A46: Newark",
+   "questionText": "To ask the Secretary of State for Transport, what assessment her Department has made of the economic impact of cancelling the A46 Newark Bypass scheme.",
+   "dateTabled": "2026-11-27T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1965464,
+   "uin": "47325",
+   "heading": "Railways: Finance",
+   "questionText": "To ask the Secretary of State for Transport, how much government funding for new railway infrastructure was allocated to each major railway infrastructure project in each of the last three financial years.",
+   "dateTabled": "2026-11-27T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
+  {
+   "id": 1967598,
+   "uin": "48754",
+   "heading": "Department for Transport: Executive Agencies",
+   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 30 November 2026 to Question 46629 on Department for Transport: Executive Agencies, what estimate her Department has made of the potential additional annual Resource DEL savings from f",
+   "dateTabled": "2026-12-02T00:00:00",
+   "answeringBodyName": "Department for Transport"
+  },
   {
    "id": 1967597,
    "uin": "48753",
@@ -480,14 +530,6 @@
    "heading": "Renewable Transport Fuel Obligation",
    "questionText": "To ask the Secretary of State for Transport, what estimate her Department has made of the additional cost per litre of petrol and diesel attributable to the Renewable Transport Fuel Obligation in each year from 2026 to 2035.",
    "dateTabled": "2026-11-30T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1967598,
-   "uin": "48754",
-   "heading": "Department for Transport: Executive Agencies",
-   "questionText": "To ask the Secretary of State for Transport, pursuant to the Answer of 30 November 2026 to Question 46629 on Department for Transport: Executive Agencies, what estimate her Department has made of the potential additional annual Resource DEL savings from f",
-   "dateTabled": "2026-12-02T00:00:00",
    "answeringBodyName": "Department for Transport"
   },
   {
@@ -547,27 +589,11 @@
    "answeringBodyName": "Ministry of Defence"
   },
   {
-   "id": 1965464,
-   "uin": "47325",
-   "heading": "Railways: Finance",
-   "questionText": "To ask the Secretary of State for Transport, how much government funding for new railway infrastructure was allocated to each major railway infrastructure project in each of the last three financial years.",
-   "dateTabled": "2026-11-27T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
    "id": 1964648,
    "uin": "47187",
    "heading": "UK Emissions Trading Scheme: Ferries",
    "questionText": "To ask the Secretary of State for Transport, what assessment her Department has made of the potential impact of emissions trading costs on freight charges on ferry services between Great Britain and Northern Ireland.",
    "dateTabled": "2026-11-26T00:00:00",
-   "answeringBodyName": "Department for Transport"
-  },
-  {
-   "id": 1965466,
-   "uin": "47327",
-   "heading": "A46: Newark",
-   "questionText": "To ask the Secretary of State for Transport, what assessment her Department has made of the economic impact of cancelling the A46 Newark Bypass scheme.",
-   "dateTabled": "2026-11-27T00:00:00",
    "answeringBodyName": "Department for Transport"
   },
   {
@@ -3389,7 +3415,7 @@
   {
    "id": 1972312,
    "uin": "53381",
-   "heading": "",
+   "heading": "East West Rail Line: Oxford Station",
    "questionText": "To ask the Secretary of State for Transport, whether she expects capacity issues in rail infrastructure at Oxford Station will prevent Oxford to Milton Keynes services operating on East West Rail.",
    "dateTabled": "2026-12-15T00:00:00",
    "answeringBodyName": "Department for Transport"
@@ -3397,7 +3423,7 @@
   {
    "id": 1972311,
    "uin": "53380",
-   "heading": "",
+   "heading": "Oxford Station: Construction",
    "questionText": "To ask the Secretary of State for Transport, with reference to Network Rail's online document entitled We’re expanding Oxford station to enable an increase in train services, what assessment she has made of the potential impact of near full capacity of ra",
    "dateTabled": "2026-12-15T00:00:00",
    "answeringBodyName": "Department for Transport"
@@ -3405,7 +3431,7 @@
   {
    "id": 1972757,
    "uin": "52926",
-   "heading": "",
+   "heading": "Local Government: Cybersecurity",
    "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what a) guidance or b) directives has she issued to local authorities on back-up systems in the eventuality of a cyber attack or loss of critical IT systems.",
    "dateTabled": "2026-12-15T00:00:00",
    "answeringBodyName": "Ministry of Housing, Communities and Local Government"
@@ -3413,18 +3439,10 @@
   {
    "id": 1972756,
    "uin": "52925",
-   "heading": "",
+   "heading": "Social Media: Children",
    "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what content parents will be able to approve for under 16s under her plans to restrict social media content for under 16s.",
    "dateTabled": "2026-12-15T00:00:00",
    "answeringBodyName": "Department for Digital, Culture, Media and Sport"
-  },
-  {
-   "id": 1957585,
-   "uin": "41203",
-   "heading": "Motorways: Cameras",
-   "questionText": "To ask the Secretary of State for Transport, whether the technical anomaly affecting 154 HADECS cameras has affected their ability to detect non-compliance with Red X lane closures.",
-   "dateTabled": "2026-11-10T00:00:00",
-   "answeringBodyName": "Department for Transport"
   },
   {
    "id": 1957584,

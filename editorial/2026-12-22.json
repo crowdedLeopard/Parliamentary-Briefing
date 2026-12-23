@@ -1,0 +1,420 @@
+{
+ "title": "Supplier dependence and data-centre scrutiny",
+ "headline": "Neither House sat on 22 December, but written answers had ministers acknowledging supplier-concentration and vendor lock-in risks in government technology and defending the evidence behind the draft National Policy Statement for Data Centres.",
+ "summary": "Neither House sat. The evidence reports 410 written questions screened and lists two committee publications. Answers addressed government technology supplier dependence, cloud exit and portability terms, restrictive software contracts and the draft data-centres policy statement, alongside loot boxes, cyber resilience and civil service AI use.",
+ "very_important": [
+  {
+   "title": "Government outlines supplier-diversity programme and continuity responsibilities",
+   "who": "Victoria Collins (Liberal Democrat, Harpenden and Berkhamsted), Lib Dem Science, Innovation and Technology spokesperson",
+   "where": "Commons written answer, Department for Digital, Culture, Media and Sport (Stephanie Peacock)",
+   "date": "2026-12-22",
+   "body": "Collins asked about the risks of relying on a single supplier for government software, contingency plans if access to services from suppliers headquartered outside the UK were lost, the risk to public-service continuity from that dependence, and whether exit and data portability terms in central government cloud and productivity contracts are adequate. The minister said the government 'recognises the potential challenges of supplier concentration' and is taking steps to diversify its technology procurement. She cited the National Cloud Infrastructure Programme (NCIP), launched earlier this month to look at increasing supplier diversity, strengthening competition and improving resilience. Departments remain responsible for business continuity and contingency arrangements, working with critical national infrastructure operators, national technical authorities and industry. The Technology Code of Practice provides guidance on portability, data export and exit planning. The answer gave no specific assessment of foreign-supplier risk.",
+   "why": "The answer links supplier-concentration concerns to NCIP's exploration of supplier diversity, competition and resilience, while leaving departments responsible for continuity and contingency arrangements.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46038",
+   "linkText": "Written question 46038",
+   "tags": [
+    "cloud",
+    "supplier dependency",
+    "digital sovereignty",
+    "public-sector procurement",
+    "NCIP"
+   ]
+  },
+  {
+   "title": "DCMS confirms past spend controls found software contract terms limiting switching",
+   "who": "Martin Wrigley (Liberal Democrat, Newton Abbot), member of the Commons Science and Technology Committee",
+   "where": "Commons written answers, Department for Digital, Culture, Media and Sport (Stephanie Peacock)",
+   "date": "2026-12-22",
+   "body": "In two follow-ups to earlier answers, Wrigley asked whether public bodies' software contracts contain restrictive terms that limit their ability to switch provider, and whether DCMS keeps a single central record of its software licences, with costs and renewal dates. The minister said the department's former digital and technology spend controls, which applied until April 2026, 'identified some cases where software contract terms could limit a public body's ability to switch provider'. Under the RESET reforms, departments now approve spend within their delegated limits. HM Treasury approval is needed where spend exceeds those limits or is novel, contentious or repercussive, and in those cases DCMS advises on vendor lock-in risks and mitigations. The Technology Code of Practice expects open standards, open interfaces and portable data. Individual bodies remain responsible for their own contracts. DCMS said it holds its licence data centrally, including annual cost and renewal dates.",
+   "why": "The answer confirms that former spend controls identified potentially restrictive contract terms and explains the current division of approval responsibilities between departments and HM Treasury.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53261",
+   "linkText": "Written question 53261 (see also 53258)",
+   "tags": [
+    "vendor lock-in",
+    "software licensing",
+    "public-sector procurement",
+    "HM Treasury",
+    "Technology Code of Practice"
+   ]
+  },
+  {
+   "title": "Shadow frontbencher probes data centres policy statement evidence and behind-the-meter power",
+   "who": "Blake Stephenson (Conservative, Mid Bedfordshire), Shadow Home Office minister and Opposition whip; sits on the National Policy Statement for Data Centres Committee and the Public Accounts Committee",
+   "where": "Commons written answers, Department for Business, Innovation, Science and Trade (Kanishka Narayan) and Department for Energy Security and Net Zero (Martin McCluskey)",
+   "date": "2026-12-22",
+   "body": "Across six questions, Stephenson asked about the evidence base for the draft National Policy Statement for Data Centres, published on 28 October 2026, and behind-the-meter power. He asked whether the evidence was quality-assured in line with the AQuA Book, whether the Head of Profession for Statistics was consulted, and why a City AM article was cited on the growth in planning applications. Kanishka Narayan said the evidence was quality-assured through the department's policy development processes. He said data centres have no specific planning use class, so they do not appear separately in official national planning statistics, and that media and industry reporting are legitimate sources. On energy, Stephenson asked when the temporary framework for behind-the-meter power will be published, whether it will set a maximum period before a grid connection is required, and how many queued projects plan to use it. Martin McCluskey said further details would follow 'in due course'. Behind-the-meter generation may be available temporarily to 'exceptionally strategic' data centres until a grid connection is secured, only where other measures cannot secure the required capacity. It would be time-limited and tightly controlled, with strict conditions to mitigate impacts. Ofgem's 7 December analysis puts Great Britain's data-centre electricity connections queue at 75.8GW across 373 projects, but the government could not provide a count of those intending to use behind-the-meter generation. The consultation on the draft policy statement closes on 8 January 2027.",
+   "why": "The answers leave the publication timetable and maximum duration of the temporary power framework unspecified, with the draft policy statement consultation closing on 8 January 2027.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53093",
+   "linkText": "Written question 53093 (see also 52736, 52737, 52976, 53091, 53094)",
+   "tags": [
+    "data centres",
+    "National Policy Statement",
+    "energy",
+    "grid connections",
+    "consultation deadline 8 Jan 2027"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "title": "Data centre water demand still being modelled",
+   "who": "Lord Wigley (Plaid Cymru)",
+   "where": "Lords written answer, Department for Environment, Food and Rural Affairs (Baroness Hayman of Ullock)",
+   "date": "2026-12-22",
+   "body": "Lord Wigley asked how much extra water England will need by 2030 for data centres and related technology. The government gave no figure. It pointed to a Defra statement of 28 October 2026 setting expectations for data centres to use water efficiently and protect public supplies, and said the Environment Agency and NISTA are modelling potential additional demand, including which cooling technologies are likely to be adopted.",
+   "why": "The answer provides no estimate of additional water demand and identifies ongoing modelling of sector growth and cooling technologies.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/HL6408",
+   "linkText": "Written question HL6408",
+   "tags": [
+    "data centres",
+    "water",
+    "AI infrastructure"
+   ]
+  },
+  {
+   "title": "Loot boxes: regulation held in reserve pending industry plan",
+   "who": "James McMurdock (Independent, South Basildon and East Thurrock)",
+   "where": "Commons written answers, Department for Digital, Culture, Media and Sport (Ian Murray)",
+   "date": "2026-12-22",
+   "body": "McMurdock asked ten questions on the government's 4 December loot box plan. They covered informed and verified parental consent, thresholds for regulatory action, minimum age-assurance standards, mandatory spending limits and parental approval for under-18 accounts, disclosure of drop probabilities and sterling prices, cumulative spending information, enforcement, metrics and compliance reporting. The answers used identical wording, saying no child should be able to access loot boxes without informed parental permission. Ukie is preparing an implementation plan for the agreed four-point plan, which covers parental controls, Highly Effective Age Assurance, risk awareness and transparency. Formal evidence of progress is expected at 6 and 12 months, when the government will evaluate whether 'direct regulatory intervention is required'.",
+   "why": "Publishers and platforms are responsible for delivering the protections. At the 6- and 12-month checkpoints, the government will evaluate progress before deciding whether direct regulatory intervention is required.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52240",
+   "linkText": "Written question 52240 (see also 52236, 52237, 52239, 52241, 52242, 52243, 52245, 52246, 52247)",
+   "tags": [
+    "video games",
+    "loot boxes",
+    "age assurance",
+    "online safety"
+   ]
+  },
+  {
+   "title": "In-game spending for under-16s left to parental choice",
+   "who": "Dr Scott Arthur (Labour, Edinburgh South West)",
+   "where": "Commons written answer, Department for Digital, Culture, Media and Sport (Ian Murray)",
+   "date": "2026-12-22",
+   "body": "Arthur asked about the risks of in-game gifting and spending for children and whether these should be restricted for under-16s. The government said decisions on under-16 spending should remain a matter of parental choice, supported by PEGI age ratings, transparent information and parental controls 'available on all major video game platforms', and that it continues to work with industry, the Games Rating Authority and PEGI.",
+   "why": "The answer retains parental choice over under-16 spending, supported by platform controls and information, rather than committing to an under-16 spending restriction.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49320",
+   "linkText": "Written question 49320",
+   "tags": [
+    "video games",
+    "children",
+    "parental controls"
+   ]
+  },
+  {
+   "title": "Energy cyber risk: quantum-safe migration and CSR Bill extension to suppliers",
+   "who": "Lord Taylor of Warwick (Non-affiliated)",
+   "where": "Lords written answers, Department for Energy Security and Net Zero (Baroness Curran)",
+   "date": "2026-12-22",
+   "body": "On encryption, the government said there is no evidence of an immediate threat to encryption in the energy sector. NCSC guidance sets out transition timelines for quantum-resistant cryptography, with the highest-priority systems expected to migrate by 2031, and DESNZ is examining the obstacles operators face. On foreign-state risk, it said the NCSC judges the threat has grown, driven by Russia's invasion of Ukraine and AI-enabled attacks, and cited a recent cyber-attack attributed to Russia. It pointed to the May 2026 Energy Sector Cyber Security Strategy and said the Cyber Security and Resilience Bill is set to strengthen requirements for critical operators and extend oversight to critical suppliers.",
+   "why": "The answers set out expected migration timelines and proposed oversight of critical suppliers under the Cyber Security and Resilience Bill.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/HL6628",
+   "linkText": "Written question HL6628 (see also HL6626)",
+   "tags": [
+    "cyber security",
+    "Cyber Security and Resilience Bill",
+    "critical suppliers",
+    "quantum",
+    "energy"
+   ]
+  },
+  {
+   "title": "Energy operators briefed on cyber-attack methods",
+   "who": "Dr Zubir Ahmed (Labour, Glasgow South West)",
+   "where": "Commons written answer, Department for Energy Security and Net Zero (Michael Shanks)",
+   "date": "2026-12-22",
+   "body": "The government confirmed that, after recent cyber-attacks on the energy sector, it briefed energy company CEOs and operators directly on the threat and the attackers' methods. The NCSC has issued detailed technical guidance, and joint exercises have been held with industry.",
+   "why": "The answer describes threat briefings, technical guidance and joint exercises to strengthen energy operators' preparedness.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52848",
+   "linkText": "Written question 52848",
+   "tags": [
+    "cyber security",
+    "energy",
+    "NCSC"
+   ]
+  },
+  {
+   "title": "Cyber Essentials take-up figures",
+   "who": "Dame Chi Onwurah (Labour, Newcastle upon Tyne Central and West), member of the Commons Science and Technology Committee",
+   "where": "Commons written answer, Department for Digital, Culture, Media and Sport (Ian Murray)",
+   "date": "2026-12-22",
+   "body": "In the 12 months to September 2026, 64,146 Cyber Essentials certificates were issued: 48,323 Cyber Essentials and 15,823 Cyber Essentials Plus. Micro and small organisations accounted for the largest share. The answer did not give take-up as a proportion of all SMEs, as the question had asked.",
+   "why": "The figures count certificates issued, not the proportion of SMEs certified, so they do not establish overall SME coverage.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52815",
+   "linkText": "Written question 52815",
+   "tags": [
+    "cyber security",
+    "Cyber Essentials",
+    "SMEs"
+   ]
+  },
+  {
+   "title": "Civil servants may use AI agents, departments confirm",
+   "who": "Sir John Hayes (Conservative, South Holland and The Deepings)",
+   "where": "Commons written answers, Department for Digital, Culture, Media and Sport (Stephanie Peacock) and Scotland Office (Douglas Alexander)",
+   "date": "2026-12-22",
+   "body": "Asked whether they allow civil servants to use AI agents, both departments answered 'Yes'. They described the vision for the Civil Service as 'a global leader in safe, AI-enabled state transformation', with ethical, transparent deployment and appropriate guardrails as the overriding principle.",
+   "why": "The confirmation applies to DCMS and the Scotland Office; both answers stress ethical, transparent deployment and appropriate guardrails.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52119",
+   "linkText": "Written question 52119 (see also 52499)",
+   "tags": [
+    "public-sector AI",
+    "AI agents",
+    "civil service"
+   ]
+  },
+  {
+   "title": "DWP AI answers leave disclosure rules unclear",
+   "who": "Hannah Spencer (Green Party, Gorton and Denton), Green spokesperson for Business, Innovation, Science and Trade",
+   "where": "Commons written answers, Department for Work and Pensions (Lilian Greenwood)",
+   "date": "2026-12-22",
+   "body": "Spencer asked whether DWP staff must disclose when generative AI has drafted internal communications, training materials or responses to staff feedback. She also asked how many recorded breaches involved unverified generative AI use since January 2025, and how many resulted in formal disciplinary or quality-assurance action. DWP said its Responsible AI Framework requires staff to use approved tools, check outputs and apply human judgement, and that staff remain accountable for their work. The answer did not specify whether disclosure is required. DWP said the requested breach figures would require a manual review of individual case records at disproportionate cost.",
+   "why": "The answers describe accountability and output checks but do not resolve whether AI-assisted drafting must be disclosed or provide the requested breach figures.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53376",
+   "linkText": "Written question 53376 (see also 53377)",
+   "tags": [
+    "public-sector AI",
+    "generative AI",
+    "transparency",
+    "DWP"
+   ]
+  },
+  {
+   "title": "Councils to get voluntary AI Charter and policy template",
+   "who": "Lord Taylor of Warwick (Non-affiliated)",
+   "where": "Lords written answers, Ministry of Housing, Communities and Local Government (Baroness Taylor of Stevenage) and Department of Health and Social Care (Baroness Merron)",
+   "date": "2026-12-22",
+   "body": "On standards for AI in local authorities, MHCLG said its Local AI team is building reusable AI solutions for councils. It is also co-designing with the sector a voluntary AI Charter of shared commitments, supported by an adaptable AI Policy Template. In a separate answer on AI-generated 'doctors' promoting dietary supplements, DHSC said it had made no specific assessment and that AI chatbots should not be relied on for diagnosis or medical advice.",
+   "why": "The proposed charter would be voluntary, with councils able to adapt the supporting policy template to local circumstances.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/HL6663",
+   "linkText": "Written question HL6663 (see also HL6468)",
+   "tags": [
+    "public-sector AI",
+    "local government",
+    "AI standards",
+    "AI harms"
+   ]
+  },
+  {
+   "title": "No Chinese open-weight AI models in use at DCMS",
+   "who": "Dr Ben Spencer (Conservative, Runnymede and Weybridge), Shadow Cabinet Office minister",
+   "where": "Commons written answer, Department for Digital, Culture, Media and Sport (Stephanie Peacock)",
+   "date": "2026-12-22",
+   "body": "DCMS confirmed that it does not use any open-weight AI model developed in China.",
+   "why": "The answer establishes DCMS's position on these models; it does not address their use in other departments.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46649",
+   "linkText": "Written question 46649",
+   "tags": [
+    "public-sector AI",
+    "AI security",
+    "China",
+    "tech sovereignty"
+   ]
+  },
+  {
+   "title": "Contingency plans if Capita fails on Synergy shared services",
+   "who": "John McDonnell (Labour, Hayes and Harlington)",
+   "where": "Commons written answer, Department for Work and Pensions (Lilian Greenwood)",
+   "date": "2026-12-22",
+   "body": "McDonnell asked what contingency plans exist if Capita cannot fulfil its contractual obligations under the Synergy programme. The government said services transfer only once readiness criteria are met, including parallel payroll runs. Once services are live, the contract allows government to step in and temporarily take over delivery in the event of serious failings, with termination as a last resort. A Synergy Shared Services Hub will monitor supplier performance.",
+   "why": "The answer distinguishes safeguards during transition from contractual intervention rights once services are live.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51533",
+   "linkText": "Written question 51533",
+   "tags": [
+    "supplier dependency",
+    "outsourcing",
+    "public-sector procurement"
+   ]
+  },
+  {
+   "title": "Teachers' Pensions transition to TCS under strain",
+   "who": "Sarah Green (Liberal Democrat, Chesham and Amersham), member of the Public Accounts Committee",
+   "where": "Commons written answer, Department for Education (Georgia Gould)",
+   "date": "2026-12-22",
+   "body": "The department said many Teachers' Pensions staff moved from Capita to Tata Consultancy Services on 23 October 2026. Extra staff have been brought in to meet contact-centre demand and process casework, and the department is 'actively overseeing' TCS's response to operational pressures.",
+   "why": "The answer records additional staffing and departmental oversight of operational pressures during the administration transition.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49043",
+   "linkText": "Written question 49043",
+   "tags": [
+    "supplier transition",
+    "outsourcing",
+    "public services"
+   ]
+  },
+  {
+   "title": "Online Safety Act and illegal gambling promotion",
+   "who": "Neil Coyle (Labour, Bermondsey and Old Southwark)",
+   "where": "Commons written answers, Department for Digital, Culture, Media and Sport (Ian Murray)",
+   "date": "2026-12-22",
+   "body": "Coyle asked whether advertising unlawful gambling and inviting or permitting children to gamble should be designated priority offences under the Online Safety Act, with the paid-for advertising duties extended to cover them. The government said the Act already requires services to tackle illegal content, and that it keeps its scope under review with Ofcom. Any extension would need to be necessary and proportionate alongside gambling legislation.",
+   "why": "The answer makes no commitment to extend priority offences or paid-for advertising duties.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52787",
+   "linkText": "Written question 52787 (see also 52788)",
+   "tags": [
+    "online safety",
+    "Online Safety Act",
+    "advertising",
+    "gambling"
+   ]
+  },
+  {
+   "title": "Disinformation report welcomed; new information defence centre cited",
+   "who": "Helen Maguire (Liberal Democrat, Epsom and Ewell)",
+   "where": "Commons written answer, Department for Digital, Culture, Media and Sport (Ian Murray)",
+   "date": "2026-12-22",
+   "body": "Responding to the Council for Countering Online Disinformation's report 'The Epsom Cascade Part Two', the government welcomed the report. It pointed to new Additional Safety Measures in Ofcom's Codes of Practice for how major platforms respond to public safety crises, and to the Prime Minister's newly announced National Centre for Information Defence, which will tackle foreign state-directed information attacks.",
+   "why": "The answer links the response to disinformation with platform crisis-response measures and an announced centre targeting foreign state-directed information attacks.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52619",
+   "linkText": "Written question 52619",
+   "tags": [
+    "online safety",
+    "disinformation",
+    "Ofcom",
+    "platforms"
+   ]
+  },
+  {
+   "title": "Under-16 access restriction regulations: baseline data",
+   "who": "Dr Zubir Ahmed (Labour, Glasgow South West)",
+   "where": "Commons written answer, Department for Digital, Culture, Media and Sport (Ian Murray)",
+   "date": "2026-12-22",
+   "body": "The government said it will work with Ofcom to monitor and evaluate the Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027. Baselines will draw on Ofcom trackers and NHS, DHSC and DCMS research, complemented by Wellcome Trust-funded academic studies.",
+   "why": "The answer sets out monitoring and baseline data sources; it does not specify which services the regulations would cover or their commencement date.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52803",
+   "linkText": "Written question 52803",
+   "tags": [
+    "online safety",
+    "children",
+    "age restrictions",
+    "Ofcom"
+   ]
+  },
+  {
+   "title": "AI and digital apprenticeship units in place",
+   "who": "Neil Duncan-Jordan (Labour, Poole)",
+   "where": "Commons written answer, Department for Work and Pensions (Lilian Greenwood)",
+   "date": "2026-12-22",
+   "body": "The government said the first apprenticeship units, launched in April 2026, cover priority sectors including AI and digital. It said it is working with Skills England on further units but did not commit to publishing a roadmap by March 2027.",
+   "why": "The answer confirms that AI and digital units have launched but gives no timetable for the requested roadmap.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52667",
+   "linkText": "Written question 52667",
+   "tags": [
+    "digital skills",
+    "AI skills",
+    "apprenticeships",
+    "Skills England"
+   ]
+  }
+ ],
+ "committees": [
+  {
+   "title": "Justice and Home Affairs Committee writes to DCMS and Home Office on extreme pornography enforcement",
+   "who": "Justice and Home Affairs Committee",
+   "where": "Committee correspondence",
+   "date": "2026-12-22",
+   "body": "The committee published a letter to DCMS and the Home Office on the enforcement of extreme pornography legislation. The evidence does not include the letter's contents.",
+   "why": "The listing establishes the letter's subject and recipients, but not any recommendations or proposed changes to platform duties.",
+   "link": "https://committees.parliament.uk/publications/56495/",
+   "linkText": "Committee publication 56495",
+   "tags": [
+    "online safety",
+    "illegal content",
+    "committee correspondence"
+   ]
+  }
+ ],
+ "other": [
+  {
+   "title": "Adobe's in-kind support for No 10 content creator events",
+   "who": "Mike Wood (Conservative, Kingswinford and South Staffordshire), Shadow Cabinet Office minister",
+   "where": "Commons written answers, Cabinet Office (Mark Ferguson)",
+   "date": "2026-12-22",
+   "body": "Wood asked about the commercial value of Adobe's photographic installations, equipment and printed photographs for the 9 November content creator reception. Separately, he asked what goods and services Adobe provided to a Downing Street content creator summit and their estimated in-kind value; that question gives no date for the summit. Both answers said only that Adobe supported the event 'at no cost to the taxpayer' and gave no valuation.",
+   "why": "The answers supply no commercial valuation and do not list the summit goods and services requested.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52652",
+   "linkText": "Written question 52652 (see also 50834)",
+   "tags": [
+    "No 10",
+    "industry engagement",
+    "transparency"
+   ]
+  },
+  {
+   "title": "Glasgow backed as flagship AI cluster",
+   "who": "Dr Zubir Ahmed (Labour, Glasgow South West)",
+   "where": "Commons written answer, Scotland Office (Douglas Alexander)",
+   "date": "2026-12-22",
+   "body": "In an answer on overseas investment, the Scotland Office said the Plan for Britain allocates up to £100 million to build on Glasgow's Critical Technologies Supercluster as a flagship AI cluster.",
+   "why": "The answer records an allocation of up to £100 million for Glasgow's flagship AI cluster; it does not identify a compute site.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52849",
+   "linkText": "Written question 52849",
+   "tags": [
+    "AI infrastructure",
+    "regional growth",
+    "Scotland"
+   ]
+  },
+  {
+   "title": "Amazon named in government employment partnership",
+   "who": "John Milne (Liberal Democrat, Horsham)",
+   "where": "Commons written answer, Department for Digital, Culture, Media and Sport (Stephanie Peacock)",
+   "date": "2026-12-22",
+   "body": "In an answer on corporate support for young people not in education, employment or training, the government named Amazon among the businesses it is working with in the West Midlands, alongside Greene King, John Lewis Partnership and Severn Trent, to help care leavers, ex-offenders and young people into work.",
+   "why": "The answer cites a West Midlands collaboration involving businesses, charities, the combined authority and government departments to support stable, long-term employment.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41413",
+   "linkText": "Written question 41413",
+   "tags": [
+    "Amazon",
+    "skills",
+    "impact economy"
+   ]
+  },
+  {
+   "title": "Anduril UK autonomous demonstrator not subject to ITAR",
+   "who": "James MacCleary (Liberal Democrat, Lewes) and Ben Obese-Jecty (Conservative, Huntingdon)",
+   "where": "Commons written answers, Ministry of Defence (Luke Pollard)",
+   "date": "2026-12-22",
+   "body": "The MOD said that, according to import and export control assessments, the autonomous platform Anduril UK is developing under Project NYX is not subject to US ITAR licensing requirements. Separately, it said the 10 December NYX contract is for a capability concept demonstrator, not Anduril's Thunder tiltrotor drone.",
+   "why": "The answers distinguish the Project NYX demonstrator from Thunder and report its assessed ITAR licensing status.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52548",
+   "linkText": "Written question 52548 (see also 52473)",
+   "tags": [
+    "defence AI",
+    "tech sovereignty",
+    "export controls"
+   ]
+  }
+ ],
+ "coverage": [
+  "Tuesday 22 December 2026: neither House sat (sittingDays).",
+  "The evidence reports 410 written questions screened for 22 December; its written-statements and Hansard collections are empty.",
+  "Two committee publications are listed: the included Justice and Home Affairs Committee letter and the 7th Report, 'Power struggle: Support for energy consumers this winter', which is not summarised here.",
+  "Today's business (Wednesday 23 December): none listed in the evidence, so no preview is given.",
+  "No data warnings or source gaps were reported in the supplied metadata."
+ ],
+ "member_notes": {
+  "5201": "Victoria Collins is the Liberal Democrat spokesperson for Science, Innovation and Technology. About a fifth of her written questions in the past year concern the covered topics, mainly AI and online safety. She has registered hospitality comprising London Tech Week tickets.",
+  "5111": "Martin Wrigley sits on the Commons Science and Technology Committee. Around 16% of his written questions in the past year concern the covered topics, mainly data protection and privacy, and technology companies.",
+  "5100": "Blake Stephenson sits on the National Policy Statement for Data Centres Committee and the Public Accounts Committee. Cloud, data centres and compute account for 42 of his 55 topic-related written questions in the past year.",
+  "547": "Lord Wigley's self-declared policy focus includes energy and environment, science and technology, and Wales. His profile records 6 of 141 written questions in the past year as topic-related, including two concerning cloud, data centres and compute.",
+  "5361": "James McMurdock's profile records 3,979 written questions in the past year, of which 254 concern the covered topics. The most frequent categories are AI, online safety and social media, and data protection and privacy.",
+  "5212": "Dr Scott Arthur sits on the Transport Committee. Online safety and social media account for 9 of his 16 topic-related written questions in the past year.",
+  "1796": "Lord Taylor of Warwick's profile records 85% of his written questions in the past year as topic-related, mainly AI and cyber security. His registered consultancy with an AI data company ceased on 30 January 2026.",
+  "5213": "Dr Zubir Ahmed sits on the Foreign Affairs Committee and represents Glasgow South West. His profile records 7 of 39 written questions in the past year as topic-related, mainly online safety and social media, AI, and cyber security.",
+  "4124": "Dame Chi Onwurah sits on the Commons Science and Technology Committee and the National Security Strategy Joint Committee and declares technology among her policy interests. More than a third of her written questions in the past year concern the covered topics. She is also a director of the Foundation for Science and Technology.",
+  "350": "Sir John Hayes sits on the Intelligence and Security Committee of Parliament. His profile records 146 of 878 written questions in the past year as topic-related, with AI and technology companies the most frequent categories.",
+  "5447": "Hannah Spencer is the Green spokesperson for Business, Innovation, Science and Trade, among other briefs. AI accounts for 11 of her 16 topic-related written questions in the past year.",
+  "4785": "Dr Ben Spencer is a Shadow Cabinet Office minister, and his profile lists membership of the Cyber Security and Resilience Bill committee. About three-quarters of his written questions in the past year concern the covered topics, mainly AI, cyber security, and cloud, data centres and compute. He has registered technology-event hospitality, including attendance at techUK's annual dinner.",
+  "178": "John McDonnell's self-declared policy interests include public administration and economics. About 10% of his written questions in the past year concern the covered topics, mainly AI and technology companies.",
+  "4918": "Sarah Green sits on the Public Accounts Committee. Cloud, data centres and compute account for 5 of her 8 topic-related written questions in the past year.",
+  "4368": "Neil Coyle's profile records 9 of 177 written questions in the past year as topic-related, including five concerning online safety and social media.",
+  "5336": "Helen Maguire sits on the National Security Strategy Joint Committee. Online safety and social media account for 25 of her 51 topic-related written questions in the past year.",
+  "5359": "Neil Duncan-Jordan sits on the Work and Pensions Committee. His topic-related written questions in the past year most frequently concern AI and technology companies.",
+  "4384": "Mike Wood is a Shadow Cabinet Office minister. His profile records 303 of 3,553 written questions in the past year as topic-related, mainly online safety and social media, technology companies, and data protection and privacy.",
+  "5329": "John Milne sits on the Work and Pensions Committee. His profile records an occasional interest in the covered topics, with 4 of 167 written questions in the past year classified as topic-related.",
+  "5265": "James MacCleary is the Liberal Democrat Defence spokesperson. His topic-related written questions in the past year most frequently concern cyber security and technology companies.",
+  "5089": "Ben Obese-Jecty is a Shadow Defence minister. His profile records 150 of 3,920 written questions in the past year as topic-related, mainly AI and government digital, IT and procurement."
+ },
+ "today_date": "2026-12-23"
+}
