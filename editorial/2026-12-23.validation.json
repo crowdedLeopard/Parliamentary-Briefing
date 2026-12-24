@@ -1,0 +1,260 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 467,
+ "fixes": [
+  {
+   "where": "headline; summary; very_important[0].title; very_important[0].body",
+   "was": "DHSC has approved Microsoft 365 Copilot and agents built in it; Copilot is its approved generative AI tool.",
+   "now": "DHSC permits Microsoft 365 Copilot as an approved corporate generative AI tool; creation and use of agents within it are subject to specified controls.",
+   "reason": "Answer 51171 says 'an approved' tool, not the sole approved tool, and describes controls on agents rather than an unconditional approval."
+  },
+  {
+   "where": "summary",
+   "was": "this briefing covers only written answers and committee publications",
+   "now": "this briefing covers written answers",
+   "reason": "The briefing contains no committee-publication item; publications were supplied for screening."
+  },
+  {
+   "where": "summary",
+   "was": "ministers defended the evidence base and Green Belt limits",
+   "now": "Kanishka Narayan set out the evidence and planning provisions",
+   "reason": "The data-centre answers are attributed to one minister. The replacement avoids an unnecessary characterisation of his response."
+  },
+  {
+   "where": "very_important[1].why",
+   "was": "Concentration risk is now feeding into departmental procurement strategy",
+   "now": "The answer links assessment of supplier dependency to future departmental procurement strategy.",
+   "reason": "Answer 53259 describes the purpose of the review, not a demonstrated change in procurement or contracts."
+  },
+  {
+   "where": "very_important[2].where",
+   "was": "Commons written questions 52973-53108",
+   "now": "Commons written questions 52973, 52974, 52975, 53079, 53083, 53085, 53087, 53088, 53090, 53092, 53097, 53098, 53100 and 53108",
+   "reason": "There are 14 specified questions, not a continuous UIN range."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "trade-press sources on plant lifespan and generator noise. The minister said these sources only gave context.",
+   "now": "trade-press sources on the operational life of data centres and back-up generator noise. The minister said third-party sources provided context and complemented policy judgements and understanding of sector trends.",
+   "reason": "Answers 52973-52975 concern data-centre operational life and do not say the sources were used only for context."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "Each exception in paragraph 84 (Habitats Sites, health, safety, defence, irreplaceable habitats, flooding) applies independently",
+   "now": "Each paragraph 84 exception would apply independently, including those concerning Habitats Sites, human health, public safety, defence, irreplaceable habitats, and flooding or coastal erosion.",
+   "reason": "Answer 53087 describes draft provisions and includes coastal erosion as well as flooding."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "There is no minimum Water Usage Effectiveness standard",
+   "now": "The answer on Water Usage Effectiveness did not state whether a minimum standard had been considered.",
+   "reason": "Answer 53098 discusses water efficiency and reporting but does not establish that no minimum standard exists."
+  },
+  {
+   "where": "very_important[2].body",
+   "was": "Projects that meet the five tests of the Data Centre Covenant may get enhanced support",
+   "now": "All data centres are expected to meet the Covenant's five tests, and projects seeking enhanced government support must meet them.",
+   "reason": "Answers 53092, 53100 and 53108 distinguish the expectation for all centres from the requirement for applicants seeking enhanced support."
+  },
+  {
+   "where": "very_important[2].why",
+   "was": "The NPS will set the consent regime for UK data-centre investment.",
+   "now": "The proposed NPS would provide a framework for determining applications under the Planning Act 2008.",
+   "reason": "Answers 53085 and 53088 state this narrower legal scope, not a regime covering all UK data-centre investment."
+  },
+  {
+   "where": "very_important[2].why",
+   "was": "the government accepts that its evidence base needs strengthening",
+   "now": "The minister said newer analysis and consultation feedback would inform the final NPS.",
+   "reason": "Consultation feedback on where evidence could be strengthened is not an admission that the existing evidence base is deficient."
+  },
+  {
+   "where": "questions[1].title; questions[1].body",
+   "was": "Spending on AI advice is not held centrally; figures ... are not held centrally",
+   "now": "AI spending figures not held centrally by Cabinet Office; the requested information is not held centrally by the Cabinet Office.",
+   "reason": "Answer 48836 concerns the location of information, not expenditure itself, and expressly qualifies the statement by department."
+  },
+  {
+   "where": "questions[1].body",
+   "was": "Departments manage this spending and must follow Managing Public Money.",
+   "now": "Individual departments and public bodies manage the spending; departments are expected to ensure value for money and compliance with Managing Public Money.",
+   "reason": "This preserves the scope and wording of the minister's statement in answer 48836."
+  },
+  {
+   "where": "questions[2].why",
+   "was": "With no central rule",
+   "now": "The answer assigns approval decisions to departments under established commercial and security frameworks.",
+   "reason": "Departmental responsibility does not establish that no central rules or frameworks apply."
+  },
+  {
+   "where": "questions[3].body",
+   "was": "NCSC sees no immediate, widespread AI threat to cryptography ... deadlines of 2031 for priority work",
+   "now": "The minister said the current assessment was that AI posed no immediate and widespread threat to cryptography, and that NCSC guidance advised completion of the highest-priority migration activities by 1 January 2031.",
+   "reason": "Answer HL6514 attributes the assessment to the government and specifies 1 January 2031, not an unspecified point during that year."
+  },
+  {
+   "where": "questions[3].body",
+   "was": "Lord Pitt-Watson cited Bank of England and FCA warnings",
+   "now": "Lord Pitt-Watson cited July's Financial Stability Report and a May call by the Treasury, Bank of England and FCA for firms to strengthen their response to vulnerabilities.",
+   "reason": "This distinguishes the report's risk assessment from the joint call for action described in HL6516."
+  },
+  {
+   "where": "questions[3].body",
+   "was": "confirmed that the social media age limit of 16 requires 'highly effective' age assurance",
+   "now": "Baroness Lloyd said regulations raising the age for social media accounts to 16 require 'highly effective' age assurance.",
+   "reason": "Answer HL6664 describes regulations; it does not supply their commencement date."
+  },
+  {
+   "where": "questions[3].why",
+   "was": "name Anthropic as an AISI security partner",
+   "now": "regular government engagement with companies including Anthropic",
+   "reason": "Answer HL6514 reports engagement, including through AISI, but does not establish a formal partnership."
+  },
+  {
+   "where": "questions[4].body",
+   "was": "Large airlines are already operators of essential services.",
+   "now": "Airlines meeting the regulations' passenger thresholds are already covered as operators of essential services.",
+   "reason": "Answers 53198 and 53199 specify passenger thresholds; airline size alone is not the stated test."
+  },
+  {
+   "where": "questions[5].title; questions[5].body; questions[5].why",
+   "was": "duties apply to AI-generated health misinformation; including bans on health misinformation; tougher duties ... from 2027",
+   "now": "Illegal-content duties cover certain forms of health misinformation, including AI-generated content. Additional terms-of-service duties are expected in 2027 and apply where those terms prohibit health misinformation.",
+   "reason": "Answer HL6509 does not impose a universal ban on health misinformation or give a firm commencement date for the additional duties."
+  },
+  {
+   "where": "questions[5].body",
+   "was": "Ofcom will enforce these.",
+   "now": "Ofcom would have powers to enforce compliance.",
+   "reason": "HL6509 describes enforcement powers, not a guaranteed enforcement outcome."
+  },
+  {
+   "where": "questions[6].where",
+   "was": "52901-52905",
+   "now": "52901, 52902, 52903 and 52905",
+   "reason": "Question 52904 is not supplied in the evidence."
+  },
+  {
+   "where": "questions[6].title; questions[6].body",
+   "was": "smart glasses already banned in schools",
+   "now": "school guidance covers smart glasses; schools are expected to be mobile phone-free by default, including prohibiting smart technology such as smart glasses",
+   "reason": "The supplied answers describe statutory guidance and a default school policy, rather than an unqualified statutory ban."
+  },
+  {
+   "where": "other[2].body",
+   "was": "the reinstated Two-Tier Code ... is planned for 2027",
+   "now": "implementation of regulations and a statutory code to reinstate and strengthen the Two-Tier Code is planned for 2027",
+   "reason": "Answer 50001 describes planned implementation, not completed reinstatement."
+  },
+  {
+   "where": "other[2].body",
+   "was": "the Procurement Act 2023 requires every procurement to identify and mitigate conflicts of interest",
+   "now": "all government procurements include duties to identify, keep under review and mitigate conflicts of interest",
+   "reason": "Answer 53252 concerns government procurements and also specifies ongoing review."
+  },
+  {
+   "where": "other[2].body",
+   "was": "an outside organisation funding policy research by a party-affiliated body while holding government contracts would not generally be a conflict of interest",
+   "now": "Asked about funding of party-affiliated policy research alongside government contracts, government funding or operation in a sector affected by the policy, he replied that this would not generally constitute a conflict of interest.",
+   "reason": "This preserves the qualified response and the three circumstances covered by question 53252."
+  },
+  {
+   "where": "other[3].why",
+   "was": "This confirms there will be no change to the online safety regulator.",
+   "now": "The answer rules out plans to abolish Ofcom, not all possible changes to its role or powers.",
+   "reason": "Answer 52450 addresses abolition only."
+  },
+  {
+   "where": "coverage[2]",
+   "was": "all relevant answers dated 23 December are covered",
+   "now": "This briefing selects from the supplied answers dated 23 December.",
+   "reason": "The evidence reports a scan count but does not establish exhaustive coverage against a defined relevance criterion."
+  },
+  {
+   "where": "coverage[3]",
+   "was": "13 committee publications ... were screened ... none concerned core topics",
+   "now": "13 committee publications dated 23 December were listed as formal minutes or correspondence; their full contents were not supplied.",
+   "reason": "The evidence contains publication metadata, not the documents' contents or a defined assessment of core topics."
+  },
+  {
+   "where": "coverage[5]",
+   "was": "No data warnings or source gaps were reported.",
+   "now": "The metadata reports no data warnings or source gaps, but the supplied answers to 53198, 53199 and HL6516 end mid-sentence.",
+   "reason": "Empty warning fields do not negate visible truncation in the supplied answer text."
+  },
+  {
+   "where": "member_notes.4939",
+   "was": "written questions this year (26 of 29)",
+   "now": "In the past year, 26 of his 29 written questions concerned AI.",
+   "reason": "The profile statistics cover the past year, not expressly the calendar year."
+  },
+  {
+   "where": "member_notes.3396",
+   "was": "AI, data protection, cloud and Microsoft-related issues (20 questions in the past year)",
+   "now": "In the past year, 82 of his 113 written questions touched the profile's technology topics, including AI, data protection and privacy, and cloud, data centres and compute.",
+   "reason": "The figure 20 describes one topic category, not his total across the listed subjects; the profile gives 82 relevant questions overall."
+  },
+  {
+   "where": "member_notes.4785",
+   "was": "Three-quarters of his questions this year touch on AI, cyber or cloud.",
+   "now": "In the past year, 307 of his 405 written questions touched the profile's technology topics, including 254 on AI.",
+   "reason": "The 76% figure covers the profile's full set of technology topics, not a demonstrated union of those three categories, and uses a past-year period."
+  },
+  {
+   "where": "member_notes.1576",
+   "was": "most of his related questions concern online safety",
+   "now": "Online safety and social media account for six of his 12 related written questions in the past year.",
+   "reason": "Six of 12 is half, not most."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[0].why; very_important[1].why; very_important[2].why",
+   "reason": "Removed predictions about follow-up questions, future contracts, committee activity and opponents' use of the answers; these were not established by the evidence."
+  },
+  {
+   "where": "questions[0].why; questions[1].why",
+   "reason": "Removed unsubstantiated claims about political motives and the wider consequences for decision-making, procurement and sovereignty."
+  },
+  {
+   "where": "questions[2].why; questions[2].tags; other[1].why; other[1].tags",
+   "reason": "Removed commercial positioning language and replaced it with neutral descriptions of the parliamentary answers."
+  },
+  {
+   "where": "questions[4].body",
+   "reason": "Removed the completed claim about additional Secretary of State powers because both supplied answers break off during that passage."
+  },
+  {
+   "where": "questions[4].why",
+   "reason": "Removed the unsupported claim that pressure to extend scope could change cloud or managed-service obligations."
+  },
+  {
+   "where": "questions[6].why",
+   "reason": "Removed the assumption that the call for evidence remained open and the prediction of new platform expectations; no closing date or such outcome is supplied."
+  },
+  {
+   "where": "other[0].why",
+   "reason": "Removed the unsupported claim that platforms' fraud-prevention role was a recurring theme of this evidence."
+  },
+  {
+   "where": "member_notes",
+   "reason": "Removed inferred motives and causal explanations. Notes now report only profile-supported public roles, policy focuses, parliamentary question records and declared professional interests."
+  },
+  {
+   "where": "member_notes.1796",
+   "reason": "Removed personal characterisation and travel details."
+  },
+  {
+   "where": "member_notes.5111; member_notes.5348",
+   "reason": "Removed claims about following up earlier answers: those details occur in question text, not in the respective member profiles."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 27,
+  "issues": []
+ }
+}

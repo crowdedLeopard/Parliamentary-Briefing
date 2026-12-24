@@ -1,6 +1,6 @@
 {
  "id": 5163,
- "fetchedOn": "2026-12-16",
+ "fetchedOn": "2026-12-24",
  "core": {
   "id": 5163,
   "nameListAs": "Prinsley, Dr Peter",
@@ -125,15 +125,6 @@
    "sortOrder": 0,
    "interests": [
     {
-     "id": 6322,
-     "interest": "Role, work or services: private medical practice\r\nPayer: Peter Prinsley private medical practice, Spire Hospital Old Watton Road, Norwich NR4 7TD\r\n(Registered 24 July 2024)",
-     "createdWhen": "2024-08-16T14:57:08.53",
-     "lastAmendedWhen": null,
-     "deletedWhen": null,
-     "isCorrection": false,
-     "childInterests": []
-    },
-    {
      "id": 6315,
      "interest": "Role, work or services: NHS consultant surgeon\r\nPayer: James Paget University Hospital, Great Yarmouth NR31 6LA\r\n(Registered 24 July 2024)",
      "createdWhen": "2024-09-11T10:37:39.9607467",
@@ -143,9 +134,9 @@
      "childInterests": []
     },
     {
-     "id": 7105,
-     "interest": "Role, work or services: medical practice\r\nFrom: 19 July 2024.\r\nPayer: Premex (medical report agent), n/a\r\n(Registered 25 July 2024)",
-     "createdWhen": "2024-08-16T15:04:03.5633333",
+     "id": 6322,
+     "interest": "Role, work or services: private medical practice\r\nPayer: Peter Prinsley private medical practice, Spire Hospital Old Watton Road, Norwich NR4 7TD\r\n(Registered 24 July 2024)",
+     "createdWhen": "2024-08-16T14:57:08.53",
      "lastAmendedWhen": null,
      "deletedWhen": null,
      "isCorrection": false,
@@ -163,6 +154,15 @@
     {
      "id": 6943,
      "interest": "Role, work or services: medical reports\r\nFrom: 17 July 2024.\r\nPayer: Premex Services (medical report agent), n/a\r\n(Registered 25 July 2024)",
+     "createdWhen": "2024-08-16T15:04:03.5633333",
+     "lastAmendedWhen": null,
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    },
+    {
+     "id": 7105,
+     "interest": "Role, work or services: medical practice\r\nFrom: 19 July 2024.\r\nPayer: Premex (medical report agent), n/a\r\n(Registered 25 July 2024)",
      "createdWhen": "2024-08-16T15:04:03.5633333",
      "lastAmendedWhen": null,
      "deletedWhen": null,
@@ -191,6 +191,22 @@
  "focus": [],
  "synopsis": "Dr Peter Prinsley is the Labour MP for <a href='/constituency/3961/overview'>Bury St Edmunds and Stowmarket</a>, and has been an MP continually since 4 July 2024.",
  "history": [
+  {
+   "id": 1972625,
+   "uin": "53027",
+   "heading": "Football: Tickets",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, whether she plans to discuss with the devolved governments the merits of a common statutory requirement for football clubs and their ticketing providers to verify the identity of account",
+   "dateTabled": "2026-12-15T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1972627,
+   "uin": "53029",
+   "heading": "Tickets: Touting",
+   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the effectiveness of the Competition and Markets Authority’s ability to (a) obtain evidence from and (b) enforce financial penalties agai",
+   "dateTabled": "2026-12-15T00:00:00",
+   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
+  },
   {
    "id": 1969870,
    "uin": "50792",
@@ -926,22 +942,6 @@
    "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking to assess the potential impact of the recommendations from the Nuclear Regulatory Review on nature recovery targets set under the Environment Act.",
    "dateTabled": "2026-01-28T00:00:00",
    "answeringBodyName": "Department for Environment, Food and Rural Affairs"
-  },
-  {
-   "id": 1972627,
-   "uin": "53029",
-   "heading": "",
-   "questionText": "To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the effectiveness of the Competition and Markets Authority’s ability to (a) obtain evidence from and (b) enforce financial penalties agai",
-   "dateTabled": "2026-12-15T00:00:00",
-   "answeringBodyName": "Department for Business, Innovation, Science and Trade "
-  },
-  {
-   "id": 1972625,
-   "uin": "53027",
-   "heading": "",
-   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, whether she plans to discuss with the devolved governments the merits of a common statutory requirement for football clubs and their ticketing providers to verify the identity of account",
-   "dateTabled": "2026-12-15T00:00:00",
-   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
   }
  ],
  "historyComplete": true

@@ -1,0 +1,253 @@
+{
+ "title": "No sitting: Copilot and data-centre planning",
+ "headline": "Neither House sat on 23 December, but a written answer said the Department of Health and Social Care permits Microsoft 365 Copilot, with controls on agents within it, while a Conservative MP's 14 questions examined the draft data-centre National Policy Statement.",
+ "summary": "Neither House sat on Wednesday 23 December, so this briefing covers written answers. DHSC named Microsoft 365 Copilot as an approved corporate generative AI tool, DCMS said its November software review assessed dependency on single suppliers, and Kanishka Narayan set out the evidence and planning provisions of the draft data-centre National Policy Statement. Other answers covered how government organises AI work, frontier AI testing, the scope of the Cyber Security and Resilience Bill and online safety.",
+ "very_important": [
+  {
+   "title": "DHSC permits Microsoft 365 Copilot, with controls on agents",
+   "who": "Sir John Hayes (Conservative, South Holland and The Deepings)",
+   "where": "Commons written question 51171, Department of Health and Social Care",
+   "date": "2026-12-23",
+   "body": "Asked whether DHSC permits civil servants to use AI agents, minister Mr James Frith said the department permits Microsoft 365 Copilot as an approved corporate generative AI tool for day-to-day work. He said the creation and use of agents within Microsoft 365 Copilot are subject to governance, information security, data protection and human oversight controls.",
+   "why": "The answer records departmental permission to use a named corporate AI tool and the controls applying to agents within it. The questioner sits on the Intelligence and Security Committee of Parliament.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51171",
+   "linkText": "WQ 51171: DHSC and AI agents",
+   "tags": [
+    "Microsoft",
+    "Copilot",
+    "public-sector AI",
+    "AI agents"
+   ]
+  },
+  {
+   "title": "DCMS says its software review assessed dependency on single suppliers",
+   "who": "Martin Wrigley (Liberal Democrat, Newton Abbot)",
+   "where": "Commons written question 53259, Department for Digital, Culture, Media and Sport",
+   "date": "2026-12-23",
+   "body": "Following up an earlier answer (UIN 46028), the MP asked when DCMS last reviewed its software estate, whether the review assessed dependency on any single software supplier, and whether the findings went to the Cabinet Office or GDS. Minister Stephanie Peacock said the last review was in November, as part of procurement pipeline management. She said it assessed dependency on single software suppliers to frame future procurement strategy, with the aim of maintaining resilience and access to a range of digital services. The answer did not say whether the findings went to the Cabinet Office or GDS.",
+   "why": "The answer links assessment of supplier dependency to future departmental procurement strategy. The MP sits on the Commons Science and Technology Committee.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53259",
+   "linkText": "WQ 53259: DCMS software estate",
+   "tags": [
+    "supplier dependency",
+    "procurement",
+    "lock-in",
+    "GDS"
+   ]
+  },
+  {
+   "title": "Fourteen questions examine evidence and planning tests in draft data-centre NPS",
+   "who": "Blake Stephenson (Conservative, Mid Bedfordshire)",
+   "where": "Commons written questions 52973, 52974, 52975, 53079, 53083, 53085, 53087, 53088, 53090, 53092, 53097, 53098, 53100 and 53108, Department for Business, Innovation, Science and Trade",
+   "date": "2026-12-23",
+   "body": "The MP asked 14 questions on the Initial Proposal for a National Policy Statement for Data Centres and related support. On evidence, he asked about independent verification and reliability of third-party material, including a growth projection attributed to Goldman Sachs and trade-press sources on the operational life of data centres and back-up generator noise. Minister Kanishka Narayan said third-party sources provided context and complemented policy judgements and understanding of sector trends. He said newer analysis, including the Technopolis Group report and the AI Sector Study, would inform the final NPS alongside consultation feedback. On planning, he said the draft excludes Green Belt development from the presumption in favour of consent and expresses a preference for suitable brownfield sites. Each paragraph 84 exception would apply independently, including those concerning Habitats Sites, human health, public safety, defence, irreplaceable habitats, and flooding or coastal erosion, whether or not a site is in the Green Belt. The Secretary of State would judge whether risks were unacceptable, with advice from statutory consultees. Once the NPS is designated, local planning authorities and the relevant decision maker would judge its relevance to local decisions case by case. Applicants are expected to demonstrate a Power Usage Effectiveness of 1.3 or better, but may justify design trade-offs, such as between energy efficiency and water use for cooling, for assessment by the Secretary of State. The answer on Water Usage Effectiveness did not state whether a minimum standard had been considered. It said the sector is expected to minimise water use and report water consumption and WUE, and the draft encourages disclosure of total and peak water usage. A definition of strategic data centres will be published in due course; the government will consider whether to publish it before NPS designation. All data centres are expected to meet the Covenant's five tests, and projects seeking enhanced government support must meet them. Potential support includes interventions to improve grid access and, for exceptionally strategic projects, possible temporary behind-the-meter generation.",
+   "why": "The proposed NPS would provide a framework for determining applications under the Planning Act 2008. These answers describe the draft's PUE expectation, water reporting, Green Belt provisions and potential support through the Data Centre Covenant. The minister said newer analysis and consultation feedback would inform the final NPS. The MP sits on the National Policy Statement for Data Centres Committee and the Public Accounts Committee.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53087",
+   "linkText": "WQ 53087 (one of 14): NPS exceptions to presumption of consent",
+   "tags": [
+    "data centres",
+    "planning",
+    "energy",
+    "water",
+    "Data Centre Covenant",
+    "NPS"
+   ]
+  }
+ ],
+ "debates": [],
+ "questions": [
+  {
+   "title": "Shadow AI minister asks which AI bodies, budgets and owners exist across government",
+   "who": "Viscount Camrose (Conservative, Shadow Minister for AI and Cyber, Cabinet Office)",
+   "where": "Lords written questions HL6491-HL6495, Cabinet Office",
+   "date": "2026-12-23",
+   "body": "In five questions, the peer asked which AI bodies, units, taskforces and strategies are active across government, along with their roles, chairs or senior responsible owners, lead departments and 2026-27 budgets. Baroness Twycross referred him to an earlier answer (HL5875 of 10 December) and gave no new detail.",
+   "why": "The questions seek an account of government AI structures, responsibilities and budgets; the replies refer to an existing answer rather than supplying a new account.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/HL6491",
+   "linkText": "WQ HL6491 (one of 5)",
+   "tags": [
+    "public-sector AI",
+    "AI governance",
+    "Cabinet Office"
+   ]
+  },
+  {
+   "title": "AI spending figures not held centrally by Cabinet Office; Defra reports no Chinese open-weight models",
+   "who": "Dr Ben Spencer (Conservative, Shadow Minister, Cabinet Office)",
+   "where": "Commons written questions 48836 (Cabinet Office) and 46652 (Defra)",
+   "date": "2026-12-23",
+   "body": "Asked about spending on AI taskforces, advisory bodies, AI champions and consultants in each financial year since 2024-25, Kanishka Narayan said the requested information is not held centrally by the Cabinet Office. Individual departments and public bodies manage the spending; departments are expected to ensure value for money and compliance with Managing Public Money. Separately, Defra minister Emma Hardy said the department uses no open-weight AI models produced in China in any of its services.",
+   "why": "The answers describe departmental responsibility for AI expenditure and Defra's stated position on the models used in its services.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46652",
+   "linkText": "WQ 46652: Defra and Chinese open-weight models",
+   "tags": [
+    "public-sector AI",
+    "procurement",
+    "sovereignty"
+   ]
+  },
+  {
+   "title": "Question on Meta's Muse receives departmental AI approval answer",
+   "who": "Lord Clement-Jones (Liberal Democrat, Lords Spokesperson for AI and Digital)",
+   "where": "Lords written question HL6423, Cabinet Office",
+   "date": "2026-12-23",
+   "body": "Asked whether civil servants may use Meta's AI agent, Muse, on work or personal devices used for work, Baroness Twycross said individual departments decide which technology and third-party applications, including AI models, they procure and approve for use on their devices, under established commercial and security frameworks.",
+   "why": "The answer assigns approval decisions to departments under established commercial and security frameworks. It does not give a specific permission or prohibition for Muse.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/HL6423",
+   "linkText": "WQ HL6423: Meta Muse in government",
+   "tags": [
+    "public-sector AI",
+    "AI agents"
+   ]
+  },
+  {
+   "title": "Peer's AI series covers frontier testing, encryption and payment risks",
+   "who": "Lord Taylor of Warwick (Non-affiliated)",
+   "where": "Lords written questions HL6467, HL6514, HL6516, HL6007 and HL6664",
+   "date": "2026-12-23",
+   "body": "Baroness Lloyd of Effra said AISI works through trusted, voluntary relationships with leading AI labs. She said independent testing supports public confidence and adoption while the government seeks to avoid unnecessary barriers to investment and competitiveness. On Anthropic, she said the government engages regularly with companies including Anthropic on AI security, including through AISI. She said the current assessment was that advances in AI posed no immediate and widespread threat to cryptography. NCSC guidance advised completion of the highest-priority post-quantum migration activities by 1 January 2031 and full migration by 2035. On payments, Lord Pitt-Watson cited July's Financial Stability Report on potential cyber and operational risks from frontier AI, and a May call by the Treasury, Bank of England and FCA for firms to strengthen their response to vulnerabilities. He also named forums including the Systemic Resilience Council and Frontier AI Information Sharing Forum. Baroness Mackenzie of Sherwood said a consultation on digital replicas would launch shortly, covering protection against non-consensual use of people's voices and appearances, including performers. Baroness Lloyd said regulations raising the age for social media accounts to 16 require 'highly effective' age assurance.",
+   "why": "The answers describe AISI's voluntary relationships with leading labs, regular government engagement with companies including Anthropic, and financial authorities' work on AI-related cyber risks. A consultation on digital replicas was promised shortly.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/HL6467",
+   "linkText": "WQ HL6467: frontier AI testing",
+   "tags": [
+    "AI safety",
+    "AISI",
+    "Anthropic",
+    "cyber security",
+    "deepfakes",
+    "age assurance"
+   ]
+  },
+  {
+   "title": "Cyber regime does not automatically cover hotels and booking firms",
+   "who": "Alicia Kearns (Conservative, Rutland and Stamford)",
+   "where": "Commons written questions 53198 and 53199, DCMS",
+   "date": "2026-12-23",
+   "body": "Ian Murray said the Cyber Security and Resilience (Network and Information Systems) Bill updates the NIS Regulations 2018 and brings data infrastructure, large load controllers and managed service providers into scope. Airlines meeting the regulations' passenger thresholds are already covered as operators of essential services. Hotels and online travel agents are not automatically covered, although some online travel agents or booking firms may qualify as relevant digital service providers, depending on their services and the statutory criteria.",
+   "why": "The answers distinguish firms already covered by the NIS regime from those that qualify only if they meet the relevant service definitions and criteria. They also describe the Bill's planned expansion to data infrastructure, large load controllers and managed service providers.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53198",
+   "linkText": "WQ 53198: CSR Bill scope",
+   "tags": [
+    "cyber security",
+    "Cyber Security and Resilience Bill",
+    "managed service providers"
+   ]
+  },
+  {
+   "title": "Online safety duties cover illegal AI-generated health misinformation",
+   "who": "Baroness Nargund (Labour)",
+   "where": "Lords written question HL6509, DCMS",
+   "date": "2026-12-23",
+   "body": "Baroness Lloyd of Effra said the Online Safety Act requires regulated services to tackle illegal content, including certain forms of health misinformation, and these duties apply equally to AI-generated content. Additional duties for the largest services, expected in 2027, would require consistent application of their terms of service, including where those terms prohibit health misinformation. Ofcom would have powers to enforce compliance.",
+   "why": "The answer distinguishes existing illegal-content duties from additional terms-of-service duties expected in 2027. It does not say all health misinformation is illegal or must be prohibited by every service.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/HL6509",
+   "linkText": "WQ HL6509: OSA and AI misinformation",
+   "tags": [
+    "online safety",
+    "AI-generated content",
+    "Ofcom"
+   ]
+  },
+  {
+   "title": "Image-abuse evidence sought; school guidance covers smart glasses",
+   "who": "Shivani Raja (Conservative, Leicester East)",
+   "where": "Commons written questions 52888 (MoJ) and 52901, 52902, 52903 and 52905 (DfE)",
+   "date": "2026-12-23",
+   "body": "Alex Davies-Jones said the Ministry of Justice launched a call for evidence on online misogynistic image-based abuse on 2 December, including how it affects different groups of women and girls. The answer gave no closing date. DfE minister Paul Waugh said schools have been expected to follow statutory mobile-phones guidance since 1 September 2026 and to be mobile phone-free by default. This includes prohibiting smart technology such as smart glasses and will remain the case when the guidance is updated for September 2027.",
+   "why": "The Ministry of Justice said it would consider responses before deciding whether further action was needed. The school answers describe expectations under statutory guidance.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52888",
+   "linkText": "WQ 52888: image-based abuse",
+   "tags": [
+    "online safety",
+    "call for evidence",
+    "intimate image abuse"
+   ]
+  }
+ ],
+ "committees": [],
+ "other": [
+  {
+   "title": "Fraud victims and APP scam reimbursement in the draft Victims' Code",
+   "who": "Siân Berry (Green Party, Brighton Pavilion)",
+   "where": "Commons written question 53128, Ministry of Justice",
+   "date": "2026-12-23",
+   "body": "Alex Davies-Jones said a government response to the Victims' Code consultation, which closed on 30 April 2026, would come in 2027. The draft includes a new section outlining how victims of authorised push payment scams may seek reimbursement from their banks.",
+   "why": "The proposed Code includes information for fraud victims about seeking bank reimbursement.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53128",
+   "linkText": "WQ 53128: Victims' Code and fraud",
+   "tags": [
+    "fraud",
+    "scams"
+   ]
+  },
+  {
+   "title": "Groceries Code Adjudicator's only investigation since 2024 is into Amazon",
+   "who": "Seamus Logan (Scottish National Party, Aberdeenshire North and Moray East)",
+   "where": "Commons written question 52996, Defra",
+   "date": "2026-12-23",
+   "body": "Stephen Morgan said the Adjudicator has undertaken one investigation since 2024. Launched on 20 June 2025 and still ongoing, it examines whether Amazon breached paragraph 5 of the Groceries Supply Code of Practice, concerning delays in payments.",
+   "why": "The answer reports an ongoing investigation, not a finding that Amazon breached the Code.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52996",
+   "linkText": "WQ 52996: GCA and Amazon",
+   "tags": [
+    "Amazon",
+    "regulation"
+   ]
+  },
+  {
+   "title": "Procurement: outsourcing code planned for 2027 and research-funding conflicts",
+   "who": "David Taylor (Labour, Hemel Hempstead); Mims Davies (Conservative, East Grinstead and Uckfield)",
+   "where": "Commons written questions 50001 and 53252, Cabinet Office",
+   "date": "2026-12-23",
+   "body": "Mark Ferguson said implementation of regulations and a statutory code to reinstate and strengthen the Two-Tier Code on public-sector outsourcing is planned for 2027. Separately, he said all government procurements include duties under the Procurement Act 2023 to identify, keep under review and mitigate conflicts of interest. Asked about funding of party-affiliated policy research alongside government contracts, government funding or operation in a sector affected by the policy, he replied that this would not generally constitute a conflict of interest.",
+   "why": "The answers set out the planned outsourcing-code timetable and a qualified response on conflicts of interest in the circumstances described.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53252",
+   "linkText": "WQ 53252: procurement conflicts of interest",
+   "tags": [
+    "procurement",
+    "think tanks"
+   ]
+  },
+  {
+   "title": "No plans to abolish Ofcom",
+   "who": "Mark Pritchard (Conservative, The Wrekin)",
+   "where": "Commons written question 52450, DCMS",
+   "date": "2026-12-23",
+   "body": "Asked whether Ofcom should be abolished and its oversight powers returned to ministers, Ian Murray said the government has no plans to abolish Ofcom.",
+   "why": "The answer rules out plans to abolish Ofcom, not all possible changes to its role or powers.",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52450",
+   "linkText": "WQ 52450: Ofcom",
+   "tags": [
+    "Ofcom",
+    "online safety"
+   ]
+  }
+ ],
+ "today": [],
+ "coverage": [
+  "Period: Wednesday 23 December 2026. Neither House sat.",
+  "No Hansard debates or written statements were supplied in the evidence; the reported statement scan count was 0.",
+  "The evidence reports 273 written questions scanned, with a subset supplied. This briefing selects from the supplied answers dated 23 December.",
+  "13 committee publications dated 23 December were listed as formal minutes or correspondence; their full contents were not supplied.",
+  "No business for Thursday 24 December was listed in the evidence.",
+  "The metadata reports no data warnings or source gaps, but the supplied answers to 53198, 53199 and HL6516 end mid-sentence."
+ ],
+ "member_notes": {
+  "5100": "He sits on the National Policy Statement for Data Centres Committee and the Public Accounts Committee. Cloud, data centres and compute account for 42 of his 55 technology-related written questions in the past year.",
+  "4939": "He is Shadow Minister in the Cabinet Office for AI and Cyber. In the past year, 26 of his 29 written questions concerned AI. His public register lists professional interests in technology businesses.",
+  "1796": "AI accounts for 320 of his 429 written questions in the past year. His profile records a consultancy with an AI data company that ceased on 30 January 2026.",
+  "3396": "He is the Liberal Democrat Lords Spokesperson for AI and Digital. In the past year, 82 of his 113 written questions touched the profile's technology topics, including AI, data protection and privacy, and cloud, data centres and compute.",
+  "4785": "He is a Shadow Cabinet Office Minister and sits on the Cyber Security and Resilience (Network and Information Systems) Bill committee. In the past year, 307 of his 405 written questions touched the profile's technology topics, including 254 on AI.",
+  "350": "He sits on the Intelligence and Security Committee of Parliament. His profile records 65 AI-related written questions in the past year.",
+  "5111": "He sits on the Commons Science and Technology Committee. His profile records sustained parliamentary interest in data protection and privacy, and technology companies.",
+  "4805": "She holds shadow ministerial posts for the Home Office and Foreign, Commonwealth and Development Office. Her profile records occasional questions on cyber security and on cloud, data centres and compute.",
+  "5439": "Her self-declared policy focus includes health services and medicine, and diversity, equality and inclusion. AI is the largest topic category among her technology-related written questions.",
+  "5068": "She sits on the Women and Equalities Committee. Online safety and social media are her largest technology topic, with 42 written questions in the past year. Her profile also records a constituency angle.",
+  "5314": "She is a Green spokesperson for Justice and Home. Her parliamentary question record also covers technology companies and data centres.",
+  "5348": "His profile records two technology-related written questions out of 64 in the past year, both classified under data protection and privacy.",
+  "4513": "She is Shadow Secretary of State for Wales. Copyright and intellectual property, followed by AI, are the largest technology categories in her past-year written question record.",
+  "5280": "He is an SNP spokesperson for Environment, Food and Rural Affairs. His profile records eight technology-related written questions out of 154 in the past year.",
+  "1576": "His self-declared policy focus includes cyber security. Online safety and social media account for six of his 12 related written questions in the past year."
+ },
+ "today_date": "2026-12-24"
+}
