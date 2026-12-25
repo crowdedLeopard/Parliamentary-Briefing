@@ -1,0 +1,710 @@
+{
+ "id": 4321,
+ "fetchedOn": "2026-12-25",
+ "core": {
+  "id": 4321,
+  "nameListAs": "Farmer, L.",
+  "nameDisplayAs": "Lord Farmer",
+  "nameFullTitle": "The Lord Farmer",
+  "nameAddressAs": null,
+  "latestParty": {
+   "id": 4,
+   "name": "Conservative",
+   "abbreviation": "Con",
+   "backgroundColour": "0063ba",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": false,
+   "governmentType": 3,
+   "isIndependentParty": false
+  },
+  "gender": "M",
+  "latestHouseMembership": {
+   "membershipFrom": "Life peer",
+   "membershipFromId": 4,
+   "house": 2,
+   "membershipStartDate": "2014-09-05T00:00:00",
+   "membershipEndDate": null,
+   "membershipEndReason": null,
+   "membershipEndReasonNotes": null,
+   "membershipEndReasonId": null,
+   "membershipStatus": {
+    "statusIsActive": true,
+    "statusDescription": "Current Member",
+    "statusNotes": null,
+    "statusId": 0,
+    "status": 0,
+    "statusStartDate": "2014-09-05T00:00:00"
+   }
+  },
+  "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4321/Thumbnail"
+ },
+ "bio": {
+  "representations": [],
+  "electionsContested": [],
+  "houseMemberships": [
+   {
+    "house": 2,
+    "name": "Lords",
+    "id": 2,
+    "startDate": "2014-09-05T00:00:00",
+    "endDate": null,
+    "additionalInfo": "Lord Farmer",
+    "additionalInfoLink": null
+   }
+  ],
+  "governmentPosts": [],
+  "oppositionPosts": [],
+  "otherPosts": [],
+  "partyAffiliations": [
+   {
+    "house": 2,
+    "name": "Conservative",
+    "id": 4,
+    "startDate": "2014-09-05T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ],
+  "committeeMemberships": [
+   {
+    "house": 2,
+    "name": "Social Mobility Committee",
+    "id": 333,
+    "startDate": "2015-06-11T00:00:00",
+    "endDate": "2016-03-16T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Draft Domestic Abuse Bill (Joint Committee)",
+    "id": 400,
+    "startDate": "2019-03-06T00:00:00",
+    "endDate": "2019-06-14T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "Home-based Working Committee",
+    "id": 771,
+    "startDate": "2025-01-30T00:00:00",
+    "endDate": "2025-10-27T00:00:00",
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 2,
+    "name": "National Resilience Committee",
+    "id": 832,
+    "startDate": "2026-01-27T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   }
+  ]
+ },
+ "interests": [
+  {
+   "id": 1001,
+   "name": "Category 1: Remunerated employment etc.",
+   "sortOrder": 1041,
+   "interests": [
+    {
+     "id": 31168,
+     "interest": "Farm manager, Farmer-White Contracting (agriculture)",
+     "createdWhen": "2017-12-08T17:49:45",
+     "lastAmendedWhen": "2025-05-21T11:53:42.373",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1002,
+   "name": "Category 2: Shareholdings etc. (a)",
+   "sortOrder": 1042,
+   "interests": [
+    {
+     "id": 31170,
+     "interest": "New Barn Farm Estate (farming)",
+     "createdWhen": "2017-12-08T17:51:14",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1002,
+   "name": "Category 2: Shareholdings etc. (a)",
+   "sortOrder": 1042,
+   "interests": [
+    {
+     "id": 38441,
+     "interest": "Red Kite Partners Limited (investment holding company)",
+     "createdWhen": "2021-05-19T21:50:05",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1002,
+   "name": "Category 2: Shareholdings etc. (a)",
+   "sortOrder": 1042,
+   "interests": [
+    {
+     "id": 42261,
+     "interest": "FHN Holding Limited (owns The Family Hubs Network Ltd)",
+     "createdWhen": "2023-05-15T11:42:31",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1002,
+   "name": "Category 2: Shareholdings etc. (a)",
+   "sortOrder": 1042,
+   "interests": [
+    {
+     "id": 45361,
+     "interest": "Trinipol Ltd (service company)",
+     "createdWhen": "2024-12-06T12:29:08",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 31927,
+     "interest": "Cora Gold (gold exploration)",
+     "createdWhen": "2018-05-02T13:46:37",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 32110,
+     "interest": "Hetz Ventures LP (venture capital)",
+     "createdWhen": "2018-05-25T16:27:42",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 33373,
+     "interest": "Tokamak (commercialisation of fusion energy)",
+     "createdWhen": "2018-11-27T15:55:56",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 35445,
+     "interest": "Lamb’s Passage Holding Limited (holding company for Kingdom Bank Limited)",
+     "createdWhen": "2020-02-25T16:08:31",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 37255,
+     "interest": "Hetz Ventures II L.P. (venture capital)",
+     "createdWhen": "2020-12-22T12:21:40",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 38438,
+     "interest": "All Perspectives Limited (parent of GB News) (24 hour television news channel)",
+     "createdWhen": "2021-05-19T21:33:09",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 38440,
+     "interest": "BHP Group plc (mining)",
+     "createdWhen": "2021-05-19T21:35:46",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 39125,
+     "interest": "The Emissions Capture Company Ltd (formerly InfraSalience Limited) (in liquidation from 19 June 2025) (interest ceased 19 December 2025)",
+     "createdWhen": "2021-10-15T11:44:26",
+     "lastAmendedWhen": "2026-11-10T11:49:08.793",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 39126,
+     "interest": "The New York Sun Company LLC (media)",
+     "createdWhen": "2021-10-15T11:45:47",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 39477,
+     "interest": "Parlement Technologies Inc (technology services company) (placed into Chapter 11 bankruptcy 15 April 2024)",
+     "createdWhen": "2022-01-06T00:10:36",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 40273,
+     "interest": "Hetz Ventures III LP (venture capital)",
+     "createdWhen": "2022-06-09T14:22:35",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 43168,
+     "interest": "Thor’s Skyr (yoghurt manufacturer)",
+     "createdWhen": "2023-11-24T16:23:51",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 43522,
+     "interest": "13Books Capital (venture capital fund for fintech industry)",
+     "createdWhen": "2024-01-10T11:13:37",
+     "lastAmendedWhen": "2025-05-08T16:35:27.627",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 44052,
+     "interest": "Woodside Energy Group Ltd (oil and gas) (interest ceased 19 December 2025)",
+     "createdWhen": "2024-04-16T16:38:24",
+     "lastAmendedWhen": "2026-10-12T15:29:09.11",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 46253,
+     "interest": "RK Mine Finance Fund I Limited (investment fund company)",
+     "createdWhen": "2025-05-08T16:35:41",
+     "lastAmendedWhen": "2025-05-08T16:36:28.067",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 47309,
+     "interest": "Elemental Works (green chemicals manufacturer) ",
+     "createdWhen": "2026-01-05T15:52:49",
+     "lastAmendedWhen": "2026-01-05T15:53:20.27",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Category 2: Shareholdings etc. (b)",
+   "sortOrder": 1043,
+   "interests": [
+    {
+     "id": 48459,
+     "interest": "Hetz Ventures IV LP (venture capital)",
+     "createdWhen": "2026-11-10T11:46:52",
+     "lastAmendedWhen": "2026-11-10T11:47:09.507",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1006,
+   "name": "Category 3: Land and property",
+   "sortOrder": 1046,
+   "interests": [
+    {
+     "id": 13969,
+     "interest": "Flat in Pimlico, London SW1",
+     "createdWhen": "2014-10-22T17:56:34",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1006,
+   "name": "Category 3: Land and property",
+   "sortOrder": 1046,
+   "interests": [
+    {
+     "id": 13970,
+     "interest": "Farm in Hampshire",
+     "createdWhen": "2014-10-22T17:56:54",
+     "lastAmendedWhen": "2025-04-05T00:00:00",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  },
+  {
+   "id": 1007,
+   "name": "Category 4: Sponsorship",
+   "sortOrder": 1047,
+   "interests": [
+    {
+     "id": 46929,
+     "interest": "The member receives assistance from an intern on Christian Action, Research and Education's Leadership Programme, for which the intern receives a bursary",
+     "createdWhen": "2025-09-30T15:48:17",
+     "lastAmendedWhen": "2025-12-02T12:57:41.893",
+     "deletedWhen": null,
+     "isCorrection": false,
+     "childInterests": []
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "category": "Concerns: Policy Interests",
+   "focus": [
+    "Agriculture",
+    "Communities and families",
+    "Communities and families",
+    "Crime, civil law, justice and rights",
+    "Economy and finance",
+    "Education",
+    "Energy and environment",
+    "Health services and medicine",
+    "Social Security and pensions"
+   ]
+  },
+  {
+   "category": "Concerns: UK Areas",
+   "focus": [
+    "Berkshire (Education)",
+    "Hampshire (farming)",
+    "London",
+    "North East",
+    "North West",
+    ""
+   ]
+  },
+  {
+   "category": "Concerns: World Areas",
+   "focus": [
+    "Africa",
+    "Middle East",
+    "United States of America"
+   ]
+  }
+ ],
+ "synopsis": "Lord Farmer's full title is The Lord Farmer. His name is Michael Stahel Farmer, and he is a current member of the House of Lords.",
+ "history": [
+  {
+   "id": 1971217,
+   "uin": "HL6498",
+   "heading": "Assessments and Curriculum: Reform",
+   "questionText": "To ask His Majesty's Government what assessment they made of the role of parents, carers and extended families in the development of children’s educational motivations and ambitions while designing the most recent reforms to the curriculum and assessment ",
+   "dateTabled": "2026-12-10T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1971218,
+   "uin": "HL6497",
+   "heading": "Child Rearing: Parents",
+   "questionText": "To ask His Majesty's Government what plans they have to implement the Milburn Review's recommendation for a national programme of parenting support throughout childhood.",
+   "dateTabled": "2026-12-10T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1952473,
+   "uin": "HL4420",
+   "heading": "Family Hubs: Youth Justice",
+   "questionText": "To ask His Majesty's Government what steps they are taking to ensure that Family Hubs are delivering against minimum expectations laid out in guidance for working with local partners to deliver youth justice services.",
+   "dateTabled": "2026-10-22T00:00:00",
+   "answeringBodyName": "Department for Education"
+  },
+  {
+   "id": 1952474,
+   "uin": "HL4419",
+   "heading": "Violence Reduction Units",
+   "questionText": "To ask His Majesty's Government what steps they are taking to ensure that services for parents commissioned by Violence Reduction Units are delivered through Family Hubs.",
+   "dateTabled": "2026-10-22T00:00:00",
+   "answeringBodyName": "Home Office"
+  },
+  {
+   "id": 1918095,
+   "uin": "HL1092",
+   "heading": "Prisoners' Release: Homelessness",
+   "questionText": "To ask His Majesty's Government what information they hold about prison and probation services' work with individual London boroughs to ensure that (1) male, and (2) female, prisoners are not released homeless.",
+   "dateTabled": "2026-06-18T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1900284,
+   "uin": "HL16411",
+   "heading": "Prisoners: Fathers",
+   "questionText": "To ask His Majesty's Government whether there has been an impact assessment of clause 17 of the Courts and Tribunals Bill on fathers in prison who are trying to retain parental responsibility.",
+   "dateTabled": "2026-04-15T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1899771,
+   "uin": "HL16334",
+   "heading": "Prisoners: Families",
+   "questionText": "To ask His Majesty's Government whether they have carried out an assessment of the impact of clause 17 of the Courts and Tribunals Bill on the ongoing implementation of the 2017 and 2019 Farmer Reviews on the importance of maintaining male prisoners' and ",
+   "dateTabled": "2026-04-14T00:00:00",
+   "answeringBodyName": "Ministry of Justice"
+  },
+  {
+   "id": 1899169,
+   "uin": "HL16188",
+   "heading": "Gambling: Rehabilitation",
+   "questionText": "To ask His Majesty's Government, from the allocations of gambling levy funds already announced, how many allocations have been given to projects targeted at prisoners or people on probation; and what is the total amount of those allocations.",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1899171,
+   "uin": "HL16187",
+   "heading": "Gambling: Rehabilitation",
+   "questionText": "To ask His Majesty's Government whether they intend to commission non-NHS community-based programmes or peer support programmes to reduce gambling and gambling-related harms among prisoners and those on probation using gambling levy funds.",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1899174,
+   "uin": "HL16186",
+   "heading": "Gambling: Rehabilitation",
+   "questionText": "To ask His Majesty's Government what plans they have to use funds from the gambling levy for interventions for gambling disorders for prisoners and people on probation.",
+   "dateTabled": "2026-04-13T00:00:00",
+   "answeringBodyName": "Department of Health and Social Care"
+  },
+  {
+   "id": 1883477,
+   "uin": "HL14673",
+   "heading": "Married People: Tax Allowances",
+   "questionText": "To ask His Majesty's Government what research, if any, they have carried out or commissioned on the reasons for the level of take up of the marriage allowance.",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1883478,
+   "uin": "HL14672",
+   "heading": "Married People: Tax Allowances",
+   "questionText": "To ask His Majesty's Government how many couples have (1) been eligible to claim the marriage allowance, and (2) claimed the marriage allowance, year on year, since its introduction.",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1883479,
+   "uin": "HL14671",
+   "heading": "Married People: Tax Allowances",
+   "questionText": "To ask His Majesty's Government how much has been underspent, year on year, from projected budgets of foregone revenue due to couples claiming the marriage allowance.",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1883485,
+   "uin": "HL14670",
+   "heading": "Married People: Tax Allowances",
+   "questionText": "To ask His Majesty's Government what distributional analysis they have done on the (1) eligibility, and (2) take up, of the marriage allowance since its introduction, by age and income decile.",
+   "dateTabled": "2026-02-23T00:00:00",
+   "answeringBodyName": "Treasury"
+  },
+  {
+   "id": 1875805,
+   "uin": "HL13973",
+   "heading": "Families: Disadvantaged",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the extent to which delays in confirming funding allocations following the 2025 Spending Review have contributed to a reduction in local authority staff working in Reducing Parental Conflic",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1875807,
+   "uin": "HL13972",
+   "heading": "Families: Disadvantaged",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the sufficiency of local authority staffing to deliver the Reducing Parental Conflict programme; and what comparison they have made to the level of such staffing in March 2025.",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1875851,
+   "uin": "HL13971",
+   "heading": "Families: Disadvantaged",
+   "questionText": "To ask His Majesty's Government what assessment they have made of the relationship between local authority Reducing Parental Conflict coordination capacity and the effective delivery of the programme, including workforce training, commissioning and servic",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1875852,
+   "uin": "HL13970",
+   "heading": "Families: Disadvantaged",
+   "questionText": "To ask His Majesty's Government what conclusions they have drawn from their evaluation of the Reducing Parental Conflict Local Grant programme (2022–25) regarding outcomes for parental conflict, co-parenting relationships and child wellbeing.",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1875854,
+   "uin": "HL13969",
+   "heading": "Families: Disadvantaged",
+   "questionText": "To ask His Majesty's Government what proportion of couples who received support through the Reducing Parental Conflict Local Grant programme (2022–25) were (1) still together, and (2) separated or separating at the point of first engagement; and whether t",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  },
+  {
+   "id": 1875868,
+   "uin": "HL13968",
+   "heading": "Families: Disadvantaged",
+   "questionText": "To ask His Majesty's Government when they expect to announce funding allocations for the Reducing Parental Conflict programme following the 2025 Spending Review; and how they are mitigating the impact of any delay on local authority planning and workforce",
+   "dateTabled": "2026-01-27T00:00:00",
+   "answeringBodyName": "Department for Work and Pensions"
+  }
+ ],
+ "historyComplete": true
+}

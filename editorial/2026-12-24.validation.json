@@ -1,0 +1,150 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 449,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "No sitting, but Copilot agents at DfT",
+   "now": "DfT sets out AI agent permissions",
+   "reason": "The six-word title names the leading story without implying that agents have already been built or identifying their development platform."
+  },
+  {
+   "where": "summary",
+   "was": "The main item is a Department for Transport answer on civil servants' use of Copilot-built AI agents, alongside two questions on the department's LinkedIn content. Other relevant answers touched on digital sovereignty correspondence, post-quantum cryptography in transport and network resilience after the copper switch-off.",
+   "now": "The main item is a Department for Transport answer on permission for trained, licensed staff to develop AI agents, alongside two questions on the department's LinkedIn content. Other relevant answers touched on digital sovereignty correspondence, post-quantum cryptography in transport and network resilience during the retirement of the Public Switched Telephone Network and Integrated Services Digital Network.",
+   "reason": "The answer specifies eligibility and approved platforms, not the tool used to build agents. The telecommunications evidence concerns retirement of named services, not retirement of the physical copper network or an already completed switch-off."
+  },
+  {
+   "where": "very_important[0].title",
+   "was": "DfT confirms staff can build AI agents with Microsoft Copilot; AI Agent Policy due in the New Year",
+   "now": "DfT confirms licensed staff may develop AI agents; AI Agent Policy due in the New Year",
+   "reason": "Holding a licence is a condition of permission; the answer does not identify the approved development platforms."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "blamed recent Machinery of Government changes for a significant backlog of correspondence",
+   "now": "said recent Machinery of Government changes had contributed to a significant backlog of overdue correspondence",
+   "reason": "The minister described a contributing factor, not sole responsibility. The replacement also removes unnecessarily loaded wording."
+  },
+  {
+   "where": "questions[2].title",
+   "was": "Network resilience as the copper telephone network is retired",
+   "now": "Network resilience during PSTN and ISDN retirement",
+   "reason": "The evidence concerns retirement of these services, not removal of the copper network."
+  },
+  {
+   "where": "other[0].title",
+   "was": "National Highways ends supplier contract for enforcement cameras after loss of Home Office approval",
+   "now": "National Highways ending enforcement camera contract after HOTA revocation",
+   "reason": "The answer says the contract is being ended, not that termination is complete, and identifies the revoked status as HOTA."
+  },
+  {
+   "where": "other[0].body",
+   "was": "It said that after the Home Office revoked the cameras' type approval (HOTA) status, National Highways is ending its contract with the supplier to use the cameras for enforcement. In the meantime, more Traffic Officer patrols and existing ANPR cameras are being used.",
+   "now": "It said that after the Home Office revoked the cameras' HOTA status, National Highways is ending its contract with the supplier to use the cameras for enforcement. The answer also cited more Traffic Officer patrols and the use of existing ANPR cameras to identify offenders.",
+   "reason": "The supplied evidence does not expand the acronym or describe the measures as temporary."
+  },
+  {
+   "where": "coverage[3]",
+   "was": "No business is listed for today (25 December 2026).",
+   "now": "No business for 25 December 2026 is included in the supplied evidence.",
+   "reason": "An empty evidence list supports a statement about supplied coverage, not an independently verified claim about the full parliamentary schedule."
+  },
+  {
+   "where": "member_notes.350",
+   "was": "Sir John Hayes appears to be one of the most persistent questioners on technology: 146 of his 878 written questions in the past year touch these topics, mainly AI, other technology and AI companies, and online safety. His seat on the Intelligence and Security Committee likely adds a security angle to his interest in how government uses AI.",
+   "now": "Sir John Hayes sits on the Intelligence and Security Committee of Parliament. In the past year, 146 of his 878 written questions touched the profiled technology topics, mainly artificial intelligence, other technology and AI companies, and online safety and social media.",
+   "reason": "The profile supports the committee membership, totals and topics, but not a parliamentary ranking or an inference about his motivation."
+  },
+  {
+   "where": "member_notes.5318",
+   "was": "His record shows a modest but sustained interest in these topics (7 of 215 questions)",
+   "now": "In the past year, 7 of his 215 written questions touched the profiled technology topics.",
+   "reason": "Retains the supported totals and makes their time period and scope explicit."
+  },
+  {
+   "where": "member_notes.5318, first sentence",
+   "was": "Olly Glover is the Liberal Democrat transport spokesperson and sits on the Transport Committee, so these questions are likely part of his party's scrutiny of DfT.",
+   "now": "Olly Glover is the Liberal Democrat transport spokesperson and sits on the Transport Committee.",
+   "reason": "Retains the recorded role and committee membership without extending the profile's general scrutiny signal into a specific explanation of these questions."
+  },
+  {
+   "where": "member_notes.5280",
+   "was": "Seamus Logan's frontbench briefs are environment and health, so his interest in digital sovereignty appears to come from his backbench or constituency work rather than his brief. He has asked a small but steady number of questions on online safety, data protection, and cloud and data centres (8 of 154).",
+   "now": "Seamus Logan holds SNP spokesperson roles for Environment, Food and Rural Affairs and for Health and Social Care. In the past year, 8 of his 154 written questions touched the profiled technology topics, including online safety and social media, data protection and privacy, and cloud, data centres and compute.",
+   "reason": "The profile supports the roles and question history, but does not establish why he raised digital sovereignty or that the inquiry arose outside his briefs."
+  },
+  {
+   "where": "member_notes.5089",
+   "was": "Ben Obese-Jecty is a shadow defence minister and asks a very large number of questions; 150 of 3,920 in the past year touch these topics, led by AI and government digital and IT. His interest in network resilience is likely tied to his defence and security brief.",
+   "now": "Ben Obese-Jecty is Shadow Parliamentary Under Secretary (Defence). In the past year, 150 of his 3,920 written questions touched the profiled technology topics, led by artificial intelligence and government digital, IT and procurement.",
+   "reason": "Uses the exact recorded role and retains the supported history without inferring a specific security portfolio or motivation."
+  },
+  {
+   "where": "member_notes.4987",
+   "was": "His seat on the Built Environment Committee likely explains his interest in short-term lets data and enforcement.",
+   "now": "He sits on the Built Environment Committee.",
+   "reason": "Committee membership is evidenced; its causal relationship to his interest is not."
+  },
+  {
+   "where": "member_notes.4778",
+   "was": "Greg Smith is shadow transport minister, so his question on road enforcement cameras is likely brief-driven scrutiny of DfT and National Highways. He has occasionally asked about technology (8 of 382 questions).",
+   "now": "Greg Smith is a shadow transport minister. In the past year, 8 of his 382 written questions touched the profiled technology topics.",
+   "reason": "The profile supports the role and history, but not a specific explanation of his scrutiny of the named bodies."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[0].why",
+   "reason": "Removed the unsupported identification of an exclusive development route, predictions about policy scope and other departments, and predicted follow-up questions. Replaced them with the answer's stated conditions and limits."
+  },
+  {
+   "where": "very_important[1].why",
+   "reason": "Removed the unsupported assessment of platform reputational risk. Replaced it with the questions' scope and the specific points the common answer leaves unresolved."
+  },
+  {
+   "where": "questions[0].why",
+   "reason": "Removed unsupported relevance claims and a prediction of future parliamentary proceedings. Replaced them with the answer's confirmed timing and lack of substantive correspondence content."
+  },
+  {
+   "where": "questions[1].why",
+   "reason": "Removed unsupported claims about mandatory operator and supplier deliverables. Replaced them with the work described and the absence of a specific assessment of equipment-cycle and certification effects."
+  },
+  {
+   "where": "questions[1].tags, critical national infrastructure",
+   "reason": "This answer does not identify the transport systems concerned as critical national infrastructure."
+  },
+  {
+   "where": "questions[2].why",
+   "reason": "Removed the unsupported assertion that this scrutiny feeds into a wider debate affecting particular provider sectors. Replaced it with the answer's stated resilience rationale, obligations and guidance."
+  },
+  {
+   "where": "other[0].why",
+   "reason": "Removed the incorrect attribution of certification loss to the supplier and the unsupported claim of rapid termination. The evidence identifies revoked camera status and an ongoing contract exit."
+  },
+  {
+   "where": "other[1].why",
+   "reason": "Removed the unsupported description of the service as live and the generalisation that legal powers, rather than technology, often limit public-sector services. The evidence describes development and testing and a specific legislative limitation."
+  },
+  {
+   "where": "coverage[4], second sentence",
+   "reason": "The evidence includes the listed subjects but does not document their screening-out decisions or an off-topic classification."
+  },
+  {
+   "where": "member_notes.5318, company-specific topic detail",
+   "reason": "Removed company-specific framing while retaining the supported public role, committee membership and question totals."
+  },
+  {
+   "where": "member_notes.5347, inferred motivation",
+   "reason": "The profile records the defence role but does not specifically attribute this question to that portfolio."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 13,
+  "issues": []
+ }
+}
