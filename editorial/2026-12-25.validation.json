@@ -1,0 +1,50 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 25,
+ "fixes": [
+  {
+   "where": "headline",
+   "was": "Neither House sat on Christmas Day, and no written questions, statements or committee publications on the monitored topics were recorded.",
+   "now": "Neither House sat on Friday 25 December 2026; no written questions, written statements or committee publications are included in the evidence.",
+   "reason": "The evidence confirms the non-sitting day and contains empty publication lists, but does not identify monitored topics or establish a comprehensive publication search."
+  },
+  {
+   "where": "summary",
+   "was": "Parliament did not sit on Friday 25 December, and the evidence contains no written questions, written statements, debates or committee publications for the period. No business was listed for today, so there is nothing requiring immediate attention.",
+   "now": "Neither House sat on Friday 25 December 2026. The evidence contains no written questions, written statements, Hansard entries or committee publications for that date. No business items are included in the evidence.",
+   "reason": "The empty Hansard list supports describing the supplied entries, not independently confirming the absence of debates. The empty business list does not establish the actual schedule or support an immediate-attention assessment."
+  },
+  {
+   "where": "coverage[1]",
+   "was": "Screened: written questions (0 scanned), written statements (0 scanned), Hansard, committee publications and today's business; none returned relevant items.",
+   "now": "Written questions scanned: 0; written statements scanned: 0. The supplied lists of written questions, written statements, Hansard entries, committee publications and business items are empty.",
+   "reason": "The scan counts and empty lists are supported. Screening of all these sources and an assessment of relevance are not documented."
+  },
+  {
+   "where": "coverage[2]",
+   "was": "No business listed for Saturday 26 December 2026.",
+   "now": "No business items are supplied; the evidence does not date the business schedule.",
+   "reason": "The todayBusiness list is empty and has no accompanying date. It cannot confirm the schedule for 26 December 2026."
+  },
+  {
+   "where": "today_date",
+   "was": "2026-12-26",
+   "now": null,
+   "reason": "The evidence dates the reporting period to 25 December 2026 but supplies no date for todayBusiness."
+  }
+ ],
+ "removed": [
+  {
+   "where": "summary",
+   "reason": "Removed the unsupported conclusion that nothing requires immediate attention."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 0,
+  "issues": []
+ }
+}
