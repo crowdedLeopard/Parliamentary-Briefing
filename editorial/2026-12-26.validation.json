@@ -1,0 +1,44 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 29,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "Neither House sat on Boxing Day",
+   "now": "Neither House sat on 26 December",
+   "reason": "Used the date explicitly supplied in the evidence rather than a holiday label not stated there."
+  },
+  {
+   "where": "headline",
+   "was": "Neither House sat on Saturday 26 December, and no relevant parliamentary activity was recorded for the period.",
+   "now": "Neither House sat on Saturday 26 December, and the supplied evidence lists no written questions, written statements, Hansard debates or committee publications for the period.",
+   "reason": "Empty datasets establish what the supplied evidence contains, not a comprehensive absence of relevant parliamentary activity."
+  },
+  {
+   "where": "summary",
+   "was": "No written questions, written statements, committee publications or business for today were found",
+   "now": "The supplied evidence lists no written questions, written statements or committee publications for the covered period, and no business for today, 27 December.",
+   "reason": "Confined the absence-of-records claim to the supplied evidence and made the date of today's business explicit."
+  },
+  {
+   "where": "coverage[3]",
+   "was": "No relevant business found for today, 27 December.",
+   "now": "No business for today, 27 December, is listed in the supplied evidence.",
+   "reason": "The empty business list supports an evidence-qualified statement, not a broader relevance assessment."
+  }
+ ],
+ "removed": [
+  {
+   "where": "summary",
+   "reason": "Removed organisation-specific framing and unsupported policy-relevance and urgency assessments."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 0,
+  "issues": []
+ }
+}
