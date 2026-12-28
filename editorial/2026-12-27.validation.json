@@ -1,0 +1,44 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 31,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "Christmas recess: neither House sat",
+   "now": "Neither House sat, 25-27 December",
+   "reason": "The evidence confirms that neither House sat on these dates but does not identify a recess."
+  },
+  {
+   "where": "headline",
+   "was": "Neither House sat from 25 to 27 December, and no relevant written questions, statements or committee publications were found for the period.",
+   "now": "Neither House sat from 25 to 27 December 2026; no written questions, written statements or committee publications are included in the supplied evidence.",
+   "reason": "Empty evidence lists and zero scanning counts do not establish that a search found no relevant activity."
+  },
+  {
+   "where": "summary",
+   "was": "[Original summary omitted to avoid republishing removed content.]",
+   "now": "Neither House sat on 25, 26 or 27 December 2026. The supplied evidence contains no written questions, written statements, Hansard debates or committee publications, and no business entries for 28 December 2026.",
+   "reason": "Removed an out-of-scope reference and limited absence claims to the supplied evidence."
+  },
+  {
+   "where": "coverage[3]",
+   "was": "Screened: written questions (0 scanned), written statements (0 scanned), Hansard, committee publications and today's business; nothing relevant found",
+   "now": "Written questions scanned: 0; written statements scanned: 0. No Hansard entries, committee publications or business entries for 28 December 2026 are included in the supplied evidence.",
+   "reason": "The evidence reports zero questions and statements scanned and supplies empty lists; it does not document screening or relevance assessments."
+  }
+ ],
+ "removed": [
+  {
+   "where": "summary",
+   "reason": "Removed an out-of-scope topic reference."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 0,
+  "issues": []
+ }
+}
