@@ -1,0 +1,38 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 24,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "Quiet day as neither House sits",
+   "now": "Neither House Sat on Monday",
+   "reason": "Names the evidenced leading story without characterising activity beyond the available records."
+  },
+  {
+   "where": "headline",
+   "was": "no written questions, written statements, committee publications or business for today were found",
+   "now": "No written questions or statements were screened, and no committee publications or business for today are recorded in the evidence.",
+   "reason": "Zero screening counts do not establish that no questions or statements existed. The rewritten headline distinguishes screening totals from missing records and omits an irrelevant topical qualification."
+  },
+  {
+   "where": "summary",
+   "was": "no committee publications or relevant business for today were recorded",
+   "now": "no committee publications or business for today are recorded in the evidence",
+   "reason": "The evidence contains no business entries and supplies no assessment of relevance."
+  }
+ ],
+ "removed": [
+  {
+   "where": "summary: final sentence",
+   "reason": "The assertion that nothing needs immediate attention is unsupported by zero screening counts and empty record arrays."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 0,
+  "issues": []
+ }
+}
