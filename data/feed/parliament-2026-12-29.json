@@ -1,0 +1,753 @@
+{
+ "generatedUtc": "2026-12-30T04:24:17Z",
+ "fromDate": "2026-12-29",
+ "toDate": "2026-12-29",
+ "questionsScanned": 44,
+ "statementsScanned": 0,
+ "counts": {
+  "answered Commons": 44,
+  "answered Lords": 0,
+  "tabled Commons": 0,
+  "tabled Lords": 0,
+  "statements": 0,
+  "apiCalls": 43
+ },
+ "layers": {
+  "keyword": 10,
+  "department": 6,
+  "watchlist": 2,
+  "semantic": 1
+ },
+ "aiClassifierRan": true,
+ "writtenQuestions": [
+  {
+   "id": 1950145,
+   "askingMemberId": 4138,
+   "askingMember": {
+    "id": 4138,
+    "listAs": "Ali, Rushanara",
+    "name": "Rushanara Ali",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Bethnal Green and Stepney",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4138/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-10-16T00:00:00",
+   "dateForAnswer": "2026-10-21T00:00:00",
+   "uin": "35733",
+   "questionText": "To ask the Minister for the Cabinet Office, what assessment has his Department made of the adequacy of Capita's description on its website that it is an AI enabled business partner trusted by government.",
+   "answeringBodyId": 53,
+   "answeringBodyName": "Cabinet Office",
+   "isWithdrawn": false,
+   "isNamedDay": true,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 5178,
+   "answeringMember": {
+    "id": 5178,
+    "listAs": "Jameson, Sally",
+    "name": "Sally Jameson",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Doncaster Central",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5178/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-29T00:00:00",
+   "answerText": "<p>The Cabinet Office has not made a formal assessment of Capita's website description. Promotional statements made by commercial entities do not constitute government endorsement.</p><p>The government evaluates suppliers based on criteria specified in individual procurements, demonstrable delivery, strict adherence to procurement regulations, and contractual key performance indicators.</p><p> </p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Capita: Contracts",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "Cabinet Office",
+    "ai",
+    "capita"
+   ],
+   "topics": {
+    "Other technology and AI companies": [
+     "capita"
+    ],
+    "Artificial intelligence": [
+     "ai"
+    ],
+    "Departmental digital business": [
+     "Cabinet Office"
+    ]
+   },
+   "matchedBy": [
+    "keyword",
+    "department"
+   ]
+  },
+  {
+   "id": 1953766,
+   "askingMemberId": 4384,
+   "askingMember": {
+    "id": 4384,
+    "listAs": "Wood, Mike",
+    "name": "Mike Wood",
+    "party": "Conservative",
+    "partyColour": "0063ba",
+    "partyAbbreviation": "Con",
+    "memberFrom": "Kingswinford and South Staffordshire",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4384/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-10-27T00:00:00",
+   "dateForAnswer": "2026-10-29T00:00:00",
+   "uin": "38476",
+   "questionText": "To ask the Minister for the Cabinet Office, pursuant to the answer of 19 October 2026 to Question 32423 on Cabinet Office: Advertising, whether her Department's Finance team hold that information.",
+   "answeringBodyId": 53,
+   "answeringBodyName": "Cabinet Office",
+   "isWithdrawn": false,
+   "isNamedDay": false,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 5031,
+   "answeringMember": {
+    "id": 5031,
+    "listAs": "Ferguson, Mark",
+    "name": "Mark Ferguson",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Gateshead Central and Whickham",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5031/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-29T00:00:00",
+   "answerText": "The Cabinet Office’s Finance team has identified one payment within scope of Question 32423 which was made to YouGov for £3,700. ",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Cabinet Office: Advertising",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "AI: Cabinet Office payment to YouGov, a data and polling technology firm"
+   ],
+   "topics": {
+    "Other technology and AI companies": [
+     "Cabinet Office payment to YouGov, a data and polling technology firm"
+    ]
+   },
+   "matchedBy": [
+    "semantic"
+   ]
+  },
+  {
+   "id": 1958351,
+   "askingMemberId": 5110,
+   "askingMember": {
+    "id": 5110,
+    "listAs": "Stainbank, Euan",
+    "name": "Euan Stainbank",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Falkirk",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5110/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-11-10T00:00:00",
+   "dateForAnswer": "2026-11-12T00:00:00",
+   "uin": "41900",
+   "questionText": "To ask the Minister for the Cabinet Office, with reference to the Oral Statement of 26 October 2026 on Civil Service Pensions, column 50, whether her Department has made an assessment of the potential merits of publishing a redacted version of the report of the independent remedial adviser on Capita’s administration of the Civil Service Pension Scheme.",
+   "answeringBodyId": 53,
+   "answeringBodyName": "Cabinet Office",
+   "isWithdrawn": false,
+   "isNamedDay": false,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 5178,
+   "answeringMember": {
+    "id": 5178,
+    "listAs": "Jameson, Sally",
+    "name": "Sally Jameson",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Doncaster Central",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5178/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-29T00:00:00",
+   "answerText": "<p>Ministers have been clear that Capita’s performance has fallen short of acceptable standards, which is why urgent intervention has taken place. An independent Remedial Adviser (Grant Thornton) was appointed at Capita’s expense to test and validate Capita’s formal rectification plan. The independent report concluded that Capita’s initial rectification plans and technology execution were wholly insufficient. The commercial nature of the Remedial Advisor report means that publication could compromise our commercial and legal position, and there is no plan to publish the report. We are currently liaising with committee clerks on how the content of the report can be shared with the Public Accounts Committee (PAC) and Public Administration and Constitutional Affairs Committee (PACAC). Regarding the cost of the Surge staff, the total projected Cabinet Office Pensions Recovery Taskforce and surge support operational costs up to the end of Financial Year (FY) 2026-27 stand at £12.5 million. The Government will seek to recover all surge team costs directly from Capita.</p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Civil Servants: Workplace Pensions",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "Cabinet Office",
+    "capita"
+   ],
+   "topics": {
+    "Other technology and AI companies": [
+     "capita"
+    ],
+    "Departmental digital business": [
+     "Cabinet Office"
+    ]
+   },
+   "matchedBy": [
+    "keyword",
+    "department"
+   ]
+  },
+  {
+   "id": 1958354,
+   "askingMemberId": 5110,
+   "askingMember": {
+    "id": 5110,
+    "listAs": "Stainbank, Euan",
+    "name": "Euan Stainbank",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Falkirk",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5110/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-11-10T00:00:00",
+   "dateForAnswer": "2026-11-12T00:00:00",
+   "uin": "41901",
+   "questionText": "To ask the Minister for the Cabinet Office, with reference to the oral evidence given by the Second Permanent Secretary of HM Revenue and Customs to the joint session of the Public Accounts Committee and the Public Administration and Constitutional Affairs Committee on 8 July 2026, HC 84, Q404, what the total cost to the public purse of the Civil Service Pensions surge team has been since 2 February 2026; what her latest forecast is of that cost to the end of 2026-27; and how much of that cost has been recovered from Capita.",
+   "answeringBodyId": 53,
+   "answeringBodyName": "Cabinet Office",
+   "isWithdrawn": false,
+   "isNamedDay": false,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 5178,
+   "answeringMember": {
+    "id": 5178,
+    "listAs": "Jameson, Sally",
+    "name": "Sally Jameson",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Doncaster Central",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5178/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-29T00:00:00",
+   "answerText": "<p>Ministers have been clear that Capita’s performance has fallen short of acceptable standards, which is why urgent intervention has taken place. An independent Remedial Adviser (Grant Thornton) was appointed at Capita’s expense to test and validate Capita’s formal rectification plan. The independent report concluded that Capita’s initial rectification plans and technology execution were wholly insufficient. The commercial nature of the Remedial Advisor report means that publication could compromise our commercial and legal position, and there is no plan to publish the report. We are currently liaising with committee clerks on how the content of the report can be shared with the Public Accounts Committee (PAC) and Public Administration and Constitutional Affairs Committee (PACAC). Regarding the cost of the Surge staff, the total projected Cabinet Office Pensions Recovery Taskforce and surge support operational costs up to the end of Financial Year (FY) 2026-27 stand at £12.5 million. The Government will seek to recover all surge team costs directly from Capita.</p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Civil Servants: Workplace Pensions",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "Cabinet Office",
+    "capita"
+   ],
+   "topics": {
+    "Other technology and AI companies": [
+     "capita"
+    ],
+    "Departmental digital business": [
+     "Cabinet Office"
+    ]
+   },
+   "matchedBy": [
+    "keyword",
+    "department"
+   ]
+  },
+  {
+   "id": 1960265,
+   "askingMemberId": 5047,
+   "askingMember": {
+    "id": 5047,
+    "listAs": "Naish, James",
+    "name": "James Naish",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Rushcliffe",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5047/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-11-16T00:00:00",
+   "dateForAnswer": "2026-11-18T00:00:00",
+   "uin": "43395",
+   "questionText": "To ask the Minister for the Cabinet Office, how many public contracts have been awarded since 8 September 2026 to (a) companies listed in the UN Human Rights Office database of businesses involved in activities relating to Israeli settlements and (b) their subsidiaries; and whether she will issue guidance to contracting authorities ahead of the new sanctions regime coming into force.",
+   "answeringBodyId": 53,
+   "answeringBodyName": "Cabinet Office",
+   "isWithdrawn": false,
+   "isNamedDay": false,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 5031,
+   "answeringMember": {
+    "id": 5031,
+    "listAs": "Ferguson, Mark",
+    "name": "Mark Ferguson",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Gateshead Central and Whickham",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5031/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-29T00:00:00",
+   "answerText": "<p>Information on individual procurements conducted under the Procurement Act 2023 and its predecessor legislation (including the Public Contracts Regulation 2015) can be viewed for free online using the Find a Tender service. Contracting Authorities are already empowered (and in some circumstances required) to exclude suppliers in connection with exclusion grounds set out in the Procurement Act 2023. Guidance on the exclusions regime is published.</p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Public Sector: Israeli Settlements",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "Cabinet Office",
+    "procurement act"
+   ],
+   "topics": {
+    "Government digital, IT and procurement": [
+     "procurement act"
+    ],
+    "Departmental digital business": [
+     "Cabinet Office"
+    ]
+   },
+   "matchedBy": [
+    "keyword",
+    "department"
+   ]
+  },
+  {
+   "id": 1964349,
+   "askingMemberId": 4384,
+   "askingMember": {
+    "id": 4384,
+    "listAs": "Wood, Mike",
+    "name": "Mike Wood",
+    "party": "Conservative",
+    "partyColour": "0063ba",
+    "partyAbbreviation": "Con",
+    "memberFrom": "Kingswinford and South Staffordshire",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4384/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-11-25T00:00:00",
+   "dateForAnswer": "2026-11-27T00:00:00",
+   "uin": "46522",
+   "questionText": "To ask the Minister for the Cabinet Office, pursuant to the answer of 15 September 2026, to Question 20653, on Government Departments: Social Media, whether Luke Hamnett has been paid for social media influencer work by HM Government, including via its creative agencies, since July 2024.",
+   "answeringBodyId": 53,
+   "answeringBodyName": "Cabinet Office",
+   "isWithdrawn": false,
+   "isNamedDay": false,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 5031,
+   "answeringMember": {
+    "id": 5031,
+    "listAs": "Ferguson, Mark",
+    "name": "Mark Ferguson",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Gateshead Central and Whickham",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5031/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-29T00:00:00",
+   "answerText": "<p>The Cabinet Office has not paid Luke Hamnett, or any creative agencies on its behalf, for social media influencer work since July 2024.</p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Luke Hamnett",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "social media"
+   ],
+   "topics": {
+    "Online safety and social media": [
+     "social media"
+    ]
+   },
+   "matchedBy": [
+    "keyword"
+   ]
+  },
+  {
+   "id": 1968306,
+   "askingMemberId": 4785,
+   "askingMember": {
+    "id": 4785,
+    "listAs": "Spencer, Dr Ben",
+    "name": "Dr Ben Spencer",
+    "party": "Conservative",
+    "partyColour": "0063ba",
+    "partyAbbreviation": "Con",
+    "memberFrom": "Runnymede and Weybridge",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4785/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-12-04T00:00:00",
+   "dateForAnswer": "2026-12-09T00:00:00",
+   "uin": "49917",
+   "questionText": "To ask the Minister for the Cabinet Office, whether the Ministry of Justice informed the Cabinet Office of its use of the Qwen AI model developed by Alibaba.",
+   "answeringBodyId": 53,
+   "answeringBodyName": "Cabinet Office",
+   "isWithdrawn": false,
+   "isNamedDay": true,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 5039,
+   "answeringMember": {
+    "id": 5039,
+    "listAs": "Narayan, Kanishka",
+    "name": "Kanishka Narayan",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Vale of Glamorgan",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5039/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-29T00:00:00",
+   "answerText": "Individual government departments are currently responsible for their own decisions on the procurement, use and governance of technology and artificial intelligence (AI) models, in line with established commercial and security frameworks.",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Ministry of Justice: Artificial Intelligence",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "Cabinet Office",
+    "Dr Ben Spencer",
+    "ai",
+    "ai model",
+    "alibaba",
+    "artificial intelligence"
+   ],
+   "topics": {
+    "Other technology and AI companies": [
+     "alibaba"
+    ],
+    "Artificial intelligence": [
+     "artificial intelligence",
+     "ai",
+     "ai model"
+    ],
+    "Departmental digital business": [
+     "Cabinet Office"
+    ],
+    "Watched member": [
+     "Dr Ben Spencer"
+    ]
+   },
+   "matchedBy": [
+    "keyword",
+    "department",
+    "watchlist"
+   ]
+  },
+  {
+   "id": 1970973,
+   "askingMemberId": 4124,
+   "askingMember": {
+    "id": 4124,
+    "listAs": "Onwurah, Dame Chi",
+    "name": "Dame Chi Onwurah",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Newcastle upon Tyne Central and West",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4124/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-12-10T00:00:00",
+   "dateForAnswer": "2026-12-16T00:00:00",
+   "uin": "52061",
+   "questionText": "To ask the Minister for the Cabinet Office, what steps the Government takes to ensure that its own advertising expenditure on social media does not generate revenue for the creators of hateful content.",
+   "answeringBodyId": 53,
+   "answeringBodyName": "Cabinet Office",
+   "isWithdrawn": false,
+   "isNamedDay": true,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 5031,
+   "answeringMember": {
+    "id": 5031,
+    "listAs": "Ferguson, Mark",
+    "name": "Mark Ferguson",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Gateshead Central and Whickham",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5031/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-29T00:00:00",
+   "answerText": "<p>All government advertising and public information campaign spend is subject to strict spending controls, due diligence, and propriety and ethics rules to ensure public funds are spent appropriately and impartially. Paid media buying for government communications is centrally managed through a single media buying agency to maintain oversight, efficiency, and adherence to relevant standards, with checks including the SAFER Assessment process under the SAFER Framework.</p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Government Departments: Advertising",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "Dame Chi Onwurah",
+    "social media"
+   ],
+   "topics": {
+    "Online safety and social media": [
+     "social media"
+    ],
+    "Watched member": [
+     "Dame Chi Onwurah"
+    ]
+   },
+   "matchedBy": [
+    "keyword",
+    "watchlist"
+   ]
+  },
+  {
+   "id": 1971482,
+   "askingMemberId": 1508,
+   "askingMember": {
+    "id": 1508,
+    "listAs": "Cox, Sir Geoffrey",
+    "name": "Sir Geoffrey Cox",
+    "party": "Conservative",
+    "partyColour": "0063ba",
+    "partyAbbreviation": "Con",
+    "memberFrom": "Torridge and Tavistock",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/1508/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-12-11T00:00:00",
+   "dateForAnswer": "2026-12-15T00:00:00",
+   "uin": "52095",
+   "questionText": "To ask the Minister for Cabinet Office, whether the proposed Devon Data Campus at Alverdiscott has been considered by the Ministerial Control Centre announced in the Data Centre Covenant of 28 October 2026.",
+   "answeringBodyId": 53,
+   "answeringBodyName": "Cabinet Office",
+   "isWithdrawn": false,
+   "isNamedDay": false,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 5039,
+   "answeringMember": {
+    "id": 5039,
+    "listAs": "Narayan, Kanishka",
+    "name": "Kanishka Narayan",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Vale of Glamorgan",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5039/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-29T00:00:00",
+   "answerText": "<p>The Ministerial Control Centre was announced at Autumn Budget 2026 to accelerate time to power for strategic data centres. In October we published the Data Centre Covenant to support responsible UK data centre growth setting out standards all data centres are encouraged to meet. The Ministerial Control Centre will consider all projects that can deliver strategic value to the UK, and are in line with our Data Centre Covenant.</p><p>We cannot comment on the details of specific projects due to commercial sensitivities.</p><p> </p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Data Centres: Devon",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "Cabinet Office",
+    "data centre",
+    "data centre covenant",
+    "data centres"
+   ],
+   "topics": {
+    "Cloud, data centres and compute": [
+     "data centre",
+     "data centres",
+     "data centre covenant"
+    ],
+    "Departmental digital business": [
+     "Cabinet Office"
+    ]
+   },
+   "matchedBy": [
+    "keyword",
+    "department"
+   ]
+  },
+  {
+   "id": 1971979,
+   "askingMemberId": 5169,
+   "askingMember": {
+    "id": 5169,
+    "listAs": "Dewhirst, Charlie",
+    "name": "Charlie Dewhirst",
+    "party": "Conservative",
+    "partyColour": "0063ba",
+    "partyAbbreviation": "Con",
+    "memberFrom": "Bridlington and The Wolds",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5169/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-12-14T00:00:00",
+   "dateForAnswer": "2026-12-17T00:00:00",
+   "uin": "52530",
+   "questionText": "To ask the Minister for the Cabinet Office, pursuant to the Answer of 24 November 2026 to Question 42452 on Government Departments: Social Media, whether an assessment has been made of trends in the numbers of paid social media influencers declaring their advert is government funded when they post on social media.",
+   "answeringBodyId": 53,
+   "answeringBodyName": "Cabinet Office",
+   "isWithdrawn": false,
+   "isNamedDay": true,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 5031,
+   "answeringMember": {
+    "id": 5031,
+    "listAs": "Ferguson, Mark",
+    "name": "Mark Ferguson",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Gateshead Central and Whickham",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5031/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-29T00:00:00",
+   "answerText": "<p>Influencers engaged by the UK Government are subject to Advertising Standards Authority (ASA) rules and consumer protection laws, which require clear advert disclosures on all paid content. The UK Government does not conduct formal assessments or central tracking of trend declarations on individual influencer posts.</p><p> </p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Government Departments: Social Media",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "social media"
+   ],
+   "topics": {
+    "Online safety and social media": [
+     "social media"
+    ]
+   },
+   "matchedBy": [
+    "keyword"
+   ]
+  },
+  {
+   "id": 1971124,
+   "askingMemberId": 5169,
+   "askingMember": {
+    "id": 5169,
+    "listAs": "Dewhirst, Charlie",
+    "name": "Charlie Dewhirst",
+    "party": "Conservative",
+    "partyColour": "0063ba",
+    "partyAbbreviation": "Con",
+    "memberFrom": "Bridlington and The Wolds",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5169/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-12-10T00:00:00",
+   "dateForAnswer": "2026-12-14T00:00:00",
+   "uin": "51924",
+   "questionText": "To ask the Secretary of State for Work and Pensions, pursuant to the answer of 8 September 2026, to Question 23913, on Department for Education: Senior Civil Servants, how many Skills England staff away days have taken place in calendar year 2026 to date; in what specific venues; at what cost; and if there was any associated social or team-building activity at public expense.",
+   "answeringBodyId": 29,
+   "answeringBodyName": "Department for Work and Pensions",
+   "isWithdrawn": false,
+   "isNamedDay": false,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 4029,
+   "answeringMember": {
+    "id": 4029,
+    "listAs": "Greenwood, Lilian",
+    "name": "Lilian Greenwood",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Nottingham South",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4029/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-29T00:00:00",
+   "answerText": "<p>Skills England held two staff away days in 2026. The first took place at the Park Plaza, London at a cost of £31,500.48, covering venue hire, refreshments and audiovisual equipment.</p><p> </p><p>The second was held at London South Bank University, at a cost of £10,478.40. The venue was provided free of charge, with expenditure limited to refreshments.</p><p> </p><p>Both events supported organisational development, collaboration and alignment with Skills England's strategic priorities.</p><p> </p><p>No associated social or team-building activities were funded at public expense.</p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Skills England: Training",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "skills england"
+   ],
+   "topics": {
+    "Digital skills and education technology": [
+     "skills england"
+    ]
+   },
+   "matchedBy": [
+    "keyword"
+   ]
+  }
+ ],
+ "writtenStatements": [],
+ "warnings": []
+}

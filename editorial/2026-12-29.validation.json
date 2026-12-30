@@ -1,0 +1,166 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 322,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "Neither House sits; Qwen and Capita answers",
+   "now": "Departments responsible for AI model decisions",
+   "reason": "The six-word title identifies the leading substantive story rather than leading with the absence of sittings."
+  },
+  {
+   "where": "headline",
+   "was": "Neither House sat on 29 December, but written answers showed the Cabinet Office leaving AI model choices to individual departments after it was asked whether the Ministry of Justice had told it about using Alibaba's Qwen model.",
+   "now": "Neither House sat on 29 December 2026; the Cabinet Office said departments are responsible for AI model decisions but did not answer whether the Ministry of Justice had notified it about Qwen.",
+   "reason": "The answer states current responsibilities, not a new decision to devolve them, and leaves the notification question unanswered."
+  },
+  {
+   "where": "very_important[0].title",
+   "was": "Shadow minister asks whether MoJ told the Cabinet Office it was using Alibaba's Qwen AI model",
+   "now": "Cabinet Office sets out departmental responsibility for AI models",
+   "reason": "Lead with the supported answer without presenting the question's premise about model use as an established outcome."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "The answer did not say whether it had.",
+   "now": "Kanishka Narayan's answer did not confirm either the use of Qwen or whether notification had occurred.",
+   "reason": "The minister's answer independently establishes neither the question's premise nor notification."
+  },
+  {
+   "where": "very_important[0].why",
+   "was": "The answer confirms that there is no central gatekeeping of which AI models departments adopt, and that open-weight foreign models are already in use in at least one department, according to the question's premise.",
+   "now": "The response states who is responsible for AI model decisions but leaves the specific question about notification unanswered.",
+   "reason": "Departmental responsibility does not establish an absence of central oversight. The evidence does not describe Qwen as open-weight or foreign, independently confirm its use, or support a forecast of further scrutiny."
+  },
+  {
+   "where": "very_important[1].title",
+   "was": "Capita pensions failures: remedial report kept private and £12.5m surge costs to be recovered",
+   "now": "Capita pensions: no report publication planned; surge cost recovery sought",
+   "reason": "Publication is not planned, rather than ruled out permanently. Recovery is an intention, not a completed or guaranteed outcome, and the combined cost forecast is broader than surge team costs alone."
+  },
+  {
+   "where": "very_important[1].body (publication)",
+   "was": "The report will not be published because of commercial and legal sensitivity, but the government is discussing with clerks how its content can be shared with the Public Accounts Committee and the Public Administration and Constitutional Affairs Committee.",
+   "now": "The Cabinet Office has no plan to publish the report because publication could compromise its commercial and legal position. It is liaising with committee clerks on how the report's content can be shared with the Public Accounts Committee and the Public Administration and Constitutional Affairs Committee.",
+   "reason": "Preserve the answer's qualified publication position and its distinction between publishing the report and sharing its content."
+  },
+  {
+   "where": "very_important[1].body (costs)",
+   "was": "Projected costs for the Pensions Recovery Taskforce and surge support up to the end of 2026-27 stand at £12.5 million, and the government will seek to recover all of it from Capita.",
+   "now": "Projected Cabinet Office Pensions Recovery Taskforce and surge support operational costs up to the end of financial year 2026-27 stand at £12.5 million. The government will seek to recover all surge team costs directly from Capita.",
+   "reason": "The forecast covers the taskforce and surge support together; the recovery statement specifically concerns all surge team costs."
+  },
+  {
+   "where": "very_important[1].why",
+   "was": "The government is intervening and trying to recover costs, and two committees are pressing for the report.",
+   "now": "The answer describes intervention over Capita's performance, projected support costs and discussions on sharing the remedial report's content with two parliamentary committees.",
+   "reason": "Liaison over sharing content does not establish that the committees are pressing for the report. Predictions about supplier lock-in and future contracting policy are also unsupported."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "Sir Geoffrey asked whether the Ministerial Control Centre, which he linked to the Data Centre Covenant of 28 October 2026, had considered the proposed Devon Data Campus at Alverdiscott in his constituency.",
+   "now": "Sir Geoffrey asked whether the proposed Devon Data Campus at Alverdiscott had been considered by the Ministerial Control Centre, referring to the Data Centre Covenant of 28 October 2026.",
+   "reason": "The evidence names the proposal and the member's constituency separately but does not explicitly establish that the site lies within that constituency."
+  },
+  {
+   "where": "questions[0].why",
+   "was": "The answer restates how the government's fast track for data-centre power connections works and ties it to the Covenant standards",
+   "now": "The response sets out criteria for the Centre's consideration but does not confirm whether it has considered the Devon proposal.",
+   "reason": "The answer gives the Centre's purpose and project criteria, not operational details of a fast-track connection process. Local-scrutiny forecasts and claims about recent questions are not established."
+  },
+  {
+   "where": "questions[1].why",
+   "was": "This is a reminder that MPs are testing suppliers' claims to be 'trusted by government' on AI.",
+   "now": "The answer distinguishes suppliers' promotional statements from government endorsement and lists the criteria used to assess suppliers.",
+   "reason": "Report the supported distinction without extrapolating a wider pattern from one question."
+  },
+  {
+   "where": "questions[2].why",
+   "was": "This is a low-key online safety item, but it shows a tech-focused Science and Technology Committee member looking at how platform monetisation is linked to harmful content.",
+   "now": "The question concerns whether public advertising spending funds hateful content; the answer points to spending controls, due diligence and central media-buying checks.",
+   "reason": "Replace subjective characterisation and unsupported implications with the question's subject and the answer's stated safeguards."
+  },
+  {
+   "where": "committees[0].why",
+   "was": "AI technical standards are a core part of the UK's approach to AI regulation",
+   "now": "The publication concerns AI technical standards; its listing alone does not establish any new government commitment or policy change.",
+   "reason": "The evidence supplies publication metadata, not the letters or evidence of regulatory or compliance consequences."
+  },
+  {
+   "where": "committees[0].tags",
+   "was": "[\"AI regulation\", \"standards\", \"DSIT\"]",
+   "now": "[\"AI\", \"technical standards\", \"committee correspondence\"]",
+   "reason": "The publication record establishes neither departmental attribution nor regulatory consequences."
+  },
+  {
+   "where": "other[0].body",
+   "was": "He also asked whether guidance would be issued before the new sanctions regime takes effect.",
+   "now": "He also asked about issuing guidance ahead of what his question described as a new sanctions regime.",
+   "reason": "The sanctions regime is a premise of the question; the answer does not independently confirm it or its commencement."
+  },
+  {
+   "where": "other[0].why",
+   "was": "This shows MPs using the Procurement Act exclusions regime to push for supplier screening on non-commercial grounds.",
+   "now": "The answer points to existing supplier-exclusion powers and published guidance rather than giving the requested contract count.",
+   "reason": "The evidence supports the answer's content, not a general claim about members' motives."
+  },
+  {
+   "where": "coverage[1]",
+   "was": "Screened 44 written questions and 0 written statements; 11 answers were shortlisted and 7 are reported here. Answers on government influencer spending, a Cabinet Office payment to YouGov and Skills England away days were left out as not relevant enough.",
+   "now": "44 written questions and 0 written statements were scanned. The evidence contains 11 written answers; this briefing covers 7 of them in 6 items. The four omitted answers concern government influencer payments or advertising disclosures, a Cabinet Office payment to YouGov and Skills England away days.",
+   "reason": "The evidence establishes scan counts and supplied answers, not a separately documented shortlisting process. The omitted influencer answers concern both payments and disclosures."
+  },
+  {
+   "where": "member_notes.5110",
+   "was": "Euan Stainbank's questions in the past year appear to focus on technology companies and government IT and procurement, with some on cloud and data centres.",
+   "now": "Euan Stainbank's profile records 27 of 213 written questions in the past year (13%) on these topics, mainly technology and AI companies, government digital, IT and procurement, and cloud, data centres and compute.",
+   "reason": "The topic breakdown describes the relevant subset, not the dominant focus of all his written questions."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[0].why; very_important[1].why; questions[0].why; questions[1].why; questions[2].why; committees[0].why; other[0].why",
+   "reason": "Removed promotional framing and unsupported commercial implications; retained evidence-supported parliamentary content."
+  },
+  {
+   "where": "very_important[0].tags: competitors",
+   "reason": "The answer does not establish a competitive-market claim."
+  },
+  {
+   "where": "questions[0].tags: constituency",
+   "reason": "The evidence does not explicitly locate the proposed campus within the member's constituency."
+  },
+  {
+   "where": "member_notes.4785: explanation linking committee membership to the question's focus",
+   "reason": "The profile confirms committee membership but does not establish that it explains the member's focus."
+  },
+  {
+   "where": "member_notes.5110: persistent Capita questions and inferred motivation",
+   "reason": "The profile gives topic totals and two current question identifiers, not a history of persistent Capita questioning or the member's motivation."
+  },
+  {
+   "where": "member_notes.4138: inferred interests and explanation linking committee membership to Capita",
+   "reason": "The profile supports question totals and committee membership, not these explanations of the member's interests or motives."
+  },
+  {
+   "where": "member_notes.1508: proposed campus location and inferred constituency motivation",
+   "reason": "Neither the campus nor the claimed explanation for the member's questions appears in his profile evidence."
+  },
+  {
+   "where": "member_notes.4124: inferred reasons for following particular subjects",
+   "reason": "Retained documented committee memberships and question history without extending them into an explanation of motivation."
+  },
+  {
+   "where": "member_notes.5047: inferred international-affairs motivation rather than technology policy",
+   "reason": "The profile establishes committee membership and topic frequency, not the reason for this question."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 13,
+  "issues": []
+ }
+}
