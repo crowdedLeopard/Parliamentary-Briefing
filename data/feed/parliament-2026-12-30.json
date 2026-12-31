@@ -1,0 +1,502 @@
+{
+ "generatedUtc": "2026-12-31T04:25:54Z",
+ "fromDate": "2026-12-30",
+ "toDate": "2026-12-30",
+ "questionsScanned": 12,
+ "statementsScanned": 0,
+ "counts": {
+  "answered Commons": 12,
+  "answered Lords": 0,
+  "tabled Commons": 0,
+  "tabled Lords": 0,
+  "statements": 0,
+  "apiCalls": 16
+ },
+ "layers": {
+  "keyword": 5,
+  "department": 4,
+  "watchlist": 0,
+  "semantic": 1
+ },
+ "aiClassifierRan": true,
+ "writtenQuestions": [
+  {
+   "id": 1962809,
+   "askingMemberId": 5208,
+   "askingMember": {
+    "id": 5208,
+    "listAs": "Moon, Perran",
+    "name": "Perran Moon",
+    "party": "Independent",
+    "partyColour": "909090",
+    "partyAbbreviation": "Ind",
+    "memberFrom": "Camborne and Redruth",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5208/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-11-23T00:00:00",
+   "dateForAnswer": "2026-11-26T00:00:00",
+   "uin": "45781",
+   "questionText": "To ask the Minister for the Cabinet Office, what steps the Government is taking to ensure that deaf people in Cornwall can receive emergency information and public safety warnings during major emergencies, if mobile phone networks, internet services, and electricity supplies are unavailable.",
+   "answeringBodyId": 53,
+   "answeringBodyName": "Cabinet Office",
+   "isWithdrawn": false,
+   "isNamedDay": true,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 4243,
+   "answeringMember": {
+    "id": 4243,
+    "listAs": "Jarvis, Dan",
+    "name": "Dan Jarvis",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Barnsley North",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4243/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-30T00:00:00",
+   "answerText": "<p>Emergency Alerts complement existing emergency communication channels. Local responders will utilise a range of warning and informing tools alongside Emergency Alerts, including local radio broadcasts, online updates, and, where appropriate, direct door knocking to ensure all residents receive critical advice.</p><p>Utility/water and power network operators maintain a Priority Services Register to ensure the correct support is given to the customers most at risk during utilities disruptions, including disabled people and people with health conditions. Network operators are also required to liaise with Local Authorities and Strategic Coordinating Groups, and third parties to share information about customers who might need more help and work together to provide support during emergencies.</p><p>As set out in the UK Government Resilience Action Plan, we are improving support, including for deaf people, for vulnerable disabled people and people with health conditions and better embedding the Voluntary, Community, and Faith Sector into local emergency planning and response. This includes through recently published updated <a href=\"https://www.gov.uk/government/publications/national-resilience-standards-for-local-resilience-forums-lrfs\" target=\"_blank\">National Resilience Standards for Local Resilience Forums</a>.</p><p> </p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Emergencies: Cornwall",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "Cabinet Office"
+   ],
+   "topics": {
+    "Departmental digital business": [
+     "Cabinet Office"
+    ]
+   },
+   "matchedBy": [
+    "department"
+   ]
+  },
+  {
+   "id": 1971813,
+   "askingMemberId": 5359,
+   "askingMember": {
+    "id": 5359,
+    "listAs": "Duncan-Jordan, Neil",
+    "name": "Neil Duncan-Jordan",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Poole",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5359/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-12-14T00:00:00",
+   "dateForAnswer": "2026-12-16T00:00:00",
+   "uin": "52668",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what steps he is taking to ensure meaningful consultation with employers and training providers to ensure apprenticeship training is shaped around workforce needs.",
+   "answeringBodyId": 29,
+   "answeringBodyName": "Department for Work and Pensions",
+   "isWithdrawn": false,
+   "isNamedDay": false,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 4029,
+   "answeringMember": {
+    "id": 4029,
+    "listAs": "Greenwood, Lilian",
+    "name": "Lilian Greenwood",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Nottingham South",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4029/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-30T00:00:00",
+   "answerText": "<p>The Government is committed to ensuring apprenticeships meet the needs of employers and equip individuals with the skills required in the workplace. All apprenticeships have been developed alongside employers and training providers.</p><p>These partnerships will continue through the creation of Skills England's Expert Network, which brings together employers, training providers, trade unions, regulators and regional partners to provide expertise and insight into current and emerging workforce needs.</p><p>Through the Expert Network, Skills England convenes groups to develop and update occupational standards and apprenticeship assessment plans, ensuring they reflect industry requirements. The Network also enables stakeholders to contribute to identifying skills challenges and developing practical solutions.</p><p>This collaborative approach ensures employers and training providers are not simply consulted but actively involved in shaping high-quality apprenticeships that respond to changing workforce needs.</p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Apprentices",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "skills england"
+   ],
+   "topics": {
+    "Digital skills and education technology": [
+     "skills england"
+    ]
+   },
+   "matchedBy": [
+    "keyword"
+   ]
+  },
+  {
+   "id": 1972309,
+   "askingMemberId": 5447,
+   "askingMember": {
+    "id": 5447,
+    "listAs": "Spencer, Hannah",
+    "name": "Hannah Spencer",
+    "party": "Green Party",
+    "partyColour": "78b82a",
+    "partyAbbreviation": "Green",
+    "memberFrom": "Gorton and Denton",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5447/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-12-15T00:00:00",
+   "dateForAnswer": "2026-12-17T00:00:00",
+   "uin": "53378",
+   "questionText": "To ask the Secretary of State for Work and Pensions, what technical verification tools are available to (a) Fraud and Compliance teams and (b) frontline Universal Credit Case Managers to detect AI-generated or digitally manipulated housing and childcare evidence prior to payment; and what estimate his Department has made of the cost to the public purse of post-payment fraud investigation rather than pre-emptive frontline verification.",
+   "answeringBodyId": 29,
+   "answeringBodyName": "Department for Work and Pensions",
+   "isWithdrawn": false,
+   "isNamedDay": false,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 4029,
+   "answeringMember": {
+    "id": 4029,
+    "listAs": "Greenwood, Lilian",
+    "name": "Lilian Greenwood",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Nottingham South",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4029/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-30T00:00:00",
+   "answerText": "<p>Our priority is to stop fraudulent claims before payment, including attempts to use AI-generated or digitally manipulated evidence. For Universal Credit housing costs, we require private tenants to provide evidence that they are liable for rent and live at the property, and we ask social landlords to confirm housing costs before we pay the housing costs element. For childcare costs, we require proof of the provider and may ask for evidence of what the claimant paid.</p><p> </p><p>At Autumn Budget, DWP strengthened frontline controls, expanded the use of data and verification, and enhanced targeted prevention activity to ensure the right people receive the right payment at the right time. These new measures are set to deliver £1.4bn in savings between 2026/27 and 2031/32.</p><p> </p><p>The Department is exploring whether algorithmic tools could help staff detect manipulated evidence, strengthen verification processes and deliver a better service and greater value for money for taxpayers.</p><p> </p><p>The DWP is subject to the Algorithmic Transparency Recording Standard (ATRS) which is a core part of the government’s <a href=\"https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.gov.uk%2Fgovernment%2Fpublications%2Fa-blueprint-for-modern-digital-government%2Fa-blueprint-for-modern-digital-government-html&amp;data=05%7C02%7CLIGY.PRADEEPKUMAR%40DWP.GOV.UK%7C3fea0b8da73a4f9be3a008df5b91e7b2%7C96f1f6e910574117ac2880cdfe86f8c3%7C0%7C0%7C639330354360092694%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=kVoEwSsYnE7mBL%2FaEQB0G4Ieau%2BF%2B%2Bm9RrBudYhxmd0%3D&amp;reserved=0\" target=\"_blank\">Blueprint for Modern Digital Government</a>; in particular, the government’s promise to ‘Commit to transparency, drive accountability’. Records of the DWP’s Algorithmic tools can be found using the following link <a href=\"https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.gov.uk%2Falgorithmic-transparency-records%3Falgorithmic_transparency_record_organisation%255B%255D%3Ddepartment-for-work-and-pensions&amp;data=05%7C02%7CLIGY.PRADEEPKUMAR%40DWP.GOV.UK%7C3fea0b8da73a4f9be3a008df5b91e7b2%7C96f1f6e910574117ac2880cdfe86f8c3%7C0%7C0%7C639330354360146945%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=2E87yX70mKEcuXGyhsWgnvYOudV7bP29RzFW%2FMOLShg%3D&amp;reserved=0\" target=\"_blank\">https://www.gov.uk/algorithmic-transparency-records?algorithmic_transparency_record_organisation%5B%5D=department-for-work-and-pensions</a></p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Universal Credit: Fraud",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "ai",
+    "ai-generated",
+    "algorithmic",
+    "algorithmic transparency recording standard",
+    "atrs",
+    "blueprint for modern digital government",
+    "digital government"
+   ],
+   "topics": {
+    "Artificial intelligence": [
+     "ai",
+     "algorithmic",
+     "ai-generated"
+    ],
+    "Government digital, IT and procurement": [
+     "digital government",
+     "blueprint for modern digital government",
+     "algorithmic transparency recording standard",
+     "atrs"
+    ]
+   },
+   "matchedBy": [
+    "keyword"
+   ]
+  },
+  {
+   "id": 1972128,
+   "askingMemberId": 5158,
+   "askingMember": {
+    "id": 5158,
+    "listAs": "Lowe, Rupert",
+    "name": "Rupert Lowe",
+    "party": "Restore Britain",
+    "partyColour": null,
+    "partyAbbreviation": "RB",
+    "memberFrom": "Great Yarmouth",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5158/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-12-14T00:00:00",
+   "dateForAnswer": "2026-12-16T00:00:00",
+   "uin": "52383",
+   "questionText": "To ask the Secretary of State for the Home Department, whether her Department has referred any sitting hon. Member to (a) Prevent and (b) the police on the basis of an assessment by the Research, Information and Communications Unit of that hon. Member's public statements.",
+   "answeringBodyId": 1,
+   "answeringBodyName": "Home Office",
+   "isWithdrawn": false,
+   "isNamedDay": false,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 4243,
+   "answeringMember": {
+    "id": 4243,
+    "listAs": "Jarvis, Dan",
+    "name": "Dan Jarvis",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Barnsley North",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4243/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-30T00:00:00",
+   "answerText": "<p>No.</p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Research, Information and Communications Unit",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "AI: RICU assessments of MPs' public statements, likely online; unclear tech angle"
+   ],
+   "topics": {
+    "Online safety and social media": [
+     "RICU assessments of MPs' public statements, likely online; unclear tech angle"
+    ]
+   },
+   "matchedBy": [
+    "semantic"
+   ]
+  },
+  {
+   "id": 1972129,
+   "askingMemberId": 5158,
+   "askingMember": {
+    "id": 5158,
+    "listAs": "Lowe, Rupert",
+    "name": "Rupert Lowe",
+    "party": "Restore Britain",
+    "partyColour": null,
+    "partyAbbreviation": "RB",
+    "memberFrom": "Great Yarmouth",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/5158/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-12-14T00:00:00",
+   "dateForAnswer": "2026-12-16T00:00:00",
+   "uin": "52384",
+   "questionText": "To ask the Secretary of State for the Home Department, whether analysts in the Research, Information and Communications Unit have criteria to distinguish between hon. Members whose words have been circulated by others and hon. Members whose conduct is being assessed.",
+   "answeringBodyId": 1,
+   "answeringBodyName": "Home Office",
+   "isWithdrawn": false,
+   "isNamedDay": false,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 4243,
+   "answeringMember": {
+    "id": 4243,
+    "listAs": "Jarvis, Dan",
+    "name": "Dan Jarvis",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Barnsley North",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4243/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-30T00:00:00",
+   "answerText": "<p>RICU provides analysis on terrorist and extremist use of propaganda and exploitation of the internet to inform the UK's counter-terrorism system. RICU supports ministers, policy makers and our partners by providing insight and analysis into online terrorist activity, emerging risks and radicalisation trends.</p><p>To support this objective RICU undertakes open-source monitoring to better understand the media, online and communications environment as it relates to terrorism and extremism. This open-source monitoring identifies a range of material that is shared and discussed within these spaces, including topics or media that terrorist and extremist groups are seeking to exploit. RICU also produces a daily news media summary. This media summary captures news stories as they appear in original mainstream news reporting. As you might expect this could include statements, comments or media produced by MPs.</p><p>RICU does not assess the conduct of MPs. All RICU data collection and analysis complies with relevant legislation, including conventions such as the Wilson Doctrine. Ministers have authorised RICU’s work since it was established in 2007, and through subsequent updates to the CONTEST strategy (in 2011, 2018 and 2023) and regularly receive RICU outputs.</p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Research, Information and Communications Unit",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "Home Office",
+    "open-source"
+   ],
+   "topics": {
+    "Cyber security and resilience": [
+     "open-source"
+    ],
+    "Departmental digital business": [
+     "Home Office"
+    ]
+   },
+   "matchedBy": [
+    "keyword",
+    "department"
+   ]
+  },
+  {
+   "id": 1972431,
+   "askingMemberId": 4805,
+   "askingMember": {
+    "id": 4805,
+    "listAs": "Kearns, Alicia",
+    "name": "Alicia Kearns",
+    "party": "Conservative",
+    "partyColour": "0063ba",
+    "partyAbbreviation": "Con",
+    "memberFrom": "Rutland and Stamford",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4805/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-12-15T00:00:00",
+   "dateForAnswer": "2026-12-17T00:00:00",
+   "uin": "53200",
+   "questionText": "To ask the Secretary of State for the Home Department, what assessment she has made of the potential impact of threats to target travel and hospitality datasets by Iranian state-linked actors for the purpose of identifying and monitoring opponents of the Iranian regime in the UK.",
+   "answeringBodyId": 1,
+   "answeringBodyName": "Home Office",
+   "isWithdrawn": false,
+   "isNamedDay": false,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 4243,
+   "answeringMember": {
+    "id": 4243,
+    "listAs": "Jarvis, Dan",
+    "name": "Dan Jarvis",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Barnsley North",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4243/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-30T00:00:00",
+   "answerText": "<p>We do not routinely comment on intelligence matters or specific threats. However, we continually assess potential threats to the UK, and take the protection of individuals’ rights, freedoms, and safety incredibly seriously. Any attempt by a foreign state to intimidate, harass or harm individuals in the UK, including opponents of the Iranian regime will be thoroughly investigated.</p><p>The Home Office works closely with other Government departments as well as relevant agencies and law enforcement to protect those identified as being at risk. In addition, the National Cyber Security Centre continues to work closely with Government, industry and international partners to understand and mitigate the cyber threat from Iran.</p><p>We have published practical guidance on GOV.UK for those who believe they may be at risk, offering advice on physical and online safety, signposting reporting routes, and linking to wider protective security resources, including National Cyber Security Centre and National Protective Security Authority materials.</p><p>The Government is committed to using the full scope of our capabilities to disrupt cyber threats and to keep the public safe. We do this by investing in our cyber capabilities, working with industry to improve resilience to cybercrime, and by engaging internationally to build consensus and to pursue and expose malicious cyber activity.</p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Oppression: Iran",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "Home Office",
+    "cyber",
+    "cyber security",
+    "cybercrime",
+    "national cyber security centre",
+    "online safety"
+   ],
+   "topics": {
+    "Online safety and social media": [
+     "online safety"
+    ],
+    "Cyber security and resilience": [
+     "cyber",
+     "cyber security",
+     "cybercrime",
+     "national cyber security centre"
+    ],
+    "Departmental digital business": [
+     "Home Office"
+    ]
+   },
+   "matchedBy": [
+    "keyword",
+    "department"
+   ]
+  },
+  {
+   "id": 1972432,
+   "askingMemberId": 4805,
+   "askingMember": {
+    "id": 4805,
+    "listAs": "Kearns, Alicia",
+    "name": "Alicia Kearns",
+    "party": "Conservative",
+    "partyColour": "0063ba",
+    "partyAbbreviation": "Con",
+    "memberFrom": "Rutland and Stamford",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4805/Thumbnail"
+   },
+   "house": "Commons",
+   "memberHasInterest": false,
+   "dateTabled": "2026-12-15T00:00:00",
+   "dateForAnswer": "2026-12-17T00:00:00",
+   "uin": "53201",
+   "questionText": "To ask the Secretary of State for the Home Department, what steps she is taking with the National Cyber Security Centre and the travel sector to protect people in the UK from transnational repression facilitated by the theft of passenger and booking data.",
+   "answeringBodyId": 1,
+   "answeringBodyName": "Home Office",
+   "isWithdrawn": false,
+   "isNamedDay": false,
+   "groupedQuestions": [],
+   "answerIsHolding": false,
+   "answerIsCorrection": false,
+   "answeringMemberId": 4243,
+   "answeringMember": {
+    "id": 4243,
+    "listAs": "Jarvis, Dan",
+    "name": "Dan Jarvis",
+    "party": "Labour",
+    "partyColour": "d50000",
+    "partyAbbreviation": "Lab",
+    "memberFrom": "Barnsley North",
+    "thumbnailUrl": "https://members-api.parliament.uk/api/Members/4243/Thumbnail"
+   },
+   "correctingMemberId": null,
+   "correctingMember": null,
+   "dateAnswered": "2026-12-30T00:00:00",
+   "answerText": "<p>We do not routinely comment on intelligence matters or specific threats. However, we continually assess potential threats to the UK, and take the protection of individuals’ rights, freedoms, and safety incredibly seriously. Any attempt by a foreign state to intimidate, harass or harm individuals in the UK, including opponents of the Iranian regime will be thoroughly investigated.</p><p>The Home Office works closely with other Government departments as well as relevant agencies and law enforcement to protect those identified as being at risk. In addition, the National Cyber Security Centre continues to work closely with Government, industry and international partners to understand and mitigate the cyber threat from Iran.</p><p>We have published practical guidance on GOV.UK for those who believe they may be at risk, offering advice on physical and online safety, signposting reporting routes, and linking to wider protective security resources, including National Cyber Security Centre and National Protective Security Authority materials.</p><p>The Government is committed to using the full scope of our capabilities to disrupt cyber threats and to keep the public safe. We do this by investing in our cyber capabilities, working with industry to improve resilience to cybercrime, and by engaging internationally to build consensus and to pursue and expose malicious cyber activity.</p>",
+   "originalAnswerText": "",
+   "comparableAnswerText": "",
+   "dateAnswerCorrected": null,
+   "dateHoldingAnswer": null,
+   "attachmentCount": 0,
+   "heading": "Oppression",
+   "attachments": [],
+   "groupedQuestionsDates": [],
+   "matched": [
+    "Home Office",
+    "cyber",
+    "cyber security",
+    "cybercrime",
+    "national cyber security centre",
+    "online safety"
+   ],
+   "topics": {
+    "Online safety and social media": [
+     "online safety"
+    ],
+    "Cyber security and resilience": [
+     "cyber",
+     "cyber security",
+     "cybercrime",
+     "national cyber security centre"
+    ],
+    "Departmental digital business": [
+     "Home Office"
+    ]
+   },
+   "matchedBy": [
+    "keyword",
+    "department"
+   ]
+  }
+ ],
+ "writtenStatements": [],
+ "warnings": []
+}

@@ -1,6 +1,6 @@
 {
  "id": 5208,
- "fetchedOn": "2026-11-24",
+ "fetchedOn": "2026-12-31",
  "core": {
   "id": 5208,
   "nameListAs": "Moon, Perran",
@@ -8,15 +8,15 @@
   "nameFullTitle": "Perran Moon MP",
   "nameAddressAs": null,
   "latestParty": {
-   "id": 8,
-   "name": "Independent",
-   "abbreviation": "Ind",
-   "backgroundColour": "909090",
-   "foregroundColour": "FFFFFF",
-   "isLordsMainParty": false,
-   "isLordsSpiritualParty": false,
-   "governmentType": null,
-   "isIndependentParty": true
+   "id": 15,
+   "name": "Labour",
+   "abbreviation": "Lab",
+   "backgroundColour": "d50000",
+   "foregroundColour": "ffffff",
+   "isLordsMainParty": true,
+   "isLordsSpiritualParty": true,
+   "governmentType": 0,
+   "isIndependentParty": false
   },
   "gender": "M",
   "latestHouseMembership": {
@@ -71,10 +71,19 @@
   "partyAffiliations": [
    {
     "house": 1,
+    "name": "Labour",
+    "id": 15,
+    "startDate": "2026-12-10T00:00:00",
+    "endDate": null,
+    "additionalInfo": null,
+    "additionalInfoLink": null
+   },
+   {
+    "house": 1,
     "name": "Independent",
     "id": 8,
     "startDate": "2026-10-20T00:00:00",
-    "endDate": null,
+    "endDate": "2026-12-10T00:00:00",
     "additionalInfo": null,
     "additionalInfoLink": null
    },
@@ -169,8 +178,64 @@
   }
  ],
  "focus": [],
- "synopsis": "Perran Moon is the Independent MP for <a href='/constituency/3963/overview'>Camborne and Redruth</a>, and has been an MP continually since 4 July 2024.",
+ "synopsis": "Perran Moon is the Labour MP for <a href='/constituency/3963/overview'>Camborne and Redruth</a>, and has been an MP continually since 4 July 2024.",
  "history": [
+  {
+   "id": 1962809,
+   "uin": "45781",
+   "heading": "Emergencies: Cornwall",
+   "questionText": "To ask the Minister for the Cabinet Office, what steps the Government is taking to ensure that deaf people in Cornwall can receive emergency information and public safety warnings during major emergencies, if mobile phone networks, internet services, and ",
+   "dateTabled": "2026-11-23T00:00:00",
+   "answeringBodyName": "Cabinet Office"
+  },
+  {
+   "id": 1958272,
+   "uin": "41834",
+   "heading": "Housing: Construction",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what analysis her Department has undertaken of the (a) social and economic costs and benefits of housing development targets, including costs borne by the NHS, taxpayers and loca",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
+  {
+   "id": 1962810,
+   "uin": "45782",
+   "heading": "Voluntary Organisations: Bank Services",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, whether her Department has considered introducing a mechanism by which small voluntary organisations, that are unable to register as charities due to their low annual turnover, can obtai",
+   "dateTabled": "2026-11-23T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1962808,
+   "uin": "45780",
+   "heading": "Palestine: Detainees",
+   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what recent representations his Department has made to the Government of Israel regarding the use of administrative detention against Palestinians in the Occupied Palestinian",
+   "dateTabled": "2026-11-23T00:00:00",
+   "answeringBodyName": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "id": 1962806,
+   "uin": "45778",
+   "heading": "Pesticides: Health Hazards",
+   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what precautionary action is being taken by her Department to address risks to human health, particularly to children, from long-term exposure to chemicals used in spot-on medicines, i",
+   "dateTabled": "2026-11-23T00:00:00",
+   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
+  },
+  {
+   "id": 1956650,
+   "uin": "40763",
+   "heading": "Cornish Language",
+   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what steps she is taking to implement duties relating to Cornwall’s national minority status under Part III of the European Charter for Regional or Minority Languages; and what discussio",
+   "dateTabled": "2026-11-04T00:00:00",
+   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
+  },
+  {
+   "id": 1958271,
+   "uin": "41833",
+   "heading": "Property Development: Floods",
+   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what data her Department holds on the number and percentage of planning applications in Critical Drainage Areas that are approved contrary to technical objections and recommendat",
+   "dateTabled": "2026-11-10T00:00:00",
+   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
+  },
   {
    "id": 1961339,
    "uin": "902127",
@@ -1044,100 +1109,12 @@
    "answeringBodyName": "Department of Health and Social Care"
   },
   {
-   "id": 1863718,
-   "uin": "99595",
-   "heading": "Poverty: Camborne and Redruth",
-   "questionText": "To ask the Secretary of State for Work and Pensions, how many children are classified as being in deep material poverty in Camborne and Redruth constituency.",
-   "dateTabled": "2025-12-12T00:00:00",
-   "answeringBodyName": "Department for Work and Pensions"
-  },
-  {
-   "id": 1863478,
-   "uin": "99397",
-   "heading": "Horticulture: Peat",
-   "questionText": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she plans to take to deliver the commitment in the 2025 Environmental Improvement Plan to legislate to end the sale of horticultural peat; and what her timetable is for brin",
-   "dateTabled": "2025-12-11T00:00:00",
-   "answeringBodyName": "Department for Environment, Food and Rural Affairs"
-  },
-  {
-   "id": 1863238,
-   "uin": "99292",
-   "heading": "Infected Blood Compensation Scheme: Medical Records",
-   "questionText": "To ask the Minister for the Cabinet Office, what steps his Department has taken to help ensure that the Infected Blood Compensation Authority claims process is accessible to people whose historic NHS records are missing or partially redacted.",
-   "dateTabled": "2025-12-11T00:00:00",
+   "id": 1971095,
+   "uin": "51895",
+   "heading": "Cabinet Office: Written Questions",
+   "questionText": "To ask the Minister for the Cabinet Office, when she plans to answer Question 45781, tabled by the hon. Member for Camborne and Redruth on 23 November 2026.",
+   "dateTabled": "2026-12-10T00:00:00",
    "answeringBodyName": "Cabinet Office"
-  },
-  {
-   "id": 1859523,
-   "uin": "96538",
-   "heading": "Young People: Chronic Illnesses",
-   "questionText": "To ask the Secretary of State for Education, to what extent young people with long-term health conditions such as epilepsy have been included in the Department’s co-creation process for the forthcoming Schools White Paper.",
-   "dateTabled": "2025-12-02T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
-   "id": 1859521,
-   "uin": "96537",
-   "heading": "Special Educational Needs: Chronic Illnesses",
-   "questionText": "To ask the Secretary of State for Education, what assessment she has made of the role of Individual Healthcare Plans in supporting the safety and inclusion of pupils with long-term health conditions, such as epilepsy, at school.",
-   "dateTabled": "2025-12-02T00:00:00",
-   "answeringBodyName": "Department for Education"
-  },
-  {
-   "id": 1962810,
-   "uin": "45782",
-   "heading": null,
-   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, whether her Department has considered introducing a mechanism by which small voluntary organisations, that are unable to register as charities due to their low annual turnover, can obtai",
-   "dateTabled": "2026-11-23T00:00:00",
-   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
-  },
-  {
-   "id": 1962809,
-   "uin": "45781",
-   "heading": null,
-   "questionText": "To ask the Minister for the Cabinet Office, what steps the Government is taking to ensure that deaf people in Cornwall can receive emergency information and public safety warnings during major emergencies, if mobile phone networks, internet services, and ",
-   "dateTabled": "2026-11-23T00:00:00",
-   "answeringBodyName": "Cabinet Office"
-  },
-  {
-   "id": 1962808,
-   "uin": "45780",
-   "heading": null,
-   "questionText": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what recent representations his Department has made to the Government of Israel regarding the use of administrative detention against Palestinians in the Occupied Palestinian",
-   "dateTabled": "2026-11-23T00:00:00",
-   "answeringBodyName": "Foreign, Commonwealth and Development Office"
-  },
-  {
-   "id": 1962806,
-   "uin": "45778",
-   "heading": null,
-   "questionText": "To ask the Secretary of State for Health and Social Care, what precautionary action is being taken by her Department to address risks to human health, particularly to children, from long-term exposure to chemicals used in spot-on medicines, including Fipr",
-   "dateTabled": "2026-11-23T00:00:00",
-   "answeringBodyName": "Department of Health and Social Care"
-  },
-  {
-   "id": 1958272,
-   "uin": "41834",
-   "heading": "Housing: Construction",
-   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what analysis her Department has undertaken of the (a) social and economic costs and benefits of housing development targets, including costs borne by the NHS, taxpayers and loca",
-   "dateTabled": "2026-11-10T00:00:00",
-   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
-  },
-  {
-   "id": 1958271,
-   "uin": "41833",
-   "heading": "Property Development: Floods",
-   "questionText": "To ask the Secretary of State for Housing, Communities and Local Government, what data her Department holds on the number and percentage of planning applications in Critical Drainage Areas that are approved contrary to technical objections and recommendat",
-   "dateTabled": "2026-11-10T00:00:00",
-   "answeringBodyName": "Ministry of Housing, Communities and Local Government"
-  },
-  {
-   "id": 1956650,
-   "uin": "40763",
-   "heading": "Cornish Language",
-   "questionText": "To ask the Secretary of State for Digital, Culture, Media and Sport, what steps she is taking to implement duties relating to Cornwall’s national minority status under Part III of the European Charter for Regional or Minority Languages; and what discussio",
-   "dateTabled": "2026-11-04T00:00:00",
-   "answeringBodyName": "Department for Digital, Culture, Media and Sport"
   },
   {
    "id": 1902411,

@@ -1,0 +1,159 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 232,
+ "fixes": [
+  {
+   "where": "headline",
+   "was": "DWP said it is exploring algorithmic tools to spot AI-generated or manipulated evidence in Universal Credit claims.",
+   "now": "DWP said it is exploring whether algorithmic tools could help staff detect manipulated evidence in Universal Credit claims.",
+   "reason": "Preserves the answer's conditional wording about whether tools could help staff."
+  },
+  {
+   "where": "summary",
+   "was": "so the period's activity is limited to written answers",
+   "now": "The supplied evidence for Wednesday 30 December contains written answers but no debates, written statements or committee publications; neither House sat.",
+   "reason": "Limits the claim to the supplied evidence rather than all parliamentary activity."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "Autumn Budget measures that strengthened frontline controls and expanded data and verification would save £1.4bn between 2026/27 and 2031/32",
+   "now": "Autumn Budget measures that strengthened frontline controls, expanded data and verification, and enhanced targeted prevention activity were set to save £1.4bn between 2026/27 and 2031/32",
+   "reason": "Includes the full package to which the projected savings were attributed and retains their prospective status."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "Such tools would fall under the Algorithmic Transparency Recording Standard",
+   "now": "She said DWP is subject to the Algorithmic Transparency Recording Standard",
+   "reason": "The answer states that the department is subject to the standard; it does not determine coverage for every prospective tool."
+  },
+  {
+   "where": "questions[0].why",
+   "was": "This signals possible public-sector demand for AI tools that detect document manipulation and deepfakes.",
+   "now": "The answer links exploration of algorithmic verification tools to preventing fraud before payment and states that DWP is subject to the Algorithmic Transparency Recording Standard.",
+   "reason": "Replaces unsupported market and technology extrapolations with the stated content of the answer."
+  },
+  {
+   "where": "questions[1].title",
+   "was": "Iranian targeting of travel and booking data, and NCSC's role",
+   "now": "Potential Iranian targeting of travel data and NCSC's role",
+   "reason": "The question concerns potential threats; the answer does not confirm targeting of these datasets."
+  },
+  {
+   "where": "questions[1].body",
+   "was": "He declined to comment on intelligence",
+   "now": "He said the government does not routinely comment on intelligence matters or specific threats",
+   "reason": "Matches the minister's stated policy without recasting it as a specific refusal."
+  },
+  {
+   "where": "questions[1].why",
+   "was": "This bears on the security of data held on cloud platforms and on the wider cyber-resilience agenda, including the Cyber Security and Resilience Bill.",
+   "now": "The questions concern risks involving travel and booking data and transnational repression. The answer describes NCSC cooperation and government work with industry on resilience to cybercrime.",
+   "reason": "Neither cloud hosting nor the named bill is discussed in the supplied evidence."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "Rupert Lowe asked whether any sitting MP had been referred to Prevent or the police",
+   "now": "Rupert Lowe asked whether the Home Office had referred any sitting MP to Prevent or the police",
+   "reason": "The question and the negative answer are specifically about referrals by the Home Office."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "its work complies with relevant legislation, including the Wilson Doctrine",
+   "now": "RICU's data collection and analysis complies with relevant legislation and conventions such as the Wilson Doctrine",
+   "reason": "The answer identifies the Wilson Doctrine as a convention, not legislation, and specifies data collection and analysis."
+  },
+  {
+   "where": "questions[2].why",
+   "was": "This is of marginal relevance.",
+   "now": "The answers set out the stated scope of RICU's open-source monitoring and its handling of MPs' public statements.",
+   "reason": "Replaces relevance commentary with a source-supported explanation."
+  },
+  {
+   "where": "questions[2].tags",
+   "was": "online safety",
+   "now": "RICU",
+   "reason": "The answer concerns RICU's monitoring remit, not online-safety regulation."
+  },
+  {
+   "where": "questions[3].why",
+   "was": "This is of marginal relevance. It shows parliamentary interest in resilience when digital and telecoms infrastructure fails, a theme that runs through debate on dependence on critical digital services.",
+   "now": "The answer describes emergency communication channels and support arrangements for vulnerable people during utility disruptions.",
+   "reason": "The supplied evidence supports the specific emergency arrangements, not the claimed wider debate."
+  },
+  {
+   "where": "questions[4].body",
+   "was": "She said the Network develops and updates occupational standards and assessment plans and identifies skills challenges.",
+   "now": "She said Skills England uses the Network to convene groups that develop and update occupational standards and apprenticeship assessment plans, and that stakeholders can contribute to identifying skills challenges.",
+   "reason": "Preserves the roles of Skills England, the convened groups and participating stakeholders."
+  },
+  {
+   "where": "questions[4].why",
+   "was": "Skills England's Expert Network is the route through which employers, including large tech employers, can influence digital and AI skills standards and apprenticeships.",
+   "now": "The answer describes how employers and training providers can help shape occupational standards and apprenticeship assessment plans through Skills England's Expert Network.",
+   "reason": "The answer does not single out technology employers or digital and AI standards, or establish that this is the only route."
+  },
+  {
+   "where": "questions[4].tags",
+   "was": "digital skills",
+   "now": "skills",
+   "reason": "The answer concerns apprenticeships and workforce skills generally, not specifically digital skills."
+  },
+  {
+   "where": "coverage[1]",
+   "was": "Screened 12 written questions answered in the period; 7 were relevant enough to include. Screened 0 written statements.",
+   "now": "The evidence reports 12 written questions and 0 written statements screened; 7 written answers are supplied, grouped into 5 items here.",
+   "reason": "Distinguishes the reported screening totals from the records actually available for this review."
+  },
+  {
+   "where": "member_notes.4805",
+   "was": "her questions on state cyber threats likely form part of opposition scrutiny of those briefs",
+   "now": "Alicia Kearns is a shadow minister for the Home Office and the Foreign, Commonwealth and Development Office. Ten of her 266 written questions in the past year concerned technology-related topics, including 4 on cyber security and resilience and 4 on cloud, data centres and compute.",
+   "reason": "Uses the exact departmental role and profile statistics without inferring motivation or a security-led approach."
+  },
+  {
+   "where": "member_notes.5158",
+   "was": "His interest therefore appears partly informed by his business background.",
+   "now": "Rupert Lowe sits on the Public Accounts Committee. He has registered directorships and shareholdings in data-contracting companies. Twenty-eight of his 955 written questions in the past year concerned technology-related topics, mainly data protection and privacy, online safety and social media, and AI.",
+   "reason": "Retains supported public roles, registered interests and question history without attributing motives."
+  },
+  {
+   "where": "member_notes.5208",
+   "was": "His question here appears driven by constituency concerns about emergency resilience in Cornwall. He has a registered shareholding in an online training company, which may likely inform an interest in digital skills.",
+   "now": "Perran Moon has asked occasional technology-related questions: 3 of 118 in the past year, covering data protection and privacy, digital competition and markets, and digital skills and education technology. He has a registered shareholding in an online training company.",
+   "reason": "The profile supports the statistics and registered interest, but not the proposed motivations."
+  },
+  {
+   "where": "member_notes.5359",
+   "was": "Neil Duncan-Jordan sits on the Work and Pensions Committee, which likely explains his focus on DWP-led skills and employment policy.",
+   "now": "Neil Duncan-Jordan sits on the Work and Pensions Committee. Twenty-seven of his 632 written questions in the past year concerned technology-related topics, including AI (11), other technology and AI companies (9), data protection and privacy (6), and government digital, IT and procurement (6).",
+   "reason": "Retains the committee membership and profile statistics without inferring why he asks questions or a particular focus on technology's impact on work."
+  }
+ ],
+ "removed": [
+  {
+   "where": "summary",
+   "reason": "Removed an organisation-specific reference from the public account."
+  },
+  {
+   "where": "questions[0].why",
+   "reason": "Removed commercial positioning, unsupported procurement conclusions and the unsupported claim of a wider party activity."
+  },
+  {
+   "where": "questions[2].why",
+   "reason": "Removed a commercial-platform reference and an unsupported connection to a wider online-safety and free-speech debate."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 9,
+  "issues": [
+   {
+    "where": "questions[3]",
+    "issue": "Perran Moon is listed as Independent; the Members API says Lab"
+   }
+  ]
+ }
+}
