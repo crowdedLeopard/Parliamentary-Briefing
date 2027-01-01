@@ -1,0 +1,140 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 228,
+ "fixes": [
+  {
+   "where": "title",
+   "was": "No sitting as EU cloud rules loom",
+   "now": "UK seeks EU cloud market access",
+   "reason": "The six-word title foregrounds the substantive leading story rather than the absence of a sitting."
+  },
+  {
+   "where": "headline",
+   "was": "Neither House sat on 31 December, but written answers show the Government lobbying the EU to treat the UK as a trusted third country under its proposed Cloud and AI Development Act.",
+   "now": "Neither House sat on 31 December, but written answers describe the Government's engagement on recognising trusted third-country partners and protecting fair access to EU cloud markets for UK businesses under the proposed Cloud and AI Development Act.",
+   "reason": "HL6640 describes engagement and recognition of trusted third-country partners; it does not explicitly confirm lobbying for designation of the UK."
+  },
+  {
+   "where": "summary",
+   "was": "Neither House sat on Thursday 31 December, so there were no debates, statements or committee publications; this briefing covers written answers only. The most relevant were two answers to Viscount Camrose (Conservative) on the EU's proposed Cloud and AI Development Act and its sovereignty requirements, alongside answers on Making Tax Digital, the Private Rented Sector Database and Defra spending on YouTube advertising. No business of interest is listed for today.",
+   "now": "Neither House sat on Thursday 31 December 2026. The evidence contains no Hansard debates, written statements or committee publications; this briefing covers written answers only. The leading items are two answers to Viscount Camrose (Conservative) on the EU's proposed Cloud and AI Development Act and its sovereignty requirements, alongside answers on Making Tax Digital, the Private Rented Sector Database and Defra advertising expenditure on Meta and YouTube. No business for 1 January 2027 is included in the evidence.",
+   "reason": "An absence of sittings does not establish why statements or committee publications are absent. Empty evidence lists establish only what was supplied, not the absence of all scheduled business."
+  },
+  {
+   "where": "very_important[0].title",
+   "was": "EU Cloud and AI Development Act: Government seeks 'trusted third country' status for UK providers",
+   "now": "EU Cloud and AI Development Act: Government seeks fair access for UK businesses",
+   "reason": "The answer supports fair market access and recognition of trusted third-country partners, not a confirmed designation request or country status for individual providers."
+  },
+  {
+   "where": "very_important[0].where",
+   "was": "House of Lords written questions HL6639 and HL6640 (Department for Business and Trade)",
+   "now": "House of Lords written questions HL6639 and HL6640 (Department for Business, Innovation, Science and Trade)",
+   "reason": "Both evidence records give the Department for Business, Innovation, Science and Trade."
+  },
+  {
+   "where": "very_important[0].body",
+   "was": "The costs of meeting CADA's sovereignty requirements will depend on the final text, expected in 2027.",
+   "now": "The costs of meeting CADA's sovereignty requirements will depend on the final proposals, which the Government expects to see in 2027.",
+   "reason": "HL6639 refers to final proposals expected in 2027, not necessarily a final legislative text."
+  },
+  {
+   "where": "very_important[0].why",
+   "was": "CADA's sovereignty-based assurance tiers could decide which cloud and AI providers can serve EU public-sector customers, and on what terms.",
+   "now": "These questions concern UK providers' access to EU public-sector cloud and AI contracts at every assurance level and the Government's engagement on the proposal.",
+   "reason": "The evidence supports the questions' concerns and the stated engagement, but does not establish the proposed tiers' detailed operation."
+  },
+  {
+   "where": "questions[0].title",
+   "was": "Making Tax Digital: late quarterly updates and take-up figures",
+   "now": "Making Tax Digital: late updates and tax-agent figures",
+   "reason": "The figures concern reporting deadlines and agent representation, not enrolment or take-up."
+  },
+  {
+   "where": "questions[0].body",
+   "was": "Only 306,000 with an agent and 89,000 without filed their first quarterly update on time. The Government rejected less-than-quarterly updates for people with qualifying income between £20,000 and £30,000, saying compatible software handles much of the process.",
+   "now": "306,000 with an agent and 89,000 without filed their first quarterly update on time. The Government defended quarterly updates in response to the question about taxpayers with qualifying income between £20,000 and £30,000, saying compatible software handles much of the process and less frequent updates would not deliver the same benefits.",
+   "reason": "The counts are correct, but the evaluative qualifier is unnecessary. HL6692 defends quarterly reporting without explicitly announcing rejection of a policy change."
+  },
+  {
+   "where": "questions[0].why",
+   "was": "This is a large government digital service that depends on third-party compatible software.",
+   "now": "The answers provide figures on quarterly reporting under a government digital service using compatible software.",
+   "reason": "The answers describe compatible software but do not establish the stronger claim about dependency on third-party provision."
+  },
+  {
+   "where": "questions[1].body",
+   "was": "The Government said it is not undertaking a formal review but will monitor how the two systems interact, with a view to reducing duplication, as it finalises the design of the 'Register your rental property' service.",
+   "now": "The Government said it is not undertaking a formal review but will monitor how selective licensing and the database interact, with a view to reducing duplication, as it finalises the design of the 'Register your rental property' service.",
+   "reason": "The answer specifically commits to monitoring selective licensing and the database; it does not extend that commitment explicitly to additional licensing."
+  },
+  {
+   "where": "questions[1].why",
+   "was": "This is a new national government digital register being designed and rolled out. It is of marginal interest as an example of public-sector digital service delivery and of how its costs are scrutinised.",
+   "now": "This is a national government digital register being designed and rolled out. The answers explain its fee and how it will fund the service and council enforcement.",
+   "reason": "Replaced an unsupported ranking of relevance with the service-delivery and funding issues documented in the answers."
+  },
+  {
+   "where": "questions[2].body",
+   "was": "It reported no YouTube spending in 2023/24, then £3,691.89 in 2024/25 and £15,000 in 2025/26.",
+   "now": "For YouTube, the table shows a dash for 2023/24, followed by £3,691.89 in 2024/25 and £15,000 in 2025/26.",
+   "reason": "The evidence shows a dash without defining it as zero spending."
+  },
+  {
+   "where": "questions[2].why",
+   "was": "The answer adds to a wider pattern of scrutiny of government spending with big platforms, including Google-owned YouTube.",
+   "now": "The answer sets out Defra's advertising expenditure on Meta and YouTube.",
+   "reason": "The evidence supplies the spending table but does not establish a wider spending-scrutiny pattern or platform ownership."
+  },
+  {
+   "where": "questions[2].tags",
+   "was": "[\"Google\", \"Big Tech\", \"government spending\"]",
+   "now": "[\"social media\", \"advertising\", \"government spending\"]",
+   "reason": "Used the evidenced subject matter rather than an unsupported corporate association or broad industry label."
+  },
+  {
+   "where": "coverage[1]",
+   "was": "Screened 74 written questions answered in the period and 0 written statements; three groups of questions (nine answers) plus one single answer were judged relevant.",
+   "now": "Screened 74 written questions answered in the period and 0 written statements; three groups of questions (10 answers) plus one single answer were judged relevant.",
+   "reason": "The groups contain two CADA answers, four Making Tax Digital answers and four database answers: 10 grouped answers and 11 answers overall."
+  },
+  {
+   "where": "member_notes.5008",
+   "was": "This series on Making Tax Digital appears to be a deliberate line of inquiry.",
+   "now": "His profile identifies four related questions in this period as a deliberate line of inquiry.",
+   "reason": "Kept the note within the profile's own description of the question series."
+  },
+  {
+   "where": "member_notes.4987",
+   "was": "Lord Bailey of Paddington's four questions in this period appear to be a deliberate line of inquiry into the Private Rented Sector Database, likely driven by housing policy rather than technology. Only 3 of his 41 written questions in the past year touched digital topics, and his membership of the Built Environment Committee likely informs his focus.",
+   "now": "Lord Bailey of Paddington's profile records four related questions in this period as a deliberate line of inquiry. Three of his 41 written questions in the past year touched digital topics. He sits on the Built Environment Committee.",
+   "reason": "The profile supports the question history and committee membership but provides no evidence of motivation or a causal connection between the committee and his questions."
+  }
+ ],
+ "removed": [
+  {
+   "where": "very_important[0].why",
+   "reason": "Removed organisation-specific relevance, unsupported competitive comparisons and predictions about future domestic policy and parliamentary scrutiny."
+  },
+  {
+   "where": "questions[0].why",
+   "reason": "Removed the unsupported prediction that filing rates will sustain parliamentary attention on usability and the software ecosystem."
+  },
+  {
+   "where": "member_notes.4939",
+   "reason": "Removed the engagement recommendation; retained the profile-supported parliamentary position, question history and registered interests."
+  },
+  {
+   "where": "member_notes.350",
+   "reason": "Removed the unsupported inference that committee membership explains his interest in technology security."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 8,
+  "issues": []
+ }
+}
