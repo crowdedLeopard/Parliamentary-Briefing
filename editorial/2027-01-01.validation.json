@@ -1,0 +1,44 @@
+{
+ "verdict": "pass_with_fixes",
+ "checked": 29,
+ "fixes": [
+  {
+   "where": "headline",
+   "was": "Neither House sat on Friday 1 January 2027, and no relevant written questions, statements, committee publications or business for today were found.",
+   "now": "Neither House sat on Friday 1 January 2027; the supplied evidence contains no written questions, written statements, committee publications or business entries.",
+   "reason": "Empty evidence arrays do not establish that a search found no relevant material, particularly when zero questions and statements were scanned."
+  },
+  {
+   "where": "summary",
+   "was": "No relevant business was listed for today.",
+   "now": "The supplied evidence contains no written questions, written statements or committee publications for the reporting period, and no business entries.",
+   "reason": "The evidence supports absence of supplied records, not a comprehensive finding about relevant publications or listed business."
+  },
+  {
+   "where": "coverage[1]",
+   "was": "Screened: written questions (0 scanned), written statements (0 scanned), Hansard, committee publications and today's business; none contained relevant items.",
+   "now": "Written questions: 0 scanned; written statements: 0 scanned. No Hansard, committee publication or business entries were supplied.",
+   "reason": "The scan counts are supported, but the evidence does not establish screening of the other sources or a relevance assessment."
+  },
+  {
+   "where": "today_date",
+   "was": "2027-01-02",
+   "now": "",
+   "reason": "The evidence specifies only the reporting period, 1 January 2027, and does not specify today's date. The unsupported date was cleared while retaining the field's string type."
+  }
+ ],
+ "removed": [
+  {
+   "where": "summary",
+   "reason": "An unsupported relevance qualifier was removed."
+  }
+ ],
+ "provider": "copilot",
+ "writer": "claude-opus-5.5",
+ "validator": "gpt-6.1-sol",
+ "independent": true,
+ "ruleChecks": {
+  "checked": 0,
+  "issues": []
+ }
+}
